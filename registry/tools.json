@@ -362,5 +362,229 @@
     "task_en": "Multi-step repository-scale code generation, automated refactoring, sandboxed test verification, and MCP orchestration",
     "when_to_use_en": "Use when a Coding Agent needs to plan, edit across files, run test suites, invoke MCP tools, and self-verify in a loop.",
     "avoid_fallback_en": "Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback."
+  },
+  {
+    "id": "sculta",
+    "icon": "🦀",
+    "task": "专为 AI Agent 设计的 ~1.7MB 纯 Rust 无头 3D 多面体/CAD 建模引擎（支持 CLI、WASM 与 900-token 极简 MCP Server）",
+    "task_en": "~1.7 MB pure-Rust headless 3D polyhedral & CSG modeling engine built for AI agents (CLI, WASM, and 900-token MCP server)",
+    "tool": "Sculta",
+    "type": "mcp",
+    "domains": [
+      "3d-game",
+      "agent-ops"
+    ],
+    "tags": [
+      "3d",
+      "cad",
+      "rust",
+      "wasm",
+      "mcp",
+      "gltf",
+      "3mf",
+      "headless-3d",
+      "csg"
+    ],
+    "when_to_use": "需要让 Agent 通过声明式管道（Sculta-Pipe）快速生成水密参数化零件/机械结构、执行严格布尔运算、导出 GLB/3MF/工程 SVG 蓝图或零 GPU 渲染四视图预览时优先使用（冷启动比 Blender 快 ~80 倍，节省 ~3.5 倍输出 Token）。",
+    "when_to_use_en": "Use first when agents need fast parametric/CSG 3D parts, watertight GLB/3MF exports, dimensioned SVG blueprints, or zero-GPU 4-view studio PNG previews (~80x faster cold start and ~3.5x fewer tokens than headless Blender).",
+    "avoid_fallback": "不要为了基础参数化几何体、布尔开孔或快速四视图预览就强行拉起近 1GB 的 Blender 桌面栈手写易碎的顶点索引 bpy 脚本（有机雕刻、骨骼绑定与 Cycles 光追仍用 Blender CLI）。",
+    "avoid_fallback_en": "Do not spin up a 953 MB headless Blender bpy stack with fragile integer vertex indices for parametric CSG modeling or quick studio previews (reserve Blender CLI for .blend scenes, rigging, and Cycles path-tracing).",
+    "invoke_hint": "npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp",
+    "source_url": "https://github.com/wrong-nebula/sculta",
+    "last_verified": "2026-12-17"
+  },
+  {
+    "id": "dsh-context",
+    "icon": "🔭",
+    "task": "Agent 上下文生命周期洞察与多 Agent 协作拓扑观测（上下文组成拆解、缓存命中率、Token 成本归因与子 Agent 舰队面板）",
+    "task_en": "Agent context lifecycle observability and multi-agent fleet topology insight (context composition, cache hit rates, token attribution, and sub-agent graph)",
+    "tool": "dsh-context",
+    "type": "workflow",
+    "domains": [
+      "agent-ops"
+    ],
+    "tags": [
+      "context-engineering",
+      "observability",
+      "multi-agent",
+      "deepseek-harness",
+      "token-profiler",
+      "plugin"
+    ],
+    "when_to_use": "在 DeepSeek Harness 或复杂多 Agent 协作工作流中，需要透视每轮会话的上下文组成演进、定位缓存未命中（Cache Miss）、审计 Skill/工具调用频次或监控父子 Agent 通讯网络时使用。",
+    "when_to_use_en": "Use in DeepSeek Harness and multi-agent workflows to inspect per-turn context window composition, diagnose prompt-cache misses, audit skill/tool loads, and monitor parent/sub-agent fleet topology.",
+    "avoid_fallback": "不要靠肉眼翻阅裸 JSONL 日志或盲猜系统提示词膨胀原因来排查多 Agent 上下文溢出与 Token 成本飙升。",
+    "avoid_fallback_en": "Do not grep raw JSONL logs blind or guess why multi-agent context windows bloat and miss prompt caches.",
+    "invoke_hint": "dsh plugin --profile web add dsh-context && dsh web",
+    "source_url": "https://github.com/bowenliang123/dsh-context",
+    "last_verified": "2026-12-17"
+  },
+  {
+    "id": "deepseek-harness",
+    "icon": "🔌",
+    "task": "基于“万物皆插件”架构的开源多 Agent 运行底座与时空可组合编排框架",
+    "task_en": "Open-source 'everything-is-a-plugin' multi-agent harness and spatiotemporal orchestration runtime",
+    "tool": "DeepSeek Harness (dsh)",
+    "type": "workflow",
+    "domains": [
+      "agent-ops"
+    ],
+    "tags": [
+      "ai-agents",
+      "cordis",
+      "dsh",
+      "dsh-plugin"
+    ],
+    "when_to_use": "需要插件化装配多 Agent 团队、Web 控制台、定时自动化任务与上下文治理插件（如 dsh-context）时使用。",
+    "when_to_use_en": "Use when assembling plugin-extensible multi-agent fleets, web consoles, scheduled tasks, and context plugins like dsh-context.",
+    "avoid_fallback": "不要从零手搓脆弱的单体 WebSocket + 多进程 Agent 状态机来重复造插件与会话底座。",
+    "avoid_fallback_en": "Do not hand-roll fragile bespoke multi-process agent state machines and UI shells from scratch.",
+    "invoke_hint": "npx @deepseek-ai/dsh web",
+    "source_url": "https://github.com/deepseek-ai/deepseek-harness",
+    "last_verified": "2026-12-17"
+  },
+  {
+    "id": "video-shotcraft",
+    "icon": "🎥",
+    "task": "面向 Coding Agent 的电影级 Remotion 产品宣传片技能包（内置 124 张镜头配方卡与节拍同步模板）",
+    "task_en": "Cinematic Remotion video skill for coding agents with 124 shot recipe cards, motion previews, and beat sync",
+    "tool": "video-shotcraft",
+    "type": "workflow",
+    "domains": [
+      "web-av",
+      "agent-ops"
+    ],
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "motion-design"
+    ],
+    "when_to_use": "需要让 Claude Code 或 Codex 基于 Remotion 快速产出具备专业运镜、节拍卡点与音效编排的产品演示片时使用。",
+    "when_to_use_en": "Use when coding agents need shot-choreographed, beat-synced product promo videos built on Remotion.",
+    "avoid_fallback": "不要让大模型在没有任何镜头配方约束下盲写单调的静态淡入淡出幻灯片式视频。",
+    "avoid_fallback_en": "Do not let LLMs improvise flat, unchoreographed fade-in slideshow components without shot recipes.",
+    "invoke_hint": "npx skills add Vincentwei1021/video-shotcraft",
+    "source_url": "https://github.com/Vincentwei1021/video-shotcraft",
+    "last_verified": "2026-12-17"
+  },
+  {
+    "id": "ffmpeg-skill",
+    "icon": "✂️",
+    "task": "将 41 个本地 FFmpeg 剪辑、字幕、混音与质检操作封装为带自检契约的 Agent Skill 与 MCP Server",
+    "task_en": "41 local FFmpeg editing, captioning, mixing, and self-verifying QA tools packaged as an Agent Skill & MCP server",
+    "tool": "ffmpeg-skill",
+    "type": "mcp",
+    "domains": [
+      "web-av",
+      "agent-ops"
+    ],
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "audio-processing",
+      "captions",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "cursor"
+    ],
+    "when_to_use": "需要让 Coding Agent 在本地执行多段裁剪、响度标准化、音画同步与成片自动自检（doctor/probe）时配合 FFmpeg 使用。",
+    "when_to_use_en": "Use when coding agents edit local footage and must self-verify streams, loudness, and output integrity via MCP/Skill contracts.",
+    "avoid_fallback": "不要让 Agent 盲拼未经 ffprobe 输出校验的复杂 FFmpeg filter_complex 长命令导致黑屏或静音成片。",
+    "avoid_fallback_en": "Do not emit unverified multi-input filter_complex chains without automated ffprobe output verification.",
+    "invoke_hint": "npx ffmpeg-skill && npx ffmpeg-skill doctor",
+    "source_url": "https://github.com/kajisho5/ffmpeg-skill",
+    "last_verified": "2026-12-17"
+  },
+  {
+    "id": "xerj",
+    "icon": "🔎",
+    "task": "单文件纯 Rust 混合检索引擎与 MCP Server（对代码、文档、JSONL/CSV 与 PDF 提供 BM25 + 向量检索）",
+    "task_en": "Single-binary Rust hybrid BM25 + vector search engine and MCP server for code, docs, logs, JSONL/CSV, and PDFs",
+    "tool": "XERJ",
+    "type": "mcp",
+    "domains": [
+      "agent-ops"
+    ],
+    "tags": [
+      "agent-memory",
+      "ai-agents",
+      "bm25",
+      "claude-code",
+      "cli",
+      "code-search",
+      "cursor",
+      "database"
+    ],
+    "when_to_use": "需要为 Agent 提供本地低延迟海量代码库、日志、表格或 PDF 混合全文+语义检索（免重型数据库部署）时使用。",
+    "when_to_use_en": "Use when agents need fast local hybrid BM25 + vector retrieval across repos, logs, CSVs, and PDFs without heavy infra.",
+    "avoid_fallback": "不要对上百 MB 的日志或 PDF 目录反复跑全量 grep 塞爆上下文，也不必为轻量本地检索额外部署整套分布式集群。",
+    "avoid_fallback_en": "Do not brute-force grep giant log/PDF trees into context or spin up heavy distributed clusters for local agent search.",
+    "invoke_hint": "curl -fsSL https://xerj.org/get | sh -s -- --with-model",
+    "source_url": "https://github.com/xerj-org/xerj",
+    "last_verified": "2026-12-17"
+  },
+  {
+    "id": "gaussian-splat-lite",
+    "icon": "🌌",
+    "task": "基于 Three.js 的高性能 WebGPU / WebGL2 3D Gaussian Splatting（3DGS）渲染器，支持 PLY/SPZ 与流式 LOD",
+    "task_en": "High-performance Three.js 3D Gaussian Splatting (3DGS) renderer on WebGPU/WebGL2 with PLY/SPZ & streaming LOD",
+    "tool": "Gaussian-Splat-Lite",
+    "type": "library",
+    "domains": [
+      "3d-game",
+      "web-av"
+    ],
+    "tags": [
+      "3d",
+      "3dgs",
+      "converter",
+      "gaussian-splatting",
+      "javascript",
+      "lcc2",
+      "lod",
+      "ply"
+    ],
+    "when_to_use": "需要在浏览器或 Three.js 场景中流畅加载实景扫描 3DGS（PLY/SPZ/RAD）资产并实现大场景流式细节层次加载时使用。",
+    "when_to_use_en": "Use when rendering captured 3D Gaussian Splatting scenes (PLY/SPZ/RAD) in Three.js with WebGPU acceleration and LOD streaming.",
+    "avoid_fallback": "不要把数百万高斯点强行转成普通三角网格（OBJ/GLTF）导致画质崩塌和显存溢出。",
+    "avoid_fallback_en": "Do not naively polygonize million-splat 3DGS captures into bloated triangle meshes that ruin visual fidelity.",
+    "invoke_hint": "npm install gaussian-splat-lite three",
+    "source_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+    "last_verified": "2026-12-17"
+  },
+  {
+    "id": "speech-cpp",
+    "icon": "🔊",
+    "task": "基于 C++/ggml 的零 Python 依赖本地语音运行时，单二进制集成 Qwen3-TTS、Qwen3-ASR 与 VAD",
+    "task_en": "Zero-Python C++/ggml local speech runtime unifying Qwen3-TTS, Qwen3-ASR, and VAD in one native binary",
+    "tool": "speech.cpp",
+    "type": "cli",
+    "domains": [
+      "web-av",
+      "agent-ops"
+    ],
+    "tags": [
+      "asr",
+      "cpp",
+      "ggml",
+      "gguf",
+      "irodori-tts",
+      "metal",
+      "parakeet",
+      "qwen3-asr"
+    ],
+    "when_to_use": "需要在本地边缘端、Mac 或无繁重 Python/CUDA 环境的机器上快速运行低延迟离线 TTS/ASR 与实时语音对话时使用。",
+    "when_to_use_en": "Use for low-latency offline TTS, ASR, and VAD on edge devices, Macs, or servers without heavy Python/PyTorch stacks.",
+    "avoid_fallback": "不要在仅需轻量本地语音推理的客户端环境强装数 GB 的 PyTorch + CUDA 工具链。",
+    "avoid_fallback_en": "Do not pull multi-gigabyte PyTorch/CUDA environments onto lightweight machines just for local TTS/ASR inference.",
+    "invoke_hint": "curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh",
+    "source_url": "https://github.com/nyosegawa/speech.cpp",
+    "last_verified": "2026-12-17"
   }
 ]

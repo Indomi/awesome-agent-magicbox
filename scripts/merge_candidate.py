@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Human-in-the-loop CLI to review, approve (with multi-domain support), or reject
-candidates from pending/candidates.json into registry/tools.json, then rebuild
-registry/domains/*.json, registry/index.json, and docs/data.json.
+Human-in-the-loop CLI to review, approve (with multi-domain & bilingual support),
+or reject candidates from pending/candidates.json into registry/tools.json, then
+rebuild skills/, docs/, and READMEs via build_views.py.
 """
 
 from __future__ import annotations
@@ -75,15 +75,23 @@ def approve_candidate(args: argparse.Namespace) -> int:
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    task_zh = args.task or match["task"]
+    when_zh = args.when or match["when_to_use"]
+    avoid_zh = args.avoid or match["avoid_fallback"]
+
     new_entry = {
         "id": match["id"],
-        "task": args.task or match["task"],
+        "icon": args.icon or "🧰",
+        "task": task_zh,
+        "task_en": args.task_en or task_zh,
         "tool": args.tool or match["tool"],
         "type": args.type or match["type"],
         "domains": target_domains,
         "tags": match.get("tags", []),
-        "when_to_use": args.when or match["when_to_use"],
-        "avoid_fallback": args.avoid or match["avoid_fallback"],
+        "when_to_use": when_zh,
+        "when_to_use_en": args.when_en or when_zh,
+        "avoid_fallback": avoid_zh,
+        "avoid_fallback_en": args.avoid_en or avoid_zh,
         "invoke_hint": args.invoke or match.get("invoke_hint", ""),
         "source_url": match.get("source_url", ""),
         "last_verified": today,
@@ -100,7 +108,6 @@ def approve_candidate(args: argparse.Namespace) -> int:
         tools.append(new_entry)
     save_json(TOOLS_PATH, tools)
 
-    # Remove from pending & record in seen_repos.json
     pending_doc["candidates"] = [c for c in candidates if c["id"] != match["id"]]
     save_json(CANDIDATES_PATH, pending_doc)
 
@@ -153,11 +160,15 @@ def main() -> int:
     group.add_argument("--sync", action="store_true", help="Rebuild domain tables, index.json, and docs/")
 
     parser.add_argument("--domains", help="Comma-separated domain IDs (e.g. web-av,3d-game)")
+    parser.add_argument("--icon", help="Emoji icon for UI cards")
     parser.add_argument("--tool", help="Override canonical tool name")
     parser.add_argument("--type", choices=["library", "cli", "model", "workflow", "mcp", "infra"])
-    parser.add_argument("--task", help="Override task description")
-    parser.add_argument("--when", help="Override when_to_use guidance")
-    parser.add_argument("--avoid", help="Override avoid_fallback rule")
+    parser.add_argument("--task", help="Override Chinese task description")
+    parser.add_argument("--task-en", dest="task_en", help="Override English task description")
+    parser.add_argument("--when", help="Override Chinese when_to_use guidance")
+    parser.add_argument("--when-en", dest="when_en", help="Override English when_to_use guidance")
+    parser.add_argument("--avoid", help="Override Chinese avoid_fallback rule")
+    parser.add_argument("--avoid-en", dest="avoid_en", help="Override English avoid_fallback rule")
     parser.add_argument("--invoke", help="Override invoke_hint command")
     parser.add_argument("--reason", help="Optional rejection reason")
 

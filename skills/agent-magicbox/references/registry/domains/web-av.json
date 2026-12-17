@@ -3,8 +3,8 @@
   "name": "Web, Motion & Audio/Video",
   "zh_name": "Web 交互、动效与音视频",
   "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
-  "last_updated": "2026-12-17T04:10:37Z",
-  "tool_count": 10,
+  "last_updated": "2026-12-17T04:44:17Z",
+  "tool_count": 14,
   "tools": [
     {
       "id": "react-ts",
@@ -224,6 +224,106 @@
       "avoid_fallback": "不要用标准库 http.server 或无参数校验的临时脚本直接对外暴露生产级接口。",
       "invoke_hint": "pip install 'fastapi[standard]' && fastapi dev app/main.py",
       "source_url": "https://github.com/fastapi/fastapi",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "video-shotcraft",
+      "task": "面向 Coding Agent 的电影级 Remotion 产品宣传片技能包（内置 124 张镜头配方卡与节拍同步模板）",
+      "tool": "video-shotcraft",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills",
+        "codex",
+        "motion-design"
+      ],
+      "when_to_use": "需要让 Claude Code 或 Codex 基于 Remotion 快速产出具备专业运镜、节拍卡点与音效编排的产品演示片时使用。",
+      "avoid_fallback": "不要让大模型在没有任何镜头配方约束下盲写单调的静态淡入淡出幻灯片式视频。",
+      "invoke_hint": "npx skills add Vincentwei1021/video-shotcraft",
+      "source_url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ffmpeg-skill",
+      "task": "将 41 个本地 FFmpeg 剪辑、字幕、混音与质检操作封装为带自检契约的 Agent Skill 与 MCP Server",
+      "tool": "ffmpeg-skill",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "audio-processing",
+        "captions",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor"
+      ],
+      "when_to_use": "需要让 Coding Agent 在本地执行多段裁剪、响度标准化、音画同步与成片自动自检（doctor/probe）时配合 FFmpeg 使用。",
+      "avoid_fallback": "不要让 Agent 盲拼未经 ffprobe 输出校验的复杂 FFmpeg filter_complex 长命令导致黑屏或静音成片。",
+      "invoke_hint": "npx ffmpeg-skill && npx ffmpeg-skill doctor",
+      "source_url": "https://github.com/kajisho5/ffmpeg-skill",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gaussian-splat-lite",
+      "task": "基于 Three.js 的高性能 WebGPU / WebGL2 3D Gaussian Splatting（3DGS）渲染器，支持 PLY/SPZ 与流式 LOD",
+      "tool": "Gaussian-Splat-Lite",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "3d",
+        "3dgs",
+        "converter",
+        "gaussian-splatting",
+        "javascript",
+        "lcc2",
+        "lod",
+        "ply"
+      ],
+      "when_to_use": "需要在浏览器或 Three.js 场景中流畅加载实景扫描 3DGS（PLY/SPZ/RAD）资产并实现大场景流式细节层次加载时使用。",
+      "avoid_fallback": "不要把数百万高斯点强行转成普通三角网格（OBJ/GLTF）导致画质崩塌和显存溢出。",
+      "invoke_hint": "npm install gaussian-splat-lite three",
+      "source_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "speech-cpp",
+      "task": "基于 C++/ggml 的零 Python 依赖本地语音运行时，单二进制集成 Qwen3-TTS、Qwen3-ASR 与 VAD",
+      "tool": "speech.cpp",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "asr",
+        "cpp",
+        "ggml",
+        "gguf",
+        "irodori-tts",
+        "metal",
+        "parakeet",
+        "qwen3-asr"
+      ],
+      "when_to_use": "需要在本地边缘端、Mac 或无繁重 Python/CUDA 环境的机器上快速运行低延迟离线 TTS/ASR 与实时语音对话时使用。",
+      "avoid_fallback": "不要在仅需轻量本地语音推理的客户端环境强装数 GB 的 PyTorch + CUDA 工具链。",
+      "invoke_hint": "curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh",
+      "source_url": "https://github.com/nyosegawa/speech.cpp",
       "last_verified": "2026-12-17"
     }
   ]

@@ -132,10 +132,13 @@ def render_readme_catalog(
     return "\n".join(blocks).strip()
 
 
-def inject_catalog_marker(path: Path, rendered: str) -> None:
+def inject_catalog_marker(path: Path, rendered: str, total_count: int = 0) -> None:
     if not path.exists():
         return
     text = path.read_text(encoding="utf-8")
+    if total_count:
+        text = re.sub(r"Curated_Tools-\d+_Verified", f"Curated_Tools-{total_count}_Verified", text)
+        text = re.sub(r"已验证核心工具-\d+_项", f"已验证核心工具-{total_count}_项", text)
     pattern = re.compile(
         r"(<!-- MAGICBOX_CATALOG_START -->)(.*?)(<!-- MAGICBOX_CATALOG_END -->)",
         re.DOTALL,
@@ -205,7 +208,7 @@ def build_all() -> dict[str, Any]:
         "index": index_payload,
         "tools": tools,
         "pending_count": len(pending_candidates),
-        "pending_candidates": pending_candidates[:30],
+        "pending_candidates": pending_candidates[:50],
         "skill_md": skill_md_text,
     }
     save_json(DOCS_DIR / "data.json", web_payload)
@@ -224,8 +227,8 @@ def build_all() -> dict[str, Any]:
             index_html.write_text(html, encoding="utf-8")
 
     # Sync categorized catalogs into README.md and README.zh-CN.md
-    inject_catalog_marker(ROOT / "README.md", render_readme_catalog(domains_meta, tools, lang="en"))
-    inject_catalog_marker(ROOT / "README.zh-CN.md", render_readme_catalog(domains_meta, tools, lang="zh"))
+    inject_catalog_marker(ROOT / "README.md", render_readme_catalog(domains_meta, tools, lang="en"), len(tools))
+    inject_catalog_marker(ROOT / "README.zh-CN.md", render_readme_catalog(domains_meta, tools, lang="zh"), len(tools))
 
     return index_payload
 

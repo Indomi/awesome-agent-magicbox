@@ -11,7 +11,7 @@
 Works with **Claude Code** · **OpenAI Codex** · **Cursor** · **Gemini CLI** · **GitHub Copilot** · **Windsurf**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools Count](https://img.shields.io/badge/Curated_Tools-14_Verified-10b981?style=flat-square)](./registry/tools.json)
+[![Tools Count](https://img.shields.io/badge/Curated_Tools-22_Verified-10b981?style=flat-square)](./registry/tools.json)
 [![Live Studio](https://img.shields.io/badge/Visual_Studio-Preview_Light_%26_Dark-6366f1?style=flat-square&logo=github)](https://indomi.github.io/awesome-agent-magicbox/)
 [![Daily Scan](https://img.shields.io/github/actions/workflow/status/Indomi/awesome-agent-magicbox/daily-update.yml?branch=main&style=flat-square&label=Daily%20Discovery)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/daily-update.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](./LICENSE)
@@ -95,7 +95,7 @@ Then prompt your agent naturally:
 
 <!-- MAGICBOX_CATALOG_START -->
 
-### 🎬 Web, Motion & Audio/Video (`web-av` · 10)
+### 🎬 Web, Motion & Audio/Video (`web-av` · 14)
 
 _Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding._
 
@@ -169,8 +169,36 @@ _Interactive web UI, motion graphics, geospatial WebGL visualization, programmat
   - 🚫 **Avoid fallback**: Do not expose stdlib http.server or unvalidated ad-hoc scripts as production service endpoints.
   - 💻 **Quickstart**: `pip install 'fastapi[standard]' && fastapi dev app/main.py`
   </details>
+- 🎥 **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `workflow` · `🔀 +agent-ops` — Cinematic Remotion video skill for coding agents with 124 shot recipe cards, motion previews, and beat sync
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 🧊 3D Graphics, Spatial & Game Engines (`3d-game` · 5)
+  - ✅ **When to use**: Use when coding agents need shot-choreographed, beat-synced product promo videos built on Remotion.
+  - 🚫 **Avoid fallback**: Do not let LLMs improvise flat, unchoreographed fade-in slideshow components without shot recipes.
+  - 💻 **Quickstart**: `npx skills add Vincentwei1021/video-shotcraft`
+  </details>
+- ✂️ **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** `mcp` · `🔀 +agent-ops` — 41 local FFmpeg editing, captioning, mixing, and self-verifying QA tools packaged as an Agent Skill & MCP server
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when coding agents edit local footage and must self-verify streams, loudness, and output integrity via MCP/Skill contracts.
+  - 🚫 **Avoid fallback**: Do not emit unverified multi-input filter_complex chains without automated ffprobe output verification.
+  - 💻 **Quickstart**: `npx ffmpeg-skill && npx ffmpeg-skill doctor`
+  </details>
+- 🌌 **[Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** `library` · `🔀 +3d-game` — High-performance Three.js 3D Gaussian Splatting (3DGS) renderer on WebGPU/WebGL2 with PLY/SPZ & streaming LOD
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when rendering captured 3D Gaussian Splatting scenes (PLY/SPZ/RAD) in Three.js with WebGPU acceleration and LOD streaming.
+  - 🚫 **Avoid fallback**: Do not naively polygonize million-splat 3DGS captures into bloated triangle meshes that ruin visual fidelity.
+  - 💻 **Quickstart**: `npm install gaussian-splat-lite three`
+  </details>
+- 🔊 **[speech.cpp](https://github.com/nyosegawa/speech.cpp)** `cli` · `🔀 +agent-ops` — Zero-Python C++/ggml local speech runtime unifying Qwen3-TTS, Qwen3-ASR, and VAD in one native binary
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for low-latency offline TTS, ASR, and VAD on edge devices, Macs, or servers without heavy Python/PyTorch stacks.
+  - 🚫 **Avoid fallback**: Do not pull multi-gigabyte PyTorch/CUDA environments onto lightweight machines just for local TTS/ASR inference.
+  - 💻 **Quickstart**: `curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh`
+  </details>
+
+### 🧊 3D Graphics, Spatial & Game Engines (`3d-game` · 7)
 
 _Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds._
 
@@ -209,8 +237,22 @@ _Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/re
   - 🚫 **Avoid fallback**: Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization.
   - 💻 **Quickstart**: `pip install numpy scipy`
   </details>
+- 🦀 **[Sculta](https://github.com/wrong-nebula/sculta)** `mcp` · `🔀 +agent-ops` — ~1.7 MB pure-Rust headless 3D polyhedral & CSG modeling engine built for AI agents (CLI, WASM, and 900-token MCP server)
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### ⚙️ Agent Workflows, Backend & Compute Ops (`agent-ops` · 8)
+  - ✅ **When to use**: Use first when agents need fast parametric/CSG 3D parts, watertight GLB/3MF exports, dimensioned SVG blueprints, or zero-GPU 4-view studio PNG previews (~80x faster cold start and ~3.5x fewer tokens than headless Blender).
+  - 🚫 **Avoid fallback**: Do not spin up a 953 MB headless Blender bpy stack with fragile integer vertex indices for parametric CSG modeling or quick studio previews (reserve Blender CLI for .blend scenes, rigging, and Cycles path-tracing).
+  - 💻 **Quickstart**: `npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp`
+  </details>
+- 🌌 **[Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** `library` · `🔀 +web-av` — High-performance Three.js 3D Gaussian Splatting (3DGS) renderer on WebGPU/WebGL2 with PLY/SPZ & streaming LOD
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when rendering captured 3D Gaussian Splatting scenes (PLY/SPZ/RAD) in Three.js with WebGPU acceleration and LOD streaming.
+  - 🚫 **Avoid fallback**: Do not naively polygonize million-splat 3DGS captures into bloated triangle meshes that ruin visual fidelity.
+  - 💻 **Quickstart**: `npm install gaussian-splat-lite three`
+  </details>
+
+### ⚙️ Agent Workflows, Backend & Compute Ops (`agent-ops` · 15)
 
 _Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation._
 
@@ -269,6 +311,55 @@ _Autonomous coding and multi-agent workflows, high-performance APIs, distributed
   - ✅ **When to use**: Use when a Coding Agent needs to plan, edit across files, run test suites, invoke MCP tools, and self-verify in a loop.
   - 🚫 **Avoid fallback**: Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback.
   - 💻 **Quickstart**: `codex exec --full-auto 'Run tests and fix failing modules'`
+  </details>
+- 🦀 **[Sculta](https://github.com/wrong-nebula/sculta)** `mcp` · `🔀 +3d-game` — ~1.7 MB pure-Rust headless 3D polyhedral & CSG modeling engine built for AI agents (CLI, WASM, and 900-token MCP server)
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use first when agents need fast parametric/CSG 3D parts, watertight GLB/3MF exports, dimensioned SVG blueprints, or zero-GPU 4-view studio PNG previews (~80x faster cold start and ~3.5x fewer tokens than headless Blender).
+  - 🚫 **Avoid fallback**: Do not spin up a 953 MB headless Blender bpy stack with fragile integer vertex indices for parametric CSG modeling or quick studio previews (reserve Blender CLI for .blend scenes, rigging, and Cycles path-tracing).
+  - 💻 **Quickstart**: `npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp`
+  </details>
+- 🔭 **[dsh-context](https://github.com/bowenliang123/dsh-context)** `workflow` — Agent context lifecycle observability and multi-agent fleet topology insight (context composition, cache hit rates, token attribution, and sub-agent graph)
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use in DeepSeek Harness and multi-agent workflows to inspect per-turn context window composition, diagnose prompt-cache misses, audit skill/tool loads, and monitor parent/sub-agent fleet topology.
+  - 🚫 **Avoid fallback**: Do not grep raw JSONL logs blind or guess why multi-agent context windows bloat and miss prompt caches.
+  - 💻 **Quickstart**: `dsh plugin --profile web add dsh-context && dsh web`
+  </details>
+- 🔌 **[DeepSeek Harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)** `workflow` — Open-source 'everything-is-a-plugin' multi-agent harness and spatiotemporal orchestration runtime
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when assembling plugin-extensible multi-agent fleets, web consoles, scheduled tasks, and context plugins like dsh-context.
+  - 🚫 **Avoid fallback**: Do not hand-roll fragile bespoke multi-process agent state machines and UI shells from scratch.
+  - 💻 **Quickstart**: `npx @deepseek-ai/dsh web`
+  </details>
+- 🎥 **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `workflow` · `🔀 +web-av` — Cinematic Remotion video skill for coding agents with 124 shot recipe cards, motion previews, and beat sync
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when coding agents need shot-choreographed, beat-synced product promo videos built on Remotion.
+  - 🚫 **Avoid fallback**: Do not let LLMs improvise flat, unchoreographed fade-in slideshow components without shot recipes.
+  - 💻 **Quickstart**: `npx skills add Vincentwei1021/video-shotcraft`
+  </details>
+- ✂️ **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** `mcp` · `🔀 +web-av` — 41 local FFmpeg editing, captioning, mixing, and self-verifying QA tools packaged as an Agent Skill & MCP server
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when coding agents edit local footage and must self-verify streams, loudness, and output integrity via MCP/Skill contracts.
+  - 🚫 **Avoid fallback**: Do not emit unverified multi-input filter_complex chains without automated ffprobe output verification.
+  - 💻 **Quickstart**: `npx ffmpeg-skill && npx ffmpeg-skill doctor`
+  </details>
+- 🔎 **[XERJ](https://github.com/xerj-org/xerj)** `mcp` — Single-binary Rust hybrid BM25 + vector search engine and MCP server for code, docs, logs, JSONL/CSV, and PDFs
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agents need fast local hybrid BM25 + vector retrieval across repos, logs, CSVs, and PDFs without heavy infra.
+  - 🚫 **Avoid fallback**: Do not brute-force grep giant log/PDF trees into context or spin up heavy distributed clusters for local agent search.
+  - 💻 **Quickstart**: `curl -fsSL https://xerj.org/get | sh -s -- --with-model`
+  </details>
+- 🔊 **[speech.cpp](https://github.com/nyosegawa/speech.cpp)** `cli` · `🔀 +web-av` — Zero-Python C++/ggml local speech runtime unifying Qwen3-TTS, Qwen3-ASR, and VAD in one native binary
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for low-latency offline TTS, ASR, and VAD on edge devices, Macs, or servers without heavy Python/PyTorch stacks.
+  - 🚫 **Avoid fallback**: Do not pull multi-gigabyte PyTorch/CUDA environments onto lightweight machines just for local TTS/ASR inference.
+  - 💻 **Quickstart**: `curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh`
   </details>
 
 <!-- MAGICBOX_CATALOG_END -->

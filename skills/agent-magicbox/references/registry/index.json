@@ -2,9 +2,9 @@
   "name": "agent-magicbox",
   "repo": "Indomi/awesome-agent-magicbox",
   "schema_version": "1.2.0",
-  "last_updated": "2026-12-17T04:10:37Z",
-  "total_tools": 14,
-  "multi_domain_tools": 9,
+  "last_updated": "2026-12-17T04:44:17Z",
+  "total_tools": 22,
+  "multi_domain_tools": 14,
   "domains": [
     {
       "id": "web-av",
@@ -34,7 +34,7 @@
         "chart",
         "visualization"
       ],
-      "tool_count": 10,
+      "tool_count": 14,
       "tool_ids": [
         "react-ts",
         "remotion",
@@ -45,7 +45,11 @@
         "whisperx",
         "ffmpeg",
         "blender-cli",
-        "fastapi"
+        "fastapi",
+        "video-shotcraft",
+        "ffmpeg-skill",
+        "gaussian-splat-lite",
+        "speech-cpp"
       ]
     },
     {
@@ -71,13 +75,15 @@
         "spatial",
         "simulation"
       ],
-      "tool_count": 5,
+      "tool_count": 7,
       "tool_ids": [
         "three-r3f",
         "maplibre-deckgl",
         "unity-cli",
         "blender-cli",
-        "python-numpy-scipy"
+        "python-numpy-scipy",
+        "sculta",
+        "gaussian-splat-lite"
       ]
     },
     {
@@ -106,7 +112,7 @@
         "pipeline",
         "cli"
       ],
-      "tool_count": 8,
+      "tool_count": 15,
       "tool_ids": [
         "qwen3-tts",
         "whisperx",
@@ -115,7 +121,14 @@
         "python-numpy-scipy",
         "fastapi",
         "redis-celery",
-        "codex-agent-workflow"
+        "codex-agent-workflow",
+        "sculta",
+        "dsh-context",
+        "deepseek-harness",
+        "video-shotcraft",
+        "ffmpeg-skill",
+        "xerj",
+        "speech-cpp"
       ]
     }
   ]

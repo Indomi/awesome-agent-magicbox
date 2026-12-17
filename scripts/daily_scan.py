@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
 Daily GitHub vertical scanner for awesome-agent-magicbox.
+- Uses atomic, GitHub-Search-API-safe vertical queries (no multi-group parentheses or `topic: OR` traps)
+- Uses curl (HTTP/2 fast path) with urllib fallback so both CI runners and containers run in seconds
 - Dual-track search: rising new repos (<=30d) + active breakout repos (<=180d, pushed <=14d)
-- Expanded vertical sources: MCP servers, CLI tools, AI 3D, TTS/ASR models, WebGL/AV, Agent Ops
 - Deduplicates against registry/tools.json and pending/seen_repos.json
 - Writes ONLY to pending/candidates.json and pending/daily_summary.md (never overwrites registry/)
 """
@@ -13,6 +14,8 @@ import argparse
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 import time
 import urllib.error
@@ -30,56 +33,73 @@ SEEN_PATH = PENDING_DIR / "seen_repos.json"
 SUMMARY_PATH = PENDING_DIR / "daily_summary.md"
 
 GITHUB_API = "https://api.github.com/search/repositories"
+USER_AGENT = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
-# Vertical query profiles: each query maps to default domain(s) and inferred type
+# Atomic, high-precision vertical search profiles (no nested boolean parens)
 SEARCH_PROFILES: list[dict[str, Any]] = [
     {
         "name": "mcp-servers",
-        "query": '(topic:mcp OR topic:mcp-server OR "model context protocol" in:name,description)',
+        "query": "mcp server",
         "domains": ["agent-ops"],
         "default_type": "mcp",
-        "min_stars_new": 50,
-        "min_stars_active": 200,
+        "min_stars_new": 120,
+        "min_stars_active": 400,
     },
     {
-        "name": "agent-cli-workflows",
-        "query": '(topic:ai-agent OR topic:coding-agent OR "agent cli" in:name,description) (cli OR workflow OR orchestration)',
-        "domains": ["agent-ops"],
-        "default_type": "workflow",
-        "min_stars_new": 80,
-        "min_stars_active": 300,
-    },
-    {
-        "name": "tts-asr-speech-models",
-        "query": '(tts OR "text-to-speech" OR asr OR "speech-to-text" OR diarization OR "voice cloning") (model OR inference OR whisper OR qwen)',
-        "domains": ["web-av", "agent-ops"],
-        "default_type": "model",
-        "min_stars_new": 60,
-        "min_stars_active": 250,
-    },
-    {
-        "name": "web-motion-video",
-        "query": '(remotion OR "programmatic video" OR ffmpeg OR webgl OR "motion graphics" OR gsap OR maplibre OR deckgl)',
-        "domains": ["web-av"],
-        "default_type": "library",
-        "min_stars_new": 50,
-        "min_stars_active": 200,
-    },
-    {
-        "name": "ai-3d-gaussian-blender-unity",
-        "query": '("3d generation" OR "gaussian splatting" OR "text-to-3d" OR "image-to-3d" OR "blender mcp" OR "unity mcp" OR "three.js")',
-        "domains": ["3d-game"],
-        "default_type": "model",
-        "min_stars_new": 60,
-        "min_stars_active": 250,
-    },
-    {
-        "name": "developer-cli-utilities",
-        "query": '(topic:cli OR topic:command-line-tool) (automation OR media OR 3d OR agent OR fastapi OR redis)',
+        "name": "agent-native-engines",
+        "query": '"for ai agents"',
         "domains": ["agent-ops"],
         "default_type": "cli",
+        "min_stars_new": 120,
+        "min_stars_active": 400,
+    },
+    {
+        "name": "agent-harness-context",
+        "query": "deepseek-harness",
+        "domains": ["agent-ops"],
+        "default_type": "workflow",
+        "min_stars_new": 150,
+        "min_stars_active": 500,
+    },
+    {
+        "name": "agent-skills-ecosystem",
+        "query": '"SKILL.md" agent',
+        "domains": ["agent-ops"],
+        "default_type": "workflow",
+        "min_stars_new": 120,
+        "min_stars_active": 400,
+    },
+    {
+        "name": "programmatic-video-motion",
+        "query": "remotion video",
+        "domains": ["web-av"],
+        "default_type": "library",
+        "min_stars_new": 60,
+        "min_stars_active": 250,
+    },
+    {
+        "name": "tts-asr-voice-ai",
+        "query": "tts speech",
+        "domains": ["web-av", "agent-ops"],
+        "default_type": "model",
         "min_stars_new": 80,
         "min_stars_active": 300,
+    },
+    {
+        "name": "3d-gltf-blender-spatial",
+        "query": "blender mcp",
+        "domains": ["3d-game", "agent-ops"],
+        "default_type": "mcp",
+        "min_stars_new": 50,
+        "min_stars_active": 180,
+    },
+    {
+        "name": "webgpu-geospatial-viz",
+        "query": "webgpu 3d",
+        "domains": ["3d-game", "web-av"],
+        "default_type": "library",
+        "min_stars_new": 60,
+        "min_stars_active": 220,
     },
 ]
 
@@ -90,11 +110,11 @@ DOMAIN_KEYWORDS: dict[str, tuple[str, ...]] = {
     ),
     "3d-game": (
         "3d", "threejs", "three.js", "webgl", "webgpu", "blender", "unity", "unreal",
-        "godot", "mesh", "gltf", "glb", "gaussian", "splat", "shader", "spatial", "game"
+        "godot", "mesh", "gltf", "glb", "gaussian", "splat", "shader", "spatial", "cad", "game"
     ),
     "agent-ops": (
         "agent", "mcp", "cli", "workflow", "orchestration", "codex", "fastapi", "redis",
-        "celery", "queue", "worker", "scipy", "numpy", "automation", "sandbox", "server"
+        "celery", "queue", "worker", "scipy", "numpy", "harness", "context", "sandbox", "server"
     ),
 }
 
@@ -115,6 +135,12 @@ def slugify(text: str) -> str:
     return s[:48] or "tool"
 
 
+def sanitize_text(text: str) -> str:
+    cleaned = re.sub(r"[\x00-\x1f\x7f]", " ", text or "")
+    cleaned = re.sub(r"<[^>]+>", "", cleaned)
+    return re.sub(r"\s+", " ", cleaned).strip()
+
+
 def normalize_repo_from_url(url: str) -> str | None:
     m = re.search(r"github\.com/([^/]+/[^/#?]+)", url or "", re.IGNORECASE)
     if not m:
@@ -130,32 +156,42 @@ def github_search(query: str, per_page: int, token: str | None) -> list[dict[str
         "per_page": per_page,
     })
     url = f"{GITHUB_API}?{params}"
+    curl_bin = shutil.which("curl")
+
+    if curl_bin:
+        cmd = [
+            curl_bin, "-fsSL", "--max-time", "12",
+            "-H", "Accept: application/vnd.github+json",
+            "-H", "X-GitHub-Api-Version: 2022-11-28",
+            "-A", USER_AGENT,
+        ]
+        if token:
+            cmd.extend(["-H", f"Authorization: Bearer {token}"])
+        cmd.append(url)
+        for attempt in range(2):
+            res = subprocess.run(cmd, text=True, capture_output=True)
+            if res.returncode == 0 and res.stdout:
+                try:
+                    return json.loads(res.stdout).get("items", [])
+                except json.JSONDecodeError:
+                    return []
+            time.sleep(3 * (attempt + 1))
+        return []
+
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "awesome-agent-magicbox-scanner/1.1",
+        "User-Agent": USER_AGENT,
         "X-GitHub-Api-Version": "2022-11-28",
     }
     if token:
         headers["Authorization"] = f"Bearer {token}"
-
-    for attempt in range(3):
-        req = urllib.request.Request(url, headers=headers)
-        try:
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-                return data.get("items", [])
-        except urllib.error.HTTPError as e:
-            if e.code in (403, 429) and attempt < 2:
-                wait_s = 10 * (attempt + 1)
-                print(f"[daily_scan] Rate limited ({e.code}), sleeping {wait_s}s...", file=sys.stderr)
-                time.sleep(wait_s)
-                continue
-            print(f"[daily_scan] GitHub HTTP error {e.code} for query: {query}", file=sys.stderr)
-            return []
-        except Exception as e:
-            print(f"[daily_scan] Request error: {e}", file=sys.stderr)
-            return []
-    return []
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            return json.loads(resp.read().decode("utf-8")).get("items", [])
+    except Exception as e:
+        print(f"[daily_scan] Request error: {e}", file=sys.stderr)
+        return []
 
 
 def infer_domains(repo: dict[str, Any], default_domains: list[str]) -> list[str]:
@@ -181,9 +217,9 @@ def infer_type(repo: dict[str, Any], default_type: str) -> str:
         return "mcp"
     if any(k in blob for k in ("cli", "command-line", "terminal")):
         return "cli"
-    if any(k in blob for k in ("tts", "asr", "checkpoint", "weights", "gaussian", "diffusion", "model")):
+    if any(k in blob for k in ("tts", "asr", "checkpoint", "weights", "gaussian", "diffusion", "voice")):
         return "model"
-    if any(k in blob for k in ("workflow", "agent", "orchestrat")):
+    if any(k in blob for k in ("workflow", "agent", "harness", "skill", "orchestrat")):
         return "workflow"
     return default_type
 
@@ -191,7 +227,7 @@ def infer_type(repo: dict[str, Any], default_type: str) -> str:
 def build_candidate(repo: dict[str, Any], profile: dict[str, Any], track: str, today: str) -> dict[str, Any]:
     full_name = repo["full_name"]
     name = repo["name"]
-    desc = (repo.get("description") or "No description provided.").strip()
+    desc = sanitize_text(repo.get("description") or "No description provided.")
     domains = infer_domains(repo, profile["domains"])
     inferred_type = infer_type(repo, profile["default_type"])
     topics = (repo.get("topics") or [])[:8]
@@ -199,14 +235,14 @@ def build_candidate(repo: dict[str, Any], profile: dict[str, Any], track: str, t
     return {
         "id": slugify(name),
         "repo_full_name": full_name,
-        "task": desc[:140],
+        "task": desc[:150],
         "tool": name,
         "type": inferred_type,
         "domains": domains,
         "tags": topics or [profile["name"]],
-        "when_to_use": f"TODO(review): 当任务涉及 {desc[:100]} 且需要开源专用工具时评估使用。",
-        "avoid_fallback": "TODO(review): 确认是否可替代手工脚本或低质通用方案。",
-        "invoke_hint": f"git clone {repo['html_url']}  # check README for CLI/MCP/package install",
+        "when_to_use": f"TODO(review): 当任务涉及 {desc[:100]} 且需要专用开源方案时评估选用。",
+        "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+        "invoke_hint": f"git clone {repo['html_url']}  # inspect README for CLI/MCP/package quickstart",
         "source_url": repo["html_url"],
         "last_verified": today,
         "metrics": {
@@ -236,7 +272,7 @@ def write_summary(
         "",
     ]
     if not new_items:
-        lines.append("No new qualifying repositories discovered today (all results were already registered, seen, or below thresholds).")
+        lines.append("No new qualifying repositories discovered today.")
     else:
         lines.extend([
             "## Newly Discovered Candidates",
@@ -246,7 +282,7 @@ def write_summary(
         ])
         for item in sorted(new_items, key=lambda x: x["metrics"]["stars"], reverse=True):
             doms = ", ".join(item["domains"])
-            desc = item["task"].replace("|", "/").replace("\n", " ")[:90]
+            desc = item["task"].replace("|", "/").replace("\n", " ")[:95]
             lines.append(
                 f"| `{item['id']}` | [{item['repo_full_name']}]({item['source_url']}) "
                 f"| `{item['type']}` | `{doms}` | {item['metrics']['stars']} "
@@ -254,12 +290,12 @@ def write_summary(
             )
         lines.extend([
             "",
-            "## Next Steps",
+            "## One-Command Maintainer Review",
             "",
             "```bash",
             "python3 scripts/merge_candidate.py --list",
             "python3 scripts/merge_candidate.py --approve <id> --domains web-av,agent-ops",
-            "python3 scripts/merge_candidate.py --reject <id> --reason 'not relevant'",
+            "python3 scripts/merge_candidate.py --reject <id> --reason 'out of scope'",
             "```",
         ])
     SUMMARY_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -267,7 +303,7 @@ def write_summary(
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Daily GitHub vertical tool scanner")
-    parser.add_argument("--per-page", type=int, default=8, help="Results fetched per query track")
+    parser.add_argument("--per-page", type=int, default=4, help="Results fetched per query track")
     parser.add_argument("--dry-run", action="store_true", help="Print planned queries without calling GitHub API")
     args = parser.parse_args()
 
@@ -284,7 +320,7 @@ def main() -> int:
         return 0
 
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    delay = 2.2 if token else 6.5
+    delay = 0.8 if token else 4.5
 
     existing_tools = load_json(REGISTRY_TOOLS, default=[])
     existing_repos = {
@@ -305,7 +341,7 @@ def main() -> int:
     )
 
     newly_added: list[dict[str, Any]] = []
-    seen_this_run: set[str] = set()
+    by_repo: dict[str, dict[str, Any]] = {}
 
     for profile in SEARCH_PROFILES:
         tracks = [
@@ -317,28 +353,34 @@ def main() -> int:
             for repo in repos:
                 if repo.get("fork") or repo.get("archived"):
                     continue
-                full_lower = repo["full_name"].lower()
-                if full_lower in skip_repos or full_lower in seen_this_run:
+                if not (repo.get("description") or "").strip():
                     continue
-                seen_this_run.add(full_lower)
+                full_lower = repo["full_name"].lower()
+                if full_lower in skip_repos:
+                    continue
+                if full_lower in by_repo:
+                    # Merge inferred domains if discovered across multiple vertical profiles
+                    extra_doms = infer_domains(repo, profile["domains"])
+                    for d in extra_doms:
+                        if d not in by_repo[full_lower]["domains"]:
+                            by_repo[full_lower]["domains"].append(d)
+                    continue
 
                 cand = build_candidate(repo, profile, track_name, today)
-                # Ensure unique candidate id
-                if cand["id"] in existing_ids or any(c["id"] == cand["id"] for c in pending_list):
+                if cand["id"] in existing_ids or any(c["id"] == cand["id"] for c in pending_list) or any(c["id"] == cand["id"] for c in newly_added):
                     cand["id"] = slugify(repo["full_name"].replace("/", "-"))
+                by_repo[full_lower] = cand
                 pending_list.append(cand)
                 newly_added.append(cand)
 
             time.sleep(delay)
 
-    # Sort pending by stars descending
     pending_list.sort(key=lambda x: x.get("metrics", {}).get("stars", 0), reverse=True)
 
-    # Only update candidates.json / summary if there are new discoveries or file doesn't exist
     if newly_added or not CANDIDATES_PATH.exists():
         save_json(CANDIDATES_PATH, {
             "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "scanner_version": "1.1.0",
+            "scanner_version": "1.2.0",
             "candidates": pending_list,
         })
         seen_set = set(seen_doc.get("seen", [])) | {c["repo_full_name"].lower() for c in newly_added}

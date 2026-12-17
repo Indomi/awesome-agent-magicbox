@@ -3,8 +3,8 @@
   "name": "3D Graphics, Spatial & Game Engines",
   "zh_name": "3D 渲染、建模与游戏引擎",
   "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.",
-  "last_updated": "2026-12-17T04:10:37Z",
-  "tool_count": 5,
+  "last_updated": "2026-12-17T04:44:17Z",
+  "tool_count": 7,
   "tools": [
     {
       "id": "three-r3f",
@@ -116,6 +116,57 @@
       "avoid_fallback": "不要用纯 Python 嵌套 for 循环手写矩阵乘法、FFT 或数值优化器导致性能暴跌与精度缺陷。",
       "invoke_hint": "pip install numpy scipy",
       "source_url": "https://github.com/scipy/scipy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sculta",
+      "task": "专为 AI Agent 设计的 ~1.7MB 纯 Rust 无头 3D 多面体/CAD 建模引擎（支持 CLI、WASM 与 900-token 极简 MCP Server）",
+      "tool": "Sculta",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "cad",
+        "rust",
+        "wasm",
+        "mcp",
+        "gltf",
+        "3mf",
+        "headless-3d",
+        "csg"
+      ],
+      "when_to_use": "需要让 Agent 通过声明式管道（Sculta-Pipe）快速生成水密参数化零件/机械结构、执行严格布尔运算、导出 GLB/3MF/工程 SVG 蓝图或零 GPU 渲染四视图预览时优先使用（冷启动比 Blender 快 ~80 倍，节省 ~3.5 倍输出 Token）。",
+      "avoid_fallback": "不要为了基础参数化几何体、布尔开孔或快速四视图预览就强行拉起近 1GB 的 Blender 桌面栈手写易碎的顶点索引 bpy 脚本（有机雕刻、骨骼绑定与 Cycles 光追仍用 Blender CLI）。",
+      "invoke_hint": "npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp",
+      "source_url": "https://github.com/wrong-nebula/sculta",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gaussian-splat-lite",
+      "task": "基于 Three.js 的高性能 WebGPU / WebGL2 3D Gaussian Splatting（3DGS）渲染器，支持 PLY/SPZ 与流式 LOD",
+      "tool": "Gaussian-Splat-Lite",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "3d",
+        "3dgs",
+        "converter",
+        "gaussian-splatting",
+        "javascript",
+        "lcc2",
+        "lod",
+        "ply"
+      ],
+      "when_to_use": "需要在浏览器或 Three.js 场景中流畅加载实景扫描 3DGS（PLY/SPZ/RAD）资产并实现大场景流式细节层次加载时使用。",
+      "avoid_fallback": "不要把数百万高斯点强行转成普通三角网格（OBJ/GLTF）导致画质崩塌和显存溢出。",
+      "invoke_hint": "npm install gaussian-splat-lite three",
+      "source_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
       "last_verified": "2026-12-17"
     }
   ]

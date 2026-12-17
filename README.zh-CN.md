@@ -11,7 +11,7 @@
 原生支持 **Claude Code** · **OpenAI Codex** · **Cursor** · **Gemini CLI** · **GitHub Copilot** · **Windsurf**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![已收录工具](https://img.shields.io/badge/已验证核心工具-14_项-10b981?style=flat-square)](./registry/tools.json)
+[![已收录工具](https://img.shields.io/badge/已验证核心工具-22_项-10b981?style=flat-square)](./registry/tools.json)
 [![可视化沙盘](https://img.shields.io/badge/可视化路由工坊-暗黑_%26_纸感双主题-6366f1?style=flat-square&logo=github)](https://indomi.github.io/awesome-agent-magicbox/)
 [![每日扫描](https://img.shields.io/github/actions/workflow/status/Indomi/awesome-agent-magicbox/daily-update.yml?branch=main&style=flat-square&label=Daily%20Discovery)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/daily-update.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](./LICENSE)
@@ -95,7 +95,7 @@ npx skills add Indomi/awesome-agent-magicbox
 
 <!-- MAGICBOX_CATALOG_START -->
 
-### 🎬 Web 交互、动效与音视频 (`web-av` · 10)
+### 🎬 Web 交互、动效与音视频 (`web-av` · 14)
 
 _覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视化、代码驱动视频渲染、语音合成/对齐转写与音视频流水线。_
 
@@ -169,8 +169,36 @@ _覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视
   - 🚫 **禁止退化**: 不要用标准库 http.server 或无参数校验的临时脚本直接对外暴露生产级接口。
   - 💻 **快速调用**: `pip install 'fastapi[standard]' && fastapi dev app/main.py`
   </details>
+- 🎥 **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `workflow` · `🔀 跨领域: +agent-ops` — 面向 Coding Agent 的电影级 Remotion 产品宣传片技能包（内置 124 张镜头配方卡与节拍同步模板）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 🧊 3D 渲染、建模与游戏引擎 (`3d-game` · 5)
+  - ✅ **何时使用**: 需要让 Claude Code 或 Codex 基于 Remotion 快速产出具备专业运镜、节拍卡点与音效编排的产品演示片时使用。
+  - 🚫 **禁止退化**: 不要让大模型在没有任何镜头配方约束下盲写单调的静态淡入淡出幻灯片式视频。
+  - 💻 **快速调用**: `npx skills add Vincentwei1021/video-shotcraft`
+  </details>
+- ✂️ **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** `mcp` · `🔀 跨领域: +agent-ops` — 将 41 个本地 FFmpeg 剪辑、字幕、混音与质检操作封装为带自检契约的 Agent Skill 与 MCP Server
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Coding Agent 在本地执行多段裁剪、响度标准化、音画同步与成片自动自检（doctor/probe）时配合 FFmpeg 使用。
+  - 🚫 **禁止退化**: 不要让 Agent 盲拼未经 ffprobe 输出校验的复杂 FFmpeg filter_complex 长命令导致黑屏或静音成片。
+  - 💻 **快速调用**: `npx ffmpeg-skill && npx ffmpeg-skill doctor`
+  </details>
+- 🌌 **[Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** `library` · `🔀 跨领域: +3d-game` — 基于 Three.js 的高性能 WebGPU / WebGL2 3D Gaussian Splatting（3DGS）渲染器，支持 PLY/SPZ 与流式 LOD
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在浏览器或 Three.js 场景中流畅加载实景扫描 3DGS（PLY/SPZ/RAD）资产并实现大场景流式细节层次加载时使用。
+  - 🚫 **禁止退化**: 不要把数百万高斯点强行转成普通三角网格（OBJ/GLTF）导致画质崩塌和显存溢出。
+  - 💻 **快速调用**: `npm install gaussian-splat-lite three`
+  </details>
+- 🔊 **[speech.cpp](https://github.com/nyosegawa/speech.cpp)** `cli` · `🔀 跨领域: +agent-ops` — 基于 C++/ggml 的零 Python 依赖本地语音运行时，单二进制集成 Qwen3-TTS、Qwen3-ASR 与 VAD
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在本地边缘端、Mac 或无繁重 Python/CUDA 环境的机器上快速运行低延迟离线 TTS/ASR 与实时语音对话时使用。
+  - 🚫 **禁止退化**: 不要在仅需轻量本地语音推理的客户端环境强装数 GB 的 PyTorch + CUDA 工具链。
+  - 💻 **快速调用**: `curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh`
+  </details>
+
+### 🧊 3D 渲染、建模与游戏引擎 (`3d-game` · 7)
 
 _覆盖浏览器实时 3D 场景、空间三维图层、无头 Python 3D 建模离线渲染与游戏引擎自动化构建打包。_
 
@@ -209,8 +237,22 @@ _覆盖浏览器实时 3D 场景、空间三维图层、无头 Python 3D 建模�
   - 🚫 **禁止退化**: 不要用纯 Python 嵌套 for 循环手写矩阵乘法、FFT 或数值优化器导致性能暴跌与精度缺陷。
   - 💻 **快速调用**: `pip install numpy scipy`
   </details>
+- 🦀 **[Sculta](https://github.com/wrong-nebula/sculta)** `mcp` · `🔀 跨领域: +agent-ops` — 专为 AI Agent 设计的 ~1.7MB 纯 Rust 无头 3D 多面体/CAD 建模引擎（支持 CLI、WASM 与 900-token 极简 MCP Server）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### ⚙️ Agent 编排、后端服务与计算底座 (`agent-ops` · 8)
+  - ✅ **何时使用**: 需要让 Agent 通过声明式管道（Sculta-Pipe）快速生成水密参数化零件/机械结构、执行严格布尔运算、导出 GLB/3MF/工程 SVG 蓝图或零 GPU 渲染四视图预览时优先使用（冷启动比 Blender 快 ~80 倍，节省 ~3.5 倍输出 Token）。
+  - 🚫 **禁止退化**: 不要为了基础参数化几何体、布尔开孔或快速四视图预览就强行拉起近 1GB 的 Blender 桌面栈手写易碎的顶点索引 bpy 脚本（有机雕刻、骨骼绑定与 Cycles 光追仍用 Blender CLI）。
+  - 💻 **快速调用**: `npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp`
+  </details>
+- 🌌 **[Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** `library` · `🔀 跨领域: +web-av` — 基于 Three.js 的高性能 WebGPU / WebGL2 3D Gaussian Splatting（3DGS）渲染器，支持 PLY/SPZ 与流式 LOD
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在浏览器或 Three.js 场景中流畅加载实景扫描 3DGS（PLY/SPZ/RAD）资产并实现大场景流式细节层次加载时使用。
+  - 🚫 **禁止退化**: 不要把数百万高斯点强行转成普通三角网格（OBJ/GLTF）导致画质崩塌和显存溢出。
+  - 💻 **快速调用**: `npm install gaussian-splat-lite three`
+  </details>
+
+### ⚙️ Agent 编排、后端服务与计算底座 (`agent-ops` · 15)
 
 _覆盖自主编码与多步 Agent 编排、高性能异步 API 网关、分布式任务队列与向量化科学计算底座。_
 
@@ -269,6 +311,55 @@ _覆盖自主编码与多步 Agent 编排、高性能异步 API 网关、分布�
   - ✅ **何时使用**: 需要让 Coding Agent 在隔离沙箱中规划、改代码、跑测试、调用 MCP 工具并形成闭环交付时使用。
   - 🚫 **禁止退化**: 不要把跨文件复杂工程塞进单次无工具、无验证的一次性对话补全里盲目输出。
   - 💻 **快速调用**: `codex exec --full-auto 'Run tests and fix failing modules'`
+  </details>
+- 🦀 **[Sculta](https://github.com/wrong-nebula/sculta)** `mcp` · `🔀 跨领域: +3d-game` — 专为 AI Agent 设计的 ~1.7MB 纯 Rust 无头 3D 多面体/CAD 建模引擎（支持 CLI、WASM 与 900-token 极简 MCP Server）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Agent 通过声明式管道（Sculta-Pipe）快速生成水密参数化零件/机械结构、执行严格布尔运算、导出 GLB/3MF/工程 SVG 蓝图或零 GPU 渲染四视图预览时优先使用（冷启动比 Blender 快 ~80 倍，节省 ~3.5 倍输出 Token）。
+  - 🚫 **禁止退化**: 不要为了基础参数化几何体、布尔开孔或快速四视图预览就强行拉起近 1GB 的 Blender 桌面栈手写易碎的顶点索引 bpy 脚本（有机雕刻、骨骼绑定与 Cycles 光追仍用 Blender CLI）。
+  - 💻 **快速调用**: `npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp`
+  </details>
+- 🔭 **[dsh-context](https://github.com/bowenliang123/dsh-context)** `workflow` — Agent 上下文生命周期洞察与多 Agent 协作拓扑观测（上下文组成拆解、缓存命中率、Token 成本归因与子 Agent 舰队面板）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 在 DeepSeek Harness 或复杂多 Agent 协作工作流中，需要透视每轮会话的上下文组成演进、定位缓存未命中（Cache Miss）、审计 Skill/工具调用频次或监控父子 Agent 通讯网络时使用。
+  - 🚫 **禁止退化**: 不要靠肉眼翻阅裸 JSONL 日志或盲猜系统提示词膨胀原因来排查多 Agent 上下文溢出与 Token 成本飙升。
+  - 💻 **快速调用**: `dsh plugin --profile web add dsh-context && dsh web`
+  </details>
+- 🔌 **[DeepSeek Harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)** `workflow` — 基于“万物皆插件”架构的开源多 Agent 运行底座与时空可组合编排框架
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要插件化装配多 Agent 团队、Web 控制台、定时自动化任务与上下文治理插件（如 dsh-context）时使用。
+  - 🚫 **禁止退化**: 不要从零手搓脆弱的单体 WebSocket + 多进程 Agent 状态机来重复造插件与会话底座。
+  - 💻 **快速调用**: `npx @deepseek-ai/dsh web`
+  </details>
+- 🎥 **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `workflow` · `🔀 跨领域: +web-av` — 面向 Coding Agent 的电影级 Remotion 产品宣传片技能包（内置 124 张镜头配方卡与节拍同步模板）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Claude Code 或 Codex 基于 Remotion 快速产出具备专业运镜、节拍卡点与音效编排的产品演示片时使用。
+  - 🚫 **禁止退化**: 不要让大模型在没有任何镜头配方约束下盲写单调的静态淡入淡出幻灯片式视频。
+  - 💻 **快速调用**: `npx skills add Vincentwei1021/video-shotcraft`
+  </details>
+- ✂️ **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** `mcp` · `🔀 跨领域: +web-av` — 将 41 个本地 FFmpeg 剪辑、字幕、混音与质检操作封装为带自检契约的 Agent Skill 与 MCP Server
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Coding Agent 在本地执行多段裁剪、响度标准化、音画同步与成片自动自检（doctor/probe）时配合 FFmpeg 使用。
+  - 🚫 **禁止退化**: 不要让 Agent 盲拼未经 ffprobe 输出校验的复杂 FFmpeg filter_complex 长命令导致黑屏或静音成片。
+  - 💻 **快速调用**: `npx ffmpeg-skill && npx ffmpeg-skill doctor`
+  </details>
+- 🔎 **[XERJ](https://github.com/xerj-org/xerj)** `mcp` — 单文件纯 Rust 混合检索引擎与 MCP Server（对代码、文档、JSONL/CSV 与 PDF 提供 BM25 + 向量检索）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要为 Agent 提供本地低延迟海量代码库、日志、表格或 PDF 混合全文+语义检索（免重型数据库部署）时使用。
+  - 🚫 **禁止退化**: 不要对上百 MB 的日志或 PDF 目录反复跑全量 grep 塞爆上下文，也不必为轻量本地检索额外部署整套分布式集群。
+  - 💻 **快速调用**: `curl -fsSL https://xerj.org/get | sh -s -- --with-model`
+  </details>
+- 🔊 **[speech.cpp](https://github.com/nyosegawa/speech.cpp)** `cli` · `🔀 跨领域: +web-av` — 基于 C++/ggml 的零 Python 依赖本地语音运行时，单二进制集成 Qwen3-TTS、Qwen3-ASR 与 VAD
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在本地边缘端、Mac 或无繁重 Python/CUDA 环境的机器上快速运行低延迟离线 TTS/ASR 与实时语音对话时使用。
+  - 🚫 **禁止退化**: 不要在仅需轻量本地语音推理的客户端环境强装数 GB 的 PyTorch + CUDA 工具链。
+  - 💻 **快速调用**: `curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh`
   </details>
 
 <!-- MAGICBOX_CATALOG_END -->
