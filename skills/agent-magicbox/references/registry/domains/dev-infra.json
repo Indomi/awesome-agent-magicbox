@@ -3,10 +3,10 @@
   "name": "Browser Automation, Sandboxes & Dev Infra",
   "zh_name": "浏览器自动化、沙箱安全与工程效能",
   "scope": "Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling.",
-  "last_updated": "2026-12-17T05:46:19Z",
-  "tool_count": 44,
-  "official_count": 25,
-  "community_count": 19,
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 59,
+  "official_count": 39,
+  "community_count": 20,
   "tools": [
     {
       "id": "codex-agent-workflow",
@@ -117,7 +117,8 @@
       "type": "library",
       "domains": [
         "web-av",
-        "dev-infra"
+        "dev-infra",
+        "design-creative"
       ],
       "tags": [
         "image",
@@ -168,7 +169,8 @@
       "type": "cli",
       "domains": [
         "3d-game",
-        "dev-infra"
+        "dev-infra",
+        "hw-robotics"
       ],
       "tags": [
         "cad",
@@ -319,7 +321,8 @@
       "type": "cli",
       "domains": [
         "dev-infra",
-        "web-av"
+        "web-av",
+        "sec-qa"
       ],
       "tags": [
         "browser",
@@ -1129,6 +1132,363 @@
       "avoid_fallback": "不要把保留完整调试符号、明文测试密钥或未加固脚本的 Debug 风格构建包直接上架。",
       "invoke_hint": "git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git",
       "source_url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "context7-mcp",
+      "origin": "official",
+      "maintainer": "Upstash",
+      "task": "为编码 Agent 实时注入最新版开源库与框架官方文档的 MCP 服务",
+      "tool": "Context7 MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "docs-mcp",
+        "versioned-docs",
+        "coding-agent"
+      ],
+      "when_to_use": "写代码时担心模型记忆停留在旧版 API（如 Next.js/Tailwind/Supabase 新语法）导致幻觉报错时必配。",
+      "avoid_fallback": "不要靠模型过时的训练记忆盲写高频迭代框架的 API 或让它去网页乱搜过时博客。",
+      "invoke_hint": "npx -y @upstash/context7-mcp",
+      "source_url": "https://github.com/upstash/context7",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "github-mcp-server",
+      "origin": "official",
+      "maintainer": "GitHub",
+      "task": "GitHub 官方 MCP 服务：原生操作 PR、Issue、Code Scanning、Actions 日志与仓库检索",
+      "tool": "GitHub Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "github",
+        "issues",
+        "pull-requests",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 审查 PR、排查 CI 失败日志、批量整理 Issue 或跟踪团队研发进度时使用。",
+      "avoid_fallback": "不要让 Agent 用脆弱的网页爬虫去抓 GitHub 页面或手拼分页 REST curl 命令。",
+      "invoke_hint": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sentry-mcp",
+      "origin": "official",
+      "maintainer": "Sentry",
+      "task": "Sentry 官方 Agent 工具包与 MCP：直连线上报错堆栈、Trace 与自动根因排查",
+      "tool": "Sentry Agent Toolkit & MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "error-tracking",
+        "stacktrace",
+        "incident-triage",
+        "mcp"
+      ],
+      "when_to_use": "线上告警触发时，让 Agent 直接拉取完整报错堆栈、受影响版本与上下文并定位修复代码。",
+      "avoid_fallback": "不要靠截屏或手工复制残缺的错误日志行去让 Agent 盲猜线上故障原因。",
+      "invoke_hint": "npx @sentry/mcp-server@latest",
+      "source_url": "https://github.com/getsentry/toolkit",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "nautilus-trader",
+      "origin": "official",
+      "maintainer": "Nautech Systems",
+      "task": "Rust 原生高性能确定性事件驱动量化回测与实盘同构交易引擎",
+      "tool": "NautilusTrader",
+      "type": "engine",
+      "domains": [
+        "quant-science",
+        "dev-infra"
+      ],
+      "tags": [
+        "quant",
+        "backtesting",
+        "rust",
+        "event-driven"
+      ],
+      "when_to_use": "需要微秒级撮合仿真、避免未来函数（Look-ahead Bias）且实现回测与实盘代码 100% 同构时使用。",
+      "avoid_fallback": "不要用简单 Pandas 矢量化循环去验证高频订单簿策略或忽略滑点与手续费。",
+      "invoke_hint": "pip install -U nautilus_trader",
+      "source_url": "https://github.com/nautechsystems/nautilus_trader",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tauri",
+      "origin": "official",
+      "maintainer": "Tauri",
+      "task": "基于 Rust 后端 + 系统原生 WebView 的超轻量安全桌面与移动端应用框架（安装包 <10MB）",
+      "tool": "Tauri",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "dev-infra"
+      ],
+      "tags": [
+        "desktop",
+        "rust",
+        "lightweight",
+        "webview",
+        "mobile"
+      ],
+      "when_to_use": "把现有 React/Vue/Svelte 前端打包成体积小、内存低、带 Rust 系统能力的 macOS/Windows/Linux 客户端时首选。",
+      "avoid_fallback": "不要把轻量桌面小工具打包成 200MB+、空闲吃 500MB 内存的臃肿壳子。",
+      "invoke_hint": "npm create tauri-app@latest",
+      "source_url": "https://github.com/tauri-apps/tauri",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "docker-mcp-gateway",
+      "origin": "official",
+      "maintainer": "Docker",
+      "task": "Docker 官方容器化 MCP 网关：把各类 MCP 服务安全隔离在容器中并统一管理密钥与权限",
+      "tool": "Docker MCP Gateway",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "docker",
+        "containers",
+        "mcp-gateway",
+        "security"
+      ],
+      "when_to_use": "本地或团队需要同时运行十几个第三方 MCP 服务，担心供应链安全与密钥明文散落时使用。",
+      "avoid_fallback": "不要在宿主机裸跑来路不明的 `npx` MCP 脚本并把所有生产 API Key 塞进同一个明文 JSON。",
+      "invoke_hint": "docker mcp gateway run",
+      "source_url": "https://github.com/docker/mcp-gateway",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "kubernetes-mcp",
+      "origin": "community",
+      "maintainer": "@Flux159",
+      "task": "Kubernetes 集群排障与 Helm 管理 MCP 服务：查 Pod 日志、事件、资源配额与非破坏性诊断",
+      "tool": "Kubernetes MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra"
+      ],
+      "tags": [
+        "kubernetes",
+        "k8s",
+        "helm",
+        "pods",
+        "ops",
+        "mcp"
+      ],
+      "when_to_use": "K8s 集群出现 CrashLoopBackOff、OOMKilled 或 Ingress 异常时，让 Agent 串联事件与日志快速定界。",
+      "avoid_fallback": "不要让 Agent 在生产集群随意执行破坏性 `kubectl delete` 而不先做只读事件与日志排查。",
+      "invoke_hint": "npx -y mcp-server-kubernetes",
+      "source_url": "https://github.com/Flux159/mcp-server-kubernetes",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "terraform-mcp",
+      "origin": "official",
+      "maintainer": "HashiCorp",
+      "task": "HashiCorp 官方 Terraform MCP：实时查询最新 Provider Schema、官方模块文档与策略规范",
+      "tool": "Terraform Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra"
+      ],
+      "tags": [
+        "terraform",
+        "iac",
+        "registry",
+        "hcl",
+        "mcp"
+      ],
+      "when_to_use": "编写 AWS/GCP/Azure Terraform HCL 基础设施代码时，确保参数名称与最新版本 Provider 严格对齐。",
+      "avoid_fallback": "不要靠模型旧记忆编造已废弃的 Terraform resource 字段导致 `terraform plan` 反复报错。",
+      "invoke_hint": "docker run -i --rm hashicorp/terraform-mcp-server",
+      "source_url": "https://github.com/hashicorp/terraform-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trivy",
+      "origin": "official",
+      "maintainer": "Aqua Security",
+      "task": "一站式开源安全扫描器：覆盖容器镜像、依赖 CVE、IaC 错误配置、密钥泄漏与 SBOM 生成",
+      "tool": "Trivy",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud",
+        "dev-infra"
+      ],
+      "tags": [
+        "security-scanner",
+        "cve",
+        "containers",
+        "sbom",
+        "iac"
+      ],
+      "when_to_use": "发布 Docker 镜像、上线开源依赖或做 CI 安全门禁前一键全量扫描已知高危漏洞时首选。",
+      "avoid_fallback": "不要靠人工逐条核对上百个依赖包版本是否有已知 CVE 安全通告。",
+      "invoke_hint": "trivy fs --severity HIGH,CRITICAL .",
+      "source_url": "https://github.com/aquasecurity/trivy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "nuclei",
+      "origin": "official",
+      "maintainer": "ProjectDiscovery",
+      "task": "基于全球社区上万条 YAML 模板的高速可定制漏洞与错误配置动态扫描引擎",
+      "tool": "Nuclei",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "tags": [
+        "vulnerability-scanner",
+        "dast",
+        "templates",
+        "pentest"
+      ],
+      "when_to_use": "对自有测试环境/公网暴露面做授权安全自检、验证 CVE 修复是否生效或检查 TLS/响应头配置时使用。",
+      "avoid_fallback": "不要手写零散的 curl 脚本去逐个探测常见 Web 配置漏洞，更严禁扫描未授权目标。",
+      "invoke_hint": "nuclei -u https://staging.example.com -severity medium,high,critical",
+      "source_url": "https://github.com/projectdiscovery/nuclei",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "grafana-k6",
+      "origin": "official",
+      "maintainer": "Grafana Labs",
+      "task": "用现代 JavaScript 编写、Go 引擎高并发执行的开发者友好型接口压测与性能门禁工具",
+      "tool": "Grafana k6",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra",
+        "db-cloud"
+      ],
+      "tags": [
+        "load-testing",
+        "performance",
+        "stress-test",
+        "ci-gate"
+      ],
+      "when_to_use": "上线高并发 API、评估系统 QPS/P99 延迟拐点或在 CI 中设置延迟阈值回归门禁时首选。",
+      "avoid_fallback": "不要用古老笨重的 JMeter XML 或单线程 Python requests 循环去模拟高并发流量。",
+      "invoke_hint": "k6 run --vus 50 --duration 30s script.js",
+      "source_url": "https://github.com/grafana/k6",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gitleaks",
+      "origin": "official",
+      "maintainer": "Gitleaks",
+      "task": "超高速 Git 仓库历史与提交前（Pre-commit）密钥、Token、私钥泄漏检测工具",
+      "tool": "Gitleaks",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "tags": [
+        "secret-scanning",
+        "git-hooks",
+        "credentials",
+        "devsecops"
+      ],
+      "when_to_use": "开源发布仓库、提交 PR 或配置 Agent 自动推送代码前，强制阻断 API Key/私钥意外入库。",
+      "avoid_fallback": "不要靠肉眼 diff 检查或简单 `grep API_KEY` 防止密钥泄漏进 Git 提交历史。",
+      "invoke_hint": "gitleaks detect --source . --verbose",
+      "source_url": "https://github.com/gitleaks/gitleaks",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "locust",
+      "origin": "official",
+      "maintainer": "Locust",
+      "task": "用纯 Python 编写复杂有状态用户行为流并支持分布式扩展的开源压测框架",
+      "tool": "Locust",
+      "type": "framework",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "tags": [
+        "load-testing",
+        "python",
+        "distributed-testing",
+        "user-flows"
+      ],
+      "when_to_use": "需要模拟带登录态、多步骤下单、动态参数关联的复杂业务压测场景且团队熟悉 Python 时使用。",
+      "avoid_fallback": "不要只压单个静态 GET 健康检查接口就宣称整个业务链路能扛住大促流量。",
+      "invoke_hint": "pip install locust && locust -f locustfile.py",
+      "source_url": "https://github.com/locustio/locust",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "semgrep",
+      "origin": "official",
+      "maintainer": "Semgrep",
+      "task": "支持 30+ 语言的语义级静态代码安全审计（SAST）与自定义代码规范检查引擎",
+      "tool": "Semgrep",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "tags": [
+        "sast",
+        "static-analysis",
+        "code-audit",
+        "owasp"
+      ],
+      "when_to_use": "审计 AI 生成代码中的 SQL 注入、XSS、SSRF、不安全反序列化及团队自定义安全红线时必用。",
+      "avoid_fallback": "不要用脆弱的正则表达式做代码安全审计（极易漏报跨行/变量传递漏洞且误报极高）。",
+      "invoke_hint": "pip install semgrep && semgrep --config auto",
+      "source_url": "https://github.com/semgrep/semgrep",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "platformio",
+      "origin": "official",
+      "maintainer": "PlatformIO",
+      "task": "跨平台嵌入式固件统一构建、依赖库管理、单元测试与烧录调试 CLI（支持上千款开发板）",
+      "tool": "PlatformIO Core",
+      "type": "cli",
+      "domains": [
+        "hw-robotics",
+        "dev-infra"
+      ],
+      "tags": [
+        "embedded",
+        "mcu",
+        "stm32",
+        "arduino",
+        "esp32",
+        "ci-build"
+      ],
+      "when_to_use": "用 AI Agent 开发 STM32/ESP32/RP2040/Arduino 固件，需要纯 CLI 可复现编译、单测与 CI 门禁时必用。",
+      "avoid_fallback": "不要依赖必须人工点 GUI 按钮、库版本不可锁定的传统 IDE 手动编译嵌入式工程。",
+      "invoke_hint": "pip install platformio && pio run -t upload",
+      "source_url": "https://github.com/platformio/platformio-core",
       "last_verified": "2026-12-17"
     }
   ]

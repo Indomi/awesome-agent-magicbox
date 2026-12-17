@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T05:46:19Z",
-  "passed": 18,
-  "total": 18,
+  "generated_at": "2026-12-17T06:00:10Z",
+  "passed": 25,
+  "total": 25,
   "pass_rate": 100.0,
   "results": [
     {
@@ -75,12 +75,12 @@
       "recommended": [
         "duckdb",
         "polars",
+        "clickhouse-mcp",
         "e2b",
-        "typst",
-        "markitdown"
+        "typst"
       ],
       "companions": [],
-      "decision_trees": 3,
+      "decision_trees": 4,
       "errors": []
     },
     {
@@ -88,11 +88,11 @@
       "category": "blind-spot-3-disambiguation",
       "passed": true,
       "recommended": [
+        "edgartools",
         "docling",
-        "markitdown",
-        "typst",
-        "polars",
-        "pymupdf"
+        "yfinance",
+        "openbb",
+        "google-or-tools"
       ],
       "companions": [],
       "decision_trees": 2,
@@ -105,14 +105,14 @@
       "recommended": [
         "e2b",
         "safe-anything",
-        "strands-box",
-        "kern",
-        "ratchet"
+        "semgrep",
+        "trivy",
+        "strands-box"
       ],
       "companions": [
         "safe-anything"
       ],
-      "decision_trees": 1,
+      "decision_trees": 2,
       "errors": []
     },
     {
@@ -283,6 +283,114 @@
         "redis-celery"
       ],
       "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-office-excel-formula-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "excel-mcp-server",
+        "mcp-atlassian",
+        "slack-mcp-server",
+        "n8n",
+        "notion-mcp-server"
+      ],
+      "companions": [],
+      "decision_trees": 0,
+      "errors": []
+    },
+    {
+      "id": "symptom-finance-sec-backtest-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "edgartools",
+        "nautilus-trader",
+        "vectorbt",
+        "openbb",
+        "trading-agents"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-desktop-lightweight-zh",
+      "category": "blind-spot-2-disambiguation",
+      "passed": true,
+      "recommended": [
+        "tauri",
+        "flutter",
+        "expo",
+        "maestro",
+        "wails"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-db-slow-query-migration-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "postgres-mcp-pro",
+        "prisma-orm",
+        "supabase-mcp",
+        "neon-mcp",
+        "cloudflare-mcp"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-design-matting-figma-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "rembg",
+        "figma-context-mcp",
+        "comfyui",
+        "svgo",
+        "rive-wasm"
+      ],
+      "companions": [],
+      "decision_trees": 0,
+      "errors": []
+    },
+    {
+      "id": "symptom-sec-loadtest-release-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "redis-celery",
+        "grafana-k6",
+        "trivy",
+        "gitleaks",
+        "semgrep",
+        "fastapi"
+      ],
+      "companions": [
+        "fastapi"
+      ],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-hw-pcb-mcu-sim-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "kicad-mcp-server",
+        "wokwi-cli",
+        "kicad",
+        "ros-mcp-server",
+        "platformio"
+      ],
+      "companions": [],
+      "decision_trees": 0,
       "errors": []
     }
   ]

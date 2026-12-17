@@ -1,0 +1,295 @@
+{
+  "domain": "sec-qa",
+  "name": "Security Auditing, Load Testing & QA Gates",
+  "zh_name": "安全审计、压测与质量门禁",
+  "scope": "Static application security testing (Semgrep), secret scanning (Gitleaks), container/SBOM/IaC vulnerability scanners (Trivy, Grype, Checkov), DAST/template pentesting (Nuclei, OWASP ZAP), and programmable load/stress testing (k6, Locust).",
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 12,
+  "official_count": 12,
+  "community_count": 0,
+  "tools": [
+    {
+      "id": "playwright",
+      "origin": "official",
+      "maintainer": "Microsoft",
+      "task": "微软官方跨浏览器自动化与 E2E 测试框架（Chromium/Firefox/WebKit），支持自动等待、网络拦截与追踪录像",
+      "tool": "Playwright",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av",
+        "sec-qa"
+      ],
+      "tags": [
+        "browser",
+        "automation",
+        "testing",
+        "e2e",
+        "headless",
+        "mcp",
+        "scraping"
+      ],
+      "when_to_use": "需要驱动真实渲染引擎执行复杂前端交互测试、动态页面截图验收、登录态自动化或网络 Mock 时使用。",
+      "avoid_fallback": "不要用脆弱的 sleep(5) 硬编码 Selenium 旧脚本，也不要用 curl 尝试抓取重度 JS 渲染的单页应用。",
+      "invoke_hint": "npx playwright install chromium && npx playwright test",
+      "source_url": "https://github.com/microsoft/playwright",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "maestro",
+      "origin": "official",
+      "maintainer": "Mobile.dev",
+      "task": "声明式 YAML 编写、自带抗抖动等待的现代化移动端（iOS/Android）与 Web E2E 自动化测试工具",
+      "tool": "Maestro",
+      "type": "cli",
+      "domains": [
+        "mobile-desktop",
+        "sec-qa"
+      ],
+      "tags": [
+        "mobile-e2e",
+        "ui-testing",
+        "ios",
+        "android"
+      ],
+      "when_to_use": "需要为移动端 App 编写稳定、Agent 可直接生成与自检的端到端回归测试流时首选。",
+      "avoid_fallback": "不要手写充斥 sleep(5000) 且频繁因动画抖动失败的脆弱 Appium 脚本。",
+      "invoke_hint": "curl -Ls 'https://get.maestro.mobile.dev' | bash && maestro test flow.yaml",
+      "source_url": "https://github.com/mobile-dev-inc/Maestro",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trivy",
+      "origin": "official",
+      "maintainer": "Aqua Security",
+      "task": "一站式开源安全扫描器：覆盖容器镜像、依赖 CVE、IaC 错误配置、密钥泄漏与 SBOM 生成",
+      "tool": "Trivy",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud",
+        "dev-infra"
+      ],
+      "tags": [
+        "security-scanner",
+        "cve",
+        "containers",
+        "sbom",
+        "iac"
+      ],
+      "when_to_use": "发布 Docker 镜像、上线开源依赖或做 CI 安全门禁前一键全量扫描已知高危漏洞时首选。",
+      "avoid_fallback": "不要靠人工逐条核对上百个依赖包版本是否有已知 CVE 安全通告。",
+      "invoke_hint": "trivy fs --severity HIGH,CRITICAL .",
+      "source_url": "https://github.com/aquasecurity/trivy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "nuclei",
+      "origin": "official",
+      "maintainer": "ProjectDiscovery",
+      "task": "基于全球社区上万条 YAML 模板的高速可定制漏洞与错误配置动态扫描引擎",
+      "tool": "Nuclei",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "tags": [
+        "vulnerability-scanner",
+        "dast",
+        "templates",
+        "pentest"
+      ],
+      "when_to_use": "对自有测试环境/公网暴露面做授权安全自检、验证 CVE 修复是否生效或检查 TLS/响应头配置时使用。",
+      "avoid_fallback": "不要手写零散的 curl 脚本去逐个探测常见 Web 配置漏洞，更严禁扫描未授权目标。",
+      "invoke_hint": "nuclei -u https://staging.example.com -severity medium,high,critical",
+      "source_url": "https://github.com/projectdiscovery/nuclei",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "grafana-k6",
+      "origin": "official",
+      "maintainer": "Grafana Labs",
+      "task": "用现代 JavaScript 编写、Go 引擎高并发执行的开发者友好型接口压测与性能门禁工具",
+      "tool": "Grafana k6",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra",
+        "db-cloud"
+      ],
+      "tags": [
+        "load-testing",
+        "performance",
+        "stress-test",
+        "ci-gate"
+      ],
+      "when_to_use": "上线高并发 API、评估系统 QPS/P99 延迟拐点或在 CI 中设置延迟阈值回归门禁时首选。",
+      "avoid_fallback": "不要用古老笨重的 JMeter XML 或单线程 Python requests 循环去模拟高并发流量。",
+      "invoke_hint": "k6 run --vus 50 --duration 30s script.js",
+      "source_url": "https://github.com/grafana/k6",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gitleaks",
+      "origin": "official",
+      "maintainer": "Gitleaks",
+      "task": "超高速 Git 仓库历史与提交前（Pre-commit）密钥、Token、私钥泄漏检测工具",
+      "tool": "Gitleaks",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "tags": [
+        "secret-scanning",
+        "git-hooks",
+        "credentials",
+        "devsecops"
+      ],
+      "when_to_use": "开源发布仓库、提交 PR 或配置 Agent 自动推送代码前，强制阻断 API Key/私钥意外入库。",
+      "avoid_fallback": "不要靠肉眼 diff 检查或简单 `grep API_KEY` 防止密钥泄漏进 Git 提交历史。",
+      "invoke_hint": "gitleaks detect --source . --verbose",
+      "source_url": "https://github.com/gitleaks/gitleaks",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "locust",
+      "origin": "official",
+      "maintainer": "Locust",
+      "task": "用纯 Python 编写复杂有状态用户行为流并支持分布式扩展的开源压测框架",
+      "tool": "Locust",
+      "type": "framework",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "tags": [
+        "load-testing",
+        "python",
+        "distributed-testing",
+        "user-flows"
+      ],
+      "when_to_use": "需要模拟带登录态、多步骤下单、动态参数关联的复杂业务压测场景且团队熟悉 Python 时使用。",
+      "avoid_fallback": "不要只压单个静态 GET 健康检查接口就宣称整个业务链路能扛住大促流量。",
+      "invoke_hint": "pip install locust && locust -f locustfile.py",
+      "source_url": "https://github.com/locustio/locust",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "semgrep",
+      "origin": "official",
+      "maintainer": "Semgrep",
+      "task": "支持 30+ 语言的语义级静态代码安全审计（SAST）与自定义代码规范检查引擎",
+      "tool": "Semgrep",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "tags": [
+        "sast",
+        "static-analysis",
+        "code-audit",
+        "owasp"
+      ],
+      "when_to_use": "审计 AI 生成代码中的 SQL 注入、XSS、SSRF、不安全反序列化及团队自定义安全红线时必用。",
+      "avoid_fallback": "不要用脆弱的正则表达式做代码安全审计（极易漏报跨行/变量传递漏洞且误报极高）。",
+      "invoke_hint": "pip install semgrep && semgrep --config auto",
+      "source_url": "https://github.com/semgrep/semgrep",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "owasp-zap",
+      "origin": "official",
+      "maintainer": "OWASP / Checkmarx",
+      "task": "全球最广泛使用的开源 Web 应用动态安全测试（DAST）与自动化基线扫描器",
+      "tool": "OWASP ZAP",
+      "type": "cli",
+      "domains": [
+        "sec-qa"
+      ],
+      "tags": [
+        "dast",
+        "web-security",
+        "owasp-top10",
+        "ci-scan"
+      ],
+      "when_to_use": "在 CI 中对运行中的 Web 应用或 OpenAPI 接口执行 OWASP Top 10 自动化黑盒基线扫描时使用。",
+      "avoid_fallback": "不要只做静态代码扫描就忽略运行时的 CORS、Cookie 标志与反向代理安全头问题。",
+      "invoke_hint": "docker run -t ghcr.io/zaproxy/zaproxy:stable zap-baseline.py -t https://staging.example.com",
+      "source_url": "https://github.com/zaproxy/zaproxy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "grype",
+      "origin": "official",
+      "maintainer": "Anchore",
+      "task": "专为容器镜像、文件系统与 CycloneDX/SPDX SBOM 清单打造的极速漏洞匹配引擎",
+      "tool": "Grype",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud"
+      ],
+      "tags": [
+        "vulnerability-scanner",
+        "sbom",
+        "containers",
+        "supply-chain"
+      ],
+      "when_to_use": "配合 Syft SBOM 做供应链合规审计、快速比对软件物料清单中的最新 CVE 风险时使用。",
+      "avoid_fallback": "不要在发现重大零日漏洞时临时手动翻所有服务仓库确认是否受影响。",
+      "invoke_hint": "grype dir:.",
+      "source_url": "https://github.com/anchore/grype",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "checkov",
+      "origin": "official",
+      "maintainer": "Bridgecrew / Prisma",
+      "task": "针对 Terraform、Kubernetes YAML、Dockerfile、Helm 与 CloudFormation 的静态合规与安全扫描器",
+      "tool": "Checkov",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud"
+      ],
+      "tags": [
+        "iac-security",
+        "terraform",
+        "kubernetes",
+        "dockerfile",
+        "compliance"
+      ],
+      "when_to_use": "在云资源部署前自动拦截公开 S3 桶、root 容器、未加密磁盘等高危云安全配置错误。",
+      "avoid_fallback": "不要等基础设施上线云端后才靠事后安全告警发现公网暴露配置错误。",
+      "invoke_hint": "pip install checkov && checkov -d .",
+      "source_url": "https://github.com/bridgecrewio/checkov",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "wokwi-cli",
+      "origin": "official",
+      "maintainer": "Wokwi",
+      "task": "无需真实开发板即可在 CI/本地无头仿真运行 ESP32/Arduino/RP2040 固件与外设电路的命令行工具",
+      "tool": "Wokwi CLI",
+      "type": "cli",
+      "domains": [
+        "hw-robotics",
+        "sec-qa"
+      ],
+      "tags": [
+        "mcu-simulator",
+        "esp32",
+        "arduino",
+        "hardware-ci"
+      ],
+      "when_to_use": "开发单片机固件时让 Agent 编译完立刻在虚拟电路里跑串口输出断言，实现零硬件依赖的自动化闭环测试。",
+      "avoid_fallback": "不要在没有物理开发板连接时靠肉眼“脑内运行”中断与引脚时序代码。",
+      "invoke_hint": "wokwi-cli --timeout 10000 --expect-text 'READY' .",
+      "source_url": "https://github.com/wokwi/wokwi-cli",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

@@ -40,6 +40,13 @@ DOMAIN_EMOJI = {
     "agent-ops": "⚙️",
     "data-docs": "📊",
     "dev-infra": "🛠️",
+    "office-biz": "💼",
+    "quant-science": "📈",
+    "mobile-desktop": "📱",
+    "db-cloud": "☁️",
+    "design-creative": "🎨",
+    "sec-qa": "🔒",
+    "hw-robotics": "🤖",
 }
 
 
@@ -138,6 +145,13 @@ def render_readme_catalog(
         "agent-ops": "覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观测性、高性能异步 API 网关、分布式任务队列与本地/GPU 模型推理。",
         "data-docs": "覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析、BM25+向量混合检索、科学计算与可编程出版级排版。",
         "dev-infra": "覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码搜索与 AST 语法树重构、现代运行时与性能安全审计。",
+        "office-biz": "覆盖 2026 真实职场高频 Agent 场景：Notion/Slack/Google Workspace/Jira/Excel 办公自动化、Stripe 账单、CRM、BI 看板与 n8n 工作流。",
+        "quant-science": "覆盖 SEC EDGAR 官方 10-K/XBRL 财报解析、多源行情（OpenBB/CCXT/yfinance）、无未来函数量化回测、运筹优化（OR-Tools）与科学计算。",
+        "mobile-desktop": "覆盖跨端移动应用（Expo/Flutter/Capacitor）、超轻量桌面端（Tauri/Wails/Electron）与移动端真机/模拟器自动化 MCP。",
+        "db-cloud": "覆盖 Postgres 慢查询调优、无服务器分支安全迁移（Neon/Supabase）、ClickHouse/Redis/Prisma/dbt 与 AWS/Cloudflare/K8s/Terraform 云基础设施。",
+        "design-creative": "覆盖 Figma 设计稿像素级还原 MCP、本地节点式生图（ComfyUI）、一键批量抠图（Rembg）、矢量瘦身（SVGO）与代码化架构图。",
+        "sec-qa": "覆盖静态安全审计（Semgrep）、防密钥泄漏（Gitleaks）、容器与 IaC 漏洞扫描（Trivy/Checkov/Grype）及高并发压测门禁（k6/Locust）。",
+        "hw-robotics": "覆盖 KiCad 原理图/PCB 自动化与 MCP、单片机无硬件 CI 仿真（PlatformIO/Wokwi）、ROS 2 机器人中间件与 MuJoCo/Isaac Lab 物理仿真。",
     }
     for meta in domains_meta:
         did = meta["id"]

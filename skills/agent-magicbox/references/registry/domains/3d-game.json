@@ -3,9 +3,9 @@
   "name": "3D Graphics, Spatial & Game Engines",
   "zh_name": "3D 渲染、空间计算与游戏引擎",
   "scope": "Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, headless Blender pipelines, and automated game engine builds (Unity, Godot, Bevy).",
-  "last_updated": "2026-12-17T05:46:19Z",
-  "tool_count": 37,
-  "official_count": 14,
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 40,
+  "official_count": 17,
   "community_count": 23,
   "tools": [
     {
@@ -116,7 +116,8 @@
       "domains": [
         "data-docs",
         "agent-ops",
-        "3d-game"
+        "3d-game",
+        "quant-science"
       ],
       "tags": [
         "scientific-computing",
@@ -140,7 +141,8 @@
       "type": "mcp",
       "domains": [
         "3d-game",
-        "agent-ops"
+        "agent-ops",
+        "hw-robotics"
       ],
       "tags": [
         "3d",
@@ -400,7 +402,8 @@
       "type": "cli",
       "domains": [
         "3d-game",
-        "dev-infra"
+        "dev-infra",
+        "hw-robotics"
       ],
       "tags": [
         "cad",
@@ -979,6 +982,77 @@
       "avoid_fallback": "不要在 TypeScript WebGPU 项目里手写无类型校验、易出错的裸 WGSL 字符串拼接。",
       "invoke_hint": "npm install typegpu",
       "source_url": "https://github.com/software-mansion/typegpu-kit",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mujoco",
+      "origin": "official",
+      "maintainer": "Google DeepMind",
+      "task": "Google DeepMind 开源高精度多关节刚体接触动力学物理仿真引擎",
+      "tool": "MuJoCo",
+      "type": "engine",
+      "domains": [
+        "hw-robotics",
+        "3d-game",
+        "quant-science"
+      ],
+      "tags": [
+        "physics-sim",
+        "robotics",
+        "rl",
+        "contact-dynamics"
+      ],
+      "when_to_use": "进行机械臂控制、双足/四足步态强化学习、生物力学仿真或高精度接触动力学验证时首选。",
+      "avoid_fallback": "不要用偏视觉特效的游戏物理引擎替代需要精确接触力矩与关节约束的机器人控制仿真。",
+      "invoke_hint": "pip install mujoco",
+      "source_url": "https://github.com/google-deepmind/mujoco",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "isaac-lab",
+      "origin": "official",
+      "maintainer": "NVIDIA / Isaac Sim",
+      "task": "基于 GPU 大规模并行物理仿真的机器人强化学习与 Sim2Real 训练框架",
+      "tool": "NVIDIA Isaac Lab",
+      "type": "framework",
+      "domains": [
+        "hw-robotics",
+        "3d-game"
+      ],
+      "tags": [
+        "gpu-physics",
+        "robot-learning",
+        "rl",
+        "sim2real"
+      ],
+      "when_to_use": "需要在单张 GPU 上同时并行仿真数千台机器人加速强化学习收敛并迁移至真机时使用。",
+      "avoid_fallback": "不要在 CPU 单线程环境跑需要数亿步采样的复杂全身控制强化学习任务。",
+      "invoke_hint": "https://github.com/isaac-sim/IsaacLab",
+      "source_url": "https://github.com/isaac-sim/IsaacLab",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "kicad",
+      "origin": "official",
+      "maintainer": "KiCad",
+      "task": "开源专业级电子设计自动化（EDA）套件，内置无头 `kicad-cli` 自动导出 Gerber/STEP/PDF/BOM",
+      "tool": "KiCad (kicad-cli)",
+      "type": "cli",
+      "domains": [
+        "hw-robotics",
+        "3d-game"
+      ],
+      "tags": [
+        "pcb",
+        "eda",
+        "gerber",
+        "bom",
+        "step-export"
+      ],
+      "when_to_use": "画电路原理图与多层 PCB、在 CI 中自动运行 ERC/DRC 检查并导出工厂贴片所需 Gerber 与 3D STEP 模型时必用。",
+      "avoid_fallback": "不要手动点十几个导出菜单导致每次改板发厂时漏掉钻孔文件或丝印层。",
+      "invoke_hint": "kicad-cli pcb export gerbers board.kicad_pcb -o ./gerbers",
+      "source_url": "https://github.com/KiCad/kicad-source-mirror",
       "last_verified": "2026-12-17"
     }
   ]

@@ -9,9 +9,21 @@
         "批量做产品演示动画短片，不要幻灯片感",
         "Turn data or audio into a 60fps captioned promo video"
       ],
-      "primary_tools": ["remotion", "whisperx", "qwen3-tts", "ffmpeg"],
-      "community_accelerators": ["video-shotcraft", "ffmpeg-skill", "rea-video", "explainer-video"],
-      "companion_ops": ["redis-celery"],
+      "primary_tools": [
+        "remotion",
+        "whisperx",
+        "qwen3-tts",
+        "ffmpeg"
+      ],
+      "community_accelerators": [
+        "video-shotcraft",
+        "ffmpeg-skill",
+        "rea-video",
+        "explainer-video"
+      ],
+      "companion_ops": [
+        "redis-celery"
+      ],
       "why_not_keywords": "用户常只提“短视频/宣传片”，纯关键词检索会漏掉音素级字幕对齐（WhisperX）以及防止 HTTP 超时的后台异步队列（Redis+Celery）。"
     },
     {
@@ -23,9 +35,15 @@
         "做个智慧城市三维热力柱和实时车流态势大屏",
         "Frontend freezes when plotting 200k GPS points on a map"
       ],
-      "primary_tools": ["maplibre-deckgl", "react-ts", "cesiumjs"],
+      "primary_tools": [
+        "maplibre-deckgl",
+        "react-ts",
+        "cesiumjs"
+      ],
       "community_accelerators": [],
-      "companion_ops": ["fastapi"],
+      "companion_ops": [
+        "fastapi"
+      ],
       "why_not_keywords": "用户描述的是“大屏卡死/海量航线”，字面往往不含 MapLibre、deck.gl 或 WebGL。"
     },
     {
@@ -37,9 +55,22 @@
         "批量给 200 个模型减面烘焙并打进 Unity 安装包",
         "导出的 GLB 模型有 60MB 网页加载太慢且有破面无法切片打印"
       ],
-      "primary_tools": ["blender-cli", "three-r3f", "unity-cli", "gltf-transform"],
-      "community_accelerators": ["sculta", "solidcraft", "mesh-repair-mcp", "gaussian-splat-lite"],
-      "companion_ops": ["trimesh", "python-numpy-scipy"],
+      "primary_tools": [
+        "blender-cli",
+        "three-r3f",
+        "unity-cli",
+        "gltf-transform"
+      ],
+      "community_accelerators": [
+        "sculta",
+        "solidcraft",
+        "mesh-repair-mcp",
+        "gaussian-splat-lite"
+      ],
+      "companion_ops": [
+        "trimesh",
+        "python-numpy-scipy"
+      ],
       "why_not_keywords": "搜“3D”会把 CAD、光追、Web3D、实景扫描与网格修复混为一谈，必须靠消歧决策树按几何形态分流。"
     },
     {
@@ -51,8 +82,17 @@
         "怎么看父子 Agent 之间到底传了什么上下文、哪些 Skill 占了大头",
         "检索本地几百兆日志和 PDF 喂给 Agent 总是塞爆窗口"
       ],
-      "primary_tools": ["deepseek-harness", "langfuse", "codex-agent-workflow"],
-      "community_accelerators": ["dsh-context", "xerj", "aoci-code", "ratchet"],
+      "primary_tools": [
+        "deepseek-harness",
+        "langfuse",
+        "codex-agent-workflow"
+      ],
+      "community_accelerators": [
+        "dsh-context",
+        "xerj",
+        "aoci-code",
+        "ratchet"
+      ],
       "companion_ops": [],
       "why_not_keywords": "用户提问聚焦在“账单贵/窗口爆了/变慢”等症状，几乎不会主动说出 harness、cache hit 或 BM25 MCP。"
     },
@@ -65,9 +105,17 @@
         "在没有 Python 和显卡驱动的轻量机器上跑离线语音对话",
         "Multi-step agent workflow spans hours and must survive server crashes"
       ],
-      "primary_tools": ["fastapi", "redis-celery", "temporal"],
-      "community_accelerators": ["speech-cpp"],
-      "companion_ops": ["ffmpeg"],
+      "primary_tools": [
+        "fastapi",
+        "redis-celery",
+        "temporal"
+      ],
+      "community_accelerators": [
+        "speech-cpp"
+      ],
+      "companion_ops": [
+        "ffmpeg"
+      ],
       "why_not_keywords": "解决“504 超时”需要架构级主从配对（FastAPI 网关 + Celery/Temporal 异步编排），单靠关键词搜不到任务队列。"
     },
     {
@@ -79,9 +127,20 @@
         "200 页多栏财报 PDF 提取出来表格全乱码了怎么喂给大模型问答",
         "Generate a clean publication-grade PDF report with math equations fast"
       ],
-      "primary_tools": ["duckdb", "polars", "docling", "typst", "markitdown"],
-      "community_accelerators": ["pdfctx", "weavon"],
-      "companion_ops": ["pymupdf"],
+      "primary_tools": [
+        "duckdb",
+        "polars",
+        "docling",
+        "typst",
+        "markitdown"
+      ],
+      "community_accelerators": [
+        "pdfctx",
+        "weavon"
+      ],
+      "companion_ops": [
+        "pymupdf"
+      ],
       "why_not_keywords": "用户只会说“CSV 内存爆了”或“PDF 表格乱码”，不会直接提 DuckDB、Polars 或 Docling。"
     },
     {
@@ -93,9 +152,20 @@
         "抓取 React 动态渲染的文档站全是空 div 和广告标签怎么洗干净给 Agent",
         "Run headless browser for AI agents with low RAM and network allowlist"
       ],
-      "primary_tools": ["e2b", "playwright", "firecrawl"],
-      "community_accelerators": ["moli", "betterwright", "strands-box", "kern"],
-      "companion_ops": ["safe-anything"],
+      "primary_tools": [
+        "e2b",
+        "playwright",
+        "firecrawl"
+      ],
+      "community_accelerators": [
+        "moli",
+        "betterwright",
+        "strands-box",
+        "kern"
+      ],
+      "companion_ops": [
+        "safe-anything"
+      ],
       "why_not_keywords": "用户问的是“怕 AI 删文件 / 抓网页全是空壳”，关键词检索很难同时召回 MicroVM 沙箱与无头浏览器清洗管线。"
     },
     {
@@ -107,9 +177,22 @@
         "测试和构建脚本跑得特别慢怎么自动找出瓶颈并验证提速",
         "Audit third-party skills and codebase security holes before merging"
       ],
-      "primary_tools": ["ast-grep", "ripgrep", "hyperfine", "ruff", "uv"],
-      "community_accelerators": ["fast-anything", "safe-anything", "ratchet", "trail-code"],
-      "companion_ops": ["gh-cli"],
+      "primary_tools": [
+        "ast-grep",
+        "ripgrep",
+        "hyperfine",
+        "ruff",
+        "uv"
+      ],
+      "community_accelerators": [
+        "fast-anything",
+        "safe-anything",
+        "ratchet",
+        "trail-code"
+      ],
+      "companion_ops": [
+        "gh-cli"
+      ],
       "why_not_keywords": "用户描述的是“正则误伤注释/脚本太慢”，需要映射到 Tree-sitter AST 重构（ast-grep）与统计学基准剖析。"
     },
     {
@@ -121,10 +204,197 @@
         "做一个能随时打断说话、听懂语气的实时语音通话 AI 助手",
         "High-throughput local GPU serving with prefix caching for multi-turn agents"
       ],
-      "primary_tools": ["ollama", "vllm", "lancedb", "livekit-agents", "llama-cpp"],
-      "community_accelerators": ["xerj", "sophon-realtime", "speech-cpp", "agent-memory"],
-      "companion_ops": ["qdrant"],
+      "primary_tools": [
+        "ollama",
+        "vllm",
+        "lancedb",
+        "livekit-agents",
+        "llama-cpp"
+      ],
+      "community_accelerators": [
+        "xerj",
+        "sophon-realtime",
+        "speech-cpp",
+        "agent-memory"
+      ],
+      "companion_ops": [
+        "qdrant"
+      ],
       "why_not_keywords": "本地部署需按硬件与并发量在 Ollama/llama.cpp/vLLM 与 LanceDB/XERJ/Qdrant 间精准选型。"
+    },
+    {
+      "id": "office-knowledge-crm-automation",
+      "intent_zh": "打通办公软件（Excel/Notion/Slack/Gmail/Jira/Stripe）实现周报、对账与工单自动化",
+      "intent_en": "Automate office ops across Excel, Notion, Slack, Gmail, Jira, and Stripe billing",
+      "user_symptom_examples": [
+        "每周都要翻 Slack 聊天、Jira 工单和 Excel 财务表拼一份周报发到 Notion",
+        "把客户邮件里的发票和付款状态自动同步到 CRM 与财务 Excel 且保留原有公式",
+        "Automate weekly ops digests from Slack + Jira into Notion and update formula-heavy Excel sheets"
+      ],
+      "primary_tools": [
+        "notion-mcp-server",
+        "excel-mcp-server",
+        "slack-mcp-server",
+        "mcp-atlassian",
+        "n8n"
+      ],
+      "community_accelerators": [
+        "google-workspace-mcp"
+      ],
+      "companion_ops": [
+        "stripe-agent-toolkit",
+        "metabase"
+      ],
+      "why_not_keywords": "用户说“做周报/整理表格/对账”通常不会提 MCP，纯文本处理会把带公式的 Excel 搞坏成 CSV，且缺乏可靠定时调度。"
+    },
+    {
+      "id": "equity-research-quant-backtest",
+      "intent_zh": "上市公司财报精析（SEC 10-K/XBRL）、多因子回测与运筹优化求解",
+      "intent_en": "SEC 10-K/XBRL financial analysis, look-ahead-free quant backtesting, and operations research",
+      "user_symptom_examples": [
+        "抓取美股过去五年年报利润表和现金流做估值对比，不要 OCR 乱码数字",
+        "回测一个高频或跨交易所量化策略，既要快又要避免未来函数和忽略滑点",
+        "Pull official 10-K financials, run fast parameter sweeps, and validate tick-accurate backtests"
+      ],
+      "primary_tools": [
+        "edgartools",
+        "openbb",
+        "vectorbt",
+        "nautilus-trader"
+      ],
+      "community_accelerators": [
+        "trading-agents",
+        "ai-hedge-fund"
+      ],
+      "companion_ops": [
+        "ccxt",
+        "yfinance",
+        "google-or-tools"
+      ],
+      "why_not_keywords": "直接让 LLM 读 PDF 财报容易把表格行错位，用普通 Pandas 写回测极易引入未来函数，必须路由到 XBRL 引擎与事件驱动回测框架。"
+    },
+    {
+      "id": "mobile-lightweight-desktop-shipping",
+      "intent_zh": "跨平台 iOS/Android App 开发、轻量桌面客户端打包与真机/模拟器自动回归验收",
+      "intent_en": "Cross-platform mobile apps, lightweight (<10MB) desktop shells, and automated simulator E2E",
+      "user_symptom_examples": [
+        "把现有的 React 网页打包成体积小、不吃内存的 Mac/Windows 桌面小工具",
+        "用 React 或跨端方案发一个 iOS+Android App，并让 AI 在模拟器里自动点按回归测试",
+        "Package a web app into a tiny desktop binary or build + E2E test an iOS/Android app"
+      ],
+      "primary_tools": [
+        "tauri",
+        "expo",
+        "flutter",
+        "maestro"
+      ],
+      "community_accelerators": [
+        "mobile-mcp",
+        "mobile-build-mcp"
+      ],
+      "companion_ops": [
+        "capacitor",
+        "wails"
+      ],
+      "why_not_keywords": "用户只说“打包桌面客户端”，LLM 默认推 200MB 的 Electron；移动端验收若不配合 Maestro/Mobile MCP 极易漏测真机交互。"
+    },
+    {
+      "id": "postgres-cloud-safe-ops",
+      "intent_zh": "生产数据库慢查询调优、分支安全迁移（DB Branching）与云基础设施排障",
+      "intent_en": "Postgres slow-query tuning, copy-on-write DB branch migrations, and cloud IaC/K8s troubleshooting",
+      "user_symptom_examples": [
+        "线上 Postgres 突然很慢、接口超时，怎么安全查执行计划和索引又不影响生产",
+        "想让 AI 改表结构跑迁移，但怕直接把线上数据库搞崩",
+        "Diagnose slow Postgres queries safely and test schema migrations on an isolated DB branch"
+      ],
+      "primary_tools": [
+        "postgres-mcp-pro",
+        "neon-mcp",
+        "supabase-mcp",
+        "prisma-orm"
+      ],
+      "community_accelerators": [
+        "kubernetes-mcp"
+      ],
+      "companion_ops": [
+        "terraform-mcp",
+        "cloudflare-mcp",
+        "docker-mcp-gateway"
+      ],
+      "why_not_keywords": "用户描述“数据库卡/怕改崩表”时，盲跑裸 SQL 或直接 `ALTER TABLE` 风险极高，必须路由到只读分析 + 分支演练 MCP。"
+    },
+    {
+      "id": "design-to-code-visual-pipeline",
+      "intent_zh": "Figma 设计稿像素级还原、本地可控生图（ComfyUI）、批量抠图与代码化架构图",
+      "intent_en": "Pixel-accurate Figma-to-code, controllable local diffusion (ComfyUI), batch matting, and diagram-as-code",
+      "user_symptom_examples": [
+        "给了一个 Figma 链接要 1:1 还原成前端页面，光靠截图总是间距颜色对不上",
+        "批量给几百张电商商品图去背景抠成透明 PNG，再把 SVG 图标体积压小",
+        "Convert Figma specs accurately to code, batch-remove image backgrounds, and optimize SVGs"
+      ],
+      "primary_tools": [
+        "figma-context-mcp",
+        "comfyui",
+        "rembg",
+        "svgo"
+      ],
+      "community_accelerators": [],
+      "companion_ops": [
+        "excalidraw",
+        "mermaid-cli",
+        "rive-wasm"
+      ],
+      "why_not_keywords": "仅传截图给 LLM 写页面必然出现间距与色值偏差；批量透明抠图与 SVG 瘦身必须走专用神经抠图与优化 CLI。"
+    },
+    {
+      "id": "devsecops-loadtest-ci-gate",
+      "intent_zh": "上线前代码安全审计、防密钥泄漏、容器漏洞扫描与高并发压测门禁",
+      "intent_en": "Pre-release SAST code audit, secret-leak prevention, container CVE scan, and API load-testing gates",
+      "user_symptom_examples": [
+        "开源发布仓库和上线高并发接口前，怕里面不小心带了 API Key、安全漏洞或者大流量扛不住",
+        "给 AI 写的代码加一道自动化安全与并发压测 CI 门禁",
+        "Block leaked secrets, audit AI-written code for SQLi/XSS, scan containers, and load-test APIs before launch"
+      ],
+      "primary_tools": [
+        "semgrep",
+        "gitleaks",
+        "trivy",
+        "grafana-k6"
+      ],
+      "community_accelerators": [],
+      "companion_ops": [
+        "checkov",
+        "locust",
+        "nuclei"
+      ],
+      "why_not_keywords": "靠人工肉眼 diff 或正则 grep 查密钥和漏洞极易漏报，且单线程脚本测不出真实的 P99 并发拐点。"
+    },
+    {
+      "id": "hardware-pcb-robotics-loop",
+      "intent_zh": "电路原理图与 PCB 规则检查、单片机固件无硬件 CI 仿真与 ROS 2 机器人物理仿真",
+      "intent_en": "KiCad PCB DRC/Gerber automation, hardware-free MCU CI simulation, and ROS 2 / MuJoCo robotics sim",
+      "user_symptom_examples": [
+        "画完电路板总怕漏检查封装和 DRC，想自动出工厂 Gerber，单片机代码没板子怎么在 CI 里测",
+        "训练机械臂抓取策略或做多传感器机器人导航，需要精准接触物理仿真",
+        "Automate KiCad DRC/Gerber exports, simulate ESP32 firmware without boards, or run contact-accurate robot RL"
+      ],
+      "primary_tools": [
+        "kicad",
+        "platformio",
+        "wokwi-cli",
+        "mujoco",
+        "ros2"
+      ],
+      "community_accelerators": [
+        "kicad-mcp-server",
+        "ros-mcp-server"
+      ],
+      "companion_ops": [
+        "lerobot",
+        "isaac-lab",
+        "esp-idf"
+      ],
+      "why_not_keywords": "硬件与嵌入式开发最怕手点 GUI 漏文件或无板子靠脑内干跑，必须接入 headless CLI、虚拟仿真与专业物理引擎。"
     }
   ],
   "decision_trees": [
@@ -348,6 +618,150 @@
           "pick": "e2b",
           "origin": "official",
           "reason_zh": "强硬件虚拟化隔离；本地无守护进程/路径受限沙箱可选社区 `strands-box` 或 `kern`"
+        }
+      ]
+    },
+    {
+      "category_zh": "桌面端与移动端跨平台四选一消歧",
+      "category_en": "Mobile & Desktop Framework Disambiguation",
+      "question_zh": "目标平台、安装包体积预算与团队主力语言是什么？",
+      "question_en": "What are your target platforms, binary size budget, and primary team language?",
+      "branches": [
+        {
+          "condition_zh": "超轻量桌面端（<10MB，低内存）+ 前端 UI + Rust 系统能力",
+          "condition_en": "Tiny (<10MB) low-RAM desktop app with Web UI + Rust backend",
+          "pick": "tauri",
+          "origin": "official",
+          "reason_zh": "复用系统原生 WebView，彻底告别 Electron 200MB 臃肿体积"
+        },
+        {
+          "condition_zh": "Go 语言后端/运维工具需要打包单文件跨平台桌面 UI",
+          "condition_en": "Go backend/CLI tool wrapped into a single-binary desktop UI",
+          "pick": "wails",
+          "origin": "official",
+          "reason_zh": "Go 方法直接绑定前端，无需引入 Node.js 进程通信"
+        },
+        {
+          "condition_zh": "React/TS 团队快速发 iOS + Android App 并需要云构建与热更新",
+          "condition_en": "React/TS team shipping iOS + Android fast with cloud builds & OTA",
+          "pick": "expo",
+          "origin": "official",
+          "reason_zh": "React Native 官方托管工作流，免手配 Xcode/Gradle 原生桥接"
+        },
+        {
+          "condition_zh": "全端像素级一致高帧率自绘 UI（iOS/Android/桌面/Web）",
+          "condition_en": "Consistent 60/120fps custom UI across mobile, desktop, and web",
+          "pick": "flutter",
+          "origin": "official",
+          "reason_zh": "Skia/Impeller 自绘引擎，跨端视觉完全一致"
+        }
+      ]
+    },
+    {
+      "category_zh": "金融投研与量化回测四选一消歧",
+      "category_en": "Finance & Quant Stack Disambiguation",
+      "question_zh": "任务侧重官方财报提取、快速因子扫描、还是实盘级撮合仿真？",
+      "question_en": "Do you need official SEC filings, rapid parameter sweeps, or tick-accurate live-identical backtesting?",
+      "branches": [
+        {
+          "condition_zh": "精准提取美股官方 10-K/10-Q 三大财务报表与 XBRL 数据",
+          "condition_en": "Exact SEC 10-K/10-Q XBRL financial statements without PDF OCR",
+          "pick": "edgartools",
+          "origin": "official",
+          "reason_zh": "直读官方结构化 XBRL，彻底杜绝 PDF 表格错位"
+        },
+        {
+          "condition_zh": "秒级扫描上万组因子/指标参数网格组合",
+          "condition_en": "Sweep thousands of strategy parameters in seconds",
+          "pick": "vectorbt",
+          "origin": "official",
+          "reason_zh": "Numba 矢量化加速，适合前期大规模策略筛选"
+        },
+        {
+          "condition_zh": "高频/订单簿事件驱动回测，要求零未来函数且回测实盘同构",
+          "condition_en": "Tick-level event-driven backtest identical to live execution",
+          "pick": "nautilus-trader",
+          "origin": "official",
+          "reason_zh": "Rust 原生确定性事件引擎，杜绝滑点与未来函数偏差"
+        },
+        {
+          "condition_zh": "员工排班、物流路径（VRP）或带硬约束的组合优化求解",
+          "condition_en": "Workforce scheduling, vehicle routing (VRP), or MILP/CP-SAT",
+          "pick": "google-or-tools",
+          "origin": "official",
+          "reason_zh": "工业级运筹优化求解器，数学保证可行解与最优界"
+        }
+      ]
+    },
+    {
+      "category_zh": "数据库运维与云部署四选一消歧",
+      "category_en": "Database & Cloud Ops Disambiguation",
+      "question_zh": "当前是排查慢查询、演练高危表迁移、查亿级日志还是管理云资源？",
+      "question_en": "Are you tuning slow queries, testing risky migrations, querying billion-row logs, or managing cloud IaC?",
+      "branches": [
+        {
+          "condition_zh": "Postgres 慢查询诊断、EXPLAIN 执行计划分析与安全索引推荐",
+          "condition_en": "Postgres slow query EXPLAIN analysis & safe index tuning",
+          "pick": "postgres-mcp-pro",
+          "origin": "official",
+          "reason_zh": "内置只读受限模式与 DBA 级索引建议算法"
+        },
+        {
+          "condition_zh": "让 Agent 在克隆数据库分支上演练高危 SQL 迁移再合入主库",
+          "condition_en": "Test risky schema migrations on an instant Postgres branch",
+          "pick": "neon-mcp",
+          "origin": "official",
+          "reason_zh": "秒级写时复制分支，零风险验证 DDL 迁移"
+        },
+        {
+          "condition_zh": "亿级埋点事件/监控日志的毫秒级 OLAP 聚合分析",
+          "condition_en": "Sub-second OLAP aggregations over billion-row event tables",
+          "pick": "clickhouse-mcp",
+          "origin": "official",
+          "reason_zh": "列式引擎服务端直接聚合，避免拖垮本地内存"
+        },
+        {
+          "condition_zh": "安全隔离本地运行的十几个第三方 MCP 服务与密钥",
+          "condition_en": "Sandbox multiple third-party MCP servers & centralize secrets",
+          "pick": "docker-mcp-gateway",
+          "origin": "official",
+          "reason_zh": "容器级权限隔离，防供应链投毒与密钥明文泄漏"
+        }
+      ]
+    },
+    {
+      "category_zh": "上线前安全审计与压测四选一消歧",
+      "category_en": "Security & Load Testing Disambiguation",
+      "question_zh": "你想拦截哪类风险：代码逻辑漏洞、密钥泄漏、容器依赖 CVE 还是高并发崩溃？",
+      "question_en": "Which release risk are you gating: code SAST, leaked secrets, container CVEs, or high-concurrency crashes?",
+      "branches": [
+        {
+          "condition_zh": "审计 AI 或人工代码中的 SQLi/XSS/SSRF 等语义安全漏洞",
+          "condition_en": "Semantic SAST audit for SQLi/XSS/SSRF across 30+ languages",
+          "pick": "semgrep",
+          "origin": "official",
+          "reason_zh": "语义 AST/污点分析，远胜脆弱正则"
+        },
+        {
+          "condition_zh": "阻断 API Key、Token 或私钥意外提交到 Git 历史",
+          "condition_en": "Block hardcoded API keys & secrets in Git pre-commit/CI",
+          "pick": "gitleaks",
+          "origin": "official",
+          "reason_zh": "毫秒级全历史扫描，开源发布必备第一道门禁"
+        },
+        {
+          "condition_zh": "扫描 Docker 镜像、依赖锁文件 CVE 及生成 SBOM 合规清单",
+          "condition_en": "Scan containers, lockfiles, IaC misconfigs & generate SBOMs",
+          "pick": "trivy",
+          "origin": "official",
+          "reason_zh": "一站式覆盖镜像、依赖与云配置漏洞"
+        },
+        {
+          "condition_zh": "高并发 API 压测、定位 P99 延迟拐点与 CI 性能门禁",
+          "condition_en": "High-concurrency API load testing & CI latency thresholds",
+          "pick": "grafana-k6",
+          "origin": "official",
+          "reason_zh": "Go 引擎 + JS 脚本，轻松压出真实并发瓶颈"
         }
       ]
     }

@@ -1,0 +1,441 @@
+{
+  "domain": "quant-science",
+  "name": "Quant Finance, Equity Research & Scientific Computing",
+  "zh_name": "量化金融、财报投研与科学计算",
+  "scope": "SEC EDGAR 10-K/XBRL financial filings, market data APIs (OpenBB/yfinance/CCXT/Alpaca), event-driven and vectorized backtesting engines (NautilusTrader/Lean/VectorBT), multi-agent research, operations research (OR-Tools), and cheminformatics/astrophysics.",
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 18,
+  "official_count": 16,
+  "community_count": 2,
+  "tools": [
+    {
+      "id": "python-numpy-scipy",
+      "origin": "official",
+      "maintainer": "NumPy & SciPy Core",
+      "task": "向量化数值计算、线性代数、信号处理、统计建模与最优化求解",
+      "tool": "Python + NumPy + SciPy",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "3d-game",
+        "quant-science"
+      ],
+      "tags": [
+        "scientific-computing",
+        "matrix",
+        "optimization",
+        "signal-processing",
+        "simulation"
+      ],
+      "when_to_use": "需要进行矩阵运算、数值积分、插值拟合、几何/物理仿真计算或音频/信号滤波分析时使用。",
+      "avoid_fallback": "不要用纯 Python 嵌套 for 循环手写矩阵乘法、FFT 或数值优化器导致性能暴跌与精度缺陷。",
+      "invoke_hint": "pip install numpy scipy",
+      "source_url": "https://github.com/scipy/scipy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "echarts",
+      "origin": "official",
+      "maintainer": "Apache Software Foundation",
+      "task": "企业级开源数据可视化图表库，内置数十种统计图表、大屏地图、大数据采样与交互联动",
+      "tool": "Apache ECharts",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs",
+        "office-biz",
+        "quant-science"
+      ],
+      "tags": [
+        "charts",
+        "data-viz",
+        "dashboard",
+        "canvas",
+        "svg",
+        "bi"
+      ],
+      "when_to_use": "需要快速交付折线/柱状/K线/桑基/关系图、大屏联动刷选或十万点级 Canvas 统计图表时使用。",
+      "avoid_fallback": "不要为了常见统计图表从零手算 SVG 坐标轴、刻度格式化与 Tooltip 碰撞避让。",
+      "invoke_hint": "npm install echarts",
+      "source_url": "https://github.com/apache/echarts",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "duckdb",
+      "origin": "official",
+      "maintainer": "DuckDB Foundation",
+      "task": "进程内高性能列式分析型数据库，无需建库即可直接用 SQL 秒级查询 GB 级 Parquet/CSV/JSON/远程 S3",
+      "tool": "DuckDB",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "quant-science",
+        "db-cloud",
+        "office-biz"
+      ],
+      "tags": [
+        "sql",
+        "olap",
+        "parquet",
+        "csv",
+        "json",
+        "analytics",
+        "embedded"
+      ],
+      "when_to_use": "需要让 Agent 对大体积 CSV/Parquet/JSONL 执行复杂聚合、多表 JOIN、窗口函数或格式转换时优先使用。",
+      "avoid_fallback": "不要用 pandas.read_csv 把数 GB 文件全量读进内存导致 OOM，也不必为一次性分析启动整套 Postgres 集群。",
+      "invoke_hint": "duckdb -c \"SELECT * FROM 'data/*.parquet' LIMIT 10;\"",
+      "source_url": "https://github.com/duckdb/duckdb",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "polars",
+      "origin": "official",
+      "maintainer": "Polars",
+      "task": "Rust 编写的多线程列式 DataFrame 引擎，支持惰性查询优化（LazyFrame）与流式处理超内存大表",
+      "tool": "Polars",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "quant-science",
+        "office-biz"
+      ],
+      "tags": [
+        "dataframe",
+        "rust",
+        "python",
+        "lazy-eval",
+        "parquet",
+        "etl"
+      ],
+      "when_to_use": "需要在 Python 数据管线中对百万至亿级行表格做高速清洗、特征工程与 ETL（比 Pandas 快 5–50 倍）时使用。",
+      "avoid_fallback": "不要在百万行以上数据清洗中使用 Pandas 逐行 apply(lambda) 导致单核阻塞数十分钟。",
+      "invoke_hint": "uv add polars",
+      "source_url": "https://github.com/pola-rs/polars",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trading-agents",
+      "origin": "community",
+      "maintainer": "@TauricResearch",
+      "task": "模拟真实投研机构多角色（基本面/情绪/技术/风控/交易员）辩论协作的金融多 Agent 框架",
+      "tool": "TradingAgents",
+      "type": "framework",
+      "domains": [
+        "quant-science",
+        "agent-ops"
+      ],
+      "tags": [
+        "multi-agent",
+        "equity-research",
+        "finance"
+      ],
+      "when_to_use": "需要构建多维度投研分析报告、模拟多空辩论与风险评估流程时使用。",
+      "avoid_fallback": "不要用单个提示词直接让 LLM 凭印象给出股票买卖建议而缺乏结构化风控与数据核验。",
+      "invoke_hint": "pip install tradingagents # https://github.com/TauricResearch/TradingAgents",
+      "source_url": "https://github.com/TauricResearch/TradingAgents",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openbb",
+      "origin": "official",
+      "maintainer": "OpenBB",
+      "task": "面向分析师、量化与 AI Agent 的开源金融数据统一接入与投研终端平台",
+      "tool": "OpenBB Platform",
+      "type": "framework",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "market-data",
+        "financial-analytics",
+        "equity-research"
+      ],
+      "when_to_use": "需要用统一 Python/REST 接口聚合股票、宏观经济、财报、期权与新闻数据时使用。",
+      "avoid_fallback": "不要为每家行情源分别写一堆不兼容的爬虫和清洗脚本。",
+      "invoke_hint": "pip install openbb",
+      "source_url": "https://github.com/openbq-org/OpenBB",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ai-hedge-fund",
+      "origin": "community",
+      "maintainer": "@virattt",
+      "task": "内置多风格价值/成长/量化投资分析师 Agent 与组合风控模拟的开源投研框架",
+      "tool": "AI Hedge Fund",
+      "type": "framework",
+      "domains": [
+        "quant-science",
+        "agent-ops"
+      ],
+      "tags": [
+        "value-investing",
+        "portfolio",
+        "multi-agent"
+      ],
+      "when_to_use": "用于教学研究、多流派估值模型对比（DCF/安全边际/情绪）与历史组合回测推演。",
+      "avoid_fallback": "不要把开源模拟投研框架直接无风控接入实盘资金账户。",
+      "invoke_hint": "poetry run python src/main.py --ticker AAPL,MSFT",
+      "source_url": "https://github.com/virattt/ai-hedge-fund",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ccxt",
+      "origin": "official",
+      "maintainer": "CCXT",
+      "task": "统一封装 100+ 加密交易所与预测市场行情、订单簿与交易接口的行业标准库",
+      "tool": "CCXT",
+      "type": "library",
+      "domains": [
+        "quant-science"
+      ],
+      "tags": [
+        "crypto",
+        "exchanges",
+        "market-data",
+        "trading-api"
+      ],
+      "when_to_use": "需要拉取多交易所 K 线/深度订单簿、做跨所价差分析或标准化执行策略时使用。",
+      "avoid_fallback": "不要手写各家交易所签名鉴权、时间戳漂移与不同字段格式的原始 REST 封装。",
+      "invoke_hint": "pip install ccxt  # or npm install ccxt",
+      "source_url": "https://github.com/ccxt/ccxt",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "nautilus-trader",
+      "origin": "official",
+      "maintainer": "Nautech Systems",
+      "task": "Rust 原生高性能确定性事件驱动量化回测与实盘同构交易引擎",
+      "tool": "NautilusTrader",
+      "type": "engine",
+      "domains": [
+        "quant-science",
+        "dev-infra"
+      ],
+      "tags": [
+        "quant",
+        "backtesting",
+        "rust",
+        "event-driven"
+      ],
+      "when_to_use": "需要微秒级撮合仿真、避免未来函数（Look-ahead Bias）且实现回测与实盘代码 100% 同构时使用。",
+      "avoid_fallback": "不要用简单 Pandas 矢量化循环去验证高频订单簿策略或忽略滑点与手续费。",
+      "invoke_hint": "pip install -U nautilus_trader",
+      "source_url": "https://github.com/nautechsystems/nautilus_trader",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "yfinance",
+      "origin": "official",
+      "maintainer": "Ran Aroussi",
+      "task": "零 API Key 快速拉取全球股票/ETF 历史行情、分红拆股与基础财务数据的 Python 库",
+      "tool": "yfinance",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "stocks",
+        "market-data",
+        "ohlcv",
+        "yahoo-finance"
+      ],
+      "when_to_use": "快速原型验证、日常股票行情查询、财报指标拉取与图表绘制时首选。",
+      "avoid_fallback": "不要手写爬虫去抓财经网页 HTML 表格来拿历史股价。",
+      "invoke_hint": "pip install yfinance",
+      "source_url": "https://github.com/ranaroussi/yfinance",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "quantconnect-lean",
+      "origin": "official",
+      "maintainer": "QuantConnect",
+      "task": "支持股票/期货/期权/外汇/加密多资产的开源机构级算法交易与回测引擎（Python/C#）",
+      "tool": "QuantConnect LEAN",
+      "type": "engine",
+      "domains": [
+        "quant-science"
+      ],
+      "tags": [
+        "algorithmic-trading",
+        "backtesting",
+        "multi-asset"
+      ],
+      "when_to_use": "需要多资产组合（含期权/期货保证金、企业行为除权除息）精准回测与券商实盘对接时使用。",
+      "avoid_fallback": "不要自己从零维护期权到期行权、除权除息复权与多币种保证金清算逻辑。",
+      "invoke_hint": "pip install lean && lean backtest",
+      "source_url": "https://github.com/QuantConnect/Lean",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "google-or-tools",
+      "origin": "official",
+      "maintainer": "Google",
+      "task": "Google 开源运筹优化求解器套件：线性规划、整数规划（CP-SAT）、排班与车辆路径（VRP）",
+      "tool": "Google OR-Tools",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "optimization",
+        "milp",
+        "cp-sat",
+        "routing",
+        "scheduling"
+      ],
+      "when_to_use": "遇到员工排班、物流路径优化（VRP）、装箱排产、资源分配或组合优化约束求解问题时必用。",
+      "avoid_fallback": "不要让 LLM 凭直觉口算复杂排班表或用暴力嵌套循环解 NP-Hard 约束规划问题。",
+      "invoke_hint": "pip install ortools",
+      "source_url": "https://github.com/google/or-tools",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "vectorbt",
+      "origin": "official",
+      "maintainer": "Oleg Polakow",
+      "task": "基于 Numba/NumPy 的超高速矢量化策略回测与上万组参数网格搜索库",
+      "tool": "VectorBT",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "vectorized-backtest",
+        "numba",
+        "parameter-sweep"
+      ],
+      "when_to_use": "需要快速筛选因子、批量扫描数千组指标参数组合并生成交互式绩效热力图时使用。",
+      "avoid_fallback": "不要用纯 Python for 循环逐行遍历十年日线数据跑网格参数寻优。",
+      "invoke_hint": "pip install vectorbt",
+      "source_url": "https://github.com/polakowo/vectorbt",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "astropy",
+      "origin": "official",
+      "maintainer": "Astropy",
+      "task": "天文学与天体物理核心 Python 库：天球坐标转换、FITS 图像读写与物理量纲计算",
+      "tool": "Astropy",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "astronomy",
+        "fits",
+        "coordinates",
+        "units"
+      ],
+      "when_to_use": "处理天文望远镜 FITS 数据、星历/天球坐标转换、时间系统（UTC/TAI/BJD）或物理单位换算时使用。",
+      "avoid_fallback": "不要手写球面三角公式近似天球岁差/章动或手动解析二进制 FITS 文件头。",
+      "invoke_hint": "pip install astropy",
+      "source_url": "https://github.com/astropy/astropy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rdkit",
+      "origin": "official",
+      "maintainer": "RDKit",
+      "task": "开源化学信息学与分子计算标准库：SMILES 解析、分子指纹、相似度与 2D/3D 构象生成",
+      "tool": "RDKit",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "cheminformatics",
+        "molecules",
+        "smiles",
+        "drug-discovery"
+      ],
+      "when_to_use": "处理药物研发、化学分子式（SMILES/SDF）、分子属性预测（LogP/MW）或生成标准化学结构图时使用。",
+      "avoid_fallback": "不要用正则去解析 SMILES 字符串或让 LLM 凭记忆估算分子量与手性异构体。",
+      "invoke_hint": "pip install rdkit",
+      "source_url": "https://github.com/rdkit/rdkit",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "edgartools",
+      "origin": "official",
+      "maintainer": "Dwight Gunning",
+      "task": "直接解析美国 SEC EDGAR 10-K/10-Q/8-K 财报、XBRL 三大财务报表与内部人交易的 Python 库",
+      "tool": "EdgarTools (SEC EDGAR)",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "office-biz",
+        "data-docs"
+      ],
+      "tags": [
+        "sec-filings",
+        "10-k",
+        "10-q",
+        "xbrl",
+        "financial-statements"
+      ],
+      "when_to_use": "需要精准提取美股上市公司官方年报/季报（利润表、资产负债表、现金流量表）与风险章节时必用。",
+      "avoid_fallback": "不要去网上下一堆格式错乱的财报 PDF 再做 OCR 提取数字，直接读官方结构化 XBRL。",
+      "invoke_hint": "pip install edgartools",
+      "source_url": "https://github.com/dgunning/edgartools",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "alpaca-mcp-server",
+      "origin": "official",
+      "maintainer": "Alpaca",
+      "task": "Alpaca 官方 MCP 服务：支持美股/ETF/期权/加密模拟盘与实盘行情查询及下单",
+      "tool": "Alpaca Official Trading MCP",
+      "type": "mcp-server",
+      "domains": [
+        "quant-science",
+        "agent-ops"
+      ],
+      "tags": [
+        "brokerage",
+        "paper-trading",
+        "stocks",
+        "options",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 在模拟盘（Paper Trading）验证交易指令、查询持仓盈亏与实时行情时使用。",
+      "avoid_fallback": "不要在未验证模拟盘与限价风控参数前手拼原始券商下单请求。",
+      "invoke_hint": "uvx alpaca-mcp-server",
+      "source_url": "https://github.com/alpacahq/alpaca-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mujoco",
+      "origin": "official",
+      "maintainer": "Google DeepMind",
+      "task": "Google DeepMind 开源高精度多关节刚体接触动力学物理仿真引擎",
+      "tool": "MuJoCo",
+      "type": "engine",
+      "domains": [
+        "hw-robotics",
+        "3d-game",
+        "quant-science"
+      ],
+      "tags": [
+        "physics-sim",
+        "robotics",
+        "rl",
+        "contact-dynamics"
+      ],
+      "when_to_use": "进行机械臂控制、双足/四足步态强化学习、生物力学仿真或高精度接触动力学验证时首选。",
+      "avoid_fallback": "不要用偏视觉特效的游戏物理引擎替代需要精确接触力矩与关节约束的机器人控制仿真。",
+      "invoke_hint": "pip install mujoco",
+      "source_url": "https://github.com/google-deepmind/mujoco",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

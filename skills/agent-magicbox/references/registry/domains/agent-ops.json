@@ -3,10 +3,10 @@
   "name": "Agent Workflows, MCP & Backend Ops",
   "zh_name": "Agent 编排、MCP 与后端服务",
   "scope": "Autonomous coding and multi-agent harnesses, context observability, MCP servers/SDKs, skill ecosystems, high-performance APIs, and distributed task queues.",
-  "last_updated": "2026-12-17T05:46:19Z",
-  "tool_count": 90,
-  "official_count": 31,
-  "community_count": 59,
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 117,
+  "official_count": 48,
+  "community_count": 69,
   "tools": [
     {
       "id": "qwen3-tts",
@@ -65,7 +65,8 @@
       "type": "cli",
       "domains": [
         "web-av",
-        "agent-ops"
+        "agent-ops",
+        "design-creative"
       ],
       "tags": [
         "video",
@@ -114,7 +115,8 @@
       "domains": [
         "data-docs",
         "agent-ops",
-        "3d-game"
+        "3d-game",
+        "quant-science"
       ],
       "tags": [
         "scientific-computing",
@@ -138,7 +140,8 @@
       "type": "library",
       "domains": [
         "agent-ops",
-        "web-av"
+        "web-av",
+        "db-cloud"
       ],
       "tags": [
         "backend",
@@ -162,7 +165,8 @@
       "tool": "Redis + Celery",
       "type": "infra",
       "domains": [
-        "agent-ops"
+        "agent-ops",
+        "db-cloud"
       ],
       "tags": [
         "queue",
@@ -212,7 +216,8 @@
       "type": "mcp",
       "domains": [
         "3d-game",
-        "agent-ops"
+        "agent-ops",
+        "hw-robotics"
       ],
       "tags": [
         "3d",
@@ -689,7 +694,10 @@
       "type": "cli",
       "domains": [
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "quant-science",
+        "db-cloud",
+        "office-biz"
       ],
       "tags": [
         "sql",
@@ -715,7 +723,9 @@
       "type": "library",
       "domains": [
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "quant-science",
+        "office-biz"
       ],
       "tags": [
         "dataframe",
@@ -740,7 +750,8 @@
       "type": "cli",
       "domains": [
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "office-biz"
       ],
       "tags": [
         "pdf",
@@ -2328,6 +2339,645 @@
       "avoid_fallback": "不要为了常规多语种轻量配音强行部署占用数十 GB 显存的超大参数语音模型。",
       "invoke_hint": "pip install 'libra-tts[ja] @ git+https://github.com/ekambrar100/Libra-TTS'",
       "source_url": "https://github.com/ekambrar100/Libra-TTS",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "n8n",
+      "origin": "official",
+      "maintainer": "n8n",
+      "task": "支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎",
+      "tool": "n8n",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "workflow-automation",
+        "ai-agents",
+        "integrations"
+      ],
+      "when_to_use": "需要把邮件、Slack、Notion、CRM、数据库与 AI 摘要串成可观测的定时或事件触发自动化流程时使用。",
+      "avoid_fallback": "不要用脆弱的定时 cron 脚本手写一堆 OAuth 刷新与 Webhook 重试逻辑。",
+      "invoke_hint": "npx n8n",
+      "source_url": "https://github.com/n8n-io/n8n",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "context7-mcp",
+      "origin": "official",
+      "maintainer": "Upstash",
+      "task": "为编码 Agent 实时注入最新版开源库与框架官方文档的 MCP 服务",
+      "tool": "Context7 MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "docs-mcp",
+        "versioned-docs",
+        "coding-agent"
+      ],
+      "when_to_use": "写代码时担心模型记忆停留在旧版 API（如 Next.js/Tailwind/Supabase 新语法）导致幻觉报错时必配。",
+      "avoid_fallback": "不要靠模型过时的训练记忆盲写高频迭代框架的 API 或让它去网页乱搜过时博客。",
+      "invoke_hint": "npx -y @upstash/context7-mcp",
+      "source_url": "https://github.com/upstash/context7",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "github-mcp-server",
+      "origin": "official",
+      "maintainer": "GitHub",
+      "task": "GitHub 官方 MCP 服务：原生操作 PR、Issue、Code Scanning、Actions 日志与仓库检索",
+      "tool": "GitHub Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "github",
+        "issues",
+        "pull-requests",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 审查 PR、排查 CI 失败日志、批量整理 Issue 或跟踪团队研发进度时使用。",
+      "avoid_fallback": "不要让 Agent 用脆弱的网页爬虫去抓 GitHub 页面或手拼分页 REST curl 命令。",
+      "invoke_hint": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "activepieces",
+      "origin": "official",
+      "maintainer": "Activepieces",
+      "task": "内置 ~400 个企业 SaaS MCP 连接器的开源 AI 工作流与 Agent 自动化平台",
+      "tool": "Activepieces",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "mcp-hub",
+        "workflow-automation",
+        "no-code"
+      ],
+      "when_to_use": "需要一次性打通上百个常见办公 SaaS（邮件、表格、CRM、审批）并以统一 MCP 暴露给 Agent 时使用。",
+      "avoid_fallback": "不要为每个办公 SaaS 分别维护一套鉴权与胶水微服务。",
+      "invoke_hint": "docker run -d -p 8080:80 activepieces/activepieces:latest",
+      "source_url": "https://github.com/activepieces/activepieces",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mcp-atlassian",
+      "origin": "community",
+      "maintainer": "@sooperset",
+      "task": "支持 Cloud 与 Server/Data Center 的 Jira 工单与 Confluence 知识库 MCP 服务",
+      "tool": "Atlassian MCP (Jira & Confluence)",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "jira",
+        "confluence",
+        "project-management",
+        "mcp"
+      ],
+      "when_to_use": "团队研发文档在 Confluence、需求缺陷在 Jira，需要 Agent 读文档、建工单、写周报时使用。",
+      "avoid_fallback": "不要手动复制粘贴 Confluence 页面给模型或用裸 HTTP 拼 Atlassian ADF 富文本 JSON。",
+      "invoke_hint": "uvx mcp-atlassian",
+      "source_url": "https://github.com/sooperset/mcp-atlassian",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "exa-mcp-server",
+      "origin": "official",
+      "maintainer": "Exa",
+      "task": "面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务",
+      "tool": "Exa Search MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "semantic-web-search",
+        "research",
+        "mcp"
+      ],
+      "when_to_use": "做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。",
+      "avoid_fallback": "不要用普通关键词搜索拼接一堆广告页和截断摘要去做深度行业研究。",
+      "invoke_hint": "npx -y exa-mcp-server",
+      "source_url": "https://github.com/exa-labs/exa-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "notion-mcp-server",
+      "origin": "official",
+      "maintainer": "Notion",
+      "task": "Notion 官方 MCP 服务：结构化读写页面、数据库条目、评论与全局知识库搜索",
+      "tool": "Notion Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "notion",
+        "knowledge-base",
+        "wiki",
+        "mcp"
+      ],
+      "when_to_use": "企业知识库、会议纪要、OKR 或内容排期在 Notion，需要 Agent 直接读写数据库属性时使用。",
+      "avoid_fallback": "不要手工导出 Markdown 再传给 Agent 或手写复杂的 Notion Block 嵌套 JSON。",
+      "invoke_hint": "npx -y @notionhq/notion-mcp-server",
+      "source_url": "https://github.com/makenotion/notion-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "google-workspace-mcp",
+      "origin": "community",
+      "maintainer": "@taylorwilsdon",
+      "task": "一站式连接 Gmail、Calendar、Drive、Docs、Sheets、Slides 与 Tasks 的开源 MCP 服务",
+      "tool": "Google Workspace MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "gmail",
+        "google-drive",
+        "calendar",
+        "sheets",
+        "docs",
+        "mcp"
+      ],
+      "when_to_use": "需要让本地/自托管 Agent 统一检索邮件、安排日程、读写云端文档与表格时使用。",
+      "avoid_fallback": "不要为 Gmail/Drive/Calendar 分别手写多套 OAuth2 令牌管理与 Google API 分页代码。",
+      "invoke_hint": "uvx workspace-mcp",
+      "source_url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tavily-mcp",
+      "origin": "official",
+      "maintainer": "Tavily",
+      "task": "面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务",
+      "tool": "Tavily Research MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "web-search",
+        "extract",
+        "crawl",
+        "mcp"
+      ],
+      "when_to_use": "需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。",
+      "avoid_fallback": "不要用脆弱的正则 HTML 解析器去硬抠现代动态网站的文字内容。",
+      "invoke_hint": "npx -y tavily-mcp@latest",
+      "source_url": "https://github.com/tavily-ai/tavily-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "slack-mcp-server",
+      "origin": "community",
+      "maintainer": "@korotovsky",
+      "task": "无需繁琐管理员审批即可检索频道历史、线程摘要与发送消息的 Slack MCP 服务",
+      "tool": "Slack MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "slack",
+        "messaging",
+        "team-chat",
+        "mcp"
+      ],
+      "when_to_use": "需要 Agent 总结长 Slack 讨论串、提取待办事项或把每日运维/业务简报发到团队频道时使用。",
+      "avoid_fallback": "不要靠人工翻几百条聊天记录整理项目进度或手写 Webhook 仅支持单向推送。",
+      "invoke_hint": "npx -y slack-mcp-server@latest",
+      "source_url": "https://github.com/korotovsky/slack-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sentry-mcp",
+      "origin": "official",
+      "maintainer": "Sentry",
+      "task": "Sentry 官方 Agent 工具包与 MCP：直连线上报错堆栈、Trace 与自动根因排查",
+      "tool": "Sentry Agent Toolkit & MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "error-tracking",
+        "stacktrace",
+        "incident-triage",
+        "mcp"
+      ],
+      "when_to_use": "线上告警触发时，让 Agent 直接拉取完整报错堆栈、受影响版本与上下文并定位修复代码。",
+      "avoid_fallback": "不要靠截屏或手工复制残缺的错误日志行去让 Agent 盲猜线上故障原因。",
+      "invoke_hint": "npx @sentry/mcp-server@latest",
+      "source_url": "https://github.com/getsentry/toolkit",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trading-agents",
+      "origin": "community",
+      "maintainer": "@TauricResearch",
+      "task": "模拟真实投研机构多角色（基本面/情绪/技术/风控/交易员）辩论协作的金融多 Agent 框架",
+      "tool": "TradingAgents",
+      "type": "framework",
+      "domains": [
+        "quant-science",
+        "agent-ops"
+      ],
+      "tags": [
+        "multi-agent",
+        "equity-research",
+        "finance"
+      ],
+      "when_to_use": "需要构建多维度投研分析报告、模拟多空辩论与风险评估流程时使用。",
+      "avoid_fallback": "不要用单个提示词直接让 LLM 凭印象给出股票买卖建议而缺乏结构化风控与数据核验。",
+      "invoke_hint": "pip install tradingagents # https://github.com/TauricResearch/TradingAgents",
+      "source_url": "https://github.com/TauricResearch/TradingAgents",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ai-hedge-fund",
+      "origin": "community",
+      "maintainer": "@virattt",
+      "task": "内置多风格价值/成长/量化投资分析师 Agent 与组合风控模拟的开源投研框架",
+      "tool": "AI Hedge Fund",
+      "type": "framework",
+      "domains": [
+        "quant-science",
+        "agent-ops"
+      ],
+      "tags": [
+        "value-investing",
+        "portfolio",
+        "multi-agent"
+      ],
+      "when_to_use": "用于教学研究、多流派估值模型对比（DCF/安全边际/情绪）与历史组合回测推演。",
+      "avoid_fallback": "不要把开源模拟投研框架直接无风控接入实盘资金账户。",
+      "invoke_hint": "poetry run python src/main.py --ticker AAPL,MSFT",
+      "source_url": "https://github.com/virattt/ai-hedge-fund",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "alpaca-mcp-server",
+      "origin": "official",
+      "maintainer": "Alpaca",
+      "task": "Alpaca 官方 MCP 服务：支持美股/ETF/期权/加密模拟盘与实盘行情查询及下单",
+      "tool": "Alpaca Official Trading MCP",
+      "type": "mcp-server",
+      "domains": [
+        "quant-science",
+        "agent-ops"
+      ],
+      "tags": [
+        "brokerage",
+        "paper-trading",
+        "stocks",
+        "options",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 在模拟盘（Paper Trading）验证交易指令、查询持仓盈亏与实时行情时使用。",
+      "avoid_fallback": "不要在未验证模拟盘与限价风控参数前手拼原始券商下单请求。",
+      "invoke_hint": "uvx alpaca-mcp-server",
+      "source_url": "https://github.com/alpacahq/alpaca-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mobile-mcp",
+      "origin": "community",
+      "maintainer": "@mobile-next",
+      "task": "让 AI Agent 直接查看屏幕、点击、滑动并操作 iOS 模拟器/Android 真机的 MCP 服务",
+      "tool": "Mobile MCP",
+      "type": "mcp-server",
+      "domains": [
+        "mobile-desktop",
+        "agent-ops"
+      ],
+      "tags": [
+        "ios-simulator",
+        "android-emulator",
+        "mobile-automation",
+        "mcp"
+      ],
+      "when_to_use": "开发移动端应用时需要 Agent 自动在模拟器里点按验证页面、截图自查布局与复现 Bug 时使用。",
+      "avoid_fallback": "不要只靠人眼手动在手机点按验收，或靠纯坐标盲点脆弱脚本操作模拟器。",
+      "invoke_hint": "npx -y @mobilenext/mobile-mcp@latest",
+      "source_url": "https://github.com/mobile-next/mobile-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mobile-build-mcp",
+      "origin": "community",
+      "maintainer": "Sentry / @cameroncooke",
+      "task": "专为 iOS/macOS/Swift 开发打造的 Xcode 构建、测试、日志抓取与模拟器管理 MCP 服务",
+      "tool": "MobileBuildMCP (XcodeBuildMCP)",
+      "type": "mcp-server",
+      "domains": [
+        "mobile-desktop",
+        "agent-ops"
+      ],
+      "tags": [
+        "xcode",
+        "ios-build",
+        "swift",
+        "simulator",
+        "mcp"
+      ],
+      "when_to_use": "用 AI 写 Swift/iOS/macOS 原生代码时，替代容易拼错参数的原始 `xcodebuild` 命令，实现编译报错闭环。",
+      "avoid_fallback": "不要让 Agent 在终端反复猜错冗长的 `xcodebuild -scheme -destination` 参数和解析上千行杂乱日志。",
+      "invoke_hint": "npx -y xcodebuildmcp@latest",
+      "source_url": "https://github.com/getsentry/MobileBuildMCP",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "aws-mcp",
+      "origin": "official",
+      "maintainer": "AWS Labs",
+      "task": "AWS 官方开源 MCP 套件：涵盖 CDK、云文档、成本分析、Bedrock、ECS/Lambda 与架构最佳实践",
+      "tool": "AWS Official MCP Servers",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "agent-ops"
+      ],
+      "tags": [
+        "aws",
+        "cloud",
+        "cdk",
+        "cost-explorer",
+        "mcp"
+      ],
+      "when_to_use": "在 AWS 上设计架构、排查云账单异常、编写 CDK/CloudFormation 或查阅最新 AWS 服务限制时使用。",
+      "avoid_fallback": "不要凭过时记忆手写容易踩权限坑的 IAM 策略或盲猜 AWS 服务配额与定价。",
+      "invoke_hint": "uvx awslabs.aws-documentation-mcp-server@latest",
+      "source_url": "https://github.com/awslabs/mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "cloudflare-mcp",
+      "origin": "official",
+      "maintainer": "Cloudflare",
+      "task": "Cloudflare 官方产品级 MCP：管理 Workers、D1 数据库、R2 存储、KV、日志观测与 DNS",
+      "tool": "Cloudflare Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "cloudflare",
+        "workers",
+        "d1",
+        "r2",
+        "edge",
+        "mcp"
+      ],
+      "when_to_use": "部署边缘计算 Workers、排查线上 Worker 日志、查询 D1/R2 资源或配置边缘路由时使用。",
+      "avoid_fallback": "不要手动在控制台点十几个页面去排查边缘函数报错或复制粘贴 wrangler 配置。",
+      "invoke_hint": "npx mcp-remote https://observability.mcp.cloudflare.com/sse",
+      "source_url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "postgres-mcp-pro",
+      "origin": "official",
+      "maintainer": "Crystal DBA",
+      "task": "自带只读安全模式、EXPLAIN 计划分析、索引调优与数据库健康巡检的专业 Postgres MCP",
+      "tool": "Postgres MCP Pro",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "postgresql",
+        "index-tuning",
+        "explain-analyze",
+        "dba",
+        "mcp"
+      ],
+      "when_to_use": "数据库出现慢查询、锁等待、连接池打满或需要安全审查表结构与推荐索引时必用。",
+      "avoid_fallback": "不要让 Agent 用裸 `psql` 无限制直连生产库，或凭直觉乱加冗余联合索引。",
+      "invoke_hint": "pipx install postgres-mcp && postgres-mcp --access-mode=restricted",
+      "source_url": "https://github.com/crystaldba/postgres-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "supabase-mcp",
+      "origin": "official",
+      "maintainer": "Supabase",
+      "task": "Supabase 官方 MCP：管理项目表结构、SQL 迁移、RLS 策略、Edge Functions 与类型生成",
+      "tool": "Supabase Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "supabase",
+        "postgres",
+        "auth",
+        "edge-functions",
+        "mcp"
+      ],
+      "when_to_use": "全栈应用使用 Supabase 作为后端时，让 Agent 安全执行迁移、生成 TypeScript 类型与排查 Auth/RLS 报错。",
+      "avoid_fallback": "不要手动在网页 SQL 编辑器复制粘贴建表语句导致本地迁移文件与线上库漂移。",
+      "invoke_hint": "npx -y @supabase/mcp-server-supabase@latest",
+      "source_url": "https://github.com/supabase/mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "docker-mcp-gateway",
+      "origin": "official",
+      "maintainer": "Docker",
+      "task": "Docker 官方容器化 MCP 网关：把各类 MCP 服务安全隔离在容器中并统一管理密钥与权限",
+      "tool": "Docker MCP Gateway",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "docker",
+        "containers",
+        "mcp-gateway",
+        "security"
+      ],
+      "when_to_use": "本地或团队需要同时运行十几个第三方 MCP 服务，担心供应链安全与密钥明文散落时使用。",
+      "avoid_fallback": "不要在宿主机裸跑来路不明的 `npx` MCP 脚本并把所有生产 API Key 塞进同一个明文 JSON。",
+      "invoke_hint": "docker mcp gateway run",
+      "source_url": "https://github.com/docker/mcp-gateway",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "neon-mcp",
+      "origin": "official",
+      "maintainer": "Neon",
+      "task": "Neon 官方无服务器 Postgres MCP：支持秒级数据库分支（Branching）安全测试迁移",
+      "tool": "Neon Serverless Postgres MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "agent-ops"
+      ],
+      "tags": [
+        "neon",
+        "serverless-postgres",
+        "db-branching",
+        "mcp"
+      ],
+      "when_to_use": "AI Agent 需要先在克隆的数据库分支上演练高危 Schema 迁移、验证无误后再合并主库时必用。",
+      "avoid_fallback": "不要直接在生产 Postgres 上盲跑 Agent 生成的 `ALTER TABLE` 迁移脚本。",
+      "invoke_hint": "npx -y @neondatabase/mcp-server-neon",
+      "source_url": "https://github.com/neondatabase/mcp-server-neon",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "redis-mcp",
+      "origin": "official",
+      "maintainer": "Redis",
+      "task": "Redis 官方 MCP 服务：自然语言与结构化操作缓存、Streams、JSON 与向量检索索引",
+      "tool": "Redis Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "agent-ops"
+      ],
+      "tags": [
+        "redis",
+        "cache",
+        "streams",
+        "vector-search",
+        "mcp"
+      ],
+      "when_to_use": "排查缓存击穿/TTL 异常、检查异步队列堆积或调试 Redis 向量检索索引时使用。",
+      "avoid_fallback": "不要在线上大实例上随意跑阻塞式的 `KEYS *` 命令，应通过官方规范接口安全扫描。",
+      "invoke_hint": "uvx --from redis-mcp-server@latest redis-mcp-server",
+      "source_url": "https://github.com/redis/mcp-redis",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "figma-context-mcp",
+      "origin": "community",
+      "maintainer": "@GLips",
+      "task": "把 Figma 链接精准压缩为结构化布局树、间距、字体与颜色 Token 喂给编码 Agent 的 MCP 服务",
+      "tool": "Framelink Figma MCP",
+      "type": "mcp-server",
+      "domains": [
+        "design-creative",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "figma",
+        "design-to-code",
+        "layout",
+        "tokens",
+        "mcp"
+      ],
+      "when_to_use": "需要将 Figma 设计稿高精度还原为 React/Tailwind/Flutter 代码时必用，彻底告别截图猜样式。",
+      "avoid_fallback": "不要只贴一张模糊的设计稿截图让编码 Agent 靠猜去写像素级还原页面。",
+      "invoke_hint": "npx -y figma-developer-mcp --figma-api-key=YOUR_KEY --stdio",
+      "source_url": "https://github.com/GLips/Figma-Context-MCP",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "lerobot",
+      "origin": "official",
+      "maintainer": "Hugging Face",
+      "task": "Hugging Face 开源具身智能与机器人端到端学习框架（数据集、ACT/Diffusion Policy 与低成本真机支持）",
+      "tool": "LeRobot",
+      "type": "framework",
+      "domains": [
+        "hw-robotics",
+        "agent-ops"
+      ],
+      "tags": [
+        "embodied-ai",
+        "robotics",
+        "imitation-learning",
+        "act",
+        "diffusion-policy"
+      ],
+      "when_to_use": "开展具身智能研究、采集遥操作轨迹、训练 ACT/Diffusion Policy 或驱动低成本开源机械臂时首选。",
+      "avoid_fallback": "不要从零拼凑不兼容的机器人视频数据加载器与底层串口控制脚本。",
+      "invoke_hint": "pip install lerobot",
+      "source_url": "https://github.com/huggingface/lerobot",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "kicad-mcp-server",
+      "origin": "community",
+      "maintainer": "@mixelpixx",
+      "task": "让 AI Agent 直接读写 KiCad 原理图/PCB 布局、检查 DRC 规则与导出 Gerber 制造文件的 MCP 服务",
+      "tool": "KiCAD MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "hw-robotics",
+        "agent-ops"
+      ],
+      "tags": [
+        "kicad",
+        "pcb",
+        "schematic",
+        "electronics",
+        "mcp"
+      ],
+      "when_to_use": "硬件设计阶段需要 Agent 协助核对封装库、自动生成电路板约束、跑设计规则检查（DRC）与 BOM 清单时使用。",
+      "avoid_fallback": "不要让 LLM 直接用纯文本手写极易出错的复杂 S-Expression PCB 走线坐标而缺乏 KiCad 规则校验。",
+      "invoke_hint": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "source_url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ros-mcp-server",
+      "origin": "community",
+      "maintainer": "@robotmcp",
+      "task": "连接 AI Agent 与 ROS/ROS 2 机器人的开源 MCP 桥接服务（订阅话题、调用服务与执行动作）",
+      "tool": "ROS MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "hw-robotics",
+        "agent-ops"
+      ],
+      "tags": [
+        "ros2",
+        "robot-control",
+        "topics",
+        "services",
+        "mcp"
+      ],
+      "when_to_use": "需要把自然语言高层任务拆解为安全的 ROS 2 话题/服务调用并实时读取机器人传感器状态时使用。",
+      "avoid_fallback": "不要让 LLM 直接拼接未做安全限速校验的原始串口电机指令控制实体机器人。",
+      "invoke_hint": "uvx ros-mcp-server",
+      "source_url": "https://github.com/robotmcp/ros-mcp-server",
       "last_verified": "2026-12-17"
     }
   ]

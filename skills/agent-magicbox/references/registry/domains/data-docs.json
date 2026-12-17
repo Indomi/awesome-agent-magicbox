@@ -3,10 +3,10 @@
   "name": "Data, Search, Scientific Compute & Docs",
   "zh_name": "数据工程、检索、科学计算与文档解析",
   "scope": "High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs, hybrid BM25+vector search, scientific numerical solvers, and programmable typesetting.",
-  "last_updated": "2026-12-17T05:46:19Z",
-  "tool_count": 29,
-  "official_count": 19,
-  "community_count": 10,
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 44,
+  "official_count": 33,
+  "community_count": 11,
   "tools": [
     {
       "id": "python-numpy-scipy",
@@ -18,7 +18,8 @@
       "domains": [
         "data-docs",
         "agent-ops",
-        "3d-game"
+        "3d-game",
+        "quant-science"
       ],
       "tags": [
         "scientific-computing",
@@ -69,7 +70,9 @@
       "type": "library",
       "domains": [
         "web-av",
-        "data-docs"
+        "data-docs",
+        "office-biz",
+        "quant-science"
       ],
       "tags": [
         "charts",
@@ -221,7 +224,10 @@
       "type": "cli",
       "domains": [
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "quant-science",
+        "db-cloud",
+        "office-biz"
       ],
       "tags": [
         "sql",
@@ -247,7 +253,9 @@
       "type": "library",
       "domains": [
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "quant-science",
+        "office-biz"
       ],
       "tags": [
         "dataframe",
@@ -272,7 +280,8 @@
       "type": "cli",
       "domains": [
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "office-biz"
       ],
       "tags": [
         "pdf",
@@ -324,7 +333,9 @@
       "type": "cli",
       "domains": [
         "data-docs",
-        "web-av"
+        "web-av",
+        "design-creative",
+        "office-biz"
       ],
       "tags": [
         "pdf",
@@ -760,6 +771,361 @@
       "avoid_fallback": "不要用早已频繁失效的旧版 pytrends 爬虫或拍脑袋估算关键词搜索热度。",
       "invoke_hint": "npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty",
       "source_url": "https://github.com/meka-im/google-trends-for-agent",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "metabase",
+      "origin": "official",
+      "maintainer": "Metabase",
+      "task": "开箱即用的开源商业智能（BI）与嵌入式报表看板平台",
+      "tool": "Metabase",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "data-docs",
+        "db-cloud"
+      ],
+      "tags": [
+        "bi-dashboard",
+        "sql-analytics",
+        "reporting"
+      ],
+      "when_to_use": "业务团队需要自助查数、看板订阅与定时邮件报表，且希望直连生产只读库时使用。",
+      "avoid_fallback": "不要每次业务要看周报趋势都让 Agent 临时手写静态 HTML 图表或手动导出 CSV。",
+      "invoke_hint": "docker run -d -p 3000:3000 metabase/metabase",
+      "source_url": "https://github.com/metabase/metabase",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "exa-mcp-server",
+      "origin": "official",
+      "maintainer": "Exa",
+      "task": "面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务",
+      "tool": "Exa Search MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "semantic-web-search",
+        "research",
+        "mcp"
+      ],
+      "when_to_use": "做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。",
+      "avoid_fallback": "不要用普通关键词搜索拼接一堆广告页和截断摘要去做深度行业研究。",
+      "invoke_hint": "npx -y exa-mcp-server",
+      "source_url": "https://github.com/exa-labs/exa-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "excel-mcp-server",
+      "origin": "community",
+      "maintainer": "@haris-musa",
+      "task": "无需安装 Microsoft Excel 即可让 Agent 创建工作簿、写公式、建透视表与图表的 MCP 服务",
+      "tool": "Excel MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "data-docs"
+      ],
+      "tags": [
+        "excel",
+        "xlsx",
+        "formulas",
+        "pivot-tables",
+        "mcp"
+      ],
+      "when_to_use": "办公/财务场景需要 Agent 直接操作现有 `.xlsx` 工作簿、保留公式与格式并生成透视汇总时使用。",
+      "avoid_fallback": "不要把带复杂公式的财务 Excel 转成纯 CSV 处理导致公式与多 Sheet 格式全部丢失。",
+      "invoke_hint": "uvx excel-mcp-server stdio",
+      "source_url": "https://github.com/haris-musa/excel-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tavily-mcp",
+      "origin": "official",
+      "maintainer": "Tavily",
+      "task": "面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务",
+      "tool": "Tavily Research MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "web-search",
+        "extract",
+        "crawl",
+        "mcp"
+      ],
+      "when_to_use": "需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。",
+      "avoid_fallback": "不要用脆弱的正则 HTML 解析器去硬抠现代动态网站的文字内容。",
+      "invoke_hint": "npx -y tavily-mcp@latest",
+      "source_url": "https://github.com/tavily-ai/tavily-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openbb",
+      "origin": "official",
+      "maintainer": "OpenBB",
+      "task": "面向分析师、量化与 AI Agent 的开源金融数据统一接入与投研终端平台",
+      "tool": "OpenBB Platform",
+      "type": "framework",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "market-data",
+        "financial-analytics",
+        "equity-research"
+      ],
+      "when_to_use": "需要用统一 Python/REST 接口聚合股票、宏观经济、财报、期权与新闻数据时使用。",
+      "avoid_fallback": "不要为每家行情源分别写一堆不兼容的爬虫和清洗脚本。",
+      "invoke_hint": "pip install openbb",
+      "source_url": "https://github.com/openbq-org/OpenBB",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "yfinance",
+      "origin": "official",
+      "maintainer": "Ran Aroussi",
+      "task": "零 API Key 快速拉取全球股票/ETF 历史行情、分红拆股与基础财务数据的 Python 库",
+      "tool": "yfinance",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "stocks",
+        "market-data",
+        "ohlcv",
+        "yahoo-finance"
+      ],
+      "when_to_use": "快速原型验证、日常股票行情查询、财报指标拉取与图表绘制时首选。",
+      "avoid_fallback": "不要手写爬虫去抓财经网页 HTML 表格来拿历史股价。",
+      "invoke_hint": "pip install yfinance",
+      "source_url": "https://github.com/ranaroussi/yfinance",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "google-or-tools",
+      "origin": "official",
+      "maintainer": "Google",
+      "task": "Google 开源运筹优化求解器套件：线性规划、整数规划（CP-SAT）、排班与车辆路径（VRP）",
+      "tool": "Google OR-Tools",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "optimization",
+        "milp",
+        "cp-sat",
+        "routing",
+        "scheduling"
+      ],
+      "when_to_use": "遇到员工排班、物流路径优化（VRP）、装箱排产、资源分配或组合优化约束求解问题时必用。",
+      "avoid_fallback": "不要让 LLM 凭直觉口算复杂排班表或用暴力嵌套循环解 NP-Hard 约束规划问题。",
+      "invoke_hint": "pip install ortools",
+      "source_url": "https://github.com/google/or-tools",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "vectorbt",
+      "origin": "official",
+      "maintainer": "Oleg Polakow",
+      "task": "基于 Numba/NumPy 的超高速矢量化策略回测与上万组参数网格搜索库",
+      "tool": "VectorBT",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "vectorized-backtest",
+        "numba",
+        "parameter-sweep"
+      ],
+      "when_to_use": "需要快速筛选因子、批量扫描数千组指标参数组合并生成交互式绩效热力图时使用。",
+      "avoid_fallback": "不要用纯 Python for 循环逐行遍历十年日线数据跑网格参数寻优。",
+      "invoke_hint": "pip install vectorbt",
+      "source_url": "https://github.com/polakowo/vectorbt",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "astropy",
+      "origin": "official",
+      "maintainer": "Astropy",
+      "task": "天文学与天体物理核心 Python 库：天球坐标转换、FITS 图像读写与物理量纲计算",
+      "tool": "Astropy",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "astronomy",
+        "fits",
+        "coordinates",
+        "units"
+      ],
+      "when_to_use": "处理天文望远镜 FITS 数据、星历/天球坐标转换、时间系统（UTC/TAI/BJD）或物理单位换算时使用。",
+      "avoid_fallback": "不要手写球面三角公式近似天球岁差/章动或手动解析二进制 FITS 文件头。",
+      "invoke_hint": "pip install astropy",
+      "source_url": "https://github.com/astropy/astropy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rdkit",
+      "origin": "official",
+      "maintainer": "RDKit",
+      "task": "开源化学信息学与分子计算标准库：SMILES 解析、分子指纹、相似度与 2D/3D 构象生成",
+      "tool": "RDKit",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "tags": [
+        "cheminformatics",
+        "molecules",
+        "smiles",
+        "drug-discovery"
+      ],
+      "when_to_use": "处理药物研发、化学分子式（SMILES/SDF）、分子属性预测（LogP/MW）或生成标准化学结构图时使用。",
+      "avoid_fallback": "不要用正则去解析 SMILES 字符串或让 LLM 凭记忆估算分子量与手性异构体。",
+      "invoke_hint": "pip install rdkit",
+      "source_url": "https://github.com/rdkit/rdkit",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "edgartools",
+      "origin": "official",
+      "maintainer": "Dwight Gunning",
+      "task": "直接解析美国 SEC EDGAR 10-K/10-Q/8-K 财报、XBRL 三大财务报表与内部人交易的 Python 库",
+      "tool": "EdgarTools (SEC EDGAR)",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "office-biz",
+        "data-docs"
+      ],
+      "tags": [
+        "sec-filings",
+        "10-k",
+        "10-q",
+        "xbrl",
+        "financial-statements"
+      ],
+      "when_to_use": "需要精准提取美股上市公司官方年报/季报（利润表、资产负债表、现金流量表）与风险章节时必用。",
+      "avoid_fallback": "不要去网上下一堆格式错乱的财报 PDF 再做 OCR 提取数字，直接读官方结构化 XBRL。",
+      "invoke_hint": "pip install edgartools",
+      "source_url": "https://github.com/dgunning/edgartools",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "postgres-mcp-pro",
+      "origin": "official",
+      "maintainer": "Crystal DBA",
+      "task": "自带只读安全模式、EXPLAIN 计划分析、索引调优与数据库健康巡检的专业 Postgres MCP",
+      "tool": "Postgres MCP Pro",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "postgresql",
+        "index-tuning",
+        "explain-analyze",
+        "dba",
+        "mcp"
+      ],
+      "when_to_use": "数据库出现慢查询、锁等待、连接池打满或需要安全审查表结构与推荐索引时必用。",
+      "avoid_fallback": "不要让 Agent 用裸 `psql` 无限制直连生产库，或凭直觉乱加冗余联合索引。",
+      "invoke_hint": "pipx install postgres-mcp && postgres-mcp --access-mode=restricted",
+      "source_url": "https://github.com/crystaldba/postgres-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "clickhouse-mcp",
+      "origin": "official",
+      "maintainer": "ClickHouse",
+      "task": "ClickHouse 官方只读分析 MCP：秒级查询亿级事件日志、埋点分析与集群表结构",
+      "tool": "ClickHouse Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs"
+      ],
+      "tags": [
+        "clickhouse",
+        "olap",
+        "analytics",
+        "logs",
+        "mcp"
+      ],
+      "when_to_use": "需要在海量埋点、监控日志或实时数仓里做聚合分析与异常下钻时使用。",
+      "avoid_fallback": "不要把千万行事件明细拉回本地 Python/Pandas 内存做聚合统计。",
+      "invoke_hint": "uvx mcp-clickhouse",
+      "source_url": "https://github.com/ClickHouse/mcp-clickhouse",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dbt-mcp",
+      "origin": "official",
+      "maintainer": "dbt Labs",
+      "task": "dbt 官方 MCP 服务：连接数仓血缘（Lineage）、指标语义层（Semantic Layer）与模型编译测试",
+      "tool": "dbt Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs",
+        "office-biz"
+      ],
+      "tags": [
+        "dbt",
+        "data-warehouse",
+        "semantic-layer",
+        "sql",
+        "mcp"
+      ],
+      "when_to_use": "企业数仓用 dbt 管理指标口径，需要 Agent 按唯一权威口径查数或安全修改上游 SQL 模型时使用。",
+      "avoid_fallback": "不要让 Agent 绕过数仓指标口径自己拼口径不一致的临时 SQL 报表。",
+      "invoke_hint": "uvx dbt-mcp",
+      "source_url": "https://github.com/dbt-labs/dbt-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mermaid-cli",
+      "origin": "official",
+      "maintainer": "Mermaid",
+      "task": "将 Mermaid 文本图表一键无头渲染为高清 SVG/PNG/PDF 的官方命令行工具",
+      "tool": "Mermaid CLI (mmdc)",
+      "type": "cli",
+      "domains": [
+        "design-creative",
+        "data-docs",
+        "office-biz"
+      ],
+      "tags": [
+        "diagrams",
+        "flowchart",
+        "sequence",
+        "svg",
+        "pdf"
+      ],
+      "when_to_use": "把文档/PPT/PDF 里的流程图、时序图、ER 图、甘特图以代码化版本管理并自动导出高清矢量图时使用。",
+      "avoid_fallback": "不要在 Word/PPT 里手动拖拽几十个箭头框画流程图导致每次改需求都要重画。",
+      "invoke_hint": "npx -p @mermaid-js/mermaid-cli mmdc -i diagram.mmd -o diagram.svg",
+      "source_url": "https://github.com/mermaid-js/mermaid-cli",
       "last_verified": "2026-12-17"
     }
   ]

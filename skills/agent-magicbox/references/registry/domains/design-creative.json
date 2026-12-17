@@ -1,0 +1,279 @@
+{
+  "domain": "design-creative",
+  "name": "Visual Design, Generative Media & Diagrams",
+  "zh_name": "视觉设计、生图与图表创作",
+  "scope": "Design-to-code Figma context extraction, open-source UI prototyping (Penpot), node-based diffusion image workflows (ComfyUI), background removal (Rembg), vector/SVG optimization (SVGO), interactive animations (Rive), and diagram-as-code (Excalidraw/Mermaid).",
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 11,
+  "official_count": 10,
+  "community_count": 1,
+  "tools": [
+    {
+      "id": "ffmpeg",
+      "origin": "official",
+      "maintainer": "FFmpeg Project",
+      "task": "音视频转码、无损剪辑拼接、滤镜处理、抽帧与多轨混音自动化",
+      "tool": "FFmpeg",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "design-creative"
+      ],
+      "tags": [
+        "video",
+        "audio",
+        "transcoding",
+        "cli",
+        "media-pipeline"
+      ],
+      "when_to_use": "需要批量压制、格式转换、音画合并、硬烧字幕、提取音轨或构建服务端媒体流水线时使用。",
+      "avoid_fallback": "不要用纯 Python 循环逐帧读写解码来处理常规转码、裁剪或音画同步任务。",
+      "invoke_hint": "ffmpeg -i input.mp4 -c:v libx264 -crf 20 -c:a aac output.mp4",
+      "source_url": "https://github.com/FFmpeg/FFmpeg",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sharp",
+      "origin": "official",
+      "maintainer": "Lovell Fuller / libvips",
+      "task": "基于 libvips 的 Node.js 高性能流式图像处理库，比传统方案快 4-5 倍且内存占用极低",
+      "tool": "Sharp (libvips)",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "dev-infra",
+        "design-creative"
+      ],
+      "tags": [
+        "image",
+        "nodejs",
+        "libvips",
+        "webp",
+        "avif",
+        "performance"
+      ],
+      "when_to_use": "需要在 Node.js/TypeScript 后端或构建管线中高速批量压缩、生成多分辨率缩略图与 AVIF/WebP 时使用。",
+      "avoid_fallback": "不要在 Node.js 服务端用纯 JS 像素解码库或浏览器 Canvas 模拟来处理高并发图片缩放。",
+      "invoke_hint": "npm install sharp",
+      "source_url": "https://github.com/lovell/sharp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "typst",
+      "origin": "official",
+      "maintainer": "Typst GmbH",
+      "task": "Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书",
+      "tool": "Typst",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "web-av",
+        "design-creative",
+        "office-biz"
+      ],
+      "tags": [
+        "pdf",
+        "typesetting",
+        "latex-alternative",
+        "rust",
+        "academic",
+        "reports"
+      ],
+      "when_to_use": "需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。",
+      "avoid_fallback": "不要在无复杂宏包历史包袱的新报告里硬写动辄数千行脆弱的 LaTeX 报错样板或低质 HTML 打印截图。",
+      "invoke_hint": "typst compile report.typ report.pdf",
+      "source_url": "https://github.com/typst/typst",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "comfyui",
+      "origin": "official",
+      "maintainer": "Comfy Org",
+      "task": "最强开源节点式扩散模型（Flux/SDXL/视频生成）图形与无头 API 推理工作流引擎",
+      "tool": "ComfyUI",
+      "type": "engine",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "tags": [
+        "diffusion",
+        "image-generation",
+        "video-gen",
+        "node-graph"
+      ],
+      "when_to_use": "需要本地可控生图（ControlNet 线稿/姿态锁定、LoRA 风格一致、批量贴图与工作流 API 自动化）时必用。",
+      "avoid_fallback": "不要靠不可复现的纯网页抽卡做需要严格构图一致性的批量素材生产。",
+      "invoke_hint": "python main.py --listen 0.0.0.0 --port 8188",
+      "source_url": "https://github.com/Comfy-Org/ComfyUI",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "excalidraw",
+      "origin": "official",
+      "maintainer": "Excalidraw",
+      "task": "开源手绘风格虚拟白板与 JSON 驱动架构草图工具（支持导出干净 SVG/PNG）",
+      "tool": "Excalidraw",
+      "type": "app",
+      "domains": [
+        "design-creative",
+        "office-biz"
+      ],
+      "tags": [
+        "whiteboard",
+        "architecture-diagram",
+        "hand-drawn",
+        "svg"
+      ],
+      "when_to_use": "技术方案评审、系统架构图、产品原型线框图需要轻松清晰的手绘质感且方便团队二次编辑时使用。",
+      "avoid_fallback": "不要用粗糙的 ASCII 字符画来向非技术干系人展示复杂系统架构。",
+      "invoke_hint": "https://excalidraw.com / npm install @excalidraw/excalidraw",
+      "source_url": "https://github.com/excalidraw/excalidraw",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "penpot",
+      "origin": "official",
+      "maintainer": "Penpot",
+      "task": "原生基于 SVG 与 CSS Grid/Flexbox 的开源 UI/UX 协作设计平台（Figma 开源替代）",
+      "tool": "Penpot",
+      "type": "platform",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "tags": [
+        "ui-design",
+        "design-tokens",
+        "open-source-figma",
+        "css-grid"
+      ],
+      "when_to_use": "需要自托管设计系统、导出原生 CSS Grid/Flexbox 布局与 Design Tokens 给前端 Agent 时使用。",
+      "avoid_fallback": "不要把设计稿锁死在无法自动化读取的静态位图 PNG 里让前端凭肉眼猜像素间距。",
+      "invoke_hint": "docker compose up -d # https://github.com/penpot/penpot",
+      "source_url": "https://github.com/penpot/penpot",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rembg",
+      "origin": "official",
+      "maintainer": "Daniel Gatis",
+      "task": "一行 CLI/Python 批量高精度去背景抠图工具（支持 BiRefNet/U2Net/IS-Net 透明 PNG 输出）",
+      "tool": "Rembg",
+      "type": "cli",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "tags": [
+        "background-removal",
+        "matting",
+        "transparent-png",
+        "batch"
+      ],
+      "when_to_use": "电商商品图、游戏精灵素材、UI 图标或人物肖像需要自动化批量精准抠图去白底时首选。",
+      "avoid_fallback": "不要用简单的颜色阈值（魔棒/绿幕硬裁）去抠带发丝或半透明边缘的复杂前景。",
+      "invoke_hint": "pip install 'rembg[cli]' && rembg i input.png output.png",
+      "source_url": "https://github.com/danielgatis/rembg",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "svgo",
+      "origin": "official",
+      "maintainer": "SVG Team",
+      "task": "Node.js 矢量图 SVG 极致压缩与冗余元数据清理工具",
+      "tool": "SVGO",
+      "type": "cli",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "tags": [
+        "svg",
+        "vector-optimization",
+        "icons",
+        "web-perf"
+      ],
+      "when_to_use": "把 Figma/Illustrator 导出或 Agent 生成的 SVG 图标嵌入前端项目前，一键瘦身 50%–80% 并清理 ID 冲突。",
+      "avoid_fallback": "不要把包含几千行冗余元数据的原始设计软件导出 SVG 直接内联塞进 React 组件。",
+      "invoke_hint": "npx svgo -f ./icons -o ./icons-min",
+      "source_url": "https://github.com/svg/svgo",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "figma-context-mcp",
+      "origin": "community",
+      "maintainer": "@GLips",
+      "task": "把 Figma 链接精准压缩为结构化布局树、间距、字体与颜色 Token 喂给编码 Agent 的 MCP 服务",
+      "tool": "Framelink Figma MCP",
+      "type": "mcp-server",
+      "domains": [
+        "design-creative",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "figma",
+        "design-to-code",
+        "layout",
+        "tokens",
+        "mcp"
+      ],
+      "when_to_use": "需要将 Figma 设计稿高精度还原为 React/Tailwind/Flutter 代码时必用，彻底告别截图猜样式。",
+      "avoid_fallback": "不要只贴一张模糊的设计稿截图让编码 Agent 靠猜去写像素级还原页面。",
+      "invoke_hint": "npx -y figma-developer-mcp --figma-api-key=YOUR_KEY --stdio",
+      "source_url": "https://github.com/GLips/Figma-Context-MCP",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mermaid-cli",
+      "origin": "official",
+      "maintainer": "Mermaid",
+      "task": "将 Mermaid 文本图表一键无头渲染为高清 SVG/PNG/PDF 的官方命令行工具",
+      "tool": "Mermaid CLI (mmdc)",
+      "type": "cli",
+      "domains": [
+        "design-creative",
+        "data-docs",
+        "office-biz"
+      ],
+      "tags": [
+        "diagrams",
+        "flowchart",
+        "sequence",
+        "svg",
+        "pdf"
+      ],
+      "when_to_use": "把文档/PPT/PDF 里的流程图、时序图、ER 图、甘特图以代码化版本管理并自动导出高清矢量图时使用。",
+      "avoid_fallback": "不要在 Word/PPT 里手动拖拽几十个箭头框画流程图导致每次改需求都要重画。",
+      "invoke_hint": "npx -p @mermaid-js/mermaid-cli mmdc -i diagram.mmd -o diagram.svg",
+      "source_url": "https://github.com/mermaid-js/mermaid-cli",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rive-wasm",
+      "origin": "official",
+      "maintainer": "Rive",
+      "task": "支持状态机交互、极小体积的实时矢量 2D 动效运行时（Lottie 交互级升级替代）",
+      "tool": "Rive Runtime (Web/App)",
+      "type": "library",
+      "domains": [
+        "design-creative",
+        "web-av",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "interactive-animation",
+        "state-machine",
+        "wasm",
+        "lottie-alt"
+      ],
+      "when_to_use": "需要随鼠标/点击/加载进度实时响应的状态机微交互动效（按钮、引导角色、加载器）时使用。",
+      "avoid_fallback": "不要用几 MB 的大体积视频/GIF 或无法响应交互状态的笨重帧动画做 UI 微交互。",
+      "invoke_hint": "npm install @rive-app/canvas",
+      "source_url": "https://github.com/rive-app/rive-wasm",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

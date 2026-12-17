@@ -137,6 +137,34 @@ CONCEPT_EXPANSIONS: list[tuple[tuple[str, ...], list[str]]] = [
         ("结构化输出", "json报错", "正则抠json", "structured output", "pydantic", "schema validation"),
         ["pydantic-ai", "fastapi"],
     ),
+    (
+        ("周报", "日报", "报销", "财务表", "公式丢失", "透视表", "excel", "xlsx", "notion", "slack", "jira", "confluence", "工单", "知识库", "对账", "发票", "invoice", "billing", "stripe", "crm", "weekly report", "spreadsheet formula"),
+        ["excel-mcp-server", "notion-mcp-server", "slack-mcp-server", "mcp-atlassian", "n8n", "stripe-agent-toolkit", "google-workspace-mcp"],
+    ),
+    (
+        ("年报", "季报", "财报", "利润表", "现金流", "资产负债表", "10-k", "10-q", "xbrl", "sec", "edgar", "回测", "未来函数", "滑点", "因子", "量化", "股票", "期权", "交易所", "排班", "路径优化", "运筹", "backtest", "look-ahead", "financial statements", "vrp", "scheduling"),
+        ["edgartools", "openbb", "nautilus-trader", "vectorbt", "ccxt", "yfinance", "google-or-tools", "trading-agents"],
+    ),
+    (
+        ("打包成桌面", "体积小", "不吃内存", "桌面小工具", "桌面客户端", "安装包太大", "tiny desktop", "lightweight desktop", "ios", "android", "模拟器", "真机", "app store", "mobile e2e", "xcode", "swift"),
+        ["tauri", "wails", "expo", "flutter", "maestro", "mobile-mcp", "mobile-build-mcp", "capacitor"],
+    ),
+    (
+        ("慢查询", "执行计划", "加索引", "改表结构", "搞崩线上", "数据库分支", "表迁移", "slow query", "explain", "index tuning", "migration", "db branch", "postgres", "supabase", "clickhouse", "k8s", "crashloopbackoff", "terraform", "cloudflare"),
+        ["postgres-mcp-pro", "neon-mcp", "supabase-mcp", "prisma-orm", "clickhouse-mcp", "kubernetes-mcp", "terraform-mcp", "cloudflare-mcp"],
+    ),
+    (
+        ("figma", "设计稿", "像素级还原", "间距对不上", "抠图", "去背景", "透明背景", "白底", "生图工作流", "controlnet", "架构草图", "矢量压缩", "svg体积", "remove background", "design-to-code", "comfyui"),
+        ["figma-context-mcp", "rembg", "comfyui", "svgo", "excalidraw", "mermaid-cli", "penpot", "rive-wasm"],
+    ),
+    (
+        ("密钥泄漏", "api key", "硬编码", "安全漏洞", "sql注入", "容器漏洞", "cve", "sbom", "压测", "扛不住", "大流量", "p99", "qps", "leaked secret", "sast", "load test", "stress test", "vulnerability"),
+        ["gitleaks", "semgrep", "trivy", "grafana-k6", "locust", "checkov", "nuclei", "owasp-zap"],
+    ),
+    (
+        ("电路板", "原理图", "pcb", "drc", "gerber", "单片机", "没板子", "开发板", "esp32", "stm32", "固件", "机器人", "机械臂", "具身智能", "接触动力学", "ros", "kicad", "embedded firmware", "robotics sim"),
+        ["kicad", "kicad-mcp-server", "platformio", "wokwi-cli", "esp-idf", "mujoco", "ros2", "ros-mcp-server", "lerobot", "isaac-lab"],
+    ),
 ]
 
 # Companion dependency graph: if primary tool X is selected AND workload implies service/batch/media/safety, co-suggest Y

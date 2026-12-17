@@ -1,0 +1,266 @@
+{
+  "domain": "mobile-desktop",
+  "name": "Mobile Apps & Lightweight Desktop",
+  "zh_name": "移动端 App 与轻量桌面端",
+  "scope": "Cross-platform mobile apps (Expo/React Native, Flutter, Capacitor), lightweight Rust/Go desktop shells (Tauri, Wails, Electron), mobile E2E UI automation (Maestro), and iOS/Android agent MCP bridges (Mobile MCP, XcodeBuildMCP).",
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 11,
+  "official_count": 9,
+  "community_count": 2,
+  "tools": [
+    {
+      "id": "flutter",
+      "origin": "official",
+      "maintainer": "Google",
+      "task": "Google 开源单代码库跨平台 UI 框架，一套代码编译高性能原生 iOS/Android/桌面/Web 应用",
+      "tool": "Flutter",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "web-av"
+      ],
+      "tags": [
+        "mobile",
+        "ios",
+        "android",
+        "cross-platform",
+        "dart"
+      ],
+      "when_to_use": "需要高帧率自绘一致 UI、同时交付 iOS + Android 双端原生性能应用时首选。",
+      "avoid_fallback": "不要为了简单跨端业务同时维护两套完全独立的原生 UI 代码库或强行套卡顿 WebView。",
+      "invoke_hint": "flutter create my_app && flutter run",
+      "source_url": "https://github.com/flutter/flutter",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "electron",
+      "origin": "official",
+      "maintainer": "OpenJS / Electron",
+      "task": "基于 Chromium + Node.js 的成熟跨平台桌面应用框架（VS Code/Slack/Figma 同款底座）",
+      "tool": "Electron",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "web-av"
+      ],
+      "tags": [
+        "desktop",
+        "nodejs",
+        "chromium",
+        "cross-platform"
+      ],
+      "when_to_use": "桌面应用强依赖完整 Node.js 生态、原生本地文件系统插件或需要与浏览器完全一致的渲染行为时使用。",
+      "avoid_fallback": "如果只需要几十 MB 的轻量工具壳，请优先考虑 Tauri 而非默认打包整套 Chromium。",
+      "invoke_hint": "npm create electron-app@latest my-app",
+      "source_url": "https://github.com/electron/electron",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tauri",
+      "origin": "official",
+      "maintainer": "Tauri",
+      "task": "基于 Rust 后端 + 系统原生 WebView 的超轻量安全桌面与移动端应用框架（安装包 <10MB）",
+      "tool": "Tauri",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "dev-infra"
+      ],
+      "tags": [
+        "desktop",
+        "rust",
+        "lightweight",
+        "webview",
+        "mobile"
+      ],
+      "when_to_use": "把现有 React/Vue/Svelte 前端打包成体积小、内存低、带 Rust 系统能力的 macOS/Windows/Linux 客户端时首选。",
+      "avoid_fallback": "不要把轻量桌面小工具打包成 200MB+、空闲吃 500MB 内存的臃肿壳子。",
+      "invoke_hint": "npm create tauri-app@latest",
+      "source_url": "https://github.com/tauri-apps/tauri",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "expo",
+      "origin": "official",
+      "maintainer": "Expo",
+      "task": "React Native 官方推荐全栈开发平台：零原生配置、云构建（EAS）与热更新",
+      "tool": "Expo (React Native)",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "web-av"
+      ],
+      "tags": [
+        "react-native",
+        "ios",
+        "android",
+        "ota-updates"
+      ],
+      "when_to_use": "前端团队用 React/TypeScript 快速开发上线 iOS + Android App 并需要无缝原生能力与 OTA 时首选。",
+      "avoid_fallback": "不要直接裸配复杂的 Xcode/Gradle 原生桥接工程，除非明确需要底层自定义 C++ SDK。",
+      "invoke_hint": "npx create-expo-app@latest",
+      "source_url": "https://github.com/expo/expo",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "wails",
+      "origin": "official",
+      "maintainer": "Wails",
+      "task": "使用 Go 语言后端 + 任意前端框架构建单文件轻量桌面应用的框架",
+      "tool": "Wails",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop"
+      ],
+      "tags": [
+        "desktop",
+        "golang",
+        "lightweight"
+      ],
+      "when_to_use": "后端主力是 Go 语言（运维工具、CLI 可视化壳、本地代理客户端）需要快速套一个跨平台桌面 UI 时使用。",
+      "avoid_fallback": "不要为了给 Go 工具加个图形界面强行引入 Node.js + Electron 双运行时进程通信。",
+      "invoke_hint": "go install github.com/wailsapp/wails/v2/cmd/wails@latest && wails init",
+      "source_url": "https://github.com/wailsapp/wails",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "capacitor",
+      "origin": "official",
+      "maintainer": "Ionic",
+      "task": "将现有任意 Web 应用直接封装为可调用原生相机/推送/蓝牙的 iOS/Android 应用桥接层",
+      "tool": "Capacitor",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "web-av"
+      ],
+      "tags": [
+        "hybrid-mobile",
+        "pwa",
+        "ios",
+        "android"
+      ],
+      "when_to_use": "已有成熟 Web SPA（React/Vue/Next 静态导出）需要最快上架 App Store / Google Play 时使用。",
+      "avoid_fallback": "不要为了复用已有 Web 业务代码被迫完全重写一套移动端 UI，也不要用过时的 Cordova。",
+      "invoke_hint": "npm i @capacitor/core @capacitor/cli && npx cap init",
+      "source_url": "https://github.com/ionic-team/capacitor",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "maestro",
+      "origin": "official",
+      "maintainer": "Mobile.dev",
+      "task": "声明式 YAML 编写、自带抗抖动等待的现代化移动端（iOS/Android）与 Web E2E 自动化测试工具",
+      "tool": "Maestro",
+      "type": "cli",
+      "domains": [
+        "mobile-desktop",
+        "sec-qa"
+      ],
+      "tags": [
+        "mobile-e2e",
+        "ui-testing",
+        "ios",
+        "android"
+      ],
+      "when_to_use": "需要为移动端 App 编写稳定、Agent 可直接生成与自检的端到端回归测试流时首选。",
+      "avoid_fallback": "不要手写充斥 sleep(5000) 且频繁因动画抖动失败的脆弱 Appium 脚本。",
+      "invoke_hint": "curl -Ls 'https://get.maestro.mobile.dev' | bash && maestro test flow.yaml",
+      "source_url": "https://github.com/mobile-dev-inc/Maestro",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mobile-mcp",
+      "origin": "community",
+      "maintainer": "@mobile-next",
+      "task": "让 AI Agent 直接查看屏幕、点击、滑动并操作 iOS 模拟器/Android 真机的 MCP 服务",
+      "tool": "Mobile MCP",
+      "type": "mcp-server",
+      "domains": [
+        "mobile-desktop",
+        "agent-ops"
+      ],
+      "tags": [
+        "ios-simulator",
+        "android-emulator",
+        "mobile-automation",
+        "mcp"
+      ],
+      "when_to_use": "开发移动端应用时需要 Agent 自动在模拟器里点按验证页面、截图自查布局与复现 Bug 时使用。",
+      "avoid_fallback": "不要只靠人眼手动在手机点按验收，或靠纯坐标盲点脆弱脚本操作模拟器。",
+      "invoke_hint": "npx -y @mobilenext/mobile-mcp@latest",
+      "source_url": "https://github.com/mobile-next/mobile-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mobile-build-mcp",
+      "origin": "community",
+      "maintainer": "Sentry / @cameroncooke",
+      "task": "专为 iOS/macOS/Swift 开发打造的 Xcode 构建、测试、日志抓取与模拟器管理 MCP 服务",
+      "tool": "MobileBuildMCP (XcodeBuildMCP)",
+      "type": "mcp-server",
+      "domains": [
+        "mobile-desktop",
+        "agent-ops"
+      ],
+      "tags": [
+        "xcode",
+        "ios-build",
+        "swift",
+        "simulator",
+        "mcp"
+      ],
+      "when_to_use": "用 AI 写 Swift/iOS/macOS 原生代码时，替代容易拼错参数的原始 `xcodebuild` 命令，实现编译报错闭环。",
+      "avoid_fallback": "不要让 Agent 在终端反复猜错冗长的 `xcodebuild -scheme -destination` 参数和解析上千行杂乱日志。",
+      "invoke_hint": "npx -y xcodebuildmcp@latest",
+      "source_url": "https://github.com/getsentry/MobileBuildMCP",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "react-native-cli",
+      "origin": "official",
+      "maintainer": "React Native Community",
+      "task": "React Native 裸原生工作流官方 CLI，适用于深度定制 C++/Swift/Kotlin 原生模块的项目",
+      "tool": "React Native CLI",
+      "type": "cli",
+      "domains": [
+        "mobile-desktop"
+      ],
+      "tags": [
+        "react-native",
+        "native-modules",
+        "ios",
+        "android"
+      ],
+      "when_to_use": "项目强依赖自定义原生 SDK、JSI/C++ 模块或已有庞大原生宿主要混编 React Native 时使用。",
+      "avoid_fallback": "全新常规跨端 App 请优先用 Expo 而非直接从裸原生 CLI 起步增加配置负担。",
+      "invoke_hint": "npx @react-native-community/cli init MyApp",
+      "source_url": "https://github.com/react-native-community/cli",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rive-wasm",
+      "origin": "official",
+      "maintainer": "Rive",
+      "task": "支持状态机交互、极小体积的实时矢量 2D 动效运行时（Lottie 交互级升级替代）",
+      "tool": "Rive Runtime (Web/App)",
+      "type": "library",
+      "domains": [
+        "design-creative",
+        "web-av",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "interactive-animation",
+        "state-machine",
+        "wasm",
+        "lottie-alt"
+      ],
+      "when_to_use": "需要随鼠标/点击/加载进度实时响应的状态机微交互动效（按钮、引导角色、加载器）时使用。",
+      "avoid_fallback": "不要用几 MB 的大体积视频/GIF 或无法响应交互状态的笨重帧动画做 UI 微交互。",
+      "invoke_hint": "npm install @rive-app/canvas",
+      "source_url": "https://github.com/rive-app/rive-wasm",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

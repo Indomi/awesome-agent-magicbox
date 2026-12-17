@@ -208,7 +208,8 @@
     "type": "cli",
     "domains": [
       "web-av",
-      "agent-ops"
+      "agent-ops",
+      "design-creative"
     ],
     "tags": [
       "video",
@@ -295,7 +296,8 @@
     "domains": [
       "data-docs",
       "agent-ops",
-      "3d-game"
+      "3d-game",
+      "quant-science"
     ],
     "tags": [
       "scientific-computing",
@@ -324,7 +326,8 @@
     "type": "library",
     "domains": [
       "agent-ops",
-      "web-av"
+      "web-av",
+      "db-cloud"
     ],
     "tags": [
       "backend",
@@ -353,7 +356,8 @@
     "tool": "Redis + Celery",
     "type": "infra",
     "domains": [
-      "agent-ops"
+      "agent-ops",
+      "db-cloud"
     ],
     "tags": [
       "queue",
@@ -415,7 +419,8 @@
     "type": "mcp",
     "domains": [
       "3d-game",
-      "agent-ops"
+      "agent-ops",
+      "hw-robotics"
     ],
     "tags": [
       "3d",
@@ -809,7 +814,9 @@
     "type": "library",
     "domains": [
       "web-av",
-      "data-docs"
+      "data-docs",
+      "office-biz",
+      "quant-science"
     ],
     "tags": [
       "charts",
@@ -989,7 +996,8 @@
     "type": "library",
     "domains": [
       "web-av",
-      "dev-infra"
+      "dev-infra",
+      "design-creative"
     ],
     "tags": [
       "image",
@@ -1234,7 +1242,8 @@
     "type": "cli",
     "domains": [
       "3d-game",
-      "dev-infra"
+      "dev-infra",
+      "hw-robotics"
     ],
     "tags": [
       "cad",
@@ -1589,7 +1598,10 @@
     "type": "cli",
     "domains": [
       "data-docs",
-      "agent-ops"
+      "agent-ops",
+      "quant-science",
+      "db-cloud",
+      "office-biz"
     ],
     "tags": [
       "sql",
@@ -1620,7 +1632,9 @@
     "type": "library",
     "domains": [
       "data-docs",
-      "agent-ops"
+      "agent-ops",
+      "quant-science",
+      "office-biz"
     ],
     "tags": [
       "dataframe",
@@ -1650,7 +1664,8 @@
     "type": "cli",
     "domains": [
       "data-docs",
-      "agent-ops"
+      "agent-ops",
+      "office-biz"
     ],
     "tags": [
       "pdf",
@@ -1712,7 +1727,9 @@
     "type": "cli",
     "domains": [
       "data-docs",
-      "web-av"
+      "web-av",
+      "design-creative",
+      "office-biz"
     ],
     "tags": [
       "pdf",
@@ -1862,7 +1879,8 @@
     "type": "cli",
     "domains": [
       "dev-infra",
-      "web-av"
+      "web-av",
+      "sec-qa"
     ],
     "tags": [
       "browser",
@@ -3969,5 +3987,2219 @@
     "source_url": "https://github.com/ekambrar100/Libra-TTS",
     "last_verified": "2026-12-17",
     "stars": 100
+  },
+  {
+    "id": "n8n",
+    "origin": "official",
+    "maintainer": "n8n",
+    "tool": "n8n",
+    "type": "platform",
+    "domains": [
+      "office-biz",
+      "agent-ops"
+    ],
+    "tags": [
+      "workflow-automation",
+      "ai-agents",
+      "integrations"
+    ],
+    "icon": "⚡",
+    "task": "支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎",
+    "task_en": "Self-hostable visual workflow automation engine with 400+ SaaS integrations and native AI Agent nodes",
+    "when_to_use": "需要把邮件、Slack、Notion、CRM、数据库与 AI 摘要串成可观测的定时或事件触发自动化流程时使用。",
+    "when_to_use_en": "Use to orchestrate event-driven or scheduled workflows across email, Slack, Notion, CRM, DBs, and LLM agents.",
+    "avoid_fallback": "不要用脆弱的定时 cron 脚本手写一堆 OAuth 刷新与 Webhook 重试逻辑。",
+    "avoid_fallback_en": "Do not hand-code fragile cron scripts with ad-hoc OAuth refresh and webhook retry boilerplate.",
+    "invoke_hint": "npx n8n",
+    "source_url": "https://github.com/n8n-io/n8n",
+    "last_verified": "2026-12-17",
+    "stars": 214402
+  },
+  {
+    "id": "context7-mcp",
+    "origin": "official",
+    "maintainer": "Upstash",
+    "tool": "Context7 MCP",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "agent-ops",
+      "dev-infra"
+    ],
+    "tags": [
+      "docs-mcp",
+      "versioned-docs",
+      "coding-agent"
+    ],
+    "icon": "📚",
+    "task": "为编码 Agent 实时注入最新版开源库与框架官方文档的 MCP 服务",
+    "task_en": "MCP server injecting up-to-date, version-specific library and framework documentation directly into coding agents",
+    "when_to_use": "写代码时担心模型记忆停留在旧版 API（如 Next.js/Tailwind/Supabase 新语法）导致幻觉报错时必配。",
+    "when_to_use_en": "Use whenever coding agents hallucinate outdated library APIs and need live version-matched docs.",
+    "avoid_fallback": "不要靠模型过时的训练记忆盲写高频迭代框架的 API 或让它去网页乱搜过时博客。",
+    "avoid_fallback_en": "Do not rely on stale LLM training weights or noisy web blogs for fast-moving SDK APIs.",
+    "invoke_hint": "npx -y @upstash/context7-mcp",
+    "source_url": "https://github.com/upstash/context7",
+    "last_verified": "2026-12-17",
+    "stars": 66526
+  },
+  {
+    "id": "twenty-crm",
+    "origin": "official",
+    "maintainer": "Twenty",
+    "tool": "Twenty CRM",
+    "type": "platform",
+    "domains": [
+      "office-biz"
+    ],
+    "tags": [
+      "crm",
+      "sales-ops",
+      "open-source"
+    ],
+    "icon": "🤝",
+    "task": "面向 AI 时代设计的开源现代化 CRM（Salesforce 开源替代），提供完整 GraphQL/REST API",
+    "task_en": "Modern open-source CRM alternative to Salesforce built with clean GraphQL/REST APIs for AI automation",
+    "when_to_use": "需要自托管客户关系管理、销售漏斗跟踪，并让 Agent 通过 API 自动同步线索与跟进记录时使用。",
+    "when_to_use_en": "Use for self-hosted CRM pipelines where agents programmatically sync leads, deals, and customer notes.",
+    "avoid_fallback": "不要用散落的 CSV/Excel 表格凑合维护多人协作的客户跟进与商机状态。",
+    "avoid_fallback_en": "Do not track multi-user sales pipelines and customer history in ad-hoc spreadsheets.",
+    "invoke_hint": "docker compose up -d # https://github.com/twentyhq/twenty",
+    "source_url": "https://github.com/twentyhq/twenty",
+    "last_verified": "2026-12-17",
+    "stars": 62335
+  },
+  {
+    "id": "metabase",
+    "origin": "official",
+    "maintainer": "Metabase",
+    "tool": "Metabase",
+    "type": "platform",
+    "domains": [
+      "office-biz",
+      "data-docs",
+      "db-cloud"
+    ],
+    "tags": [
+      "bi-dashboard",
+      "sql-analytics",
+      "reporting"
+    ],
+    "icon": "📈",
+    "task": "开箱即用的开源商业智能（BI）与嵌入式报表看板平台",
+    "task_en": "Open-source Business Intelligence and embedded analytics dashboard platform",
+    "when_to_use": "业务团队需要自助查数、看板订阅与定时邮件报表，且希望直连生产只读库时使用。",
+    "when_to_use_en": "Use for self-serve BI dashboards, scheduled business reports, and direct SQL/visual querying.",
+    "avoid_fallback": "不要每次业务要看周报趋势都让 Agent 临时手写静态 HTML 图表或手动导出 CSV。",
+    "avoid_fallback_en": "Do not hand-build one-off static HTML charts every week for recurring business KPI reporting.",
+    "invoke_hint": "docker run -d -p 3000:3000 metabase/metabase",
+    "source_url": "https://github.com/metabase/metabase",
+    "last_verified": "2026-12-17",
+    "stars": 50977
+  },
+  {
+    "id": "cal-com",
+    "origin": "official",
+    "maintainer": "Cal.com",
+    "tool": "Cal.com",
+    "type": "platform",
+    "domains": [
+      "office-biz"
+    ],
+    "tags": [
+      "scheduling",
+      "calendar",
+      "booking"
+    ],
+    "icon": "📅",
+    "task": "开源可编程日程预约与会议排期基础设施（Calendly 开源替代）",
+    "task_en": "Open-source programmable scheduling and meeting booking infrastructure",
+    "when_to_use": "需要为销售、客服或 AI 助理接入自动查忙闲、发预约链接与多时区排期时使用。",
+    "when_to_use_en": "Use when agents need reliable availability checks, multi-timezone booking links, and calendar webhooks.",
+    "avoid_fallback": "不要手写脆弱的时区换算与夏令时冲突检测逻辑来拼会议预约系统。",
+    "avoid_fallback_en": "Do not hand-roll timezone/DST conflict resolution and booking state machines.",
+    "invoke_hint": "https://github.com/calcom/cal.diy",
+    "source_url": "https://github.com/calcom/cal.diy",
+    "last_verified": "2026-12-17",
+    "stars": 50912
+  },
+  {
+    "id": "github-mcp-server",
+    "origin": "official",
+    "maintainer": "GitHub",
+    "tool": "GitHub Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "agent-ops",
+      "dev-infra"
+    ],
+    "tags": [
+      "github",
+      "issues",
+      "pull-requests",
+      "mcp"
+    ],
+    "icon": "🐙",
+    "task": "GitHub 官方 MCP 服务：原生操作 PR、Issue、Code Scanning、Actions 日志与仓库检索",
+    "task_en": "GitHub's official MCP server for Issues, PRs, Actions CI logs, code scanning alerts, and repo search",
+    "when_to_use": "需要让 Agent 审查 PR、排查 CI 失败日志、批量整理 Issue 或跟踪团队研发进度时使用。",
+    "when_to_use_en": "Use to let agents triage issues, review PRs, inspect failing Actions runs, and query repo security alerts.",
+    "avoid_fallback": "不要让 Agent 用脆弱的网页爬虫去抓 GitHub 页面或手拼分页 REST curl 命令。",
+    "avoid_fallback_en": "Do not scrape GitHub web pages or hand-craft paginated curl calls for PR/Issue workflows.",
+    "invoke_hint": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
+    "source_url": "https://github.com/github/github-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 35333
+  },
+  {
+    "id": "activepieces",
+    "origin": "official",
+    "maintainer": "Activepieces",
+    "tool": "Activepieces",
+    "type": "platform",
+    "domains": [
+      "office-biz",
+      "agent-ops"
+    ],
+    "tags": [
+      "mcp-hub",
+      "workflow-automation",
+      "no-code"
+    ],
+    "icon": "🧩",
+    "task": "内置 ~400 个企业 SaaS MCP 连接器的开源 AI 工作流与 Agent 自动化平台",
+    "task_en": "Open-source AI workflow platform bundling ~400 ready-to-use SaaS MCP servers for agents",
+    "when_to_use": "需要一次性打通上百个常见办公 SaaS（邮件、表格、CRM、审批）并以统一 MCP 暴露给 Agent 时使用。",
+    "when_to_use_en": "Use when you need a unified self-hosted hub exposing hundreds of SaaS apps as MCP tools.",
+    "avoid_fallback": "不要为每个办公 SaaS 分别维护一套鉴权与胶水微服务。",
+    "avoid_fallback_en": "Do not maintain dozens of separate single-purpose SaaS glue microservices.",
+    "invoke_hint": "docker run -d -p 8080:80 activepieces/activepieces:latest",
+    "source_url": "https://github.com/activepieces/activepieces",
+    "last_verified": "2026-12-17",
+    "stars": 26151
+  },
+  {
+    "id": "mcp-atlassian",
+    "origin": "community",
+    "maintainer": "@sooperset",
+    "tool": "Atlassian MCP (Jira & Confluence)",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "agent-ops"
+    ],
+    "tags": [
+      "jira",
+      "confluence",
+      "project-management",
+      "mcp"
+    ],
+    "icon": "📋",
+    "task": "支持 Cloud 与 Server/Data Center 的 Jira 工单与 Confluence 知识库 MCP 服务",
+    "task_en": "MCP server for Jira issue tracking and Confluence wiki search/editing (Cloud & Server/DC)",
+    "when_to_use": "团队研发文档在 Confluence、需求缺陷在 Jira，需要 Agent 读文档、建工单、写周报时使用。",
+    "when_to_use_en": "Use when agents need to read/update Confluence wikis and triage or create Jira tickets.",
+    "avoid_fallback": "不要手动复制粘贴 Confluence 页面给模型或用裸 HTTP 拼 Atlassian ADF 富文本 JSON。",
+    "avoid_fallback_en": "Do not copy-paste Confluence pages manually or hand-assemble Atlassian ADF JSON.",
+    "invoke_hint": "uvx mcp-atlassian",
+    "source_url": "https://github.com/sooperset/mcp-atlassian",
+    "last_verified": "2026-12-17",
+    "stars": 6222
+  },
+  {
+    "id": "exa-mcp-server",
+    "origin": "official",
+    "maintainer": "Exa",
+    "tool": "Exa Search MCP",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "agent-ops",
+      "data-docs"
+    ],
+    "tags": [
+      "semantic-web-search",
+      "research",
+      "mcp"
+    ],
+    "icon": "🔎",
+    "task": "面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务",
+    "task_en": "Neural semantic web search, company research, and clean content extraction MCP server for agents",
+    "when_to_use": "做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。",
+    "when_to_use_en": "Use for high-signal market research, finding similar companies/papers, and clean page extraction.",
+    "avoid_fallback": "不要用普通关键词搜索拼接一堆广告页和截断摘要去做深度行业研究。",
+    "avoid_fallback_en": "Do not rely on noisy SEO search snippets for deep company or academic research.",
+    "invoke_hint": "npx -y exa-mcp-server",
+    "source_url": "https://github.com/exa-labs/exa-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 5343
+  },
+  {
+    "id": "notion-mcp-server",
+    "origin": "official",
+    "maintainer": "Notion",
+    "tool": "Notion Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "agent-ops"
+    ],
+    "tags": [
+      "notion",
+      "knowledge-base",
+      "wiki",
+      "mcp"
+    ],
+    "icon": "📝",
+    "task": "Notion 官方 MCP 服务：结构化读写页面、数据库条目、评论与全局知识库搜索",
+    "task_en": "Official Notion MCP server for structured search, reading, and updating of pages and databases",
+    "when_to_use": "企业知识库、会议纪要、OKR 或内容排期在 Notion，需要 Agent 直接读写数据库属性时使用。",
+    "when_to_use_en": "Use when company wikis, meeting notes, or content calendars live in Notion databases.",
+    "avoid_fallback": "不要手工导出 Markdown 再传给 Agent 或手写复杂的 Notion Block 嵌套 JSON。",
+    "avoid_fallback_en": "Do not manually export Notion pages or hand-construct deeply nested Notion block payloads.",
+    "invoke_hint": "npx -y @notionhq/notion-mcp-server",
+    "source_url": "https://github.com/makenotion/notion-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 4752
+  },
+  {
+    "id": "excel-mcp-server",
+    "origin": "community",
+    "maintainer": "@haris-musa",
+    "tool": "Excel MCP Server",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "data-docs"
+    ],
+    "tags": [
+      "excel",
+      "xlsx",
+      "formulas",
+      "pivot-tables",
+      "mcp"
+    ],
+    "icon": "📗",
+    "task": "无需安装 Microsoft Excel 即可让 Agent 创建工作簿、写公式、建透视表与图表的 MCP 服务",
+    "task_en": "MCP server enabling agents to create workbooks, write live formulas, pivot tables, and charts without Excel installed",
+    "when_to_use": "办公/财务场景需要 Agent 直接操作现有 `.xlsx` 工作簿、保留公式与格式并生成透视汇总时使用。",
+    "when_to_use_en": "Use for office and finance workflows that modify existing .xlsx workbooks with formulas and pivot tables.",
+    "avoid_fallback": "不要把带复杂公式的财务 Excel 转成纯 CSV 处理导致公式与多 Sheet 格式全部丢失。",
+    "avoid_fallback_en": "Do not flatten multi-sheet formula-heavy Excel workbooks into CSV and lose live formulas.",
+    "invoke_hint": "uvx excel-mcp-server stdio",
+    "source_url": "https://github.com/haris-musa/excel-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 4428
+  },
+  {
+    "id": "google-workspace-mcp",
+    "origin": "community",
+    "maintainer": "@taylorwilsdon",
+    "tool": "Google Workspace MCP",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "agent-ops"
+    ],
+    "tags": [
+      "gmail",
+      "google-drive",
+      "calendar",
+      "sheets",
+      "docs",
+      "mcp"
+    ],
+    "icon": "📮",
+    "task": "一站式连接 Gmail、Calendar、Drive、Docs、Sheets、Slides 与 Tasks 的开源 MCP 服务",
+    "task_en": "Unified open-source MCP server for Gmail, Google Calendar, Drive, Docs, Sheets, Slides, and Tasks",
+    "when_to_use": "需要让本地/自托管 Agent 统一检索邮件、安排日程、读写云端文档与表格时使用。",
+    "when_to_use_en": "Use to give self-hosted or local coding agents unified access to Gmail, Calendar, Drive, Docs, and Sheets.",
+    "avoid_fallback": "不要为 Gmail/Drive/Calendar 分别手写多套 OAuth2 令牌管理与 Google API 分页代码。",
+    "avoid_fallback_en": "Do not write separate OAuth2 and pagination wrappers for each Google Workspace API.",
+    "invoke_hint": "uvx workspace-mcp",
+    "source_url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+    "last_verified": "2026-12-17",
+    "stars": 3671
+  },
+  {
+    "id": "tavily-mcp",
+    "origin": "official",
+    "maintainer": "Tavily",
+    "tool": "Tavily Research MCP",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "agent-ops",
+      "data-docs"
+    ],
+    "tags": [
+      "web-search",
+      "extract",
+      "crawl",
+      "mcp"
+    ],
+    "icon": "🌐",
+    "task": "面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务",
+    "task_en": "Production MCP server for real-time web search, structured URL extraction, and site crawling",
+    "when_to_use": "需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。",
+    "when_to_use_en": "Use for real-time web research, pricing-page extraction, and targeted site mapping.",
+    "avoid_fallback": "不要用脆弱的正则 HTML 解析器去硬抠现代动态网站的文字内容。",
+    "avoid_fallback_en": "Do not use fragile regex HTML scrapers to extract clean text from modern websites.",
+    "invoke_hint": "npx -y tavily-mcp@latest",
+    "source_url": "https://github.com/tavily-ai/tavily-mcp",
+    "last_verified": "2026-12-17",
+    "stars": 2531
+  },
+  {
+    "id": "stripe-agent-toolkit",
+    "origin": "official",
+    "maintainer": "Stripe",
+    "tool": "Stripe Agent Toolkit & MCP",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "db-cloud"
+    ],
+    "tags": [
+      "payments",
+      "billing",
+      "invoices",
+      "subscriptions",
+      "mcp"
+    ],
+    "icon": "💳",
+    "task": "Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款",
+    "task_en": "Official Stripe AI toolkit and MCP server for payments, invoices, subscriptions, and billing operations",
+    "when_to_use": "SaaS 运营、财务对账或 AI 客服需要查订单、开具发票、管理订阅或创建收款链接时使用。",
+    "when_to_use_en": "Use for SaaS billing operations, invoice generation, payment links, and subscription support.",
+    "avoid_fallback": "不要让 Agent 手拼未校验幂等键（Idempotency Key）的原始支付 HTTP 请求。",
+    "avoid_fallback_en": "Do not let agents craft raw payment HTTP calls without official SDK guardrails and scoped permissions.",
+    "invoke_hint": "npx -y @stripe/mcp --tools=all",
+    "source_url": "https://github.com/stripe/ai",
+    "last_verified": "2026-12-17",
+    "stars": 2138
+  },
+  {
+    "id": "slack-mcp-server",
+    "origin": "community",
+    "maintainer": "@korotovsky",
+    "tool": "Slack MCP Server",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "agent-ops"
+    ],
+    "tags": [
+      "slack",
+      "messaging",
+      "team-chat",
+      "mcp"
+    ],
+    "icon": "💬",
+    "task": "无需繁琐管理员审批即可检索频道历史、线程摘要与发送消息的 Slack MCP 服务",
+    "task_en": "Slack MCP server for searching channel history, summarizing threads, and posting updates",
+    "when_to_use": "需要 Agent 总结长 Slack 讨论串、提取待办事项或把每日运维/业务简报发到团队频道时使用。",
+    "when_to_use_en": "Use to summarize noisy Slack threads, extract action items, and post automated digests.",
+    "avoid_fallback": "不要靠人工翻几百条聊天记录整理项目进度或手写 Webhook 仅支持单向推送。",
+    "avoid_fallback_en": "Do not manually dig through hundreds of Slack messages or rely on one-way webhooks when bidirectional context is needed.",
+    "invoke_hint": "npx -y slack-mcp-server@latest",
+    "source_url": "https://github.com/korotovsky/slack-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 1933
+  },
+  {
+    "id": "sentry-mcp",
+    "origin": "official",
+    "maintainer": "Sentry",
+    "tool": "Sentry Agent Toolkit & MCP",
+    "type": "mcp-server",
+    "domains": [
+      "office-biz",
+      "dev-infra",
+      "agent-ops"
+    ],
+    "tags": [
+      "error-tracking",
+      "stacktrace",
+      "incident-triage",
+      "mcp"
+    ],
+    "icon": "🚨",
+    "task": "Sentry 官方 Agent 工具包与 MCP：直连线上报错堆栈、Trace 与自动根因排查",
+    "task_en": "Official Sentry agentic toolkit and MCP for live production stack traces, issues, and automated root-cause triage",
+    "when_to_use": "线上告警触发时，让 Agent 直接拉取完整报错堆栈、受影响版本与上下文并定位修复代码。",
+    "when_to_use_en": "Use to let agents pull production stack traces, breadcrumbs, and releases directly for root-cause fixes.",
+    "avoid_fallback": "不要靠截屏或手工复制残缺的错误日志行去让 Agent 盲猜线上故障原因。",
+    "avoid_fallback_en": "Do not paste truncated error screenshots when the agent can inspect full Sentry traces directly.",
+    "invoke_hint": "npx @sentry/mcp-server@latest",
+    "source_url": "https://github.com/getsentry/toolkit",
+    "last_verified": "2026-12-17",
+    "stars": 1001
+  },
+  {
+    "id": "trading-agents",
+    "origin": "community",
+    "maintainer": "@TauricResearch",
+    "tool": "TradingAgents",
+    "type": "framework",
+    "domains": [
+      "quant-science",
+      "agent-ops"
+    ],
+    "tags": [
+      "multi-agent",
+      "equity-research",
+      "finance"
+    ],
+    "icon": "🏛️",
+    "task": "模拟真实投研机构多角色（基本面/情绪/技术/风控/交易员）辩论协作的金融多 Agent 框架",
+    "task_en": "Multi-agent financial research framework modeling fundamental, sentiment, technical, and risk analyst teams",
+    "when_to_use": "需要构建多维度投研分析报告、模拟多空辩论与风险评估流程时使用。",
+    "when_to_use_en": "Use for multi-perspective investment research combining fundamental, sentiment, technical, and risk agents.",
+    "avoid_fallback": "不要用单个提示词直接让 LLM 凭印象给出股票买卖建议而缺乏结构化风控与数据核验。",
+    "avoid_fallback_en": "Do not ask a single ungrounded LLM prompt for investment calls without structured multi-factor analysis.",
+    "invoke_hint": "pip install tradingagents # https://github.com/TauricResearch/TradingAgents",
+    "source_url": "https://github.com/TauricResearch/TradingAgents",
+    "last_verified": "2026-12-17",
+    "stars": 126527
+  },
+  {
+    "id": "openbb",
+    "origin": "official",
+    "maintainer": "OpenBB",
+    "tool": "OpenBB Platform",
+    "type": "framework",
+    "domains": [
+      "quant-science",
+      "data-docs"
+    ],
+    "tags": [
+      "market-data",
+      "financial-analytics",
+      "equity-research"
+    ],
+    "icon": "📊",
+    "task": "面向分析师、量化与 AI Agent 的开源金融数据统一接入与投研终端平台",
+    "task_en": "Open-source unified financial data platform for analysts, quants, and AI agents across equities, macro, and derivatives",
+    "when_to_use": "需要用统一 Python/REST 接口聚合股票、宏观经济、财报、期权与新闻数据时使用。",
+    "when_to_use_en": "Use for unified Python/REST access to equities, macro indicators, filings, options, and financial news.",
+    "avoid_fallback": "不要为每家行情源分别写一堆不兼容的爬虫和清洗脚本。",
+    "avoid_fallback_en": "Do not maintain brittle one-off scrapers across incompatible financial data providers.",
+    "invoke_hint": "pip install openbb",
+    "source_url": "https://github.com/openbq-org/OpenBB",
+    "last_verified": "2026-12-17",
+    "stars": 76408
+  },
+  {
+    "id": "ai-hedge-fund",
+    "origin": "community",
+    "maintainer": "@virattt",
+    "tool": "AI Hedge Fund",
+    "type": "framework",
+    "domains": [
+      "quant-science",
+      "agent-ops"
+    ],
+    "tags": [
+      "value-investing",
+      "portfolio",
+      "multi-agent"
+    ],
+    "icon": "💼",
+    "task": "内置多风格价值/成长/量化投资分析师 Agent 与组合风控模拟的开源投研框架",
+    "task_en": "Open-source multi-agent hedge fund research simulator with valuation, fundamentals, and portfolio risk agents",
+    "when_to_use": "用于教学研究、多流派估值模型对比（DCF/安全边际/情绪）与历史组合回测推演。",
+    "when_to_use_en": "Use for educational multi-style valuation analysis, thesis generation, and historical portfolio simulation.",
+    "avoid_fallback": "不要把开源模拟投研框架直接无风控接入实盘资金账户。",
+    "avoid_fallback_en": "Do not wire unverified simulation agents directly to live capital without deterministic risk engines.",
+    "invoke_hint": "poetry run python src/main.py --ticker AAPL,MSFT",
+    "source_url": "https://github.com/virattt/ai-hedge-fund",
+    "last_verified": "2026-12-17",
+    "stars": 65134
+  },
+  {
+    "id": "ccxt",
+    "origin": "official",
+    "maintainer": "CCXT",
+    "tool": "CCXT",
+    "type": "library",
+    "domains": [
+      "quant-science"
+    ],
+    "tags": [
+      "crypto",
+      "exchanges",
+      "market-data",
+      "trading-api"
+    ],
+    "icon": "🪙",
+    "task": "统一封装 100+ 加密交易所与预测市场行情、订单簿与交易接口的行业标准库",
+    "task_en": "Industry-standard unified trading and market-data library covering 100+ crypto exchanges and prediction markets",
+    "when_to_use": "需要拉取多交易所 K 线/深度订单簿、做跨所价差分析或标准化执行策略时使用。",
+    "when_to_use_en": "Use to fetch normalized OHLCV/orderbooks or execute standardized orders across 100+ exchanges.",
+    "avoid_fallback": "不要手写各家交易所签名鉴权、时间戳漂移与不同字段格式的原始 REST 封装。",
+    "avoid_fallback_en": "Do not hand-code per-exchange HMAC signing and non-uniform REST schemas.",
+    "invoke_hint": "pip install ccxt  # or npm install ccxt",
+    "source_url": "https://github.com/ccxt/ccxt",
+    "last_verified": "2026-12-17",
+    "stars": 45247
+  },
+  {
+    "id": "nautilus-trader",
+    "origin": "official",
+    "maintainer": "Nautech Systems",
+    "tool": "NautilusTrader",
+    "type": "engine",
+    "domains": [
+      "quant-science",
+      "dev-infra"
+    ],
+    "tags": [
+      "quant",
+      "backtesting",
+      "rust",
+      "event-driven"
+    ],
+    "icon": "🚀",
+    "task": "Rust 原生高性能确定性事件驱动量化回测与实盘同构交易引擎",
+    "task_en": "Production-grade Rust-native deterministic event-driven algorithmic trading and backtesting engine",
+    "when_to_use": "需要微秒级撮合仿真、避免未来函数（Look-ahead Bias）且实现回测与实盘代码 100% 同构时使用。",
+    "when_to_use_en": "Use for tick-accurate, look-ahead-free event-driven backtesting that runs identically in live trading.",
+    "avoid_fallback": "不要用简单 Pandas 矢量化循环去验证高频订单簿策略或忽略滑点与手续费。",
+    "avoid_fallback_en": "Do not validate tick-level or orderbook strategies with naive Pandas loops that ignore slippage and latency.",
+    "invoke_hint": "pip install -U nautilus_trader",
+    "source_url": "https://github.com/nautechsystems/nautilus_trader",
+    "last_verified": "2026-12-17",
+    "stars": 32389
+  },
+  {
+    "id": "yfinance",
+    "origin": "official",
+    "maintainer": "Ran Aroussi",
+    "tool": "yfinance",
+    "type": "library",
+    "domains": [
+      "quant-science",
+      "data-docs"
+    ],
+    "tags": [
+      "stocks",
+      "market-data",
+      "ohlcv",
+      "yahoo-finance"
+    ],
+    "icon": "📉",
+    "task": "零 API Key 快速拉取全球股票/ETF 历史行情、分红拆股与基础财务数据的 Python 库",
+    "task_en": "Zero-key Python library for historical stock/ETF OHLCV, dividends, splits, options chains, and fundamentals",
+    "when_to_use": "快速原型验证、日常股票行情查询、财报指标拉取与图表绘制时首选。",
+    "when_to_use_en": "Use for rapid prototyping, quick equity/ETF historical prices, options chains, and basic fundamentals.",
+    "avoid_fallback": "不要手写爬虫去抓财经网页 HTML 表格来拿历史股价。",
+    "avoid_fallback_en": "Do not scrape finance website HTML tables to obtain historical OHLCV data.",
+    "invoke_hint": "pip install yfinance",
+    "source_url": "https://github.com/ranaroussi/yfinance",
+    "last_verified": "2026-12-17",
+    "stars": 26178
+  },
+  {
+    "id": "quantconnect-lean",
+    "origin": "official",
+    "maintainer": "QuantConnect",
+    "tool": "QuantConnect LEAN",
+    "type": "engine",
+    "domains": [
+      "quant-science"
+    ],
+    "tags": [
+      "algorithmic-trading",
+      "backtesting",
+      "multi-asset"
+    ],
+    "icon": "⚖️",
+    "task": "支持股票/期货/期权/外汇/加密多资产的开源机构级算法交易与回测引擎（Python/C#）",
+    "task_en": "Institutional-grade open-source multi-asset algorithmic trading engine supporting Python and C#",
+    "when_to_use": "需要多资产组合（含期权/期货保证金、企业行为除权除息）精准回测与券商实盘对接时使用。",
+    "when_to_use_en": "Use for multi-asset portfolio backtesting with realistic options/futures margin models and corporate actions.",
+    "avoid_fallback": "不要自己从零维护期权到期行权、除权除息复权与多币种保证金清算逻辑。",
+    "avoid_fallback_en": "Do not hand-code corporate action adjustments, options assignment, and multi-currency margin accounting.",
+    "invoke_hint": "pip install lean && lean backtest",
+    "source_url": "https://github.com/QuantConnect/Lean",
+    "last_verified": "2026-12-17",
+    "stars": 23059
+  },
+  {
+    "id": "google-or-tools",
+    "origin": "official",
+    "maintainer": "Google",
+    "tool": "Google OR-Tools",
+    "type": "library",
+    "domains": [
+      "quant-science",
+      "data-docs"
+    ],
+    "tags": [
+      "optimization",
+      "milp",
+      "cp-sat",
+      "routing",
+      "scheduling"
+    ],
+    "icon": "🧮",
+    "task": "Google 开源运筹优化求解器套件：线性规划、整数规划（CP-SAT）、排班与车辆路径（VRP）",
+    "task_en": "Google's open-source operations research suite for linear/integer programming, CP-SAT scheduling, and vehicle routing",
+    "when_to_use": "遇到员工排班、物流路径优化（VRP）、装箱排产、资源分配或组合优化约束求解问题时必用。",
+    "when_to_use_en": "Use for workforce scheduling, vehicle routing (VRP), bin packing, and constrained combinatorial optimization.",
+    "avoid_fallback": "不要让 LLM 凭直觉口算复杂排班表或用暴力嵌套循环解 NP-Hard 约束规划问题。",
+    "avoid_fallback_en": "Do not ask an LLM to eyeball complex shift schedules or brute-force NP-hard constraint problems.",
+    "invoke_hint": "pip install ortools",
+    "source_url": "https://github.com/google/or-tools",
+    "last_verified": "2026-12-17",
+    "stars": 14677
+  },
+  {
+    "id": "vectorbt",
+    "origin": "official",
+    "maintainer": "Oleg Polakow",
+    "tool": "VectorBT",
+    "type": "library",
+    "domains": [
+      "quant-science",
+      "data-docs"
+    ],
+    "tags": [
+      "vectorized-backtest",
+      "numba",
+      "parameter-sweep"
+    ],
+    "icon": "⚡",
+    "task": "基于 Numba/NumPy 的超高速矢量化策略回测与上万组参数网格搜索库",
+    "task_en": "Numba-accelerated vectorized backtesting engine capable of sweeping thousands of strategy parameters in seconds",
+    "when_to_use": "需要快速筛选因子、批量扫描数千组指标参数组合并生成交互式绩效热力图时使用。",
+    "when_to_use_en": "Use for rapid factor discovery and sweeping thousands of strategy parameter combinations in seconds.",
+    "avoid_fallback": "不要用纯 Python for 循环逐行遍历十年日线数据跑网格参数寻优。",
+    "avoid_fallback_en": "Do not run thousands of parameter-sweep backtests using slow pure-Python row loops.",
+    "invoke_hint": "pip install vectorbt",
+    "source_url": "https://github.com/polakowo/vectorbt",
+    "last_verified": "2026-12-17",
+    "stars": 10185
+  },
+  {
+    "id": "astropy",
+    "origin": "official",
+    "maintainer": "Astropy",
+    "tool": "Astropy",
+    "type": "library",
+    "domains": [
+      "quant-science",
+      "data-docs"
+    ],
+    "tags": [
+      "astronomy",
+      "fits",
+      "coordinates",
+      "units"
+    ],
+    "icon": "🔭",
+    "task": "天文学与天体物理核心 Python 库：天球坐标转换、FITS 图像读写与物理量纲计算",
+    "task_en": "Core astronomy and astrophysics Python library for celestial coordinates, FITS I/O, and physical units",
+    "when_to_use": "处理天文望远镜 FITS 数据、星历/天球坐标转换、时间系统（UTC/TAI/BJD）或物理单位换算时使用。",
+    "when_to_use_en": "Use for FITS astronomical imagery, celestial coordinate transforms, precise time scales, and physical units.",
+    "avoid_fallback": "不要手写球面三角公式近似天球岁差/章动或手动解析二进制 FITS 文件头。",
+    "avoid_fallback_en": "Do not hand-code spherical approximations for precession/nutation or raw FITS binary parsers.",
+    "invoke_hint": "pip install astropy",
+    "source_url": "https://github.com/astropy/astropy",
+    "last_verified": "2026-12-17",
+    "stars": 5468
+  },
+  {
+    "id": "rdkit",
+    "origin": "official",
+    "maintainer": "RDKit",
+    "tool": "RDKit",
+    "type": "library",
+    "domains": [
+      "quant-science",
+      "data-docs"
+    ],
+    "tags": [
+      "cheminformatics",
+      "molecules",
+      "smiles",
+      "drug-discovery"
+    ],
+    "icon": "🧪",
+    "task": "开源化学信息学与分子计算标准库：SMILES 解析、分子指纹、相似度与 2D/3D 构象生成",
+    "task_en": "Open-source cheminformatics toolkit for SMILES parsing, molecular fingerprints, substructure search, and 3D conformers",
+    "when_to_use": "处理药物研发、化学分子式（SMILES/SDF）、分子属性预测（LogP/MW）或生成标准化学结构图时使用。",
+    "when_to_use_en": "Use for parsing SMILES/SDF molecules, computing descriptors/fingerprints, and rendering chemical structures.",
+    "avoid_fallback": "不要用正则去解析 SMILES 字符串或让 LLM 凭记忆估算分子量与手性异构体。",
+    "avoid_fallback_en": "Do not parse SMILES with regex or let LLMs guess molecular weights and stereochemistry.",
+    "invoke_hint": "pip install rdkit",
+    "source_url": "https://github.com/rdkit/rdkit",
+    "last_verified": "2026-12-17",
+    "stars": 3745
+  },
+  {
+    "id": "edgartools",
+    "origin": "official",
+    "maintainer": "Dwight Gunning",
+    "tool": "EdgarTools (SEC EDGAR)",
+    "type": "library",
+    "domains": [
+      "quant-science",
+      "office-biz",
+      "data-docs"
+    ],
+    "tags": [
+      "sec-filings",
+      "10-k",
+      "10-q",
+      "xbrl",
+      "financial-statements"
+    ],
+    "icon": "📑",
+    "task": "直接解析美国 SEC EDGAR 10-K/10-Q/8-K 财报、XBRL 三大财务报表与内部人交易的 Python 库",
+    "task_en": "Python library for reading and analyzing SEC EDGAR 10-K/10-Q/8-K filings, XBRL financials, and insider Form 4s",
+    "when_to_use": "需要精准提取美股上市公司官方年报/季报（利润表、资产负债表、现金流量表）与风险章节时必用。",
+    "when_to_use_en": "Use to extract exact official SEC 10-K/10-Q financial statements (XBRL) and filing sections without PDF OCR errors.",
+    "avoid_fallback": "不要去网上下一堆格式错乱的财报 PDF 再做 OCR 提取数字，直接读官方结构化 XBRL。",
+    "avoid_fallback_en": "Do not OCR messy PDF annual reports when official structured SEC XBRL filings are directly queryable.",
+    "invoke_hint": "pip install edgartools",
+    "source_url": "https://github.com/dgunning/edgartools",
+    "last_verified": "2026-12-17",
+    "stars": 2975
+  },
+  {
+    "id": "alpaca-mcp-server",
+    "origin": "official",
+    "maintainer": "Alpaca",
+    "tool": "Alpaca Official Trading MCP",
+    "type": "mcp-server",
+    "domains": [
+      "quant-science",
+      "agent-ops"
+    ],
+    "tags": [
+      "brokerage",
+      "paper-trading",
+      "stocks",
+      "options",
+      "mcp"
+    ],
+    "icon": "🦙",
+    "task": "Alpaca 官方 MCP 服务：支持美股/ETF/期权/加密模拟盘与实盘行情查询及下单",
+    "task_en": "Official Alpaca MCP server for querying market data and executing stock, ETF, options, and crypto paper/live trades",
+    "when_to_use": "需要让 Agent 在模拟盘（Paper Trading）验证交易指令、查询持仓盈亏与实时行情时使用。",
+    "when_to_use_en": "Use to let agents query positions, market quotes, and execute paper-trading orders via official brokerage APIs.",
+    "avoid_fallback": "不要在未验证模拟盘与限价风控参数前手拼原始券商下单请求。",
+    "avoid_fallback_en": "Do not hand-craft raw brokerage order requests without official paper-trading and limit-order guardrails.",
+    "invoke_hint": "uvx alpaca-mcp-server",
+    "source_url": "https://github.com/alpacahq/alpaca-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 1184
+  },
+  {
+    "id": "flutter",
+    "origin": "official",
+    "maintainer": "Google",
+    "tool": "Flutter",
+    "type": "framework",
+    "domains": [
+      "mobile-desktop",
+      "web-av"
+    ],
+    "tags": [
+      "mobile",
+      "ios",
+      "android",
+      "cross-platform",
+      "dart"
+    ],
+    "icon": "🦋",
+    "task": "Google 开源单代码库跨平台 UI 框架，一套代码编译高性能原生 iOS/Android/桌面/Web 应用",
+    "task_en": "Google's single-codebase UI toolkit compiling natively to iOS, Android, desktop, and web",
+    "when_to_use": "需要高帧率自绘一致 UI、同时交付 iOS + Android 双端原生性能应用时首选。",
+    "when_to_use_en": "Use when you need consistent 60/120fps custom UI across both iOS and Android from a single codebase.",
+    "avoid_fallback": "不要为了简单跨端业务同时维护两套完全独立的原生 UI 代码库或强行套卡顿 WebView。",
+    "avoid_fallback_en": "Do not maintain duplicate native UIs or wrap sluggish WebViews when native cross-platform rendering is required.",
+    "invoke_hint": "flutter create my_app && flutter run",
+    "source_url": "https://github.com/flutter/flutter",
+    "last_verified": "2026-12-17",
+    "stars": 181648
+  },
+  {
+    "id": "electron",
+    "origin": "official",
+    "maintainer": "OpenJS / Electron",
+    "tool": "Electron",
+    "type": "framework",
+    "domains": [
+      "mobile-desktop",
+      "web-av"
+    ],
+    "tags": [
+      "desktop",
+      "nodejs",
+      "chromium",
+      "cross-platform"
+    ],
+    "icon": "⚛️",
+    "task": "基于 Chromium + Node.js 的成熟跨平台桌面应用框架（VS Code/Slack/Figma 同款底座）",
+    "task_en": "Battle-tested cross-platform desktop framework combining Chromium and Node.js",
+    "when_to_use": "桌面应用强依赖完整 Node.js 生态、原生本地文件系统插件或需要与浏览器完全一致的渲染行为时使用。",
+    "when_to_use_en": "Use when desktop apps require full Node.js native modules and identical Chromium rendering across OSes.",
+    "avoid_fallback": "如果只需要几十 MB 的轻量工具壳，请优先考虑 Tauri 而非默认打包整套 Chromium。",
+    "avoid_fallback_en": "Do not default to Electron's full Chromium bundle for tiny utility apps where Tauri is 10x smaller.",
+    "invoke_hint": "npm create electron-app@latest my-app",
+    "source_url": "https://github.com/electron/electron",
+    "last_verified": "2026-12-17",
+    "stars": 124377
+  },
+  {
+    "id": "tauri",
+    "origin": "official",
+    "maintainer": "Tauri",
+    "tool": "Tauri",
+    "type": "framework",
+    "domains": [
+      "mobile-desktop",
+      "dev-infra"
+    ],
+    "tags": [
+      "desktop",
+      "rust",
+      "lightweight",
+      "webview",
+      "mobile"
+    ],
+    "icon": "🦀",
+    "task": "基于 Rust 后端 + 系统原生 WebView 的超轻量安全桌面与移动端应用框架（安装包 <10MB）",
+    "task_en": "Lightweight, security-first Rust + native WebView framework for tiny (<10MB) desktop and mobile apps",
+    "when_to_use": "把现有 React/Vue/Svelte 前端打包成体积小、内存低、带 Rust 系统能力的 macOS/Windows/Linux 客户端时首选。",
+    "when_to_use_en": "Use to ship fast, tiny (<10MB) desktop apps combining web frontends with Rust system capabilities.",
+    "avoid_fallback": "不要把轻量桌面小工具打包成 200MB+、空闲吃 500MB 内存的臃肿壳子。",
+    "avoid_fallback_en": "Do not ship a 200MB+ bloated runtime for a lightweight utility app when Tauri produces a sub-10MB binary.",
+    "invoke_hint": "npm create tauri-app@latest",
+    "source_url": "https://github.com/tauri-apps/tauri",
+    "last_verified": "2026-12-17",
+    "stars": 113735
+  },
+  {
+    "id": "expo",
+    "origin": "official",
+    "maintainer": "Expo",
+    "tool": "Expo (React Native)",
+    "type": "framework",
+    "domains": [
+      "mobile-desktop",
+      "web-av"
+    ],
+    "tags": [
+      "react-native",
+      "ios",
+      "android",
+      "ota-updates"
+    ],
+    "icon": "📱",
+    "task": "React Native 官方推荐全栈开发平台：零原生配置、云构建（EAS）与热更新",
+    "task_en": "Official React Native platform providing managed native APIs, cloud builds (EAS), and OTA updates",
+    "when_to_use": "前端团队用 React/TypeScript 快速开发上线 iOS + Android App 并需要无缝原生能力与 OTA 时首选。",
+    "when_to_use_en": "Use when React/TypeScript teams want to ship native iOS/Android apps fast with managed native APIs and OTA.",
+    "avoid_fallback": "不要直接裸配复杂的 Xcode/Gradle 原生桥接工程，除非明确需要底层自定义 C++ SDK。",
+    "avoid_fallback_en": "Do not eject or hand-configure raw Xcode/Gradle bridges when Expo Config Plugins cover your native needs.",
+    "invoke_hint": "npx create-expo-app@latest",
+    "source_url": "https://github.com/expo/expo",
+    "last_verified": "2026-12-17",
+    "stars": 54135
+  },
+  {
+    "id": "wails",
+    "origin": "official",
+    "maintainer": "Wails",
+    "tool": "Wails",
+    "type": "framework",
+    "domains": [
+      "mobile-desktop"
+    ],
+    "tags": [
+      "desktop",
+      "golang",
+      "lightweight"
+    ],
+    "icon": "🐹",
+    "task": "使用 Go 语言后端 + 任意前端框架构建单文件轻量桌面应用的框架",
+    "task_en": "Build lightweight native desktop applications using Go backends and modern web frontends",
+    "when_to_use": "后端主力是 Go 语言（运维工具、CLI 可视化壳、本地代理客户端）需要快速套一个跨平台桌面 UI 时使用。",
+    "when_to_use_en": "Use when wrapping Go backends or CLI tools into a single-binary cross-platform desktop UI.",
+    "avoid_fallback": "不要为了给 Go 工具加个图形界面强行引入 Node.js + Electron 双运行时进程通信。",
+    "avoid_fallback_en": "Do not bolt Electron + Node.js IPC onto a Go backend when Wails binds Go methods directly to the UI.",
+    "invoke_hint": "go install github.com/wailsapp/wails/v2/cmd/wails@latest && wails init",
+    "source_url": "https://github.com/wailsapp/wails",
+    "last_verified": "2026-12-17",
+    "stars": 37370
+  },
+  {
+    "id": "capacitor",
+    "origin": "official",
+    "maintainer": "Ionic",
+    "tool": "Capacitor",
+    "type": "framework",
+    "domains": [
+      "mobile-desktop",
+      "web-av"
+    ],
+    "tags": [
+      "hybrid-mobile",
+      "pwa",
+      "ios",
+      "android"
+    ],
+    "icon": "⚡",
+    "task": "将现有任意 Web 应用直接封装为可调用原生相机/推送/蓝牙的 iOS/Android 应用桥接层",
+    "task_en": "Native bridge turning any modern web app into an iOS/Android app with full native plugin access",
+    "when_to_use": "已有成熟 Web SPA（React/Vue/Next 静态导出）需要最快上架 App Store / Google Play 时使用。",
+    "when_to_use_en": "Use to wrap an existing production web SPA into native iOS/Android store builds with native plugins.",
+    "avoid_fallback": "不要为了复用已有 Web 业务代码被迫完全重写一套移动端 UI，也不要用过时的 Cordova。",
+    "avoid_fallback_en": "Do not use legacy Cordova or rewrite an entire web app from scratch when Capacitor bridges it cleanly.",
+    "invoke_hint": "npm i @capacitor/core @capacitor/cli && npx cap init",
+    "source_url": "https://github.com/ionic-team/capacitor",
+    "last_verified": "2026-12-17",
+    "stars": 17304
+  },
+  {
+    "id": "maestro",
+    "origin": "official",
+    "maintainer": "Mobile.dev",
+    "tool": "Maestro",
+    "type": "cli",
+    "domains": [
+      "mobile-desktop",
+      "sec-qa"
+    ],
+    "tags": [
+      "mobile-e2e",
+      "ui-testing",
+      "ios",
+      "android"
+    ],
+    "icon": "🎼",
+    "task": "声明式 YAML 编写、自带抗抖动等待的现代化移动端（iOS/Android）与 Web E2E 自动化测试工具",
+    "task_en": "Declarative YAML-based mobile (iOS/Android) and web E2E UI automation framework resistant to flakiness",
+    "when_to_use": "需要为移动端 App 编写稳定、Agent 可直接生成与自检的端到端回归测试流时首选。",
+    "when_to_use_en": "Use for clean, flake-resistant declarative YAML E2E flows that agents can easily author and run on iOS/Android.",
+    "avoid_fallback": "不要手写充斥 sleep(5000) 且频繁因动画抖动失败的脆弱 Appium 脚本。",
+    "avoid_fallback_en": "Do not write brittle sleep-heavy Appium scripts when declarative Maestro flows handle UI settling natively.",
+    "invoke_hint": "curl -Ls 'https://get.maestro.mobile.dev' | bash && maestro test flow.yaml",
+    "source_url": "https://github.com/mobile-dev-inc/Maestro",
+    "last_verified": "2026-12-17",
+    "stars": 16751
+  },
+  {
+    "id": "mobile-mcp",
+    "origin": "community",
+    "maintainer": "@mobile-next",
+    "tool": "Mobile MCP",
+    "type": "mcp-server",
+    "domains": [
+      "mobile-desktop",
+      "agent-ops"
+    ],
+    "tags": [
+      "ios-simulator",
+      "android-emulator",
+      "mobile-automation",
+      "mcp"
+    ],
+    "icon": "📲",
+    "task": "让 AI Agent 直接查看屏幕、点击、滑动并操作 iOS 模拟器/Android 真机的 MCP 服务",
+    "task_en": "MCP server enabling AI agents to inspect accessibility trees, tap, swipe, and automate iOS/Android devices",
+    "when_to_use": "开发移动端应用时需要 Agent 自动在模拟器里点按验证页面、截图自查布局与复现 Bug 时使用。",
+    "when_to_use_en": "Use so coding agents can directly interact with, screenshot, and verify live iOS/Android simulator apps.",
+    "avoid_fallback": "不要只靠人眼手动在手机点按验收，或靠纯坐标盲点脆弱脚本操作模拟器。",
+    "avoid_fallback_en": "Do not rely on blind pixel coordinates when accessibility-tree Mobile MCP inspection is available.",
+    "invoke_hint": "npx -y @mobilenext/mobile-mcp@latest",
+    "source_url": "https://github.com/mobile-next/mobile-mcp",
+    "last_verified": "2026-12-17",
+    "stars": 11404
+  },
+  {
+    "id": "mobile-build-mcp",
+    "origin": "community",
+    "maintainer": "Sentry / @cameroncooke",
+    "tool": "MobileBuildMCP (XcodeBuildMCP)",
+    "type": "mcp-server",
+    "domains": [
+      "mobile-desktop",
+      "agent-ops"
+    ],
+    "tags": [
+      "xcode",
+      "ios-build",
+      "swift",
+      "simulator",
+      "mcp"
+    ],
+    "icon": "🛠️",
+    "task": "专为 iOS/macOS/Swift 开发打造的 Xcode 构建、测试、日志抓取与模拟器管理 MCP 服务",
+    "task_en": "MCP server & CLI giving agents structured control over Xcode builds, Swift tests, simulators, and device logs",
+    "when_to_use": "用 AI 写 Swift/iOS/macOS 原生代码时，替代容易拼错参数的原始 `xcodebuild` 命令，实现编译报错闭环。",
+    "when_to_use_en": "Use during iOS/macOS Swift development so agents run clean Xcode builds, tests, and simulator logs reliably.",
+    "avoid_fallback": "不要让 Agent 在终端反复猜错冗长的 `xcodebuild -scheme -destination` 参数和解析上千行杂乱日志。",
+    "avoid_fallback_en": "Do not let agents struggle with raw xcodebuild flags and giant unstructured build logs.",
+    "invoke_hint": "npx -y xcodebuildmcp@latest",
+    "source_url": "https://github.com/getsentry/MobileBuildMCP",
+    "last_verified": "2026-12-17",
+    "stars": 6659
+  },
+  {
+    "id": "react-native-cli",
+    "origin": "official",
+    "maintainer": "React Native Community",
+    "tool": "React Native CLI",
+    "type": "cli",
+    "domains": [
+      "mobile-desktop"
+    ],
+    "tags": [
+      "react-native",
+      "native-modules",
+      "ios",
+      "android"
+    ],
+    "icon": "📲",
+    "task": "React Native 裸原生工作流官方 CLI，适用于深度定制 C++/Swift/Kotlin 原生模块的项目",
+    "task_en": "Official React Native Community CLI for bare native workflows with custom Swift/Kotlin/C++ modules",
+    "when_to_use": "项目强依赖自定义原生 SDK、JSI/C++ 模块或已有庞大原生宿主要混编 React Native 时使用。",
+    "when_to_use_en": "Use when maintaining bare React Native apps with custom native Swift/Kotlin/C++ bridges.",
+    "avoid_fallback": "全新常规跨端 App 请优先用 Expo 而非直接从裸原生 CLI 起步增加配置负担。",
+    "avoid_fallback_en": "Do not start greenfield standard mobile apps on bare RN CLI when Expo covers the required native APIs.",
+    "invoke_hint": "npx @react-native-community/cli init MyApp",
+    "source_url": "https://github.com/react-native-community/cli",
+    "last_verified": "2026-12-17",
+    "stars": 2951
+  },
+  {
+    "id": "prisma-orm",
+    "origin": "official",
+    "maintainer": "Prisma",
+    "tool": "Prisma ORM",
+    "type": "library",
+    "domains": [
+      "db-cloud",
+      "web-av"
+    ],
+    "tags": [
+      "orm",
+      "typescript",
+      "migrations",
+      "postgresql",
+      "sql"
+    ],
+    "icon": "🔺",
+    "task": "TypeScript 类型安全 ORM 与声明式数据库 Schema 迁移工具",
+    "task_en": "Type-safe TypeScript ORM with declarative schema modeling and automated SQL migrations",
+    "when_to_use": "Node.js/Next.js 全栈项目需要端到端类型安全查询、清晰表结构定义与可控迁移历史时使用。",
+    "when_to_use_en": "Use in TypeScript backends for end-to-end type-safe DB queries and reproducible schema migrations.",
+    "avoid_fallback": "不要在 TypeScript 业务代码里到处拼接无类型检查的裸 SQL 字符串或手动在线改生产表结构。",
+    "avoid_fallback_en": "Do not scatter untyped raw SQL strings or apply ad-hoc manual DDL changes to production databases.",
+    "invoke_hint": "npx prisma init && npx prisma migrate dev",
+    "source_url": "https://github.com/prisma/orm",
+    "last_verified": "2026-12-17",
+    "stars": 47828
+  },
+  {
+    "id": "aws-mcp",
+    "origin": "official",
+    "maintainer": "AWS Labs",
+    "tool": "AWS Official MCP Servers",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "agent-ops"
+    ],
+    "tags": [
+      "aws",
+      "cloud",
+      "cdk",
+      "cost-explorer",
+      "mcp"
+    ],
+    "icon": "☁️",
+    "task": "AWS 官方开源 MCP 套件：涵盖 CDK、云文档、成本分析、Bedrock、ECS/Lambda 与架构最佳实践",
+    "task_en": "Official AWS Labs open-source MCP servers for AWS docs, CDK, Cost Explorer, serverless, and cloud ops",
+    "when_to_use": "在 AWS 上设计架构、排查云账单异常、编写 CDK/CloudFormation 或查阅最新 AWS 服务限制时使用。",
+    "when_to_use_en": "Use when authoring AWS CDK/IaC, diagnosing cloud costs, or checking live AWS service configurations.",
+    "avoid_fallback": "不要凭过时记忆手写容易踩权限坑的 IAM 策略或盲猜 AWS 服务配额与定价。",
+    "avoid_fallback_en": "Do not hand-write overly permissive IAM policies from stale memory when AWS MCP validates docs and IaC.",
+    "invoke_hint": "uvx awslabs.aws-documentation-mcp-server@latest",
+    "source_url": "https://github.com/awslabs/mcp",
+    "last_verified": "2026-12-17",
+    "stars": 10035
+  },
+  {
+    "id": "cloudflare-mcp",
+    "origin": "official",
+    "maintainer": "Cloudflare",
+    "tool": "Cloudflare Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "web-av",
+      "agent-ops"
+    ],
+    "tags": [
+      "cloudflare",
+      "workers",
+      "d1",
+      "r2",
+      "edge",
+      "mcp"
+    ],
+    "icon": "🟠",
+    "task": "Cloudflare 官方产品级 MCP：管理 Workers、D1 数据库、R2 存储、KV、日志观测与 DNS",
+    "task_en": "Official Cloudflare MCP servers for Workers, D1 SQL, R2 storage, KV, observability logs, and DNS",
+    "when_to_use": "部署边缘计算 Workers、排查线上 Worker 日志、查询 D1/R2 资源或配置边缘路由时使用。",
+    "when_to_use_en": "Use to deploy and debug Cloudflare Workers, query D1/R2/KV bindings, and inspect live edge logs.",
+    "avoid_fallback": "不要手动在控制台点十几个页面去排查边缘函数报错或复制粘贴 wrangler 配置。",
+    "avoid_fallback_en": "Do not manually click through dashboards to debug Workers logs when Cloudflare MCP inspects them directly.",
+    "invoke_hint": "npx mcp-remote https://observability.mcp.cloudflare.com/sse",
+    "source_url": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "last_verified": "2026-12-17",
+    "stars": 4543
+  },
+  {
+    "id": "postgres-mcp-pro",
+    "origin": "official",
+    "maintainer": "Crystal DBA",
+    "tool": "Postgres MCP Pro",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "data-docs",
+      "agent-ops"
+    ],
+    "tags": [
+      "postgresql",
+      "index-tuning",
+      "explain-analyze",
+      "dba",
+      "mcp"
+    ],
+    "icon": "🐘",
+    "task": "自带只读安全模式、EXPLAIN 计划分析、索引调优与数据库健康巡检的专业 Postgres MCP",
+    "task_en": "PostgreSQL MCP with configurable read-only mode, EXPLAIN plan analysis, index tuning, and DB health checks",
+    "when_to_use": "数据库出现慢查询、锁等待、连接池打满或需要安全审查表结构与推荐索引时必用。",
+    "when_to_use_en": "Use to diagnose slow Postgres queries, inspect EXPLAIN plans, recommend indexes, and run safe read-only audits.",
+    "avoid_fallback": "不要让 Agent 用裸 `psql` 无限制直连生产库，或凭直觉乱加冗余联合索引。",
+    "avoid_fallback_en": "Do not give agents unrestricted psql write access or guess composite indexes without EXPLAIN analysis.",
+    "invoke_hint": "pipx install postgres-mcp && postgres-mcp --access-mode=restricted",
+    "source_url": "https://github.com/crystaldba/postgres-mcp",
+    "last_verified": "2026-12-17",
+    "stars": 3550
+  },
+  {
+    "id": "supabase-mcp",
+    "origin": "official",
+    "maintainer": "Supabase",
+    "tool": "Supabase Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "web-av",
+      "agent-ops"
+    ],
+    "tags": [
+      "supabase",
+      "postgres",
+      "auth",
+      "edge-functions",
+      "mcp"
+    ],
+    "icon": "⚡",
+    "task": "Supabase 官方 MCP：管理项目表结构、SQL 迁移、RLS 策略、Edge Functions 与类型生成",
+    "task_en": "Official Supabase MCP server for schema migrations, RLS policies, Edge Functions, logs, and TS types",
+    "when_to_use": "全栈应用使用 Supabase 作为后端时，让 Agent 安全执行迁移、生成 TypeScript 类型与排查 Auth/RLS 报错。",
+    "when_to_use_en": "Use when building on Supabase so agents manage migrations, generate TS types, and debug RLS/Edge logs.",
+    "avoid_fallback": "不要手动在网页 SQL 编辑器复制粘贴建表语句导致本地迁移文件与线上库漂移。",
+    "avoid_fallback_en": "Do not paste ad-hoc DDL in the web dashboard and let local migrations drift out of sync.",
+    "invoke_hint": "npx -y @supabase/mcp-server-supabase@latest",
+    "source_url": "https://github.com/supabase/mcp",
+    "last_verified": "2026-12-17",
+    "stars": 3061
+  },
+  {
+    "id": "docker-mcp-gateway",
+    "origin": "official",
+    "maintainer": "Docker",
+    "tool": "Docker MCP Gateway",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "dev-infra",
+      "agent-ops"
+    ],
+    "tags": [
+      "docker",
+      "containers",
+      "mcp-gateway",
+      "security"
+    ],
+    "icon": "🐳",
+    "task": "Docker 官方容器化 MCP 网关：把各类 MCP 服务安全隔离在容器中并统一管理密钥与权限",
+    "task_en": "Official Docker CLI plugin & MCP Gateway running MCP servers inside isolated containers with centralized secrets",
+    "when_to_use": "本地或团队需要同时运行十几个第三方 MCP 服务，担心供应链安全与密钥明文散落时使用。",
+    "when_to_use_en": "Use to run multiple third-party MCP servers inside isolated Docker containers with centralized secret management.",
+    "avoid_fallback": "不要在宿主机裸跑来路不明的 `npx` MCP 脚本并把所有生产 API Key 塞进同一个明文 JSON。",
+    "avoid_fallback_en": "Do not run untrusted MCP servers directly on your host with plaintext production secrets.",
+    "invoke_hint": "docker mcp gateway run",
+    "source_url": "https://github.com/docker/mcp-gateway",
+    "last_verified": "2026-12-17",
+    "stars": 1672
+  },
+  {
+    "id": "kubernetes-mcp",
+    "origin": "community",
+    "maintainer": "@Flux159",
+    "tool": "Kubernetes MCP Server",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "dev-infra"
+    ],
+    "tags": [
+      "kubernetes",
+      "k8s",
+      "helm",
+      "pods",
+      "ops",
+      "mcp"
+    ],
+    "icon": "☸️",
+    "task": "Kubernetes 集群排障与 Helm 管理 MCP 服务：查 Pod 日志、事件、资源配额与非破坏性诊断",
+    "task_en": "MCP server for Kubernetes cluster diagnostics, pod logs, events, resource inspection, and Helm operations",
+    "when_to_use": "K8s 集群出现 CrashLoopBackOff、OOMKilled 或 Ingress 异常时，让 Agent 串联事件与日志快速定界。",
+    "when_to_use_en": "Use to diagnose CrashLoopBackOff, OOMKilled pods, events, and Helm releases via structured K8s tools.",
+    "avoid_fallback": "不要让 Agent 在生产集群随意执行破坏性 `kubectl delete` 而不先做只读事件与日志排查。",
+    "avoid_fallback_en": "Do not run blind destructive kubectl commands before inspecting pod events, logs, and rollout state.",
+    "invoke_hint": "npx -y mcp-server-kubernetes",
+    "source_url": "https://github.com/Flux159/mcp-server-kubernetes",
+    "last_verified": "2026-12-17",
+    "stars": 1622
+  },
+  {
+    "id": "terraform-mcp",
+    "origin": "official",
+    "maintainer": "HashiCorp",
+    "tool": "Terraform Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "dev-infra"
+    ],
+    "tags": [
+      "terraform",
+      "iac",
+      "registry",
+      "hcl",
+      "mcp"
+    ],
+    "icon": "🏗️",
+    "task": "HashiCorp 官方 Terraform MCP：实时查询最新 Provider Schema、官方模块文档与策略规范",
+    "task_en": "Official HashiCorp Terraform MCP server querying live Registry provider docs, modules, and HCP workspaces",
+    "when_to_use": "编写 AWS/GCP/Azure Terraform HCL 基础设施代码时，确保参数名称与最新版本 Provider 严格对齐。",
+    "when_to_use_en": "Use when writing Terraform HCL so agents pull exact up-to-date provider arguments and official modules.",
+    "avoid_fallback": "不要靠模型旧记忆编造已废弃的 Terraform resource 字段导致 `terraform plan` 反复报错。",
+    "avoid_fallback_en": "Do not hallucinate deprecated Terraform provider arguments from stale LLM training data.",
+    "invoke_hint": "docker run -i --rm hashicorp/terraform-mcp-server",
+    "source_url": "https://github.com/hashicorp/terraform-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 1569
+  },
+  {
+    "id": "clickhouse-mcp",
+    "origin": "official",
+    "maintainer": "ClickHouse",
+    "tool": "ClickHouse Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "data-docs"
+    ],
+    "tags": [
+      "clickhouse",
+      "olap",
+      "analytics",
+      "logs",
+      "mcp"
+    ],
+    "icon": "🟡",
+    "task": "ClickHouse 官方只读分析 MCP：秒级查询亿级事件日志、埋点分析与集群表结构",
+    "task_en": "Official ClickHouse MCP server for fast read-only OLAP queries over billion-row event and log tables",
+    "when_to_use": "需要在海量埋点、监控日志或实时数仓里做聚合分析与异常下钻时使用。",
+    "when_to_use_en": "Use for rapid OLAP aggregations and anomaly drill-downs over massive ClickHouse event/log tables.",
+    "avoid_fallback": "不要把千万行事件明细拉回本地 Python/Pandas 内存做聚合统计。",
+    "avoid_fallback_en": "Do not export millions of raw event rows into local Pandas memory when ClickHouse aggregates them in milliseconds.",
+    "invoke_hint": "uvx mcp-clickhouse",
+    "source_url": "https://github.com/ClickHouse/mcp-clickhouse",
+    "last_verified": "2026-12-17",
+    "stars": 933
+  },
+  {
+    "id": "neon-mcp",
+    "origin": "official",
+    "maintainer": "Neon",
+    "tool": "Neon Serverless Postgres MCP",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "agent-ops"
+    ],
+    "tags": [
+      "neon",
+      "serverless-postgres",
+      "db-branching",
+      "mcp"
+    ],
+    "icon": "🌿",
+    "task": "Neon 官方无服务器 Postgres MCP：支持秒级数据库分支（Branching）安全测试迁移",
+    "task_en": "Official Neon Serverless Postgres MCP supporting instant copy-on-write database branching for safe migrations",
+    "when_to_use": "AI Agent 需要先在克隆的数据库分支上演练高危 Schema 迁移、验证无误后再合并主库时必用。",
+    "when_to_use_en": "Use to let agents test risky SQL migrations on an instant copy-on-write Postgres branch before touching production.",
+    "avoid_fallback": "不要直接在生产 Postgres 上盲跑 Agent 生成的 `ALTER TABLE` 迁移脚本。",
+    "avoid_fallback_en": "Do not run agent-generated ALTER TABLE migrations directly on production without branch testing.",
+    "invoke_hint": "npx -y @neondatabase/mcp-server-neon",
+    "source_url": "https://github.com/neondatabase/mcp-server-neon",
+    "last_verified": "2026-12-17",
+    "stars": 674
+  },
+  {
+    "id": "redis-mcp",
+    "origin": "official",
+    "maintainer": "Redis",
+    "tool": "Redis Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "agent-ops"
+    ],
+    "tags": [
+      "redis",
+      "cache",
+      "streams",
+      "vector-search",
+      "mcp"
+    ],
+    "icon": "🟥",
+    "task": "Redis 官方 MCP 服务：自然语言与结构化操作缓存、Streams、JSON 与向量检索索引",
+    "task_en": "Official Redis MCP server for inspecting and managing caches, Streams, JSON documents, and vector indexes",
+    "when_to_use": "排查缓存击穿/TTL 异常、检查异步队列堆积或调试 Redis 向量检索索引时使用。",
+    "when_to_use_en": "Use to inspect cache TTLs, debug Redis Streams/queues, and query Redis JSON/vector indexes.",
+    "avoid_fallback": "不要在线上大实例上随意跑阻塞式的 `KEYS *` 命令，应通过官方规范接口安全扫描。",
+    "avoid_fallback_en": "Do not run blocking `KEYS *` commands on production Redis instances.",
+    "invoke_hint": "uvx --from redis-mcp-server@latest redis-mcp-server",
+    "source_url": "https://github.com/redis/mcp-redis",
+    "last_verified": "2026-12-17",
+    "stars": 650
+  },
+  {
+    "id": "dbt-mcp",
+    "origin": "official",
+    "maintainer": "dbt Labs",
+    "tool": "dbt Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "db-cloud",
+      "data-docs",
+      "office-biz"
+    ],
+    "tags": [
+      "dbt",
+      "data-warehouse",
+      "semantic-layer",
+      "sql",
+      "mcp"
+    ],
+    "icon": "🧱",
+    "task": "dbt 官方 MCP 服务：连接数仓血缘（Lineage）、指标语义层（Semantic Layer）与模型编译测试",
+    "task_en": "Official dbt MCP server exposing warehouse lineage, Semantic Layer metrics, and dbt model commands",
+    "when_to_use": "企业数仓用 dbt 管理指标口径，需要 Agent 按唯一权威口径查数或安全修改上游 SQL 模型时使用。",
+    "when_to_use_en": "Use when enterprise metrics live in dbt so agents query canonical Semantic Layer definitions and verify lineage.",
+    "avoid_fallback": "不要让 Agent 绕过数仓指标口径自己拼口径不一致的临时 SQL 报表。",
+    "avoid_fallback_en": "Do not let agents invent inconsistent ad-hoc SQL metric definitions bypassing your dbt Semantic Layer.",
+    "invoke_hint": "uvx dbt-mcp",
+    "source_url": "https://github.com/dbt-labs/dbt-mcp",
+    "last_verified": "2026-12-17",
+    "stars": 626
+  },
+  {
+    "id": "comfyui",
+    "origin": "official",
+    "maintainer": "Comfy Org",
+    "tool": "ComfyUI",
+    "type": "engine",
+    "domains": [
+      "design-creative",
+      "web-av"
+    ],
+    "tags": [
+      "diffusion",
+      "image-generation",
+      "video-gen",
+      "node-graph"
+    ],
+    "icon": "🎨",
+    "task": "最强开源节点式扩散模型（Flux/SDXL/视频生成）图形与无头 API 推理工作流引擎",
+    "task_en": "Modular node-graph diffusion engine and headless API for Flux, SDXL, ControlNet, and video generation",
+    "when_to_use": "需要本地可控生图（ControlNet 线稿/姿态锁定、LoRA 风格一致、批量贴图与工作流 API 自动化）时必用。",
+    "when_to_use_en": "Use for reproducible local image/video generation pipelines with ControlNet, LoRAs, and headless API execution.",
+    "avoid_fallback": "不要靠不可复现的纯网页抽卡做需要严格构图一致性的批量素材生产。",
+    "avoid_fallback_en": "Do not rely on unreproducible manual prompt roulette for batch visual assets needing ControlNet consistency.",
+    "invoke_hint": "python main.py --listen 0.0.0.0 --port 8188",
+    "source_url": "https://github.com/Comfy-Org/ComfyUI",
+    "last_verified": "2026-12-17",
+    "stars": 151656
+  },
+  {
+    "id": "excalidraw",
+    "origin": "official",
+    "maintainer": "Excalidraw",
+    "tool": "Excalidraw",
+    "type": "app",
+    "domains": [
+      "design-creative",
+      "office-biz"
+    ],
+    "tags": [
+      "whiteboard",
+      "architecture-diagram",
+      "hand-drawn",
+      "svg"
+    ],
+    "icon": "✏️",
+    "task": "开源手绘风格虚拟白板与 JSON 驱动架构草图工具（支持导出干净 SVG/PNG）",
+    "task_en": "Open-source hand-drawn virtual whiteboard with clean JSON schema for programmatic architecture diagrams",
+    "when_to_use": "技术方案评审、系统架构图、产品原型线框图需要轻松清晰的手绘质感且方便团队二次编辑时使用。",
+    "when_to_use_en": "Use for clean, editable hand-drawn system architecture diagrams and quick product wireframes.",
+    "avoid_fallback": "不要用粗糙的 ASCII 字符画来向非技术干系人展示复杂系统架构。",
+    "avoid_fallback_en": "Do not deliver ugly ASCII box art for stakeholder architecture reviews when Excalidraw JSON/SVG works cleanly.",
+    "invoke_hint": "https://excalidraw.com / npm install @excalidraw/excalidraw",
+    "source_url": "https://github.com/excalidraw/excalidraw",
+    "last_verified": "2026-12-17",
+    "stars": 137566
+  },
+  {
+    "id": "penpot",
+    "origin": "official",
+    "maintainer": "Penpot",
+    "tool": "Penpot",
+    "type": "platform",
+    "domains": [
+      "design-creative",
+      "web-av"
+    ],
+    "tags": [
+      "ui-design",
+      "design-tokens",
+      "open-source-figma",
+      "css-grid"
+    ],
+    "icon": "📐",
+    "task": "原生基于 SVG 与 CSS Grid/Flexbox 的开源 UI/UX 协作设计平台（Figma 开源替代）",
+    "task_en": "Open-source UI/UX design & prototyping platform built natively on open SVG and CSS Grid/Flexbox standards",
+    "when_to_use": "需要自托管设计系统、导出原生 CSS Grid/Flexbox 布局与 Design Tokens 给前端 Agent 时使用。",
+    "when_to_use_en": "Use for self-hosted design systems exporting native SVG, Design Tokens, and real CSS Grid/Flexbox specs.",
+    "avoid_fallback": "不要把设计稿锁死在无法自动化读取的静态位图 PNG 里让前端凭肉眼猜像素间距。",
+    "avoid_fallback_en": "Do not hand off flat PNG mockups forcing developers to eyeball spacing when structured SVG/CSS specs exist.",
+    "invoke_hint": "docker compose up -d # https://github.com/penpot/penpot",
+    "source_url": "https://github.com/penpot/penpot",
+    "last_verified": "2026-12-17",
+    "stars": 63557
+  },
+  {
+    "id": "rembg",
+    "origin": "official",
+    "maintainer": "Daniel Gatis",
+    "tool": "Rembg",
+    "type": "cli",
+    "domains": [
+      "design-creative",
+      "web-av"
+    ],
+    "tags": [
+      "background-removal",
+      "matting",
+      "transparent-png",
+      "batch"
+    ],
+    "icon": "✂️",
+    "task": "一行 CLI/Python 批量高精度去背景抠图工具（支持 BiRefNet/U2Net/IS-Net 透明 PNG 输出）",
+    "task_en": "One-line CLI and Python library for high-precision batch image background removal to transparent PNG",
+    "when_to_use": "电商商品图、游戏精灵素材、UI 图标或人物肖像需要自动化批量精准抠图去白底时首选。",
+    "when_to_use_en": "Use for automated, high-precision batch background removal on product photos, sprites, and portraits.",
+    "avoid_fallback": "不要用简单的颜色阈值（魔棒/绿幕硬裁）去抠带发丝或半透明边缘的复杂前景。",
+    "avoid_fallback_en": "Do not use crude RGB threshold masking for hair or complex edges when neural matting (Rembg) is one command.",
+    "invoke_hint": "pip install 'rembg[cli]' && rembg i input.png output.png",
+    "source_url": "https://github.com/danielgatis/rembg",
+    "last_verified": "2026-12-17",
+    "stars": 26224
+  },
+  {
+    "id": "svgo",
+    "origin": "official",
+    "maintainer": "SVG Team",
+    "tool": "SVGO",
+    "type": "cli",
+    "domains": [
+      "design-creative",
+      "web-av"
+    ],
+    "tags": [
+      "svg",
+      "vector-optimization",
+      "icons",
+      "web-perf"
+    ],
+    "icon": "🗜️",
+    "task": "Node.js 矢量图 SVG 极致压缩与冗余元数据清理工具",
+    "task_en": "Node.js CLI and library for stripping metadata and aggressively optimizing SVG vector files",
+    "when_to_use": "把 Figma/Illustrator 导出或 Agent 生成的 SVG 图标嵌入前端项目前，一键瘦身 50%–80% 并清理 ID 冲突。",
+    "when_to_use_en": "Use to strip editor bloat, resolve ID collisions, and shrink SVG assets by 50–80% before shipping to web.",
+    "avoid_fallback": "不要把包含几千行冗余元数据的原始设计软件导出 SVG 直接内联塞进 React 组件。",
+    "avoid_fallback_en": "Do not inline bloated raw editor-exported SVGs directly into production web bundles.",
+    "invoke_hint": "npx svgo -f ./icons -o ./icons-min",
+    "source_url": "https://github.com/svg/svgo",
+    "last_verified": "2026-12-17",
+    "stars": 22875
+  },
+  {
+    "id": "figma-context-mcp",
+    "origin": "community",
+    "maintainer": "@GLips",
+    "tool": "Framelink Figma MCP",
+    "type": "mcp-server",
+    "domains": [
+      "design-creative",
+      "web-av",
+      "agent-ops"
+    ],
+    "tags": [
+      "figma",
+      "design-to-code",
+      "layout",
+      "tokens",
+      "mcp"
+    ],
+    "icon": "🎯",
+    "task": "把 Figma 链接精准压缩为结构化布局树、间距、字体与颜色 Token 喂给编码 Agent 的 MCP 服务",
+    "task_en": "MCP server distilling Figma design files into clean layout trees, typography, and color tokens for coding agents",
+    "when_to_use": "需要将 Figma 设计稿高精度还原为 React/Tailwind/Flutter 代码时必用，彻底告别截图猜样式。",
+    "when_to_use_en": "Use for high-fidelity design-to-code from Figma links so agents read exact layout, spacing, and tokens.",
+    "avoid_fallback": "不要只贴一张模糊的设计稿截图让编码 Agent 靠猜去写像素级还原页面。",
+    "avoid_fallback_en": "Do not rely solely on a blurry screenshot for pixel-accurate UI implementation when Figma MCP gives exact specs.",
+    "invoke_hint": "npx -y figma-developer-mcp --figma-api-key=YOUR_KEY --stdio",
+    "source_url": "https://github.com/GLips/Figma-Context-MCP",
+    "last_verified": "2026-12-17",
+    "stars": 16452
+  },
+  {
+    "id": "mermaid-cli",
+    "origin": "official",
+    "maintainer": "Mermaid",
+    "tool": "Mermaid CLI (mmdc)",
+    "type": "cli",
+    "domains": [
+      "design-creative",
+      "data-docs",
+      "office-biz"
+    ],
+    "tags": [
+      "diagrams",
+      "flowchart",
+      "sequence",
+      "svg",
+      "pdf"
+    ],
+    "icon": "🧜",
+    "task": "将 Mermaid 文本图表一键无头渲染为高清 SVG/PNG/PDF 的官方命令行工具",
+    "task_en": "Official headless CLI rendering Mermaid text diagrams into crisp SVG, PNG, or PDF assets",
+    "when_to_use": "把文档/PPT/PDF 里的流程图、时序图、ER 图、甘特图以代码化版本管理并自动导出高清矢量图时使用。",
+    "when_to_use_en": "Use to render version-controlled flowcharts, sequence diagrams, ERDs, and Gantt charts into crisp SVG/PNG.",
+    "avoid_fallback": "不要在 Word/PPT 里手动拖拽几十个箭头框画流程图导致每次改需求都要重画。",
+    "avoid_fallback_en": "Do not manually drag flowchart boxes in slide editors when code-driven Mermaid diagrams render cleanly.",
+    "invoke_hint": "npx -p @mermaid-js/mermaid-cli mmdc -i diagram.mmd -o diagram.svg",
+    "source_url": "https://github.com/mermaid-js/mermaid-cli",
+    "last_verified": "2026-12-17",
+    "stars": 5229
+  },
+  {
+    "id": "rive-wasm",
+    "origin": "official",
+    "maintainer": "Rive",
+    "tool": "Rive Runtime (Web/App)",
+    "type": "library",
+    "domains": [
+      "design-creative",
+      "web-av",
+      "mobile-desktop"
+    ],
+    "tags": [
+      "interactive-animation",
+      "state-machine",
+      "wasm",
+      "lottie-alt"
+    ],
+    "icon": "✨",
+    "task": "支持状态机交互、极小体积的实时矢量 2D 动效运行时（Lottie 交互级升级替代）",
+    "task_en": "Tiny-footprint interactive state-machine vector animation runtime for web, iOS, Android, and Flutter",
+    "when_to_use": "需要随鼠标/点击/加载进度实时响应的状态机微交互动效（按钮、引导角色、加载器）时使用。",
+    "when_to_use_en": "Use for lightweight interactive state-machine animations that react in real time to user inputs.",
+    "avoid_fallback": "不要用几 MB 的大体积视频/GIF 或无法响应交互状态的笨重帧动画做 UI 微交互。",
+    "avoid_fallback_en": "Do not ship multi-megabyte GIFs or static video loops for interactive UI animations.",
+    "invoke_hint": "npm install @rive-app/canvas",
+    "source_url": "https://github.com/rive-app/rive-wasm",
+    "last_verified": "2026-12-17",
+    "stars": 1071
+  },
+  {
+    "id": "trivy",
+    "origin": "official",
+    "maintainer": "Aqua Security",
+    "tool": "Trivy",
+    "type": "cli",
+    "domains": [
+      "sec-qa",
+      "db-cloud",
+      "dev-infra"
+    ],
+    "tags": [
+      "security-scanner",
+      "cve",
+      "containers",
+      "sbom",
+      "iac"
+    ],
+    "icon": "🛡️",
+    "task": "一站式开源安全扫描器：覆盖容器镜像、依赖 CVE、IaC 错误配置、密钥泄漏与 SBOM 生成",
+    "task_en": "All-in-one security scanner for container images, dependency CVEs, IaC misconfigurations, secrets, and SBOMs",
+    "when_to_use": "发布 Docker 镜像、上线开源依赖或做 CI 安全门禁前一键全量扫描已知高危漏洞时首选。",
+    "when_to_use_en": "Use in CI/CD or before release to scan containers, lockfiles, Terraform/K8s IaC, and generate SBOMs.",
+    "avoid_fallback": "不要靠人工逐条核对上百个依赖包版本是否有已知 CVE 安全通告。",
+    "avoid_fallback_en": "Do not manually audit hundreds of transitive dependencies for CVEs when Trivy scans them in seconds.",
+    "invoke_hint": "trivy fs --severity HIGH,CRITICAL .",
+    "source_url": "https://github.com/aquasecurity/trivy",
+    "last_verified": "2026-12-17",
+    "stars": 40574
+  },
+  {
+    "id": "nuclei",
+    "origin": "official",
+    "maintainer": "ProjectDiscovery",
+    "tool": "Nuclei",
+    "type": "cli",
+    "domains": [
+      "sec-qa",
+      "dev-infra"
+    ],
+    "tags": [
+      "vulnerability-scanner",
+      "dast",
+      "templates",
+      "pentest"
+    ],
+    "icon": "☢️",
+    "task": "基于全球社区上万条 YAML 模板的高速可定制漏洞与错误配置动态扫描引擎",
+    "task_en": "Fast, template-driven vulnerability and misconfiguration scanner backed by thousands of community YAML templates",
+    "when_to_use": "对自有测试环境/公网暴露面做授权安全自检、验证 CVE 修复是否生效或检查 TLS/响应头配置时使用。",
+    "when_to_use_en": "Use on authorized staging/production targets to verify security headers, misconfigurations, and CVE fixes.",
+    "avoid_fallback": "不要手写零散的 curl 脚本去逐个探测常见 Web 配置漏洞，更严禁扫描未授权目标。",
+    "avoid_fallback_en": "Do not hand-code ad-hoc curl probes for standard misconfigurations (and only scan authorized targets).",
+    "invoke_hint": "nuclei -u https://staging.example.com -severity medium,high,critical",
+    "source_url": "https://github.com/projectdiscovery/nuclei",
+    "last_verified": "2026-12-17",
+    "stars": 33842
+  },
+  {
+    "id": "grafana-k6",
+    "origin": "official",
+    "maintainer": "Grafana Labs",
+    "tool": "Grafana k6",
+    "type": "cli",
+    "domains": [
+      "sec-qa",
+      "dev-infra",
+      "db-cloud"
+    ],
+    "tags": [
+      "load-testing",
+      "performance",
+      "stress-test",
+      "ci-gate"
+    ],
+    "icon": "⚡",
+    "task": "用现代 JavaScript 编写、Go 引擎高并发执行的开发者友好型接口压测与性能门禁工具",
+    "task_en": "Developer-friendly load and stress testing tool scripted in JavaScript and powered by a high-concurrency Go engine",
+    "when_to_use": "上线高并发 API、评估系统 QPS/P99 延迟拐点或在 CI 中设置延迟阈值回归门禁时首选。",
+    "when_to_use_en": "Use to benchmark API QPS/P99 latency under load and enforce performance thresholds in CI.",
+    "avoid_fallback": "不要用古老笨重的 JMeter XML 或单线程 Python requests 循环去模拟高并发流量。",
+    "avoid_fallback_en": "Do not use clunky XML test plans or single-threaded Python loops to simulate real high-concurrency load.",
+    "invoke_hint": "k6 run --vus 50 --duration 30s script.js",
+    "source_url": "https://github.com/grafana/k6",
+    "last_verified": "2026-12-17",
+    "stars": 32566
+  },
+  {
+    "id": "gitleaks",
+    "origin": "official",
+    "maintainer": "Gitleaks",
+    "tool": "Gitleaks",
+    "type": "cli",
+    "domains": [
+      "sec-qa",
+      "dev-infra"
+    ],
+    "tags": [
+      "secret-scanning",
+      "git-hooks",
+      "credentials",
+      "devsecops"
+    ],
+    "icon": "🔑",
+    "task": "超高速 Git 仓库历史与提交前（Pre-commit）密钥、Token、私钥泄漏检测工具",
+    "task_en": "Fast secret scanner for detecting hardcoded API keys, tokens, and credentials in Git repos and pre-commit hooks",
+    "when_to_use": "开源发布仓库、提交 PR 或配置 Agent 自动推送代码前，强制阻断 API Key/私钥意外入库。",
+    "when_to_use_en": "Use as a pre-commit hook and CI gate to block accidental commits of API keys, tokens, or private keys.",
+    "avoid_fallback": "不要靠肉眼 diff 检查或简单 `grep API_KEY` 防止密钥泄漏进 Git 提交历史。",
+    "avoid_fallback_en": "Do not rely on eyeball code review or naive grep patterns to prevent credential leaks in Git history.",
+    "invoke_hint": "gitleaks detect --source . --verbose",
+    "source_url": "https://github.com/gitleaks/gitleaks",
+    "last_verified": "2026-12-17",
+    "stars": 31876
+  },
+  {
+    "id": "locust",
+    "origin": "official",
+    "maintainer": "Locust",
+    "tool": "Locust",
+    "type": "framework",
+    "domains": [
+      "sec-qa",
+      "dev-infra"
+    ],
+    "tags": [
+      "load-testing",
+      "python",
+      "distributed-testing",
+      "user-flows"
+    ],
+    "icon": "🦗",
+    "task": "用纯 Python 编写复杂有状态用户行为流并支持分布式扩展的开源压测框架",
+    "task_en": "Scalable open-source load testing framework defining realistic stateful user journeys in plain Python",
+    "when_to_use": "需要模拟带登录态、多步骤下单、动态参数关联的复杂业务压测场景且团队熟悉 Python 时使用。",
+    "when_to_use_en": "Use when load tests require complex stateful user journeys, Python libraries, or distributed worker scaling.",
+    "avoid_fallback": "不要只压单个静态 GET 健康检查接口就宣称整个业务链路能扛住大促流量。",
+    "avoid_fallback_en": "Do not benchmark only a static GET health endpoint when real traffic follows stateful multi-step flows.",
+    "invoke_hint": "pip install locust && locust -f locustfile.py",
+    "source_url": "https://github.com/locustio/locust",
+    "last_verified": "2026-12-17",
+    "stars": 28356
+  },
+  {
+    "id": "semgrep",
+    "origin": "official",
+    "maintainer": "Semgrep",
+    "tool": "Semgrep",
+    "type": "cli",
+    "domains": [
+      "sec-qa",
+      "dev-infra"
+    ],
+    "tags": [
+      "sast",
+      "static-analysis",
+      "code-audit",
+      "owasp"
+    ],
+    "icon": "🔍",
+    "task": "支持 30+ 语言的语义级静态代码安全审计（SAST）与自定义代码规范检查引擎",
+    "task_en": "Fast, semantic static analysis (SAST) engine supporting 30+ languages for security bugs and custom rules",
+    "when_to_use": "审计 AI 生成代码中的 SQL 注入、XSS、SSRF、不安全反序列化及团队自定义安全红线时必用。",
+    "when_to_use_en": "Use to catch SQLi, XSS, SSRF, auth bypasses, and unsafe patterns in human or AI-generated code.",
+    "avoid_fallback": "不要用脆弱的正则表达式做代码安全审计（极易漏报跨行/变量传递漏洞且误报极高）。",
+    "avoid_fallback_en": "Do not use regex scripts for security code auditing when semantic AST/taint analysis catches real bugs.",
+    "invoke_hint": "pip install semgrep && semgrep --config auto",
+    "source_url": "https://github.com/semgrep/semgrep",
+    "last_verified": "2026-12-17",
+    "stars": 18366
+  },
+  {
+    "id": "owasp-zap",
+    "origin": "official",
+    "maintainer": "OWASP / Checkmarx",
+    "tool": "OWASP ZAP",
+    "type": "cli",
+    "domains": [
+      "sec-qa"
+    ],
+    "tags": [
+      "dast",
+      "web-security",
+      "owasp-top10",
+      "ci-scan"
+    ],
+    "icon": "🕸️",
+    "task": "全球最广泛使用的开源 Web 应用动态安全测试（DAST）与自动化基线扫描器",
+    "task_en": "World's most widely used open-source Dynamic Application Security Testing (DAST) scanner for web apps & APIs",
+    "when_to_use": "在 CI 中对运行中的 Web 应用或 OpenAPI 接口执行 OWASP Top 10 自动化黑盒基线扫描时使用。",
+    "when_to_use_en": "Use for automated black-box OWASP Top 10 baseline and OpenAPI security scans against staging apps.",
+    "avoid_fallback": "不要只做静态代码扫描就忽略运行时的 CORS、Cookie 标志与反向代理安全头问题。",
+    "avoid_fallback_en": "Do not skip runtime DAST checks for headers, cookies, and CORS just because static analysis passed.",
+    "invoke_hint": "docker run -t ghcr.io/zaproxy/zaproxy:stable zap-baseline.py -t https://staging.example.com",
+    "source_url": "https://github.com/zaproxy/zaproxy",
+    "last_verified": "2026-12-17",
+    "stars": 16498
+  },
+  {
+    "id": "grype",
+    "origin": "official",
+    "maintainer": "Anchore",
+    "tool": "Grype",
+    "type": "cli",
+    "domains": [
+      "sec-qa",
+      "db-cloud"
+    ],
+    "tags": [
+      "vulnerability-scanner",
+      "sbom",
+      "containers",
+      "supply-chain"
+    ],
+    "icon": "🔎",
+    "task": "专为容器镜像、文件系统与 CycloneDX/SPDX SBOM 清单打造的极速漏洞匹配引擎",
+    "task_en": "Fast vulnerability scanner for container images, filesystems, and CycloneDX/SPDX SBOM inventories",
+    "when_to_use": "配合 Syft SBOM 做供应链合规审计、快速比对软件物料清单中的最新 CVE 风险时使用。",
+    "when_to_use_en": "Use alongside SBOM inventories to audit software supply-chain vulnerabilities across containers and filesystems.",
+    "avoid_fallback": "不要在发现重大零日漏洞时临时手动翻所有服务仓库确认是否受影响。",
+    "avoid_fallback_en": "Do not scramble manually across repos during a zero-day CVE when SBOM + Grype answers in seconds.",
+    "invoke_hint": "grype dir:.",
+    "source_url": "https://github.com/anchore/grype",
+    "last_verified": "2026-12-17",
+    "stars": 13478
+  },
+  {
+    "id": "checkov",
+    "origin": "official",
+    "maintainer": "Bridgecrew / Prisma",
+    "tool": "Checkov",
+    "type": "cli",
+    "domains": [
+      "sec-qa",
+      "db-cloud"
+    ],
+    "tags": [
+      "iac-security",
+      "terraform",
+      "kubernetes",
+      "dockerfile",
+      "compliance"
+    ],
+    "icon": "✅",
+    "task": "针对 Terraform、Kubernetes YAML、Dockerfile、Helm 与 CloudFormation 的静态合规与安全扫描器",
+    "task_en": "Static IaC security & compliance scanner for Terraform, Kubernetes, Dockerfile, Helm, and CloudFormation",
+    "when_to_use": "在云资源部署前自动拦截公开 S3 桶、root 容器、未加密磁盘等高危云安全配置错误。",
+    "when_to_use_en": "Use before cloud deployment to catch public S3 buckets, privileged containers, and unencrypted volumes.",
+    "avoid_fallback": "不要等基础设施上线云端后才靠事后安全告警发现公网暴露配置错误。",
+    "avoid_fallback_en": "Do not wait for post-deployment cloud alerts when Checkov catches IaC misconfigurations at PR time.",
+    "invoke_hint": "pip install checkov && checkov -d .",
+    "source_url": "https://github.com/bridgecrewio/checkov",
+    "last_verified": "2026-12-17",
+    "stars": 9231
+  },
+  {
+    "id": "lerobot",
+    "origin": "official",
+    "maintainer": "Hugging Face",
+    "tool": "LeRobot",
+    "type": "framework",
+    "domains": [
+      "hw-robotics",
+      "agent-ops"
+    ],
+    "tags": [
+      "embodied-ai",
+      "robotics",
+      "imitation-learning",
+      "act",
+      "diffusion-policy"
+    ],
+    "icon": "🤗",
+    "task": "Hugging Face 开源具身智能与机器人端到端学习框架（数据集、ACT/Diffusion Policy 与低成本真机支持）",
+    "task_en": "Hugging Face's open-source robotics & embodied AI framework for datasets, imitation/RL policies, and real hardware",
+    "when_to_use": "开展具身智能研究、采集遥操作轨迹、训练 ACT/Diffusion Policy 或驱动低成本开源机械臂时首选。",
+    "when_to_use_en": "Use for embodied AI research, teleoperation datasets, and training/deploying imitation policies on real robots.",
+    "avoid_fallback": "不要从零拼凑不兼容的机器人视频数据加载器与底层串口控制脚本。",
+    "avoid_fallback_en": "Do not hand-roll incompatible robotics dataset loaders and training loops when LeRobot standardizes them.",
+    "invoke_hint": "pip install lerobot",
+    "source_url": "https://github.com/huggingface/lerobot",
+    "last_verified": "2026-12-17",
+    "stars": 29527
+  },
+  {
+    "id": "esp-idf",
+    "origin": "official",
+    "maintainer": "Espressif",
+    "tool": "ESP-IDF",
+    "type": "sdk",
+    "domains": [
+      "hw-robotics"
+    ],
+    "tags": [
+      "esp32",
+      "iot",
+      "embedded",
+      "rtos",
+      "firmware"
+    ],
+    "icon": "📡",
+    "task": "乐鑫官方 ESP32 全系列物联网芯片开发框架（FreeRTOS、Wi-Fi/BLE 协议栈与 CMake 工具链）",
+    "task_en": "Espressif's official IoT development framework for ESP32 chips with FreeRTOS, Wi-Fi/BLE, and CMake CLI",
+    "when_to_use": "量产级 ESP32 固件开发、需要精细控制低功耗休眠、BLE/Matter 协议或 OTA 分区表时使用。",
+    "when_to_use_en": "Use for production ESP32 firmware requiring FreeRTOS control, Wi-Fi/BLE/Matter stacks, and OTA partitions.",
+    "avoid_fallback": "不要在需要严格内存/功耗与多任务确定性的量产项目里硬塞阻塞式玩具级 Arduino 延时代码。",
+    "avoid_fallback_en": "Do not rely on blocking toy Arduino sketches for production multi-tasking ESP32 firmware.",
+    "invoke_hint": "idf.py build flash monitor",
+    "source_url": "https://github.com/espressif/esp-idf",
+    "last_verified": "2026-12-17",
+    "stars": 19775
+  },
+  {
+    "id": "mujoco",
+    "origin": "official",
+    "maintainer": "Google DeepMind",
+    "tool": "MuJoCo",
+    "type": "engine",
+    "domains": [
+      "hw-robotics",
+      "3d-game",
+      "quant-science"
+    ],
+    "tags": [
+      "physics-sim",
+      "robotics",
+      "rl",
+      "contact-dynamics"
+    ],
+    "icon": "🦾",
+    "task": "Google DeepMind 开源高精度多关节刚体接触动力学物理仿真引擎",
+    "task_en": "Google DeepMind's high-precision multi-joint contact dynamics physics simulator for robotics and biomechanics",
+    "when_to_use": "进行机械臂控制、双足/四足步态强化学习、生物力学仿真或高精度接触动力学验证时首选。",
+    "when_to_use_en": "Use for accurate multi-joint contact physics, robotic manipulation, locomotion RL, and biomechanics.",
+    "avoid_fallback": "不要用偏视觉特效的游戏物理引擎替代需要精确接触力矩与关节约束的机器人控制仿真。",
+    "avoid_fallback_en": "Do not substitute approximate game-engine physics when accurate contact forces and joint dynamics matter.",
+    "invoke_hint": "pip install mujoco",
+    "source_url": "https://github.com/google-deepmind/mujoco",
+    "last_verified": "2026-12-17",
+    "stars": 19050
+  },
+  {
+    "id": "platformio",
+    "origin": "official",
+    "maintainer": "PlatformIO",
+    "tool": "PlatformIO Core",
+    "type": "cli",
+    "domains": [
+      "hw-robotics",
+      "dev-infra"
+    ],
+    "tags": [
+      "embedded",
+      "mcu",
+      "stm32",
+      "arduino",
+      "esp32",
+      "ci-build"
+    ],
+    "icon": "👽",
+    "task": "跨平台嵌入式固件统一构建、依赖库管理、单元测试与烧录调试 CLI（支持上千款开发板）",
+    "task_en": "Cross-platform embedded build system, library manager, and unit-testing CLI supporting 1,000+ MCU boards",
+    "when_to_use": "用 AI Agent 开发 STM32/ESP32/RP2040/Arduino 固件，需要纯 CLI 可复现编译、单测与 CI 门禁时必用。",
+    "when_to_use_en": "Use so coding agents can reproducibly compile, unit-test, and flash embedded firmware via pure CLI.",
+    "avoid_fallback": "不要依赖必须人工点 GUI 按钮、库版本不可锁定的传统 IDE 手动编译嵌入式工程。",
+    "avoid_fallback_en": "Do not rely on click-only legacy embedded IDEs with unpinned global libraries when PlatformIO is CLI-native.",
+    "invoke_hint": "pip install platformio && pio run -t upload",
+    "source_url": "https://github.com/platformio/platformio-core",
+    "last_verified": "2026-12-17",
+    "stars": 9699
+  },
+  {
+    "id": "isaac-lab",
+    "origin": "official",
+    "maintainer": "NVIDIA / Isaac Sim",
+    "tool": "NVIDIA Isaac Lab",
+    "type": "framework",
+    "domains": [
+      "hw-robotics",
+      "3d-game"
+    ],
+    "tags": [
+      "gpu-physics",
+      "robot-learning",
+      "rl",
+      "sim2real"
+    ],
+    "icon": "🤖",
+    "task": "基于 GPU 大规模并行物理仿真的机器人强化学习与 Sim2Real 训练框架",
+    "task_en": "GPU-accelerated massively parallel physics simulation framework for robot learning and Sim2Real transfer",
+    "when_to_use": "需要在单张 GPU 上同时并行仿真数千台机器人加速强化学习收敛并迁移至真机时使用。",
+    "when_to_use_en": "Use when training robot RL policies across thousands of parallel GPU-simulated environments for Sim2Real.",
+    "avoid_fallback": "不要在 CPU 单线程环境跑需要数亿步采样的复杂全身控制强化学习任务。",
+    "avoid_fallback_en": "Do not run billion-step whole-body locomotion RL on single-threaded CPU simulators.",
+    "invoke_hint": "https://github.com/isaac-sim/IsaacLab",
+    "source_url": "https://github.com/isaac-sim/IsaacLab",
+    "last_verified": "2026-12-17",
+    "stars": 8881
+  },
+  {
+    "id": "ros2",
+    "origin": "official",
+    "maintainer": "Open Robotics",
+    "tool": "ROS 2",
+    "type": "framework",
+    "domains": [
+      "hw-robotics"
+    ],
+    "tags": [
+      "robotics-middleware",
+      "dds",
+      "slam",
+      "nav2",
+      "urdf"
+    ],
+    "icon": "⚙️",
+    "task": "工业与科研标准机器人中间件（DDS 实时通信、SLAM 建图、Nav2 导航与 MoveIt 运动规划生态）",
+    "task_en": "Industry-standard Robot Operating System middleware with DDS messaging, SLAM, Nav2, and MoveIt ecosystems",
+    "when_to_use": "构建多传感器融合（激光雷达/深度相机/IMU）、自主导航移动机器人或工业机械臂系统时首选。",
+    "when_to_use_en": "Use for multi-sensor robotic systems needing DDS pub/sub, TF transforms, SLAM, Nav2, and MoveIt.",
+    "avoid_fallback": "不要自己从零用裸 Socket 手写多节点时间同步、坐标变换树（TF）与激光雷达通信协议。",
+    "avoid_fallback_en": "Do not hand-roll raw socket protocols and coordinate transform trees when ROS 2 provides battle-tested DDS/TF.",
+    "invoke_hint": "ros2 topic list && colcon build",
+    "source_url": "https://github.com/ros2/ros2",
+    "last_verified": "2026-12-17",
+    "stars": 6504
+  },
+  {
+    "id": "kicad-mcp-server",
+    "origin": "community",
+    "maintainer": "@mixelpixx",
+    "tool": "KiCAD MCP Server",
+    "type": "mcp-server",
+    "domains": [
+      "hw-robotics",
+      "agent-ops"
+    ],
+    "tags": [
+      "kicad",
+      "pcb",
+      "schematic",
+      "electronics",
+      "mcp"
+    ],
+    "icon": "🔌",
+    "task": "让 AI Agent 直接读写 KiCad 原理图/PCB 布局、检查 DRC 规则与导出 Gerber 制造文件的 MCP 服务",
+    "task_en": "MCP server enabling AI agents to inspect/edit KiCad schematics & PCBs, check DRC rules, and export Gerbers",
+    "when_to_use": "硬件设计阶段需要 Agent 协助核对封装库、自动生成电路板约束、跑设计规则检查（DRC）与 BOM 清单时使用。",
+    "when_to_use_en": "Use to let agents inspect KiCad schematics/PCBs, verify DRC/footprints, and automate BOM/Gerber workflows.",
+    "avoid_fallback": "不要让 LLM 直接用纯文本手写极易出错的复杂 S-Expression PCB 走线坐标而缺乏 KiCad 规则校验。",
+    "avoid_fallback_en": "Do not ask LLMs to freehand raw KiCad S-expression PCB traces without MCP/KiCad DRC validation.",
+    "invoke_hint": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+    "source_url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+    "last_verified": "2026-12-17",
+    "stars": 3977
+  },
+  {
+    "id": "kicad",
+    "origin": "official",
+    "maintainer": "KiCad",
+    "tool": "KiCad (kicad-cli)",
+    "type": "cli",
+    "domains": [
+      "hw-robotics",
+      "3d-game"
+    ],
+    "tags": [
+      "pcb",
+      "eda",
+      "gerber",
+      "bom",
+      "step-export"
+    ],
+    "icon": "🎛️",
+    "task": "开源专业级电子设计自动化（EDA）套件，内置无头 `kicad-cli` 自动导出 Gerber/STEP/PDF/BOM",
+    "task_en": "Open-source professional EDA suite with headless `kicad-cli` for automated Gerber, STEP 3D, PDF, and BOM exports",
+    "when_to_use": "画电路原理图与多层 PCB、在 CI 中自动运行 ERC/DRC 检查并导出工厂贴片所需 Gerber 与 3D STEP 模型时必用。",
+    "when_to_use_en": "Use for schematic/PCB design and headless CI exports of Gerbers, 3D STEP assemblies, BOMs, and ERC/DRC reports.",
+    "avoid_fallback": "不要手动点十几个导出菜单导致每次改板发厂时漏掉钻孔文件或丝印层。",
+    "avoid_fallback_en": "Do not manually click through fabrication export dialogs when `kicad-cli` automates reproducible Gerber/BOM outputs.",
+    "invoke_hint": "kicad-cli pcb export gerbers board.kicad_pcb -o ./gerbers",
+    "source_url": "https://github.com/KiCad/kicad-source-mirror",
+    "last_verified": "2026-12-17",
+    "stars": 3312
+  },
+  {
+    "id": "ros-mcp-server",
+    "origin": "community",
+    "maintainer": "@robotmcp",
+    "tool": "ROS MCP Server",
+    "type": "mcp-server",
+    "domains": [
+      "hw-robotics",
+      "agent-ops"
+    ],
+    "tags": [
+      "ros2",
+      "robot-control",
+      "topics",
+      "services",
+      "mcp"
+    ],
+    "icon": "🤖",
+    "task": "连接 AI Agent 与 ROS/ROS 2 机器人的开源 MCP 桥接服务（订阅话题、调用服务与执行动作）",
+    "task_en": "Open-source MCP bridge connecting AI agents to ROS/ROS 2 topics, services, and robot actions",
+    "when_to_use": "需要把自然语言高层任务拆解为安全的 ROS 2 话题/服务调用并实时读取机器人传感器状态时使用。",
+    "when_to_use_en": "Use to bridge LLM task planners safely to live ROS/ROS 2 topics, services, and sensor feedback.",
+    "avoid_fallback": "不要让 LLM 直接拼接未做安全限速校验的原始串口电机指令控制实体机器人。",
+    "avoid_fallback_en": "Do not send unchecked raw motor serial commands from an LLM without ROS safety/velocity controllers.",
+    "invoke_hint": "uvx ros-mcp-server",
+    "source_url": "https://github.com/robotmcp/ros-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 1566
+  },
+  {
+    "id": "wokwi-cli",
+    "origin": "official",
+    "maintainer": "Wokwi",
+    "tool": "Wokwi CLI",
+    "type": "cli",
+    "domains": [
+      "hw-robotics",
+      "sec-qa"
+    ],
+    "tags": [
+      "mcu-simulator",
+      "esp32",
+      "arduino",
+      "hardware-ci"
+    ],
+    "icon": "🧪",
+    "task": "无需真实开发板即可在 CI/本地无头仿真运行 ESP32/Arduino/RP2040 固件与外设电路的命令行工具",
+    "task_en": "Headless MCU & electronics circuit simulator CLI for running ESP32/Arduino/RP2040 firmware tests in CI without hardware",
+    "when_to_use": "开发单片机固件时让 Agent 编译完立刻在虚拟电路里跑串口输出断言，实现零硬件依赖的自动化闭环测试。",
+    "when_to_use_en": "Use to run compiled ESP32/Arduino/RP2040 firmware against simulated sensors in CI without physical boards.",
+    "avoid_fallback": "不要在没有物理开发板连接时靠肉眼“脑内运行”中断与引脚时序代码。",
+    "avoid_fallback_en": "Do not mentally dry-run embedded firmware pin/UART logic when Wokwi CLI simulates real binaries in CI.",
+    "invoke_hint": "wokwi-cli --timeout 10000 --expect-text 'READY' .",
+    "source_url": "https://github.com/wokwi/wokwi-cli",
+    "last_verified": "2026-12-17",
+    "stars": 78
   }
 ]

@@ -2,11 +2,11 @@
   "name": "agent-magicbox",
   "repo": "Indomi/awesome-agent-magicbox",
   "schema_version": "1.5.0",
-  "last_updated": "2026-12-17T05:46:19Z",
-  "total_tools": 130,
-  "official_tools": 67,
-  "community_tools": 63,
-  "multi_domain_tools": 109,
+  "last_updated": "2026-12-17T06:00:09Z",
+  "total_tools": 208,
+  "official_tools": 133,
+  "community_tools": 75,
+  "multi_domain_tools": 179,
   "domains": [
     {
       "id": "web-av",
@@ -39,9 +39,9 @@
         "svg",
         "canvas"
       ],
-      "tool_count": 55,
-      "official_count": 29,
-      "community_count": 26,
+      "tool_count": 68,
+      "official_count": 41,
+      "community_count": 27,
       "tool_ids": [
         "react-ts",
         "remotion",
@@ -97,7 +97,20 @@
         "vhs-productions",
         "ai-3d-character-pipeline",
         "typegpu-kit",
-        "libra-tts"
+        "libra-tts",
+        "flutter",
+        "electron",
+        "expo",
+        "capacitor",
+        "prisma-orm",
+        "cloudflare-mcp",
+        "supabase-mcp",
+        "comfyui",
+        "penpot",
+        "rembg",
+        "svgo",
+        "figma-context-mcp",
+        "rive-wasm"
       ]
     },
     {
@@ -131,8 +144,8 @@
         "spatial",
         "simulation"
       ],
-      "tool_count": 37,
-      "official_count": 14,
+      "tool_count": 40,
+      "official_count": 17,
       "community_count": 23,
       "tool_ids": [
         "three-r3f",
@@ -171,7 +184,10 @@
         "game-release-guard",
         "vhs-productions",
         "ai-3d-character-pipeline",
-        "typegpu-kit"
+        "typegpu-kit",
+        "mujoco",
+        "isaac-lab",
+        "kicad"
       ]
     },
     {
@@ -203,9 +219,9 @@
         "memory",
         "pipeline"
       ],
-      "tool_count": 90,
-      "official_count": 31,
-      "community_count": 59,
+      "tool_count": 117,
+      "official_count": 48,
+      "community_count": 69,
       "tool_ids": [
         "qwen3-tts",
         "whisperx",
@@ -296,7 +312,34 @@
         "openecraft",
         "game-release-guard",
         "ai-3d-character-pipeline",
-        "libra-tts"
+        "libra-tts",
+        "n8n",
+        "context7-mcp",
+        "github-mcp-server",
+        "activepieces",
+        "mcp-atlassian",
+        "exa-mcp-server",
+        "notion-mcp-server",
+        "google-workspace-mcp",
+        "tavily-mcp",
+        "slack-mcp-server",
+        "sentry-mcp",
+        "trading-agents",
+        "ai-hedge-fund",
+        "alpaca-mcp-server",
+        "mobile-mcp",
+        "mobile-build-mcp",
+        "aws-mcp",
+        "cloudflare-mcp",
+        "postgres-mcp-pro",
+        "supabase-mcp",
+        "docker-mcp-gateway",
+        "neon-mcp",
+        "redis-mcp",
+        "figma-context-mcp",
+        "lerobot",
+        "kicad-mcp-server",
+        "ros-mcp-server"
       ]
     },
     {
@@ -331,9 +374,9 @@
         "plot",
         "echarts"
       ],
-      "tool_count": 29,
-      "official_count": 19,
-      "community_count": 10,
+      "tool_count": 44,
+      "official_count": 33,
+      "community_count": 11,
       "tool_ids": [
         "python-numpy-scipy",
         "xerj",
@@ -363,7 +406,22 @@
         "skillcorpus",
         "pdfctx",
         "cnequity",
-        "google-trends-for-agent"
+        "google-trends-for-agent",
+        "metabase",
+        "exa-mcp-server",
+        "excel-mcp-server",
+        "tavily-mcp",
+        "openbb",
+        "yfinance",
+        "google-or-tools",
+        "vectorbt",
+        "astropy",
+        "rdkit",
+        "edgartools",
+        "postgres-mcp-pro",
+        "clickhouse-mcp",
+        "dbt-mcp",
+        "mermaid-cli"
       ]
     },
     {
@@ -397,9 +455,9 @@
         "windows",
         "shell"
       ],
-      "tool_count": 44,
-      "official_count": 25,
-      "community_count": 19,
+      "tool_count": 59,
+      "official_count": 39,
+      "community_count": 20,
       "tool_ids": [
         "codex-agent-workflow",
         "nextjs",
@@ -444,7 +502,441 @@
         "betterwright",
         "openlive",
         "agent-desktop-fleet",
-        "game-release-guard"
+        "game-release-guard",
+        "context7-mcp",
+        "github-mcp-server",
+        "sentry-mcp",
+        "nautilus-trader",
+        "tauri",
+        "docker-mcp-gateway",
+        "kubernetes-mcp",
+        "terraform-mcp",
+        "trivy",
+        "nuclei",
+        "grafana-k6",
+        "gitleaks",
+        "locust",
+        "semgrep",
+        "platformio"
+      ]
+    },
+    {
+      "id": "office-biz",
+      "name": "Office Automation, Knowledge & Business Ops",
+      "zh_name": "办公自动化、知识协作与商业运营",
+      "file": "references/registry/domains/office-biz.json",
+      "scope": "Real-world agentic workplace automation across Notion, Slack, Google Workspace, Jira/Confluence, Excel/Office docs, Stripe billing, CRM, scheduling, BI dashboards, and visual workflow orchestration (n8n/Activepieces).",
+      "trigger_keywords": [
+        "office",
+        "excel",
+        "spreadsheet",
+        "notion",
+        "slack",
+        "gmail",
+        "calendar",
+        "workspace",
+        "jira",
+        "confluence",
+        "atlassian",
+        "linear",
+        "stripe",
+        "billing",
+        "invoice",
+        "crm",
+        "sales",
+        "hubspot",
+        "n8n",
+        "workflow",
+        "zapier",
+        "bi",
+        "metabase",
+        "schedule",
+        "办公",
+        "表格",
+        "邮件",
+        "日程",
+        "飞书",
+        "知识库",
+        "工单",
+        "财务",
+        "发票",
+        "报销",
+        "周报",
+        "客户管理"
+      ],
+      "tool_count": 25,
+      "official_count": 21,
+      "community_count": 4,
+      "tool_ids": [
+        "echarts",
+        "duckdb",
+        "polars",
+        "docling",
+        "typst",
+        "n8n",
+        "context7-mcp",
+        "twenty-crm",
+        "metabase",
+        "cal-com",
+        "github-mcp-server",
+        "activepieces",
+        "mcp-atlassian",
+        "exa-mcp-server",
+        "notion-mcp-server",
+        "excel-mcp-server",
+        "google-workspace-mcp",
+        "tavily-mcp",
+        "stripe-agent-toolkit",
+        "slack-mcp-server",
+        "sentry-mcp",
+        "edgartools",
+        "dbt-mcp",
+        "excalidraw",
+        "mermaid-cli"
+      ]
+    },
+    {
+      "id": "quant-science",
+      "name": "Quant Finance, Equity Research & Scientific Computing",
+      "zh_name": "量化金融、财报投研与科学计算",
+      "file": "references/registry/domains/quant-science.json",
+      "scope": "SEC EDGAR 10-K/XBRL financial filings, market data APIs (OpenBB/yfinance/CCXT/Alpaca), event-driven and vectorized backtesting engines (NautilusTrader/Lean/VectorBT), multi-agent research, operations research (OR-Tools), and cheminformatics/astrophysics.",
+      "trigger_keywords": [
+        "finance",
+        "quant",
+        "stock",
+        "trading",
+        "backtest",
+        "sec",
+        "edgar",
+        "10-k",
+        "xbrl",
+        "earnings",
+        "portfolio",
+        "crypto",
+        "exchange",
+        "alpaca",
+        "ccxt",
+        "openbb",
+        "hedge",
+        "optimization",
+        "milp",
+        "vrp",
+        "or-tools",
+        "chemistry",
+        "rdkit",
+        "astronomy",
+        "金融",
+        "量化",
+        "股票",
+        "回测",
+        "财报",
+        "年报",
+        "研报",
+        "交易",
+        "排班",
+        "路径优化",
+        "运筹"
+      ],
+      "tool_count": 18,
+      "official_count": 16,
+      "community_count": 2,
+      "tool_ids": [
+        "python-numpy-scipy",
+        "echarts",
+        "duckdb",
+        "polars",
+        "trading-agents",
+        "openbb",
+        "ai-hedge-fund",
+        "ccxt",
+        "nautilus-trader",
+        "yfinance",
+        "quantconnect-lean",
+        "google-or-tools",
+        "vectorbt",
+        "astropy",
+        "rdkit",
+        "edgartools",
+        "alpaca-mcp-server",
+        "mujoco"
+      ]
+    },
+    {
+      "id": "mobile-desktop",
+      "name": "Mobile Apps & Lightweight Desktop",
+      "zh_name": "移动端 App 与轻量桌面端",
+      "file": "references/registry/domains/mobile-desktop.json",
+      "scope": "Cross-platform mobile apps (Expo/React Native, Flutter, Capacitor), lightweight Rust/Go desktop shells (Tauri, Wails, Electron), mobile E2E UI automation (Maestro), and iOS/Android agent MCP bridges (Mobile MCP, XcodeBuildMCP).",
+      "trigger_keywords": [
+        "mobile",
+        "ios",
+        "android",
+        "app",
+        "flutter",
+        "react-native",
+        "expo",
+        "capacitor",
+        "desktop",
+        "tauri",
+        "electron",
+        "wails",
+        "xcode",
+        "simulator",
+        "emulator",
+        "maestro",
+        "手机",
+        "移动端",
+        "桌面端",
+        "安装包",
+        "客户端",
+        "模拟器",
+        "真机测试",
+        "跨端"
+      ],
+      "tool_count": 11,
+      "official_count": 9,
+      "community_count": 2,
+      "tool_ids": [
+        "flutter",
+        "electron",
+        "tauri",
+        "expo",
+        "wails",
+        "capacitor",
+        "maestro",
+        "mobile-mcp",
+        "mobile-build-mcp",
+        "react-native-cli",
+        "rive-wasm"
+      ]
+    },
+    {
+      "id": "db-cloud",
+      "name": "Databases, Backend & Cloud Infrastructure",
+      "zh_name": "数据库、后端与云基础设施",
+      "file": "references/registry/domains/db-cloud.json",
+      "scope": "Production SQL/NoSQL/OLAP databases and tuning MCPs (Postgres MCP Pro, Supabase, Neon, ClickHouse, Redis, Prisma, dbt) plus cloud IaC & container ops (AWS MCP, Cloudflare MCP, Terraform MCP, Kubernetes MCP, Docker MCP Gateway).",
+      "trigger_keywords": [
+        "database",
+        "postgres",
+        "sql",
+        "supabase",
+        "neon",
+        "prisma",
+        "orm",
+        "clickhouse",
+        "redis",
+        "dbt",
+        "cloud",
+        "aws",
+        "cloudflare",
+        "workers",
+        "terraform",
+        "iac",
+        "kubernetes",
+        "k8s",
+        "docker",
+        "migration",
+        "schema",
+        "index",
+        "数据库",
+        "慢查询",
+        "建表",
+        "迁移",
+        "云部署",
+        "边缘计算",
+        "容器",
+        "运维"
+      ],
+      "tool_count": 21,
+      "official_count": 20,
+      "community_count": 1,
+      "tool_ids": [
+        "fastapi",
+        "redis-celery",
+        "duckdb",
+        "metabase",
+        "stripe-agent-toolkit",
+        "prisma-orm",
+        "aws-mcp",
+        "cloudflare-mcp",
+        "postgres-mcp-pro",
+        "supabase-mcp",
+        "docker-mcp-gateway",
+        "kubernetes-mcp",
+        "terraform-mcp",
+        "clickhouse-mcp",
+        "neon-mcp",
+        "redis-mcp",
+        "dbt-mcp",
+        "trivy",
+        "grafana-k6",
+        "grype",
+        "checkov"
+      ]
+    },
+    {
+      "id": "design-creative",
+      "name": "Visual Design, Generative Media & Diagrams",
+      "zh_name": "视觉设计、生图与图表创作",
+      "file": "references/registry/domains/design-creative.json",
+      "scope": "Design-to-code Figma context extraction, open-source UI prototyping (Penpot), node-based diffusion image workflows (ComfyUI), background removal (Rembg), vector/SVG optimization (SVGO), interactive animations (Rive), and diagram-as-code (Excalidraw/Mermaid).",
+      "trigger_keywords": [
+        "figma",
+        "design",
+        "ui",
+        "ux",
+        "prototype",
+        "penpot",
+        "comfyui",
+        "diffusion",
+        "image",
+        "rembg",
+        "matting",
+        "svg",
+        "svgo",
+        "vector",
+        "rive",
+        "excalidraw",
+        "mermaid",
+        "diagram",
+        "设计稿",
+        "生图",
+        "抠图",
+        "去背景",
+        "架构图",
+        "流程图",
+        "矢量图",
+        "动效",
+        "白板"
+      ],
+      "tool_count": 11,
+      "official_count": 10,
+      "community_count": 1,
+      "tool_ids": [
+        "ffmpeg",
+        "sharp",
+        "typst",
+        "comfyui",
+        "excalidraw",
+        "penpot",
+        "rembg",
+        "svgo",
+        "figma-context-mcp",
+        "mermaid-cli",
+        "rive-wasm"
+      ]
+    },
+    {
+      "id": "sec-qa",
+      "name": "Security Auditing, Load Testing & QA Gates",
+      "zh_name": "安全审计、压测与质量门禁",
+      "file": "references/registry/domains/sec-qa.json",
+      "scope": "Static application security testing (Semgrep), secret scanning (Gitleaks), container/SBOM/IaC vulnerability scanners (Trivy, Grype, Checkov), DAST/template pentesting (Nuclei, OWASP ZAP), and programmable load/stress testing (k6, Locust).",
+      "trigger_keywords": [
+        "security",
+        "sast",
+        "dast",
+        "vulnerability",
+        "cve",
+        "sbom",
+        "secret",
+        "leak",
+        "pentest",
+        "semgrep",
+        "trivy",
+        "nuclei",
+        "gitleaks",
+        "checkov",
+        "grype",
+        "zap",
+        "load-test",
+        "stress-test",
+        "k6",
+        "locust",
+        "qa",
+        "audit",
+        "安全审计",
+        "漏洞扫描",
+        "密钥泄漏",
+        "压测",
+        "并发测试",
+        "合规",
+        "渗透"
+      ],
+      "tool_count": 12,
+      "official_count": 12,
+      "community_count": 0,
+      "tool_ids": [
+        "playwright",
+        "maestro",
+        "trivy",
+        "nuclei",
+        "grafana-k6",
+        "gitleaks",
+        "locust",
+        "semgrep",
+        "owasp-zap",
+        "grype",
+        "checkov",
+        "wokwi-cli"
+      ]
+    },
+    {
+      "id": "hw-robotics",
+      "name": "Hardware, PCB, Embedded & Robotics Sim",
+      "zh_name": "硬件、PCB、嵌入式与机器人仿真",
+      "file": "references/registry/domains/hw-robotics.json",
+      "scope": "Electronic schematic & PCB layout automation (KiCad + KiCAD MCP), MCU firmware toolchains (PlatformIO, ESP-IDF, Wokwi CI), robotics middleware (ROS 2 + ROS MCP), physics simulation (MuJoCo, Isaac Lab), and embodied AI datasets/policies (LeRobot).",
+      "trigger_keywords": [
+        "hardware",
+        "pcb",
+        "kicad",
+        "schematic",
+        "embedded",
+        "firmware",
+        "esp32",
+        "arduino",
+        "stm32",
+        "platformio",
+        "esp-idf",
+        "wokwi",
+        "robot",
+        "robotics",
+        "ros2",
+        "mujoco",
+        "isaac",
+        "lerobot",
+        "sim",
+        "urdf",
+        "actuator",
+        "硬件",
+        "电路板",
+        "原理图",
+        "单片机",
+        "嵌入式",
+        "固件",
+        "机器人",
+        "具身智能",
+        "物理仿真"
+      ],
+      "tool_count": 12,
+      "official_count": 9,
+      "community_count": 3,
+      "tool_ids": [
+        "sculta",
+        "openscad",
+        "lerobot",
+        "esp-idf",
+        "mujoco",
+        "platformio",
+        "isaac-lab",
+        "ros2",
+        "kicad-mcp-server",
+        "kicad",
+        "ros-mcp-server",
+        "wokwi-cli"
       ]
     }
   ],
@@ -670,6 +1162,180 @@
         "qdrant"
       ],
       "why_not_keywords": "本地部署需按硬件与并发量在 Ollama/llama.cpp/vLLM 与 LanceDB/XERJ/Qdrant 间精准选型。"
+    },
+    {
+      "id": "office-knowledge-crm-automation",
+      "intent_zh": "打通办公软件（Excel/Notion/Slack/Gmail/Jira/Stripe）实现周报、对账与工单自动化",
+      "intent_en": "Automate office ops across Excel, Notion, Slack, Gmail, Jira, and Stripe billing",
+      "user_symptom_examples": [
+        "每周都要翻 Slack 聊天、Jira 工单和 Excel 财务表拼一份周报发到 Notion",
+        "把客户邮件里的发票和付款状态自动同步到 CRM 与财务 Excel 且保留原有公式",
+        "Automate weekly ops digests from Slack + Jira into Notion and update formula-heavy Excel sheets"
+      ],
+      "primary_tools": [
+        "notion-mcp-server",
+        "excel-mcp-server",
+        "slack-mcp-server",
+        "mcp-atlassian",
+        "n8n"
+      ],
+      "community_accelerators": [
+        "google-workspace-mcp"
+      ],
+      "companion_ops": [
+        "stripe-agent-toolkit",
+        "metabase"
+      ],
+      "why_not_keywords": "用户说“做周报/整理表格/对账”通常不会提 MCP，纯文本处理会把带公式的 Excel 搞坏成 CSV，且缺乏可靠定时调度。"
+    },
+    {
+      "id": "equity-research-quant-backtest",
+      "intent_zh": "上市公司财报精析（SEC 10-K/XBRL）、多因子回测与运筹优化求解",
+      "intent_en": "SEC 10-K/XBRL financial analysis, look-ahead-free quant backtesting, and operations research",
+      "user_symptom_examples": [
+        "抓取美股过去五年年报利润表和现金流做估值对比，不要 OCR 乱码数字",
+        "回测一个高频或跨交易所量化策略，既要快又要避免未来函数和忽略滑点",
+        "Pull official 10-K financials, run fast parameter sweeps, and validate tick-accurate backtests"
+      ],
+      "primary_tools": [
+        "edgartools",
+        "openbb",
+        "vectorbt",
+        "nautilus-trader"
+      ],
+      "community_accelerators": [
+        "trading-agents",
+        "ai-hedge-fund"
+      ],
+      "companion_ops": [
+        "ccxt",
+        "yfinance",
+        "google-or-tools"
+      ],
+      "why_not_keywords": "直接让 LLM 读 PDF 财报容易把表格行错位，用普通 Pandas 写回测极易引入未来函数，必须路由到 XBRL 引擎与事件驱动回测框架。"
+    },
+    {
+      "id": "mobile-lightweight-desktop-shipping",
+      "intent_zh": "跨平台 iOS/Android App 开发、轻量桌面客户端打包与真机/模拟器自动回归验收",
+      "intent_en": "Cross-platform mobile apps, lightweight (<10MB) desktop shells, and automated simulator E2E",
+      "user_symptom_examples": [
+        "把现有的 React 网页打包成体积小、不吃内存的 Mac/Windows 桌面小工具",
+        "用 React 或跨端方案发一个 iOS+Android App，并让 AI 在模拟器里自动点按回归测试",
+        "Package a web app into a tiny desktop binary or build + E2E test an iOS/Android app"
+      ],
+      "primary_tools": [
+        "tauri",
+        "expo",
+        "flutter",
+        "maestro"
+      ],
+      "community_accelerators": [
+        "mobile-mcp",
+        "mobile-build-mcp"
+      ],
+      "companion_ops": [
+        "capacitor",
+        "wails"
+      ],
+      "why_not_keywords": "用户只说“打包桌面客户端”，LLM 默认推 200MB 的 Electron；移动端验收若不配合 Maestro/Mobile MCP 极易漏测真机交互。"
+    },
+    {
+      "id": "postgres-cloud-safe-ops",
+      "intent_zh": "生产数据库慢查询调优、分支安全迁移（DB Branching）与云基础设施排障",
+      "intent_en": "Postgres slow-query tuning, copy-on-write DB branch migrations, and cloud IaC/K8s troubleshooting",
+      "user_symptom_examples": [
+        "线上 Postgres 突然很慢、接口超时，怎么安全查执行计划和索引又不影响生产",
+        "想让 AI 改表结构跑迁移，但怕直接把线上数据库搞崩",
+        "Diagnose slow Postgres queries safely and test schema migrations on an isolated DB branch"
+      ],
+      "primary_tools": [
+        "postgres-mcp-pro",
+        "neon-mcp",
+        "supabase-mcp",
+        "prisma-orm"
+      ],
+      "community_accelerators": [
+        "kubernetes-mcp"
+      ],
+      "companion_ops": [
+        "terraform-mcp",
+        "cloudflare-mcp",
+        "docker-mcp-gateway"
+      ],
+      "why_not_keywords": "用户描述“数据库卡/怕改崩表”时，盲跑裸 SQL 或直接 `ALTER TABLE` 风险极高，必须路由到只读分析 + 分支演练 MCP。"
+    },
+    {
+      "id": "design-to-code-visual-pipeline",
+      "intent_zh": "Figma 设计稿像素级还原、本地可控生图（ComfyUI）、批量抠图与代码化架构图",
+      "intent_en": "Pixel-accurate Figma-to-code, controllable local diffusion (ComfyUI), batch matting, and diagram-as-code",
+      "user_symptom_examples": [
+        "给了一个 Figma 链接要 1:1 还原成前端页面，光靠截图总是间距颜色对不上",
+        "批量给几百张电商商品图去背景抠成透明 PNG，再把 SVG 图标体积压小",
+        "Convert Figma specs accurately to code, batch-remove image backgrounds, and optimize SVGs"
+      ],
+      "primary_tools": [
+        "figma-context-mcp",
+        "comfyui",
+        "rembg",
+        "svgo"
+      ],
+      "community_accelerators": [],
+      "companion_ops": [
+        "excalidraw",
+        "mermaid-cli",
+        "rive-wasm"
+      ],
+      "why_not_keywords": "仅传截图给 LLM 写页面必然出现间距与色值偏差；批量透明抠图与 SVG 瘦身必须走专用神经抠图与优化 CLI。"
+    },
+    {
+      "id": "devsecops-loadtest-ci-gate",
+      "intent_zh": "上线前代码安全审计、防密钥泄漏、容器漏洞扫描与高并发压测门禁",
+      "intent_en": "Pre-release SAST code audit, secret-leak prevention, container CVE scan, and API load-testing gates",
+      "user_symptom_examples": [
+        "开源发布仓库和上线高并发接口前，怕里面不小心带了 API Key、安全漏洞或者大流量扛不住",
+        "给 AI 写的代码加一道自动化安全与并发压测 CI 门禁",
+        "Block leaked secrets, audit AI-written code for SQLi/XSS, scan containers, and load-test APIs before launch"
+      ],
+      "primary_tools": [
+        "semgrep",
+        "gitleaks",
+        "trivy",
+        "grafana-k6"
+      ],
+      "community_accelerators": [],
+      "companion_ops": [
+        "checkov",
+        "locust",
+        "nuclei"
+      ],
+      "why_not_keywords": "靠人工肉眼 diff 或正则 grep 查密钥和漏洞极易漏报，且单线程脚本测不出真实的 P99 并发拐点。"
+    },
+    {
+      "id": "hardware-pcb-robotics-loop",
+      "intent_zh": "电路原理图与 PCB 规则检查、单片机固件无硬件 CI 仿真与 ROS 2 机器人物理仿真",
+      "intent_en": "KiCad PCB DRC/Gerber automation, hardware-free MCU CI simulation, and ROS 2 / MuJoCo robotics sim",
+      "user_symptom_examples": [
+        "画完电路板总怕漏检查封装和 DRC，想自动出工厂 Gerber，单片机代码没板子怎么在 CI 里测",
+        "训练机械臂抓取策略或做多传感器机器人导航，需要精准接触物理仿真",
+        "Automate KiCad DRC/Gerber exports, simulate ESP32 firmware without boards, or run contact-accurate robot RL"
+      ],
+      "primary_tools": [
+        "kicad",
+        "platformio",
+        "wokwi-cli",
+        "mujoco",
+        "ros2"
+      ],
+      "community_accelerators": [
+        "kicad-mcp-server",
+        "ros-mcp-server"
+      ],
+      "companion_ops": [
+        "lerobot",
+        "isaac-lab",
+        "esp-idf"
+      ],
+      "why_not_keywords": "硬件与嵌入式开发最怕手点 GUI 漏文件或无板子靠脑内干跑，必须接入 headless CLI、虚拟仿真与专业物理引擎。"
     }
   ],
   "decision_trees": [
@@ -895,6 +1561,150 @@
           "reason_zh": "强硬件虚拟化隔离；本地无守护进程/路径受限沙箱可选社区 `strands-box` 或 `kern`"
         }
       ]
+    },
+    {
+      "category_zh": "桌面端与移动端跨平台四选一消歧",
+      "category_en": "Mobile & Desktop Framework Disambiguation",
+      "question_zh": "目标平台、安装包体积预算与团队主力语言是什么？",
+      "question_en": "What are your target platforms, binary size budget, and primary team language?",
+      "branches": [
+        {
+          "condition_zh": "超轻量桌面端（<10MB，低内存）+ 前端 UI + Rust 系统能力",
+          "condition_en": "Tiny (<10MB) low-RAM desktop app with Web UI + Rust backend",
+          "pick": "tauri",
+          "origin": "official",
+          "reason_zh": "复用系统原生 WebView，彻底告别 Electron 200MB 臃肿体积"
+        },
+        {
+          "condition_zh": "Go 语言后端/运维工具需要打包单文件跨平台桌面 UI",
+          "condition_en": "Go backend/CLI tool wrapped into a single-binary desktop UI",
+          "pick": "wails",
+          "origin": "official",
+          "reason_zh": "Go 方法直接绑定前端，无需引入 Node.js 进程通信"
+        },
+        {
+          "condition_zh": "React/TS 团队快速发 iOS + Android App 并需要云构建与热更新",
+          "condition_en": "React/TS team shipping iOS + Android fast with cloud builds & OTA",
+          "pick": "expo",
+          "origin": "official",
+          "reason_zh": "React Native 官方托管工作流，免手配 Xcode/Gradle 原生桥接"
+        },
+        {
+          "condition_zh": "全端像素级一致高帧率自绘 UI（iOS/Android/桌面/Web）",
+          "condition_en": "Consistent 60/120fps custom UI across mobile, desktop, and web",
+          "pick": "flutter",
+          "origin": "official",
+          "reason_zh": "Skia/Impeller 自绘引擎，跨端视觉完全一致"
+        }
+      ]
+    },
+    {
+      "category_zh": "金融投研与量化回测四选一消歧",
+      "category_en": "Finance & Quant Stack Disambiguation",
+      "question_zh": "任务侧重官方财报提取、快速因子扫描、还是实盘级撮合仿真？",
+      "question_en": "Do you need official SEC filings, rapid parameter sweeps, or tick-accurate live-identical backtesting?",
+      "branches": [
+        {
+          "condition_zh": "精准提取美股官方 10-K/10-Q 三大财务报表与 XBRL 数据",
+          "condition_en": "Exact SEC 10-K/10-Q XBRL financial statements without PDF OCR",
+          "pick": "edgartools",
+          "origin": "official",
+          "reason_zh": "直读官方结构化 XBRL，彻底杜绝 PDF 表格错位"
+        },
+        {
+          "condition_zh": "秒级扫描上万组因子/指标参数网格组合",
+          "condition_en": "Sweep thousands of strategy parameters in seconds",
+          "pick": "vectorbt",
+          "origin": "official",
+          "reason_zh": "Numba 矢量化加速，适合前期大规模策略筛选"
+        },
+        {
+          "condition_zh": "高频/订单簿事件驱动回测，要求零未来函数且回测实盘同构",
+          "condition_en": "Tick-level event-driven backtest identical to live execution",
+          "pick": "nautilus-trader",
+          "origin": "official",
+          "reason_zh": "Rust 原生确定性事件引擎，杜绝滑点与未来函数偏差"
+        },
+        {
+          "condition_zh": "员工排班、物流路径（VRP）或带硬约束的组合优化求解",
+          "condition_en": "Workforce scheduling, vehicle routing (VRP), or MILP/CP-SAT",
+          "pick": "google-or-tools",
+          "origin": "official",
+          "reason_zh": "工业级运筹优化求解器，数学保证可行解与最优界"
+        }
+      ]
+    },
+    {
+      "category_zh": "数据库运维与云部署四选一消歧",
+      "category_en": "Database & Cloud Ops Disambiguation",
+      "question_zh": "当前是排查慢查询、演练高危表迁移、查亿级日志还是管理云资源？",
+      "question_en": "Are you tuning slow queries, testing risky migrations, querying billion-row logs, or managing cloud IaC?",
+      "branches": [
+        {
+          "condition_zh": "Postgres 慢查询诊断、EXPLAIN 执行计划分析与安全索引推荐",
+          "condition_en": "Postgres slow query EXPLAIN analysis & safe index tuning",
+          "pick": "postgres-mcp-pro",
+          "origin": "official",
+          "reason_zh": "内置只读受限模式与 DBA 级索引建议算法"
+        },
+        {
+          "condition_zh": "让 Agent 在克隆数据库分支上演练高危 SQL 迁移再合入主库",
+          "condition_en": "Test risky schema migrations on an instant Postgres branch",
+          "pick": "neon-mcp",
+          "origin": "official",
+          "reason_zh": "秒级写时复制分支，零风险验证 DDL 迁移"
+        },
+        {
+          "condition_zh": "亿级埋点事件/监控日志的毫秒级 OLAP 聚合分析",
+          "condition_en": "Sub-second OLAP aggregations over billion-row event tables",
+          "pick": "clickhouse-mcp",
+          "origin": "official",
+          "reason_zh": "列式引擎服务端直接聚合，避免拖垮本地内存"
+        },
+        {
+          "condition_zh": "安全隔离本地运行的十几个第三方 MCP 服务与密钥",
+          "condition_en": "Sandbox multiple third-party MCP servers & centralize secrets",
+          "pick": "docker-mcp-gateway",
+          "origin": "official",
+          "reason_zh": "容器级权限隔离，防供应链投毒与密钥明文泄漏"
+        }
+      ]
+    },
+    {
+      "category_zh": "上线前安全审计与压测四选一消歧",
+      "category_en": "Security & Load Testing Disambiguation",
+      "question_zh": "你想拦截哪类风险：代码逻辑漏洞、密钥泄漏、容器依赖 CVE 还是高并发崩溃？",
+      "question_en": "Which release risk are you gating: code SAST, leaked secrets, container CVEs, or high-concurrency crashes?",
+      "branches": [
+        {
+          "condition_zh": "审计 AI 或人工代码中的 SQLi/XSS/SSRF 等语义安全漏洞",
+          "condition_en": "Semantic SAST audit for SQLi/XSS/SSRF across 30+ languages",
+          "pick": "semgrep",
+          "origin": "official",
+          "reason_zh": "语义 AST/污点分析，远胜脆弱正则"
+        },
+        {
+          "condition_zh": "阻断 API Key、Token 或私钥意外提交到 Git 历史",
+          "condition_en": "Block hardcoded API keys & secrets in Git pre-commit/CI",
+          "pick": "gitleaks",
+          "origin": "official",
+          "reason_zh": "毫秒级全历史扫描，开源发布必备第一道门禁"
+        },
+        {
+          "condition_zh": "扫描 Docker 镜像、依赖锁文件 CVE 及生成 SBOM 合规清单",
+          "condition_en": "Scan containers, lockfiles, IaC misconfigs & generate SBOMs",
+          "pick": "trivy",
+          "origin": "official",
+          "reason_zh": "一站式覆盖镜像、依赖与云配置漏洞"
+        },
+        {
+          "condition_zh": "高并发 API 压测、定位 P99 延迟拐点与 CI 性能门禁",
+          "condition_en": "High-concurrency API load testing & CI latency thresholds",
+          "pick": "grafana-k6",
+          "origin": "official",
+          "reason_zh": "Go 引擎 + JS 脚本，轻松压出真实并发瓶颈"
+        }
+      ]
     }
   ],
   "micro_catalog": [
@@ -979,7 +1789,8 @@
       "type": "cli",
       "domains": [
         "web-av",
-        "agent-ops"
+        "agent-ops",
+        "design-creative"
       ],
       "summary": "音视频转码、无损剪辑拼接、滤镜处理、抽帧与多轨混音自动化"
     },
@@ -1013,7 +1824,8 @@
       "domains": [
         "data-docs",
         "agent-ops",
-        "3d-game"
+        "3d-game",
+        "quant-science"
       ],
       "summary": "向量化数值计算、线性代数、信号处理、统计建模与最优化求解"
     },
@@ -1024,7 +1836,8 @@
       "type": "library",
       "domains": [
         "agent-ops",
-        "web-av"
+        "web-av",
+        "db-cloud"
       ],
       "summary": "快速构建高性能异步 Python Web API、模型推理网关与自动 OpenAPI 文档服务"
     },
@@ -1034,7 +1847,8 @@
       "origin": "official",
       "type": "infra",
       "domains": [
-        "agent-ops"
+        "agent-ops",
+        "db-cloud"
       ],
       "summary": "分布式异步任务队列、耗时渲染/AI 推理作业调度、重试与状态缓存"
     },
@@ -1056,7 +1870,8 @@
       "type": "mcp",
       "domains": [
         "3d-game",
-        "agent-ops"
+        "agent-ops",
+        "hw-robotics"
       ],
       "summary": "专为 AI Agent 设计的 ~1.7MB 纯 Rust 无头 3D 多面体/CAD 建模引擎（支持 CLI、WASM 与 900-token"
     },
@@ -1194,7 +2009,9 @@
       "type": "library",
       "domains": [
         "web-av",
-        "data-docs"
+        "data-docs",
+        "office-biz",
+        "quant-science"
       ],
       "summary": "企业级开源数据可视化图表库，内置数十种统计图表、大屏地图、大数据采样与交互联动"
     },
@@ -1260,7 +2077,8 @@
       "type": "library",
       "domains": [
         "web-av",
-        "dev-infra"
+        "dev-infra",
+        "design-creative"
       ],
       "summary": "基于 libvips 的 Node.js 高性能流式图像处理库，比传统方案快 4-5 倍且内存占用极低"
     },
@@ -1347,7 +2165,8 @@
       "type": "cli",
       "domains": [
         "3d-game",
-        "dev-infra"
+        "dev-infra",
+        "hw-robotics"
       ],
       "summary": "老牌声明式脚本参数化实体 CAD 编译器，支持命令行批量传参编译 STL/3MF/DXF 工程件"
     },
@@ -1474,7 +2293,10 @@
       "type": "cli",
       "domains": [
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "quant-science",
+        "db-cloud",
+        "office-biz"
       ],
       "summary": "进程内高性能列式分析型数据库，无需建库即可直接用 SQL 秒级查询 GB 级 Parquet/CSV/JSON/远程 S3"
     },
@@ -1485,7 +2307,9 @@
       "type": "library",
       "domains": [
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "quant-science",
+        "office-biz"
       ],
       "summary": "Rust 编写的多线程列式 DataFrame 引擎，支持惰性查询优化（LazyFrame）与流式处理超内存大表"
     },
@@ -1496,7 +2320,8 @@
       "type": "cli",
       "domains": [
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "office-biz"
       ],
       "summary": "IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON"
     },
@@ -1518,7 +2343,9 @@
       "type": "cli",
       "domains": [
         "data-docs",
-        "web-av"
+        "web-av",
+        "design-creative",
+        "office-biz"
       ],
       "summary": "Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书"
     },
@@ -1572,7 +2399,8 @@
       "type": "cli",
       "domains": [
         "dev-infra",
-        "web-av"
+        "web-av",
+        "sec-qa"
       ],
       "summary": "微软官方跨浏览器自动化与 E2E 测试框架（Chromium/Firefox/WebKit），支持自动等待、网络拦截与追踪录像"
     },
@@ -2322,6 +3150,873 @@
         "agent-ops"
       ],
       "summary": "仅 0.3B 参数、支持 16 种语言与 8 种音色的超实时多语种开源语音合成模型（Mac/PC 本地流畅运行）"
+    },
+    {
+      "id": "n8n",
+      "tool": "n8n",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "summary": "支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎"
+    },
+    {
+      "id": "context7-mcp",
+      "tool": "Context7 MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "为编码 Agent 实时注入最新版开源库与框架官方文档的 MCP 服务"
+    },
+    {
+      "id": "twenty-crm",
+      "tool": "Twenty CRM",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "office-biz"
+      ],
+      "summary": "面向 AI 时代设计的开源现代化 CRM（Salesforce 开源替代），提供完整 GraphQL/REST API"
+    },
+    {
+      "id": "metabase",
+      "tool": "Metabase",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "data-docs",
+        "db-cloud"
+      ],
+      "summary": "开箱即用的开源商业智能（BI）与嵌入式报表看板平台"
+    },
+    {
+      "id": "cal-com",
+      "tool": "Cal.com",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "office-biz"
+      ],
+      "summary": "开源可编程日程预约与会议排期基础设施（Calendly 开源替代）"
+    },
+    {
+      "id": "github-mcp-server",
+      "tool": "GitHub Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "GitHub 官方 MCP 服务：原生操作 PR、Issue、Code Scanning、Actions 日志与仓库检索"
+    },
+    {
+      "id": "activepieces",
+      "tool": "Activepieces",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "summary": "内置 ~400 个企业 SaaS MCP 连接器的开源 AI 工作流与 Agent 自动化平台"
+    },
+    {
+      "id": "mcp-atlassian",
+      "tool": "Atlassian MCP (Jira & Confluence)",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "summary": "支持 Cloud 与 Server/Data Center 的 Jira 工单与 Confluence 知识库 MCP 服务"
+    },
+    {
+      "id": "exa-mcp-server",
+      "tool": "Exa Search MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs"
+      ],
+      "summary": "面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务"
+    },
+    {
+      "id": "notion-mcp-server",
+      "tool": "Notion Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "summary": "Notion 官方 MCP 服务：结构化读写页面、数据库条目、评论与全局知识库搜索"
+    },
+    {
+      "id": "excel-mcp-server",
+      "tool": "Excel MCP Server",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "data-docs"
+      ],
+      "summary": "无需安装 Microsoft Excel 即可让 Agent 创建工作簿、写公式、建透视表与图表的 MCP 服务"
+    },
+    {
+      "id": "google-workspace-mcp",
+      "tool": "Google Workspace MCP",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "summary": "一站式连接 Gmail、Calendar、Drive、Docs、Sheets、Slides 与 Tasks 的开源 MCP 服务"
+    },
+    {
+      "id": "tavily-mcp",
+      "tool": "Tavily Research MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs"
+      ],
+      "summary": "面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务"
+    },
+    {
+      "id": "stripe-agent-toolkit",
+      "tool": "Stripe Agent Toolkit & MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "db-cloud"
+      ],
+      "summary": "Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款"
+    },
+    {
+      "id": "slack-mcp-server",
+      "tool": "Slack MCP Server",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "summary": "无需繁琐管理员审批即可检索频道历史、线程摘要与发送消息的 Slack MCP 服务"
+    },
+    {
+      "id": "sentry-mcp",
+      "tool": "Sentry Agent Toolkit & MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "Sentry 官方 Agent 工具包与 MCP：直连线上报错堆栈、Trace 与自动根因排查"
+    },
+    {
+      "id": "trading-agents",
+      "tool": "TradingAgents",
+      "origin": "community",
+      "type": "framework",
+      "domains": [
+        "quant-science",
+        "agent-ops"
+      ],
+      "summary": "模拟真实投研机构多角色（基本面/情绪/技术/风控/交易员）辩论协作的金融多 Agent 框架"
+    },
+    {
+      "id": "openbb",
+      "tool": "OpenBB Platform",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "summary": "面向分析师、量化与 AI Agent 的开源金融数据统一接入与投研终端平台"
+    },
+    {
+      "id": "ai-hedge-fund",
+      "tool": "AI Hedge Fund",
+      "origin": "community",
+      "type": "framework",
+      "domains": [
+        "quant-science",
+        "agent-ops"
+      ],
+      "summary": "内置多风格价值/成长/量化投资分析师 Agent 与组合风控模拟的开源投研框架"
+    },
+    {
+      "id": "ccxt",
+      "tool": "CCXT",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "quant-science"
+      ],
+      "summary": "统一封装 100+ 加密交易所与预测市场行情、订单簿与交易接口的行业标准库"
+    },
+    {
+      "id": "nautilus-trader",
+      "tool": "NautilusTrader",
+      "origin": "official",
+      "type": "engine",
+      "domains": [
+        "quant-science",
+        "dev-infra"
+      ],
+      "summary": "Rust 原生高性能确定性事件驱动量化回测与实盘同构交易引擎"
+    },
+    {
+      "id": "yfinance",
+      "tool": "yfinance",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "summary": "零 API Key 快速拉取全球股票/ETF 历史行情、分红拆股与基础财务数据的 Python 库"
+    },
+    {
+      "id": "quantconnect-lean",
+      "tool": "QuantConnect LEAN",
+      "origin": "official",
+      "type": "engine",
+      "domains": [
+        "quant-science"
+      ],
+      "summary": "支持股票/期货/期权/外汇/加密多资产的开源机构级算法交易与回测引擎（Python/C#）"
+    },
+    {
+      "id": "google-or-tools",
+      "tool": "Google OR-Tools",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "summary": "Google 开源运筹优化求解器套件：线性规划、整数规划（CP-SAT）、排班与车辆路径（VRP）"
+    },
+    {
+      "id": "vectorbt",
+      "tool": "VectorBT",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "summary": "基于 Numba/NumPy 的超高速矢量化策略回测与上万组参数网格搜索库"
+    },
+    {
+      "id": "astropy",
+      "tool": "Astropy",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "summary": "天文学与天体物理核心 Python 库：天球坐标转换、FITS 图像读写与物理量纲计算"
+    },
+    {
+      "id": "rdkit",
+      "tool": "RDKit",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "data-docs"
+      ],
+      "summary": "开源化学信息学与分子计算标准库：SMILES 解析、分子指纹、相似度与 2D/3D 构象生成"
+    },
+    {
+      "id": "edgartools",
+      "tool": "EdgarTools (SEC EDGAR)",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "office-biz",
+        "data-docs"
+      ],
+      "summary": "直接解析美国 SEC EDGAR 10-K/10-Q/8-K 财报、XBRL 三大财务报表与内部人交易的 Python 库"
+    },
+    {
+      "id": "alpaca-mcp-server",
+      "tool": "Alpaca Official Trading MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "quant-science",
+        "agent-ops"
+      ],
+      "summary": "Alpaca 官方 MCP 服务：支持美股/ETF/期权/加密模拟盘与实盘行情查询及下单"
+    },
+    {
+      "id": "flutter",
+      "tool": "Flutter",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "web-av"
+      ],
+      "summary": "Google 开源单代码库跨平台 UI 框架，一套代码编译高性能原生 iOS/Android/桌面/Web 应用"
+    },
+    {
+      "id": "electron",
+      "tool": "Electron",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "web-av"
+      ],
+      "summary": "基于 Chromium + Node.js 的成熟跨平台桌面应用框架（VS Code/Slack/Figma 同款底座）"
+    },
+    {
+      "id": "tauri",
+      "tool": "Tauri",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "dev-infra"
+      ],
+      "summary": "基于 Rust 后端 + 系统原生 WebView 的超轻量安全桌面与移动端应用框架（安装包 <10MB）"
+    },
+    {
+      "id": "expo",
+      "tool": "Expo (React Native)",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "web-av"
+      ],
+      "summary": "React Native 官方推荐全栈开发平台：零原生配置、云构建（EAS）与热更新"
+    },
+    {
+      "id": "wails",
+      "tool": "Wails",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop"
+      ],
+      "summary": "使用 Go 语言后端 + 任意前端框架构建单文件轻量桌面应用的框架"
+    },
+    {
+      "id": "capacitor",
+      "tool": "Capacitor",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "mobile-desktop",
+        "web-av"
+      ],
+      "summary": "将现有任意 Web 应用直接封装为可调用原生相机/推送/蓝牙的 iOS/Android 应用桥接层"
+    },
+    {
+      "id": "maestro",
+      "tool": "Maestro",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "mobile-desktop",
+        "sec-qa"
+      ],
+      "summary": "声明式 YAML 编写、自带抗抖动等待的现代化移动端（iOS/Android）与 Web E2E 自动化测试工具"
+    },
+    {
+      "id": "mobile-mcp",
+      "tool": "Mobile MCP",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "mobile-desktop",
+        "agent-ops"
+      ],
+      "summary": "让 AI Agent 直接查看屏幕、点击、滑动并操作 iOS 模拟器/Android 真机的 MCP 服务"
+    },
+    {
+      "id": "mobile-build-mcp",
+      "tool": "MobileBuildMCP (XcodeBuildMCP)",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "mobile-desktop",
+        "agent-ops"
+      ],
+      "summary": "专为 iOS/macOS/Swift 开发打造的 Xcode 构建、测试、日志抓取与模拟器管理 MCP 服务"
+    },
+    {
+      "id": "react-native-cli",
+      "tool": "React Native CLI",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "mobile-desktop"
+      ],
+      "summary": "React Native 裸原生工作流官方 CLI，适用于深度定制 C++/Swift/Kotlin 原生模块的项目"
+    },
+    {
+      "id": "prisma-orm",
+      "tool": "Prisma ORM",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "db-cloud",
+        "web-av"
+      ],
+      "summary": "TypeScript 类型安全 ORM 与声明式数据库 Schema 迁移工具"
+    },
+    {
+      "id": "aws-mcp",
+      "tool": "AWS Official MCP Servers",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "agent-ops"
+      ],
+      "summary": "AWS 官方开源 MCP 套件：涵盖 CDK、云文档、成本分析、Bedrock、ECS/Lambda 与架构最佳实践"
+    },
+    {
+      "id": "cloudflare-mcp",
+      "tool": "Cloudflare Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "Cloudflare 官方产品级 MCP：管理 Workers、D1 数据库、R2 存储、KV、日志观测与 DNS"
+    },
+    {
+      "id": "postgres-mcp-pro",
+      "tool": "Postgres MCP Pro",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "自带只读安全模式、EXPLAIN 计划分析、索引调优与数据库健康巡检的专业 Postgres MCP"
+    },
+    {
+      "id": "supabase-mcp",
+      "tool": "Supabase Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "Supabase 官方 MCP：管理项目表结构、SQL 迁移、RLS 策略、Edge Functions 与类型生成"
+    },
+    {
+      "id": "docker-mcp-gateway",
+      "tool": "Docker MCP Gateway",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "Docker 官方容器化 MCP 网关：把各类 MCP 服务安全隔离在容器中并统一管理密钥与权限"
+    },
+    {
+      "id": "kubernetes-mcp",
+      "tool": "Kubernetes MCP Server",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra"
+      ],
+      "summary": "Kubernetes 集群排障与 Helm 管理 MCP 服务：查 Pod 日志、事件、资源配额与非破坏性诊断"
+    },
+    {
+      "id": "terraform-mcp",
+      "tool": "Terraform Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra"
+      ],
+      "summary": "HashiCorp 官方 Terraform MCP：实时查询最新 Provider Schema、官方模块文档与策略规范"
+    },
+    {
+      "id": "clickhouse-mcp",
+      "tool": "ClickHouse Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs"
+      ],
+      "summary": "ClickHouse 官方只读分析 MCP：秒级查询亿级事件日志、埋点分析与集群表结构"
+    },
+    {
+      "id": "neon-mcp",
+      "tool": "Neon Serverless Postgres MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "agent-ops"
+      ],
+      "summary": "Neon 官方无服务器 Postgres MCP：支持秒级数据库分支（Branching）安全测试迁移"
+    },
+    {
+      "id": "redis-mcp",
+      "tool": "Redis Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "agent-ops"
+      ],
+      "summary": "Redis 官方 MCP 服务：自然语言与结构化操作缓存、Streams、JSON 与向量检索索引"
+    },
+    {
+      "id": "dbt-mcp",
+      "tool": "dbt Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs",
+        "office-biz"
+      ],
+      "summary": "dbt 官方 MCP 服务：连接数仓血缘（Lineage）、指标语义层（Semantic Layer）与模型编译测试"
+    },
+    {
+      "id": "comfyui",
+      "tool": "ComfyUI",
+      "origin": "official",
+      "type": "engine",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "summary": "最强开源节点式扩散模型（Flux/SDXL/视频生成）图形与无头 API 推理工作流引擎"
+    },
+    {
+      "id": "excalidraw",
+      "tool": "Excalidraw",
+      "origin": "official",
+      "type": "app",
+      "domains": [
+        "design-creative",
+        "office-biz"
+      ],
+      "summary": "开源手绘风格虚拟白板与 JSON 驱动架构草图工具（支持导出干净 SVG/PNG）"
+    },
+    {
+      "id": "penpot",
+      "tool": "Penpot",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "summary": "原生基于 SVG 与 CSS Grid/Flexbox 的开源 UI/UX 协作设计平台（Figma 开源替代）"
+    },
+    {
+      "id": "rembg",
+      "tool": "Rembg",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "summary": "一行 CLI/Python 批量高精度去背景抠图工具（支持 BiRefNet/U2Net/IS-Net 透明 PNG 输出）"
+    },
+    {
+      "id": "svgo",
+      "tool": "SVGO",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "summary": "Node.js 矢量图 SVG 极致压缩与冗余元数据清理工具"
+    },
+    {
+      "id": "figma-context-mcp",
+      "tool": "Framelink Figma MCP",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "design-creative",
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "把 Figma 链接精准压缩为结构化布局树、间距、字体与颜色 Token 喂给编码 Agent 的 MCP 服务"
+    },
+    {
+      "id": "mermaid-cli",
+      "tool": "Mermaid CLI (mmdc)",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "design-creative",
+        "data-docs",
+        "office-biz"
+      ],
+      "summary": "将 Mermaid 文本图表一键无头渲染为高清 SVG/PNG/PDF 的官方命令行工具"
+    },
+    {
+      "id": "rive-wasm",
+      "tool": "Rive Runtime (Web/App)",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "design-creative",
+        "web-av",
+        "mobile-desktop"
+      ],
+      "summary": "支持状态机交互、极小体积的实时矢量 2D 动效运行时（Lottie 交互级升级替代）"
+    },
+    {
+      "id": "trivy",
+      "tool": "Trivy",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud",
+        "dev-infra"
+      ],
+      "summary": "一站式开源安全扫描器：覆盖容器镜像、依赖 CVE、IaC 错误配置、密钥泄漏与 SBOM 生成"
+    },
+    {
+      "id": "nuclei",
+      "tool": "Nuclei",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "summary": "基于全球社区上万条 YAML 模板的高速可定制漏洞与错误配置动态扫描引擎"
+    },
+    {
+      "id": "grafana-k6",
+      "tool": "Grafana k6",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra",
+        "db-cloud"
+      ],
+      "summary": "用现代 JavaScript 编写、Go 引擎高并发执行的开发者友好型接口压测与性能门禁工具"
+    },
+    {
+      "id": "gitleaks",
+      "tool": "Gitleaks",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "summary": "超高速 Git 仓库历史与提交前（Pre-commit）密钥、Token、私钥泄漏检测工具"
+    },
+    {
+      "id": "locust",
+      "tool": "Locust",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "summary": "用纯 Python 编写复杂有状态用户行为流并支持分布式扩展的开源压测框架"
+    },
+    {
+      "id": "semgrep",
+      "tool": "Semgrep",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra"
+      ],
+      "summary": "支持 30+ 语言的语义级静态代码安全审计（SAST）与自定义代码规范检查引擎"
+    },
+    {
+      "id": "owasp-zap",
+      "tool": "OWASP ZAP",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "sec-qa"
+      ],
+      "summary": "全球最广泛使用的开源 Web 应用动态安全测试（DAST）与自动化基线扫描器"
+    },
+    {
+      "id": "grype",
+      "tool": "Grype",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud"
+      ],
+      "summary": "专为容器镜像、文件系统与 CycloneDX/SPDX SBOM 清单打造的极速漏洞匹配引擎"
+    },
+    {
+      "id": "checkov",
+      "tool": "Checkov",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud"
+      ],
+      "summary": "针对 Terraform、Kubernetes YAML、Dockerfile、Helm 与 CloudFormation 的静态合规与安全扫描"
+    },
+    {
+      "id": "lerobot",
+      "tool": "LeRobot",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "hw-robotics",
+        "agent-ops"
+      ],
+      "summary": "Hugging Face 开源具身智能与机器人端到端学习框架（数据集、ACT/Diffusion Policy 与低成本真机支持）"
+    },
+    {
+      "id": "esp-idf",
+      "tool": "ESP-IDF",
+      "origin": "official",
+      "type": "sdk",
+      "domains": [
+        "hw-robotics"
+      ],
+      "summary": "乐鑫官方 ESP32 全系列物联网芯片开发框架（FreeRTOS、Wi-Fi/BLE 协议栈与 CMake 工具链）"
+    },
+    {
+      "id": "mujoco",
+      "tool": "MuJoCo",
+      "origin": "official",
+      "type": "engine",
+      "domains": [
+        "hw-robotics",
+        "3d-game",
+        "quant-science"
+      ],
+      "summary": "Google DeepMind 开源高精度多关节刚体接触动力学物理仿真引擎"
+    },
+    {
+      "id": "platformio",
+      "tool": "PlatformIO Core",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "hw-robotics",
+        "dev-infra"
+      ],
+      "summary": "跨平台嵌入式固件统一构建、依赖库管理、单元测试与烧录调试 CLI（支持上千款开发板）"
+    },
+    {
+      "id": "isaac-lab",
+      "tool": "NVIDIA Isaac Lab",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "hw-robotics",
+        "3d-game"
+      ],
+      "summary": "基于 GPU 大规模并行物理仿真的机器人强化学习与 Sim2Real 训练框架"
+    },
+    {
+      "id": "ros2",
+      "tool": "ROS 2",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "hw-robotics"
+      ],
+      "summary": "工业与科研标准机器人中间件（DDS 实时通信、SLAM 建图、Nav2 导航与 MoveIt 运动规划生态）"
+    },
+    {
+      "id": "kicad-mcp-server",
+      "tool": "KiCAD MCP Server",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "hw-robotics",
+        "agent-ops"
+      ],
+      "summary": "让 AI Agent 直接读写 KiCad 原理图/PCB 布局、检查 DRC 规则与导出 Gerber 制造文件的 MCP 服务"
+    },
+    {
+      "id": "kicad",
+      "tool": "KiCad (kicad-cli)",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "hw-robotics",
+        "3d-game"
+      ],
+      "summary": "开源专业级电子设计自动化（EDA）套件，内置无头 `kicad-cli` 自动导出 Gerber/STEP/PDF/BOM"
+    },
+    {
+      "id": "ros-mcp-server",
+      "tool": "ROS MCP Server",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "hw-robotics",
+        "agent-ops"
+      ],
+      "summary": "连接 AI Agent 与 ROS/ROS 2 机器人的开源 MCP 桥接服务（订阅话题、调用服务与执行动作）"
+    },
+    {
+      "id": "wokwi-cli",
+      "tool": "Wokwi CLI",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "hw-robotics",
+        "sec-qa"
+      ],
+      "summary": "无需真实开发板即可在 CI/本地无头仿真运行 ESP32/Arduino/RP2040 固件与外设电路的命令行工具"
     }
   ]
 }

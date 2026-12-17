@@ -1,0 +1,304 @@
+{
+  "domain": "hw-robotics",
+  "name": "Hardware, PCB, Embedded & Robotics Sim",
+  "zh_name": "硬件、PCB、嵌入式与机器人仿真",
+  "scope": "Electronic schematic & PCB layout automation (KiCad + KiCAD MCP), MCU firmware toolchains (PlatformIO, ESP-IDF, Wokwi CI), robotics middleware (ROS 2 + ROS MCP), physics simulation (MuJoCo, Isaac Lab), and embodied AI datasets/policies (LeRobot).",
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 12,
+  "official_count": 9,
+  "community_count": 3,
+  "tools": [
+    {
+      "id": "sculta",
+      "origin": "community",
+      "maintainer": "@wrong-nebula",
+      "task": "专为 AI Agent 设计的 ~1.7MB 纯 Rust 无头 3D 多面体/CAD 建模引擎（支持 CLI、WASM 与 900-token 极简 MCP Server）",
+      "tool": "Sculta",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "hw-robotics"
+      ],
+      "tags": [
+        "3d",
+        "cad",
+        "rust",
+        "wasm",
+        "mcp",
+        "gltf",
+        "3mf",
+        "headless-3d",
+        "csg"
+      ],
+      "when_to_use": "需要让 Agent 通过声明式管道（Sculta-Pipe）快速生成水密参数化零件/机械结构、执行严格布尔运算、导出 GLB/3MF/工程 SVG 蓝图或零 GPU 渲染四视图预览时优先使用（冷启动比 Blender 快 ~80 倍，节省 ~3.5 倍输出 Token）。",
+      "avoid_fallback": "不要为了基础参数化几何体、布尔开孔或快速四视图预览就强行拉起近 1GB 的 Blender 桌面栈手写易碎的顶点索引 bpy 脚本（有机雕刻、骨骼绑定与 Cycles 光追仍用 Blender CLI）。",
+      "invoke_hint": "npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp",
+      "source_url": "https://github.com/wrong-nebula/sculta",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openscad",
+      "origin": "official",
+      "maintainer": "OpenSCAD Project",
+      "task": "老牌声明式脚本参数化实体 CAD 编译器，支持命令行批量传参编译 STL/3MF/DXF 工程件",
+      "tool": "OpenSCAD",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra",
+        "hw-robotics"
+      ],
+      "tags": [
+        "cad",
+        "csg",
+        "parametric",
+        "3d-printing",
+        "stl",
+        "cli"
+      ],
+      "when_to_use": "需要维护已有 .scad 参数化库（如 BOSL2 齿轮/螺纹生态）并通过命令行批量生成变体 STL 时使用。",
+      "avoid_fallback": "不要在需要严格毫米级螺纹/齿轮公差的参数化零件上靠手工拖拽多边形网格去凑尺寸。",
+      "invoke_hint": "openscad -o part.stl -D 'width=40' model.scad",
+      "source_url": "https://github.com/openscad/openscad",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "lerobot",
+      "origin": "official",
+      "maintainer": "Hugging Face",
+      "task": "Hugging Face 开源具身智能与机器人端到端学习框架（数据集、ACT/Diffusion Policy 与低成本真机支持）",
+      "tool": "LeRobot",
+      "type": "framework",
+      "domains": [
+        "hw-robotics",
+        "agent-ops"
+      ],
+      "tags": [
+        "embodied-ai",
+        "robotics",
+        "imitation-learning",
+        "act",
+        "diffusion-policy"
+      ],
+      "when_to_use": "开展具身智能研究、采集遥操作轨迹、训练 ACT/Diffusion Policy 或驱动低成本开源机械臂时首选。",
+      "avoid_fallback": "不要从零拼凑不兼容的机器人视频数据加载器与底层串口控制脚本。",
+      "invoke_hint": "pip install lerobot",
+      "source_url": "https://github.com/huggingface/lerobot",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "esp-idf",
+      "origin": "official",
+      "maintainer": "Espressif",
+      "task": "乐鑫官方 ESP32 全系列物联网芯片开发框架（FreeRTOS、Wi-Fi/BLE 协议栈与 CMake 工具链）",
+      "tool": "ESP-IDF",
+      "type": "sdk",
+      "domains": [
+        "hw-robotics"
+      ],
+      "tags": [
+        "esp32",
+        "iot",
+        "embedded",
+        "rtos",
+        "firmware"
+      ],
+      "when_to_use": "量产级 ESP32 固件开发、需要精细控制低功耗休眠、BLE/Matter 协议或 OTA 分区表时使用。",
+      "avoid_fallback": "不要在需要严格内存/功耗与多任务确定性的量产项目里硬塞阻塞式玩具级 Arduino 延时代码。",
+      "invoke_hint": "idf.py build flash monitor",
+      "source_url": "https://github.com/espressif/esp-idf",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mujoco",
+      "origin": "official",
+      "maintainer": "Google DeepMind",
+      "task": "Google DeepMind 开源高精度多关节刚体接触动力学物理仿真引擎",
+      "tool": "MuJoCo",
+      "type": "engine",
+      "domains": [
+        "hw-robotics",
+        "3d-game",
+        "quant-science"
+      ],
+      "tags": [
+        "physics-sim",
+        "robotics",
+        "rl",
+        "contact-dynamics"
+      ],
+      "when_to_use": "进行机械臂控制、双足/四足步态强化学习、生物力学仿真或高精度接触动力学验证时首选。",
+      "avoid_fallback": "不要用偏视觉特效的游戏物理引擎替代需要精确接触力矩与关节约束的机器人控制仿真。",
+      "invoke_hint": "pip install mujoco",
+      "source_url": "https://github.com/google-deepmind/mujoco",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "platformio",
+      "origin": "official",
+      "maintainer": "PlatformIO",
+      "task": "跨平台嵌入式固件统一构建、依赖库管理、单元测试与烧录调试 CLI（支持上千款开发板）",
+      "tool": "PlatformIO Core",
+      "type": "cli",
+      "domains": [
+        "hw-robotics",
+        "dev-infra"
+      ],
+      "tags": [
+        "embedded",
+        "mcu",
+        "stm32",
+        "arduino",
+        "esp32",
+        "ci-build"
+      ],
+      "when_to_use": "用 AI Agent 开发 STM32/ESP32/RP2040/Arduino 固件，需要纯 CLI 可复现编译、单测与 CI 门禁时必用。",
+      "avoid_fallback": "不要依赖必须人工点 GUI 按钮、库版本不可锁定的传统 IDE 手动编译嵌入式工程。",
+      "invoke_hint": "pip install platformio && pio run -t upload",
+      "source_url": "https://github.com/platformio/platformio-core",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "isaac-lab",
+      "origin": "official",
+      "maintainer": "NVIDIA / Isaac Sim",
+      "task": "基于 GPU 大规模并行物理仿真的机器人强化学习与 Sim2Real 训练框架",
+      "tool": "NVIDIA Isaac Lab",
+      "type": "framework",
+      "domains": [
+        "hw-robotics",
+        "3d-game"
+      ],
+      "tags": [
+        "gpu-physics",
+        "robot-learning",
+        "rl",
+        "sim2real"
+      ],
+      "when_to_use": "需要在单张 GPU 上同时并行仿真数千台机器人加速强化学习收敛并迁移至真机时使用。",
+      "avoid_fallback": "不要在 CPU 单线程环境跑需要数亿步采样的复杂全身控制强化学习任务。",
+      "invoke_hint": "https://github.com/isaac-sim/IsaacLab",
+      "source_url": "https://github.com/isaac-sim/IsaacLab",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ros2",
+      "origin": "official",
+      "maintainer": "Open Robotics",
+      "task": "工业与科研标准机器人中间件（DDS 实时通信、SLAM 建图、Nav2 导航与 MoveIt 运动规划生态）",
+      "tool": "ROS 2",
+      "type": "framework",
+      "domains": [
+        "hw-robotics"
+      ],
+      "tags": [
+        "robotics-middleware",
+        "dds",
+        "slam",
+        "nav2",
+        "urdf"
+      ],
+      "when_to_use": "构建多传感器融合（激光雷达/深度相机/IMU）、自主导航移动机器人或工业机械臂系统时首选。",
+      "avoid_fallback": "不要自己从零用裸 Socket 手写多节点时间同步、坐标变换树（TF）与激光雷达通信协议。",
+      "invoke_hint": "ros2 topic list && colcon build",
+      "source_url": "https://github.com/ros2/ros2",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "kicad-mcp-server",
+      "origin": "community",
+      "maintainer": "@mixelpixx",
+      "task": "让 AI Agent 直接读写 KiCad 原理图/PCB 布局、检查 DRC 规则与导出 Gerber 制造文件的 MCP 服务",
+      "tool": "KiCAD MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "hw-robotics",
+        "agent-ops"
+      ],
+      "tags": [
+        "kicad",
+        "pcb",
+        "schematic",
+        "electronics",
+        "mcp"
+      ],
+      "when_to_use": "硬件设计阶段需要 Agent 协助核对封装库、自动生成电路板约束、跑设计规则检查（DRC）与 BOM 清单时使用。",
+      "avoid_fallback": "不要让 LLM 直接用纯文本手写极易出错的复杂 S-Expression PCB 走线坐标而缺乏 KiCad 规则校验。",
+      "invoke_hint": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "source_url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "kicad",
+      "origin": "official",
+      "maintainer": "KiCad",
+      "task": "开源专业级电子设计自动化（EDA）套件，内置无头 `kicad-cli` 自动导出 Gerber/STEP/PDF/BOM",
+      "tool": "KiCad (kicad-cli)",
+      "type": "cli",
+      "domains": [
+        "hw-robotics",
+        "3d-game"
+      ],
+      "tags": [
+        "pcb",
+        "eda",
+        "gerber",
+        "bom",
+        "step-export"
+      ],
+      "when_to_use": "画电路原理图与多层 PCB、在 CI 中自动运行 ERC/DRC 检查并导出工厂贴片所需 Gerber 与 3D STEP 模型时必用。",
+      "avoid_fallback": "不要手动点十几个导出菜单导致每次改板发厂时漏掉钻孔文件或丝印层。",
+      "invoke_hint": "kicad-cli pcb export gerbers board.kicad_pcb -o ./gerbers",
+      "source_url": "https://github.com/KiCad/kicad-source-mirror",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ros-mcp-server",
+      "origin": "community",
+      "maintainer": "@robotmcp",
+      "task": "连接 AI Agent 与 ROS/ROS 2 机器人的开源 MCP 桥接服务（订阅话题、调用服务与执行动作）",
+      "tool": "ROS MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "hw-robotics",
+        "agent-ops"
+      ],
+      "tags": [
+        "ros2",
+        "robot-control",
+        "topics",
+        "services",
+        "mcp"
+      ],
+      "when_to_use": "需要把自然语言高层任务拆解为安全的 ROS 2 话题/服务调用并实时读取机器人传感器状态时使用。",
+      "avoid_fallback": "不要让 LLM 直接拼接未做安全限速校验的原始串口电机指令控制实体机器人。",
+      "invoke_hint": "uvx ros-mcp-server",
+      "source_url": "https://github.com/robotmcp/ros-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "wokwi-cli",
+      "origin": "official",
+      "maintainer": "Wokwi",
+      "task": "无需真实开发板即可在 CI/本地无头仿真运行 ESP32/Arduino/RP2040 固件与外设电路的命令行工具",
+      "tool": "Wokwi CLI",
+      "type": "cli",
+      "domains": [
+        "hw-robotics",
+        "sec-qa"
+      ],
+      "tags": [
+        "mcu-simulator",
+        "esp32",
+        "arduino",
+        "hardware-ci"
+      ],
+      "when_to_use": "开发单片机固件时让 Agent 编译完立刻在虚拟电路里跑串口输出断言，实现零硬件依赖的自动化闭环测试。",
+      "avoid_fallback": "不要在没有物理开发板连接时靠肉眼“脑内运行”中断与引脚时序代码。",
+      "invoke_hint": "wokwi-cli --timeout 10000 --expect-text 'READY' .",
+      "source_url": "https://github.com/wokwi/wokwi-cli",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

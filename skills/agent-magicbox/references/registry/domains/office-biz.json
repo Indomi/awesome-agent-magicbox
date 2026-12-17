@@ -1,0 +1,616 @@
+{
+  "domain": "office-biz",
+  "name": "Office Automation, Knowledge & Business Ops",
+  "zh_name": "办公自动化、知识协作与商业运营",
+  "scope": "Real-world agentic workplace automation across Notion, Slack, Google Workspace, Jira/Confluence, Excel/Office docs, Stripe billing, CRM, scheduling, BI dashboards, and visual workflow orchestration (n8n/Activepieces).",
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 25,
+  "official_count": 21,
+  "community_count": 4,
+  "tools": [
+    {
+      "id": "echarts",
+      "origin": "official",
+      "maintainer": "Apache Software Foundation",
+      "task": "企业级开源数据可视化图表库，内置数十种统计图表、大屏地图、大数据采样与交互联动",
+      "tool": "Apache ECharts",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs",
+        "office-biz",
+        "quant-science"
+      ],
+      "tags": [
+        "charts",
+        "data-viz",
+        "dashboard",
+        "canvas",
+        "svg",
+        "bi"
+      ],
+      "when_to_use": "需要快速交付折线/柱状/K线/桑基/关系图、大屏联动刷选或十万点级 Canvas 统计图表时使用。",
+      "avoid_fallback": "不要为了常见统计图表从零手算 SVG 坐标轴、刻度格式化与 Tooltip 碰撞避让。",
+      "invoke_hint": "npm install echarts",
+      "source_url": "https://github.com/apache/echarts",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "duckdb",
+      "origin": "official",
+      "maintainer": "DuckDB Foundation",
+      "task": "进程内高性能列式分析型数据库，无需建库即可直接用 SQL 秒级查询 GB 级 Parquet/CSV/JSON/远程 S3",
+      "tool": "DuckDB",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "quant-science",
+        "db-cloud",
+        "office-biz"
+      ],
+      "tags": [
+        "sql",
+        "olap",
+        "parquet",
+        "csv",
+        "json",
+        "analytics",
+        "embedded"
+      ],
+      "when_to_use": "需要让 Agent 对大体积 CSV/Parquet/JSONL 执行复杂聚合、多表 JOIN、窗口函数或格式转换时优先使用。",
+      "avoid_fallback": "不要用 pandas.read_csv 把数 GB 文件全量读进内存导致 OOM，也不必为一次性分析启动整套 Postgres 集群。",
+      "invoke_hint": "duckdb -c \"SELECT * FROM 'data/*.parquet' LIMIT 10;\"",
+      "source_url": "https://github.com/duckdb/duckdb",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "polars",
+      "origin": "official",
+      "maintainer": "Polars",
+      "task": "Rust 编写的多线程列式 DataFrame 引擎，支持惰性查询优化（LazyFrame）与流式处理超内存大表",
+      "tool": "Polars",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "quant-science",
+        "office-biz"
+      ],
+      "tags": [
+        "dataframe",
+        "rust",
+        "python",
+        "lazy-eval",
+        "parquet",
+        "etl"
+      ],
+      "when_to_use": "需要在 Python 数据管线中对百万至亿级行表格做高速清洗、特征工程与 ETL（比 Pandas 快 5–50 倍）时使用。",
+      "avoid_fallback": "不要在百万行以上数据清洗中使用 Pandas 逐行 apply(lambda) 导致单核阻塞数十分钟。",
+      "invoke_hint": "uv add polars",
+      "source_url": "https://github.com/pola-rs/polars",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "docling",
+      "origin": "official",
+      "maintainer": "IBM / LF AI (docling-project)",
+      "task": "IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON",
+      "tool": "Docling",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "office-biz"
+      ],
+      "tags": [
+        "pdf",
+        "ocr",
+        "layout",
+        "tables",
+        "markdown",
+        "rag",
+        "document-parsing"
+      ],
+      "when_to_use": "需要解析含复杂跨页表格、公式、多栏排版的论文/财报/合同 PDF 喂给 Agent 或 RAG 管线时使用。",
+      "avoid_fallback": "不要用仅抽纯文本流的简单库（如老旧 pypdf 裸提取）把多栏排版和财务报表搅成乱序字符流。",
+      "invoke_hint": "docling report.pdf --to md",
+      "source_url": "https://github.com/docling-project/docling",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "typst",
+      "origin": "official",
+      "maintainer": "Typst GmbH",
+      "task": "Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书",
+      "tool": "Typst",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "web-av",
+        "design-creative",
+        "office-biz"
+      ],
+      "tags": [
+        "pdf",
+        "typesetting",
+        "latex-alternative",
+        "rust",
+        "academic",
+        "reports"
+      ],
+      "when_to_use": "需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。",
+      "avoid_fallback": "不要在无复杂宏包历史包袱的新报告里硬写动辄数千行脆弱的 LaTeX 报错样板或低质 HTML 打印截图。",
+      "invoke_hint": "typst compile report.typ report.pdf",
+      "source_url": "https://github.com/typst/typst",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "n8n",
+      "origin": "official",
+      "maintainer": "n8n",
+      "task": "支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎",
+      "tool": "n8n",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "workflow-automation",
+        "ai-agents",
+        "integrations"
+      ],
+      "when_to_use": "需要把邮件、Slack、Notion、CRM、数据库与 AI 摘要串成可观测的定时或事件触发自动化流程时使用。",
+      "avoid_fallback": "不要用脆弱的定时 cron 脚本手写一堆 OAuth 刷新与 Webhook 重试逻辑。",
+      "invoke_hint": "npx n8n",
+      "source_url": "https://github.com/n8n-io/n8n",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "context7-mcp",
+      "origin": "official",
+      "maintainer": "Upstash",
+      "task": "为编码 Agent 实时注入最新版开源库与框架官方文档的 MCP 服务",
+      "tool": "Context7 MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "docs-mcp",
+        "versioned-docs",
+        "coding-agent"
+      ],
+      "when_to_use": "写代码时担心模型记忆停留在旧版 API（如 Next.js/Tailwind/Supabase 新语法）导致幻觉报错时必配。",
+      "avoid_fallback": "不要靠模型过时的训练记忆盲写高频迭代框架的 API 或让它去网页乱搜过时博客。",
+      "invoke_hint": "npx -y @upstash/context7-mcp",
+      "source_url": "https://github.com/upstash/context7",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "twenty-crm",
+      "origin": "official",
+      "maintainer": "Twenty",
+      "task": "面向 AI 时代设计的开源现代化 CRM（Salesforce 开源替代），提供完整 GraphQL/REST API",
+      "tool": "Twenty CRM",
+      "type": "platform",
+      "domains": [
+        "office-biz"
+      ],
+      "tags": [
+        "crm",
+        "sales-ops",
+        "open-source"
+      ],
+      "when_to_use": "需要自托管客户关系管理、销售漏斗跟踪，并让 Agent 通过 API 自动同步线索与跟进记录时使用。",
+      "avoid_fallback": "不要用散落的 CSV/Excel 表格凑合维护多人协作的客户跟进与商机状态。",
+      "invoke_hint": "docker compose up -d # https://github.com/twentyhq/twenty",
+      "source_url": "https://github.com/twentyhq/twenty",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "metabase",
+      "origin": "official",
+      "maintainer": "Metabase",
+      "task": "开箱即用的开源商业智能（BI）与嵌入式报表看板平台",
+      "tool": "Metabase",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "data-docs",
+        "db-cloud"
+      ],
+      "tags": [
+        "bi-dashboard",
+        "sql-analytics",
+        "reporting"
+      ],
+      "when_to_use": "业务团队需要自助查数、看板订阅与定时邮件报表，且希望直连生产只读库时使用。",
+      "avoid_fallback": "不要每次业务要看周报趋势都让 Agent 临时手写静态 HTML 图表或手动导出 CSV。",
+      "invoke_hint": "docker run -d -p 3000:3000 metabase/metabase",
+      "source_url": "https://github.com/metabase/metabase",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "cal-com",
+      "origin": "official",
+      "maintainer": "Cal.com",
+      "task": "开源可编程日程预约与会议排期基础设施（Calendly 开源替代）",
+      "tool": "Cal.com",
+      "type": "platform",
+      "domains": [
+        "office-biz"
+      ],
+      "tags": [
+        "scheduling",
+        "calendar",
+        "booking"
+      ],
+      "when_to_use": "需要为销售、客服或 AI 助理接入自动查忙闲、发预约链接与多时区排期时使用。",
+      "avoid_fallback": "不要手写脆弱的时区换算与夏令时冲突检测逻辑来拼会议预约系统。",
+      "invoke_hint": "https://github.com/calcom/cal.diy",
+      "source_url": "https://github.com/calcom/cal.diy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "github-mcp-server",
+      "origin": "official",
+      "maintainer": "GitHub",
+      "task": "GitHub 官方 MCP 服务：原生操作 PR、Issue、Code Scanning、Actions 日志与仓库检索",
+      "tool": "GitHub Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "github",
+        "issues",
+        "pull-requests",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 审查 PR、排查 CI 失败日志、批量整理 Issue 或跟踪团队研发进度时使用。",
+      "avoid_fallback": "不要让 Agent 用脆弱的网页爬虫去抓 GitHub 页面或手拼分页 REST curl 命令。",
+      "invoke_hint": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "activepieces",
+      "origin": "official",
+      "maintainer": "Activepieces",
+      "task": "内置 ~400 个企业 SaaS MCP 连接器的开源 AI 工作流与 Agent 自动化平台",
+      "tool": "Activepieces",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "mcp-hub",
+        "workflow-automation",
+        "no-code"
+      ],
+      "when_to_use": "需要一次性打通上百个常见办公 SaaS（邮件、表格、CRM、审批）并以统一 MCP 暴露给 Agent 时使用。",
+      "avoid_fallback": "不要为每个办公 SaaS 分别维护一套鉴权与胶水微服务。",
+      "invoke_hint": "docker run -d -p 8080:80 activepieces/activepieces:latest",
+      "source_url": "https://github.com/activepieces/activepieces",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mcp-atlassian",
+      "origin": "community",
+      "maintainer": "@sooperset",
+      "task": "支持 Cloud 与 Server/Data Center 的 Jira 工单与 Confluence 知识库 MCP 服务",
+      "tool": "Atlassian MCP (Jira & Confluence)",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "jira",
+        "confluence",
+        "project-management",
+        "mcp"
+      ],
+      "when_to_use": "团队研发文档在 Confluence、需求缺陷在 Jira，需要 Agent 读文档、建工单、写周报时使用。",
+      "avoid_fallback": "不要手动复制粘贴 Confluence 页面给模型或用裸 HTTP 拼 Atlassian ADF 富文本 JSON。",
+      "invoke_hint": "uvx mcp-atlassian",
+      "source_url": "https://github.com/sooperset/mcp-atlassian",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "exa-mcp-server",
+      "origin": "official",
+      "maintainer": "Exa",
+      "task": "面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务",
+      "tool": "Exa Search MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "semantic-web-search",
+        "research",
+        "mcp"
+      ],
+      "when_to_use": "做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。",
+      "avoid_fallback": "不要用普通关键词搜索拼接一堆广告页和截断摘要去做深度行业研究。",
+      "invoke_hint": "npx -y exa-mcp-server",
+      "source_url": "https://github.com/exa-labs/exa-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "notion-mcp-server",
+      "origin": "official",
+      "maintainer": "Notion",
+      "task": "Notion 官方 MCP 服务：结构化读写页面、数据库条目、评论与全局知识库搜索",
+      "tool": "Notion Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "notion",
+        "knowledge-base",
+        "wiki",
+        "mcp"
+      ],
+      "when_to_use": "企业知识库、会议纪要、OKR 或内容排期在 Notion，需要 Agent 直接读写数据库属性时使用。",
+      "avoid_fallback": "不要手工导出 Markdown 再传给 Agent 或手写复杂的 Notion Block 嵌套 JSON。",
+      "invoke_hint": "npx -y @notionhq/notion-mcp-server",
+      "source_url": "https://github.com/makenotion/notion-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "excel-mcp-server",
+      "origin": "community",
+      "maintainer": "@haris-musa",
+      "task": "无需安装 Microsoft Excel 即可让 Agent 创建工作簿、写公式、建透视表与图表的 MCP 服务",
+      "tool": "Excel MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "data-docs"
+      ],
+      "tags": [
+        "excel",
+        "xlsx",
+        "formulas",
+        "pivot-tables",
+        "mcp"
+      ],
+      "when_to_use": "办公/财务场景需要 Agent 直接操作现有 `.xlsx` 工作簿、保留公式与格式并生成透视汇总时使用。",
+      "avoid_fallback": "不要把带复杂公式的财务 Excel 转成纯 CSV 处理导致公式与多 Sheet 格式全部丢失。",
+      "invoke_hint": "uvx excel-mcp-server stdio",
+      "source_url": "https://github.com/haris-musa/excel-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "google-workspace-mcp",
+      "origin": "community",
+      "maintainer": "@taylorwilsdon",
+      "task": "一站式连接 Gmail、Calendar、Drive、Docs、Sheets、Slides 与 Tasks 的开源 MCP 服务",
+      "tool": "Google Workspace MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "gmail",
+        "google-drive",
+        "calendar",
+        "sheets",
+        "docs",
+        "mcp"
+      ],
+      "when_to_use": "需要让本地/自托管 Agent 统一检索邮件、安排日程、读写云端文档与表格时使用。",
+      "avoid_fallback": "不要为 Gmail/Drive/Calendar 分别手写多套 OAuth2 令牌管理与 Google API 分页代码。",
+      "invoke_hint": "uvx workspace-mcp",
+      "source_url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tavily-mcp",
+      "origin": "official",
+      "maintainer": "Tavily",
+      "task": "面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务",
+      "tool": "Tavily Research MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "web-search",
+        "extract",
+        "crawl",
+        "mcp"
+      ],
+      "when_to_use": "需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。",
+      "avoid_fallback": "不要用脆弱的正则 HTML 解析器去硬抠现代动态网站的文字内容。",
+      "invoke_hint": "npx -y tavily-mcp@latest",
+      "source_url": "https://github.com/tavily-ai/tavily-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "stripe-agent-toolkit",
+      "origin": "official",
+      "maintainer": "Stripe",
+      "task": "Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款",
+      "tool": "Stripe Agent Toolkit & MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "db-cloud"
+      ],
+      "tags": [
+        "payments",
+        "billing",
+        "invoices",
+        "subscriptions",
+        "mcp"
+      ],
+      "when_to_use": "SaaS 运营、财务对账或 AI 客服需要查订单、开具发票、管理订阅或创建收款链接时使用。",
+      "avoid_fallback": "不要让 Agent 手拼未校验幂等键（Idempotency Key）的原始支付 HTTP 请求。",
+      "invoke_hint": "npx -y @stripe/mcp --tools=all",
+      "source_url": "https://github.com/stripe/ai",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "slack-mcp-server",
+      "origin": "community",
+      "maintainer": "@korotovsky",
+      "task": "无需繁琐管理员审批即可检索频道历史、线程摘要与发送消息的 Slack MCP 服务",
+      "tool": "Slack MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops"
+      ],
+      "tags": [
+        "slack",
+        "messaging",
+        "team-chat",
+        "mcp"
+      ],
+      "when_to_use": "需要 Agent 总结长 Slack 讨论串、提取待办事项或把每日运维/业务简报发到团队频道时使用。",
+      "avoid_fallback": "不要靠人工翻几百条聊天记录整理项目进度或手写 Webhook 仅支持单向推送。",
+      "invoke_hint": "npx -y slack-mcp-server@latest",
+      "source_url": "https://github.com/korotovsky/slack-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sentry-mcp",
+      "origin": "official",
+      "maintainer": "Sentry",
+      "task": "Sentry 官方 Agent 工具包与 MCP：直连线上报错堆栈、Trace 与自动根因排查",
+      "tool": "Sentry Agent Toolkit & MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "error-tracking",
+        "stacktrace",
+        "incident-triage",
+        "mcp"
+      ],
+      "when_to_use": "线上告警触发时，让 Agent 直接拉取完整报错堆栈、受影响版本与上下文并定位修复代码。",
+      "avoid_fallback": "不要靠截屏或手工复制残缺的错误日志行去让 Agent 盲猜线上故障原因。",
+      "invoke_hint": "npx @sentry/mcp-server@latest",
+      "source_url": "https://github.com/getsentry/toolkit",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "edgartools",
+      "origin": "official",
+      "maintainer": "Dwight Gunning",
+      "task": "直接解析美国 SEC EDGAR 10-K/10-Q/8-K 财报、XBRL 三大财务报表与内部人交易的 Python 库",
+      "tool": "EdgarTools (SEC EDGAR)",
+      "type": "library",
+      "domains": [
+        "quant-science",
+        "office-biz",
+        "data-docs"
+      ],
+      "tags": [
+        "sec-filings",
+        "10-k",
+        "10-q",
+        "xbrl",
+        "financial-statements"
+      ],
+      "when_to_use": "需要精准提取美股上市公司官方年报/季报（利润表、资产负债表、现金流量表）与风险章节时必用。",
+      "avoid_fallback": "不要去网上下一堆格式错乱的财报 PDF 再做 OCR 提取数字，直接读官方结构化 XBRL。",
+      "invoke_hint": "pip install edgartools",
+      "source_url": "https://github.com/dgunning/edgartools",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dbt-mcp",
+      "origin": "official",
+      "maintainer": "dbt Labs",
+      "task": "dbt 官方 MCP 服务：连接数仓血缘（Lineage）、指标语义层（Semantic Layer）与模型编译测试",
+      "tool": "dbt Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs",
+        "office-biz"
+      ],
+      "tags": [
+        "dbt",
+        "data-warehouse",
+        "semantic-layer",
+        "sql",
+        "mcp"
+      ],
+      "when_to_use": "企业数仓用 dbt 管理指标口径，需要 Agent 按唯一权威口径查数或安全修改上游 SQL 模型时使用。",
+      "avoid_fallback": "不要让 Agent 绕过数仓指标口径自己拼口径不一致的临时 SQL 报表。",
+      "invoke_hint": "uvx dbt-mcp",
+      "source_url": "https://github.com/dbt-labs/dbt-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "excalidraw",
+      "origin": "official",
+      "maintainer": "Excalidraw",
+      "task": "开源手绘风格虚拟白板与 JSON 驱动架构草图工具（支持导出干净 SVG/PNG）",
+      "tool": "Excalidraw",
+      "type": "app",
+      "domains": [
+        "design-creative",
+        "office-biz"
+      ],
+      "tags": [
+        "whiteboard",
+        "architecture-diagram",
+        "hand-drawn",
+        "svg"
+      ],
+      "when_to_use": "技术方案评审、系统架构图、产品原型线框图需要轻松清晰的手绘质感且方便团队二次编辑时使用。",
+      "avoid_fallback": "不要用粗糙的 ASCII 字符画来向非技术干系人展示复杂系统架构。",
+      "invoke_hint": "https://excalidraw.com / npm install @excalidraw/excalidraw",
+      "source_url": "https://github.com/excalidraw/excalidraw",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mermaid-cli",
+      "origin": "official",
+      "maintainer": "Mermaid",
+      "task": "将 Mermaid 文本图表一键无头渲染为高清 SVG/PNG/PDF 的官方命令行工具",
+      "tool": "Mermaid CLI (mmdc)",
+      "type": "cli",
+      "domains": [
+        "design-creative",
+        "data-docs",
+        "office-biz"
+      ],
+      "tags": [
+        "diagrams",
+        "flowchart",
+        "sequence",
+        "svg",
+        "pdf"
+      ],
+      "when_to_use": "把文档/PPT/PDF 里的流程图、时序图、ER 图、甘特图以代码化版本管理并自动导出高清矢量图时使用。",
+      "avoid_fallback": "不要在 Word/PPT 里手动拖拽几十个箭头框画流程图导致每次改需求都要重画。",
+      "invoke_hint": "npx -p @mermaid-js/mermaid-cli mmdc -i diagram.mmd -o diagram.svg",
+      "source_url": "https://github.com/mermaid-js/mermaid-cli",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

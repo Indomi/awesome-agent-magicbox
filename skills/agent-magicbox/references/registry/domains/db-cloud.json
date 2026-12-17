@@ -1,0 +1,528 @@
+{
+  "domain": "db-cloud",
+  "name": "Databases, Backend & Cloud Infrastructure",
+  "zh_name": "数据库、后端与云基础设施",
+  "scope": "Production SQL/NoSQL/OLAP databases and tuning MCPs (Postgres MCP Pro, Supabase, Neon, ClickHouse, Redis, Prisma, dbt) plus cloud IaC & container ops (AWS MCP, Cloudflare MCP, Terraform MCP, Kubernetes MCP, Docker MCP Gateway).",
+  "last_updated": "2026-12-17T06:00:09Z",
+  "tool_count": 21,
+  "official_count": 20,
+  "community_count": 1,
+  "tools": [
+    {
+      "id": "fastapi",
+      "origin": "official",
+      "maintainer": "FastAPI (tiangolo)",
+      "task": "快速构建高性能异步 Python Web API、模型推理网关与自动 OpenAPI 文档服务",
+      "tool": "FastAPI",
+      "type": "library",
+      "domains": [
+        "agent-ops",
+        "web-av",
+        "db-cloud"
+      ],
+      "tags": [
+        "backend",
+        "api",
+        "async",
+        "pydantic",
+        "openapi",
+        "python"
+      ],
+      "when_to_use": "需要将 AI 模型、Agent 工具或媒体处理能力封装为带严格类型校验的 REST/WebSocket/SSE 接口时使用。",
+      "avoid_fallback": "不要用标准库 http.server 或无参数校验的临时脚本直接对外暴露生产级接口。",
+      "invoke_hint": "pip install 'fastapi[standard]' && fastapi dev app/main.py",
+      "source_url": "https://github.com/fastapi/fastapi",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "redis-celery",
+      "origin": "official",
+      "maintainer": "Redis & Celery Project",
+      "task": "分布式异步任务队列、耗时渲染/AI 推理作业调度、重试与状态缓存",
+      "tool": "Redis + Celery",
+      "type": "infra",
+      "domains": [
+        "agent-ops",
+        "db-cloud"
+      ],
+      "tags": [
+        "queue",
+        "async-worker",
+        "redis",
+        "celery",
+        "distributed",
+        "scheduling"
+      ],
+      "when_to_use": "需要解耦耗时任务（如视频渲染、3D 离线出图、大批量 ASR/TTS）、支持失败重试与水平扩展 Worker 时使用。",
+      "avoid_fallback": "不要在 HTTP 请求线程里同步阻塞执行数分钟的长任务，也不要用内存 dict/threading 硬扛生产队列。",
+      "invoke_hint": "celery -A tasks worker --loglevel=info --concurrency=4",
+      "source_url": "https://github.com/celery/celery",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "duckdb",
+      "origin": "official",
+      "maintainer": "DuckDB Foundation",
+      "task": "进程内高性能列式分析型数据库，无需建库即可直接用 SQL 秒级查询 GB 级 Parquet/CSV/JSON/远程 S3",
+      "tool": "DuckDB",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "quant-science",
+        "db-cloud",
+        "office-biz"
+      ],
+      "tags": [
+        "sql",
+        "olap",
+        "parquet",
+        "csv",
+        "json",
+        "analytics",
+        "embedded"
+      ],
+      "when_to_use": "需要让 Agent 对大体积 CSV/Parquet/JSONL 执行复杂聚合、多表 JOIN、窗口函数或格式转换时优先使用。",
+      "avoid_fallback": "不要用 pandas.read_csv 把数 GB 文件全量读进内存导致 OOM，也不必为一次性分析启动整套 Postgres 集群。",
+      "invoke_hint": "duckdb -c \"SELECT * FROM 'data/*.parquet' LIMIT 10;\"",
+      "source_url": "https://github.com/duckdb/duckdb",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "metabase",
+      "origin": "official",
+      "maintainer": "Metabase",
+      "task": "开箱即用的开源商业智能（BI）与嵌入式报表看板平台",
+      "tool": "Metabase",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "data-docs",
+        "db-cloud"
+      ],
+      "tags": [
+        "bi-dashboard",
+        "sql-analytics",
+        "reporting"
+      ],
+      "when_to_use": "业务团队需要自助查数、看板订阅与定时邮件报表，且希望直连生产只读库时使用。",
+      "avoid_fallback": "不要每次业务要看周报趋势都让 Agent 临时手写静态 HTML 图表或手动导出 CSV。",
+      "invoke_hint": "docker run -d -p 3000:3000 metabase/metabase",
+      "source_url": "https://github.com/metabase/metabase",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "stripe-agent-toolkit",
+      "origin": "official",
+      "maintainer": "Stripe",
+      "task": "Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款",
+      "tool": "Stripe Agent Toolkit & MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "db-cloud"
+      ],
+      "tags": [
+        "payments",
+        "billing",
+        "invoices",
+        "subscriptions",
+        "mcp"
+      ],
+      "when_to_use": "SaaS 运营、财务对账或 AI 客服需要查订单、开具发票、管理订阅或创建收款链接时使用。",
+      "avoid_fallback": "不要让 Agent 手拼未校验幂等键（Idempotency Key）的原始支付 HTTP 请求。",
+      "invoke_hint": "npx -y @stripe/mcp --tools=all",
+      "source_url": "https://github.com/stripe/ai",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "prisma-orm",
+      "origin": "official",
+      "maintainer": "Prisma",
+      "task": "TypeScript 类型安全 ORM 与声明式数据库 Schema 迁移工具",
+      "tool": "Prisma ORM",
+      "type": "library",
+      "domains": [
+        "db-cloud",
+        "web-av"
+      ],
+      "tags": [
+        "orm",
+        "typescript",
+        "migrations",
+        "postgresql",
+        "sql"
+      ],
+      "when_to_use": "Node.js/Next.js 全栈项目需要端到端类型安全查询、清晰表结构定义与可控迁移历史时使用。",
+      "avoid_fallback": "不要在 TypeScript 业务代码里到处拼接无类型检查的裸 SQL 字符串或手动在线改生产表结构。",
+      "invoke_hint": "npx prisma init && npx prisma migrate dev",
+      "source_url": "https://github.com/prisma/orm",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "aws-mcp",
+      "origin": "official",
+      "maintainer": "AWS Labs",
+      "task": "AWS 官方开源 MCP 套件：涵盖 CDK、云文档、成本分析、Bedrock、ECS/Lambda 与架构最佳实践",
+      "tool": "AWS Official MCP Servers",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "agent-ops"
+      ],
+      "tags": [
+        "aws",
+        "cloud",
+        "cdk",
+        "cost-explorer",
+        "mcp"
+      ],
+      "when_to_use": "在 AWS 上设计架构、排查云账单异常、编写 CDK/CloudFormation 或查阅最新 AWS 服务限制时使用。",
+      "avoid_fallback": "不要凭过时记忆手写容易踩权限坑的 IAM 策略或盲猜 AWS 服务配额与定价。",
+      "invoke_hint": "uvx awslabs.aws-documentation-mcp-server@latest",
+      "source_url": "https://github.com/awslabs/mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "cloudflare-mcp",
+      "origin": "official",
+      "maintainer": "Cloudflare",
+      "task": "Cloudflare 官方产品级 MCP：管理 Workers、D1 数据库、R2 存储、KV、日志观测与 DNS",
+      "tool": "Cloudflare Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "cloudflare",
+        "workers",
+        "d1",
+        "r2",
+        "edge",
+        "mcp"
+      ],
+      "when_to_use": "部署边缘计算 Workers、排查线上 Worker 日志、查询 D1/R2 资源或配置边缘路由时使用。",
+      "avoid_fallback": "不要手动在控制台点十几个页面去排查边缘函数报错或复制粘贴 wrangler 配置。",
+      "invoke_hint": "npx mcp-remote https://observability.mcp.cloudflare.com/sse",
+      "source_url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "postgres-mcp-pro",
+      "origin": "official",
+      "maintainer": "Crystal DBA",
+      "task": "自带只读安全模式、EXPLAIN 计划分析、索引调优与数据库健康巡检的专业 Postgres MCP",
+      "tool": "Postgres MCP Pro",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "postgresql",
+        "index-tuning",
+        "explain-analyze",
+        "dba",
+        "mcp"
+      ],
+      "when_to_use": "数据库出现慢查询、锁等待、连接池打满或需要安全审查表结构与推荐索引时必用。",
+      "avoid_fallback": "不要让 Agent 用裸 `psql` 无限制直连生产库，或凭直觉乱加冗余联合索引。",
+      "invoke_hint": "pipx install postgres-mcp && postgres-mcp --access-mode=restricted",
+      "source_url": "https://github.com/crystaldba/postgres-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "supabase-mcp",
+      "origin": "official",
+      "maintainer": "Supabase",
+      "task": "Supabase 官方 MCP：管理项目表结构、SQL 迁移、RLS 策略、Edge Functions 与类型生成",
+      "tool": "Supabase Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "supabase",
+        "postgres",
+        "auth",
+        "edge-functions",
+        "mcp"
+      ],
+      "when_to_use": "全栈应用使用 Supabase 作为后端时，让 Agent 安全执行迁移、生成 TypeScript 类型与排查 Auth/RLS 报错。",
+      "avoid_fallback": "不要手动在网页 SQL 编辑器复制粘贴建表语句导致本地迁移文件与线上库漂移。",
+      "invoke_hint": "npx -y @supabase/mcp-server-supabase@latest",
+      "source_url": "https://github.com/supabase/mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "docker-mcp-gateway",
+      "origin": "official",
+      "maintainer": "Docker",
+      "task": "Docker 官方容器化 MCP 网关：把各类 MCP 服务安全隔离在容器中并统一管理密钥与权限",
+      "tool": "Docker MCP Gateway",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "docker",
+        "containers",
+        "mcp-gateway",
+        "security"
+      ],
+      "when_to_use": "本地或团队需要同时运行十几个第三方 MCP 服务，担心供应链安全与密钥明文散落时使用。",
+      "avoid_fallback": "不要在宿主机裸跑来路不明的 `npx` MCP 脚本并把所有生产 API Key 塞进同一个明文 JSON。",
+      "invoke_hint": "docker mcp gateway run",
+      "source_url": "https://github.com/docker/mcp-gateway",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "kubernetes-mcp",
+      "origin": "community",
+      "maintainer": "@Flux159",
+      "task": "Kubernetes 集群排障与 Helm 管理 MCP 服务：查 Pod 日志、事件、资源配额与非破坏性诊断",
+      "tool": "Kubernetes MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra"
+      ],
+      "tags": [
+        "kubernetes",
+        "k8s",
+        "helm",
+        "pods",
+        "ops",
+        "mcp"
+      ],
+      "when_to_use": "K8s 集群出现 CrashLoopBackOff、OOMKilled 或 Ingress 异常时，让 Agent 串联事件与日志快速定界。",
+      "avoid_fallback": "不要让 Agent 在生产集群随意执行破坏性 `kubectl delete` 而不先做只读事件与日志排查。",
+      "invoke_hint": "npx -y mcp-server-kubernetes",
+      "source_url": "https://github.com/Flux159/mcp-server-kubernetes",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "terraform-mcp",
+      "origin": "official",
+      "maintainer": "HashiCorp",
+      "task": "HashiCorp 官方 Terraform MCP：实时查询最新 Provider Schema、官方模块文档与策略规范",
+      "tool": "Terraform Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "dev-infra"
+      ],
+      "tags": [
+        "terraform",
+        "iac",
+        "registry",
+        "hcl",
+        "mcp"
+      ],
+      "when_to_use": "编写 AWS/GCP/Azure Terraform HCL 基础设施代码时，确保参数名称与最新版本 Provider 严格对齐。",
+      "avoid_fallback": "不要靠模型旧记忆编造已废弃的 Terraform resource 字段导致 `terraform plan` 反复报错。",
+      "invoke_hint": "docker run -i --rm hashicorp/terraform-mcp-server",
+      "source_url": "https://github.com/hashicorp/terraform-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "clickhouse-mcp",
+      "origin": "official",
+      "maintainer": "ClickHouse",
+      "task": "ClickHouse 官方只读分析 MCP：秒级查询亿级事件日志、埋点分析与集群表结构",
+      "tool": "ClickHouse Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs"
+      ],
+      "tags": [
+        "clickhouse",
+        "olap",
+        "analytics",
+        "logs",
+        "mcp"
+      ],
+      "when_to_use": "需要在海量埋点、监控日志或实时数仓里做聚合分析与异常下钻时使用。",
+      "avoid_fallback": "不要把千万行事件明细拉回本地 Python/Pandas 内存做聚合统计。",
+      "invoke_hint": "uvx mcp-clickhouse",
+      "source_url": "https://github.com/ClickHouse/mcp-clickhouse",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "neon-mcp",
+      "origin": "official",
+      "maintainer": "Neon",
+      "task": "Neon 官方无服务器 Postgres MCP：支持秒级数据库分支（Branching）安全测试迁移",
+      "tool": "Neon Serverless Postgres MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "agent-ops"
+      ],
+      "tags": [
+        "neon",
+        "serverless-postgres",
+        "db-branching",
+        "mcp"
+      ],
+      "when_to_use": "AI Agent 需要先在克隆的数据库分支上演练高危 Schema 迁移、验证无误后再合并主库时必用。",
+      "avoid_fallback": "不要直接在生产 Postgres 上盲跑 Agent 生成的 `ALTER TABLE` 迁移脚本。",
+      "invoke_hint": "npx -y @neondatabase/mcp-server-neon",
+      "source_url": "https://github.com/neondatabase/mcp-server-neon",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "redis-mcp",
+      "origin": "official",
+      "maintainer": "Redis",
+      "task": "Redis 官方 MCP 服务：自然语言与结构化操作缓存、Streams、JSON 与向量检索索引",
+      "tool": "Redis Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "agent-ops"
+      ],
+      "tags": [
+        "redis",
+        "cache",
+        "streams",
+        "vector-search",
+        "mcp"
+      ],
+      "when_to_use": "排查缓存击穿/TTL 异常、检查异步队列堆积或调试 Redis 向量检索索引时使用。",
+      "avoid_fallback": "不要在线上大实例上随意跑阻塞式的 `KEYS *` 命令，应通过官方规范接口安全扫描。",
+      "invoke_hint": "uvx --from redis-mcp-server@latest redis-mcp-server",
+      "source_url": "https://github.com/redis/mcp-redis",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dbt-mcp",
+      "origin": "official",
+      "maintainer": "dbt Labs",
+      "task": "dbt 官方 MCP 服务：连接数仓血缘（Lineage）、指标语义层（Semantic Layer）与模型编译测试",
+      "tool": "dbt Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "db-cloud",
+        "data-docs",
+        "office-biz"
+      ],
+      "tags": [
+        "dbt",
+        "data-warehouse",
+        "semantic-layer",
+        "sql",
+        "mcp"
+      ],
+      "when_to_use": "企业数仓用 dbt 管理指标口径，需要 Agent 按唯一权威口径查数或安全修改上游 SQL 模型时使用。",
+      "avoid_fallback": "不要让 Agent 绕过数仓指标口径自己拼口径不一致的临时 SQL 报表。",
+      "invoke_hint": "uvx dbt-mcp",
+      "source_url": "https://github.com/dbt-labs/dbt-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trivy",
+      "origin": "official",
+      "maintainer": "Aqua Security",
+      "task": "一站式开源安全扫描器：覆盖容器镜像、依赖 CVE、IaC 错误配置、密钥泄漏与 SBOM 生成",
+      "tool": "Trivy",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud",
+        "dev-infra"
+      ],
+      "tags": [
+        "security-scanner",
+        "cve",
+        "containers",
+        "sbom",
+        "iac"
+      ],
+      "when_to_use": "发布 Docker 镜像、上线开源依赖或做 CI 安全门禁前一键全量扫描已知高危漏洞时首选。",
+      "avoid_fallback": "不要靠人工逐条核对上百个依赖包版本是否有已知 CVE 安全通告。",
+      "invoke_hint": "trivy fs --severity HIGH,CRITICAL .",
+      "source_url": "https://github.com/aquasecurity/trivy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "grafana-k6",
+      "origin": "official",
+      "maintainer": "Grafana Labs",
+      "task": "用现代 JavaScript 编写、Go 引擎高并发执行的开发者友好型接口压测与性能门禁工具",
+      "tool": "Grafana k6",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "dev-infra",
+        "db-cloud"
+      ],
+      "tags": [
+        "load-testing",
+        "performance",
+        "stress-test",
+        "ci-gate"
+      ],
+      "when_to_use": "上线高并发 API、评估系统 QPS/P99 延迟拐点或在 CI 中设置延迟阈值回归门禁时首选。",
+      "avoid_fallback": "不要用古老笨重的 JMeter XML 或单线程 Python requests 循环去模拟高并发流量。",
+      "invoke_hint": "k6 run --vus 50 --duration 30s script.js",
+      "source_url": "https://github.com/grafana/k6",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "grype",
+      "origin": "official",
+      "maintainer": "Anchore",
+      "task": "专为容器镜像、文件系统与 CycloneDX/SPDX SBOM 清单打造的极速漏洞匹配引擎",
+      "tool": "Grype",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud"
+      ],
+      "tags": [
+        "vulnerability-scanner",
+        "sbom",
+        "containers",
+        "supply-chain"
+      ],
+      "when_to_use": "配合 Syft SBOM 做供应链合规审计、快速比对软件物料清单中的最新 CVE 风险时使用。",
+      "avoid_fallback": "不要在发现重大零日漏洞时临时手动翻所有服务仓库确认是否受影响。",
+      "invoke_hint": "grype dir:.",
+      "source_url": "https://github.com/anchore/grype",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "checkov",
+      "origin": "official",
+      "maintainer": "Bridgecrew / Prisma",
+      "task": "针对 Terraform、Kubernetes YAML、Dockerfile、Helm 与 CloudFormation 的静态合规与安全扫描器",
+      "tool": "Checkov",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "db-cloud"
+      ],
+      "tags": [
+        "iac-security",
+        "terraform",
+        "kubernetes",
+        "dockerfile",
+        "compliance"
+      ],
+      "when_to_use": "在云资源部署前自动拦截公开 S3 桶、root 容器、未加密磁盘等高危云安全配置错误。",
+      "avoid_fallback": "不要等基础设施上线云端后才靠事后安全告警发现公网暴露配置错误。",
+      "invoke_hint": "pip install checkov && checkov -d .",
+      "source_url": "https://github.com/bridgecrewio/checkov",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}
