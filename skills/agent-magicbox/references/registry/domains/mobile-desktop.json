@@ -3,7 +3,7 @@
   "name": "Mobile Apps & Lightweight Desktop",
   "zh_name": "移动端 App 与轻量桌面端",
   "scope": "Cross-platform mobile apps (Expo/React Native, Flutter, Capacitor), lightweight Rust/Go desktop shells (Tauri, Wails, Electron), mobile E2E UI automation (Maestro), and iOS/Android agent MCP bridges (Mobile MCP, XcodeBuildMCP).",
-  "last_updated": "2026-12-17T06:00:09Z",
+  "last_updated": "2026-12-17T06:21:42Z",
   "tool_count": 11,
   "official_count": 9,
   "community_count": 2,

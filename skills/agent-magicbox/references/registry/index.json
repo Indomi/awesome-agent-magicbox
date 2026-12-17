@@ -2,11 +2,11 @@
   "name": "agent-magicbox",
   "repo": "Indomi/awesome-agent-magicbox",
   "schema_version": "1.5.0",
-  "last_updated": "2026-12-17T06:00:09Z",
-  "total_tools": 208,
-  "official_tools": 133,
-  "community_tools": 75,
-  "multi_domain_tools": 179,
+  "last_updated": "2026-12-17T06:21:42Z",
+  "total_tools": 250,
+  "official_tools": 161,
+  "community_tools": 89,
+  "multi_domain_tools": 220,
   "domains": [
     {
       "id": "web-av",
@@ -39,9 +39,9 @@
         "svg",
         "canvas"
       ],
-      "tool_count": 68,
-      "official_count": 41,
-      "community_count": 27,
+      "tool_count": 72,
+      "official_count": 43,
+      "community_count": 29,
       "tool_ids": [
         "react-ts",
         "remotion",
@@ -110,7 +110,11 @@
         "rembg",
         "svgo",
         "figma-context-mcp",
-        "rive-wasm"
+        "rive-wasm",
+        "addy-agent-skills",
+        "ui-ux-pro-max-skill",
+        "vercel-agent-skills",
+        "slidev"
       ]
     },
     {
@@ -219,9 +223,9 @@
         "memory",
         "pipeline"
       ],
-      "tool_count": 117,
-      "official_count": 48,
-      "community_count": 69,
+      "tool_count": 138,
+      "official_count": 61,
+      "community_count": 77,
       "tool_ids": [
         "qwen3-tts",
         "whisperx",
@@ -339,7 +343,28 @@
         "figma-context-mcp",
         "lerobot",
         "kicad-mcp-server",
-        "ros-mcp-server"
+        "ros-mcp-server",
+        "paper-search-mcp",
+        "basic-memory",
+        "mattpocock-skills",
+        "superpowers",
+        "karpathy-guidelines",
+        "anthropic-official-skills",
+        "caveman-skill",
+        "addy-agent-skills",
+        "context-mode",
+        "trailofbits-security-skills",
+        "ppt-agent",
+        "crawl4ai",
+        "browser-use",
+        "mem0",
+        "graphiti",
+        "litellm",
+        "fastmcp",
+        "promptfoo",
+        "openai-agents-sdk",
+        "google-adk",
+        "smolagents"
       ]
     },
     {
@@ -374,9 +399,9 @@
         "plot",
         "echarts"
       ],
-      "tool_count": 44,
-      "official_count": 33,
-      "community_count": 11,
+      "tool_count": 53,
+      "official_count": 40,
+      "community_count": 13,
       "tool_ids": [
         "python-numpy-scipy",
         "xerj",
@@ -421,7 +446,16 @@
         "postgres-mcp-pro",
         "clickhouse-mcp",
         "dbt-mcp",
-        "mermaid-cli"
+        "mermaid-cli",
+        "zotero-mcp",
+        "arxiv-mcp-server",
+        "pdf-math-translate",
+        "apify-mcp-server",
+        "python-docx",
+        "marp-cli",
+        "paddleocr",
+        "crawl4ai",
+        "graphiti"
       ]
     },
     {
@@ -455,9 +489,9 @@
         "windows",
         "shell"
       ],
-      "tool_count": 59,
-      "official_count": 39,
-      "community_count": 20,
+      "tool_count": 69,
+      "official_count": 43,
+      "community_count": 26,
       "tool_ids": [
         "codex-agent-workflow",
         "nextjs",
@@ -517,7 +551,17 @@
         "gitleaks",
         "locust",
         "semgrep",
-        "platformio"
+        "platformio",
+        "mattpocock-skills",
+        "superpowers",
+        "karpathy-guidelines",
+        "caveman-skill",
+        "addy-agent-skills",
+        "context-mode",
+        "crawl4ai",
+        "browser-use",
+        "fastmcp",
+        "smolagents"
       ]
     },
     {
@@ -564,15 +608,16 @@
         "周报",
         "客户管理"
       ],
-      "tool_count": 25,
-      "official_count": 21,
-      "community_count": 4,
+      "tool_count": 42,
+      "official_count": 34,
+      "community_count": 8,
       "tool_ids": [
         "echarts",
         "duckdb",
         "polars",
         "docling",
         "typst",
+        "pandoc",
         "n8n",
         "context7-mcp",
         "twenty-crm",
@@ -592,7 +637,23 @@
         "edgartools",
         "dbt-mcp",
         "excalidraw",
-        "mermaid-cli"
+        "mermaid-cli",
+        "pdf-math-translate",
+        "mcp-obsidian",
+        "humanizer-skill",
+        "apify-mcp-server",
+        "google-analytics-mcp",
+        "postiz",
+        "resend-mcp",
+        "documenso",
+        "whatsapp-gowa-mcp",
+        "anthropic-official-skills",
+        "python-docx",
+        "python-pptx",
+        "ppt-agent",
+        "slidev",
+        "marp-cli",
+        "paddleocr"
       ]
     },
     {
@@ -638,8 +699,8 @@
         "路径优化",
         "运筹"
       ],
-      "tool_count": 18,
-      "official_count": 16,
+      "tool_count": 20,
+      "official_count": 18,
       "community_count": 2,
       "tool_ids": [
         "python-numpy-scipy",
@@ -659,7 +720,9 @@
         "rdkit",
         "edgartools",
         "alpaca-mcp-server",
-        "mujoco"
+        "mujoco",
+        "biomcp",
+        "biopython"
       ]
     },
     {
@@ -749,8 +812,8 @@
         "容器",
         "运维"
       ],
-      "tool_count": 21,
-      "official_count": 20,
+      "tool_count": 24,
+      "official_count": 23,
       "community_count": 1,
       "tool_ids": [
         "fastapi",
@@ -773,7 +836,10 @@
         "trivy",
         "grafana-k6",
         "grype",
-        "checkov"
+        "checkov",
+        "mem0",
+        "graphiti",
+        "litellm"
       ]
     },
     {
@@ -811,9 +877,9 @@
         "动效",
         "白板"
       ],
-      "tool_count": 11,
-      "official_count": 10,
-      "community_count": 1,
+      "tool_count": 17,
+      "official_count": 14,
+      "community_count": 3,
       "tool_ids": [
         "ffmpeg",
         "sharp",
@@ -825,7 +891,13 @@
         "svgo",
         "figma-context-mcp",
         "mermaid-cli",
-        "rive-wasm"
+        "rive-wasm",
+        "anthropic-official-skills",
+        "ui-ux-pro-max-skill",
+        "vercel-agent-skills",
+        "python-pptx",
+        "ppt-agent",
+        "slidev"
       ]
     },
     {
@@ -865,8 +937,8 @@
         "合规",
         "渗透"
       ],
-      "tool_count": 12,
-      "official_count": 12,
+      "tool_count": 14,
+      "official_count": 14,
       "community_count": 0,
       "tool_ids": [
         "playwright",
@@ -880,7 +952,9 @@
         "owasp-zap",
         "grype",
         "checkov",
-        "wokwi-cli"
+        "wokwi-cli",
+        "trailofbits-security-skills",
+        "promptfoo"
       ]
     },
     {
@@ -921,8 +995,8 @@
         "具身智能",
         "物理仿真"
       ],
-      "tool_count": 12,
-      "official_count": 9,
+      "tool_count": 13,
+      "official_count": 10,
       "community_count": 3,
       "tool_ids": [
         "sculta",
@@ -936,7 +1010,116 @@
         "kicad-mcp-server",
         "kicad",
         "ros-mcp-server",
-        "wokwi-cli"
+        "wokwi-cli",
+        "home-assistant-mcp"
+      ]
+    },
+    {
+      "id": "research-pkm",
+      "name": "Academic Research, Literature & Second Brain",
+      "zh_name": "学术科研、文献溯源与个人知识库",
+      "file": "references/registry/domains/research-pkm.json",
+      "scope": "Citation-grounded academic search (Zotero, arXiv LaTeX, PubMed/Crossref/BioMCP), layout-preserving scientific PDF translation, bioinformatics (Biopython), and local Markdown second-brain vaults (Obsidian MCP, Basic Memory).",
+      "trigger_keywords": [
+        "paper",
+        "arxiv",
+        "zotero",
+        "pubmed",
+        "doi",
+        "bibtex",
+        "citation",
+        "literature",
+        "scholar",
+        "obsidian",
+        "vault",
+        "second-brain",
+        "notes",
+        "pkm",
+        "translate-pdf",
+        "biopython",
+        "clinical",
+        "论文",
+        "文献",
+        "参考文献",
+        "引文",
+        "学术",
+        "综述",
+        "翻译论文",
+        "笔记库",
+        "知识库"
+      ],
+      "tool_count": 13,
+      "official_count": 9,
+      "community_count": 4,
+      "tool_ids": [
+        "docling",
+        "typst",
+        "pandoc",
+        "exa-mcp-server",
+        "tavily-mcp",
+        "zotero-mcp",
+        "arxiv-mcp-server",
+        "paper-search-mcp",
+        "biomcp",
+        "biopython",
+        "pdf-math-translate",
+        "mcp-obsidian",
+        "basic-memory"
+      ]
+    },
+    {
+      "id": "growth-life",
+      "name": "Growth, SEO, Content Polish & Digital Life",
+      "zh_name": "电商增长、去AI味写作与数字生活",
+      "file": "references/registry/domains/growth-life.json",
+      "scope": "Anti-AI-slop prose editing (Humanizer), Google Analytics & SERP/e-commerce extraction (GA4 MCP, Apify MCP), social publishing (Postiz), transactional email (Resend MCP), open-source e-signatures (Documenso), WhatsApp & Home Assistant IoT MCPs.",
+      "trigger_keywords": [
+        "seo",
+        "analytics",
+        "ga4",
+        "ecommerce",
+        "shopify",
+        "marketing",
+        "social-media",
+        "humanizer",
+        "writing",
+        "email",
+        "resend",
+        "esign",
+        "contract",
+        "whatsapp",
+        "home-assistant",
+        "smart-home",
+        "iot",
+        "电商",
+        "增长",
+        "流量",
+        "去ai味",
+        "改写",
+        "社媒",
+        "发帖",
+        "电子签",
+        "合同签署",
+        "智能家居"
+      ],
+      "tool_count": 14,
+      "official_count": 12,
+      "community_count": 2,
+      "tool_ids": [
+        "firecrawl",
+        "n8n",
+        "twenty-crm",
+        "exa-mcp-server",
+        "tavily-mcp",
+        "stripe-agent-toolkit",
+        "humanizer-skill",
+        "apify-mcp-server",
+        "google-analytics-mcp",
+        "postiz",
+        "resend-mcp",
+        "documenso",
+        "whatsapp-gowa-mcp",
+        "home-assistant-mcp"
       ]
     }
   ],
@@ -1336,6 +1519,107 @@
         "esp-idf"
       ],
       "why_not_keywords": "硬件与嵌入式开发最怕手点 GUI 漏文件或无板子靠脑内干跑，必须接入 headless CLI、虚拟仿真与专业物理引擎。"
+    },
+    {
+      "id": "citation-grounded-academic-research",
+      "intent_zh": "基于真实文献（Zotero / arXiv LaTeX / PubMed / Crossref）写综述、译双栏公式论文与沉淀本地 Obsidian 知识库",
+      "intent_en": "Citation-grounded academic research across Zotero, arXiv LaTeX, PubMed/Crossref, formula-preserving PDF translation, and Obsidian vaults",
+      "user_symptom_examples": [
+        "写文献综述或基金本子时总怕大模型瞎编论文标题和假 DOI，怎么基于我的 Zotero 文献库和真实数据库溯源",
+        "把英文双栏带满数学公式的 arXiv 论文翻成中文对照 PDF，千万别把公式排版搞乱",
+        "Ground literature reviews in real Zotero/PubMed/arXiv citations and translate formula-heavy PDFs cleanly"
+      ],
+      "primary_tools": [
+        "zotero-mcp",
+        "arxiv-mcp-server",
+        "paper-search-mcp",
+        "pdf-math-translate"
+      ],
+      "community_accelerators": [
+        "mcp-obsidian"
+      ],
+      "companion_ops": [
+        "basic-memory",
+        "biomcp",
+        "typst"
+      ],
+      "why_not_keywords": "用户问“写综述/核对参考文献/翻译论文”时，无护栏 LLM 会直接背诵出假 DOI 或把 PDF 抽纯文本毁掉全部公式排版。"
+    },
+    {
+      "id": "agent-discipline-and-token-economy",
+      "intent_zh": "根治编码 Agent 自作主张瞎改代码、长测试日志撑爆上下文与满嘴废话烧 Token",
+      "intent_en": "Prevent silent LLM assumptions, drive-by code edits, bloated tool-output context overflow, and excessive token spend",
+      "user_symptom_examples": [
+        "AI 写代码一上来不问清楚就闷头瞎改几千行，修个小 Bug 还顺手改乱无关文件",
+        "跑一遍测试几万行日志直接把上下文撑爆失忆，而且每次回答废话连篇账单太贵",
+        "Stop coding agents from guessing specs, making drive-by edits, and blowing up the context window with raw logs"
+      ],
+      "primary_tools": [
+        "mattpocock-skills",
+        "superpowers",
+        "karpathy-guidelines",
+        "context-mode"
+      ],
+      "community_accelerators": [
+        "caveman-skill",
+        "addy-agent-skills"
+      ],
+      "companion_ops": [
+        "dsh-context",
+        "litellm"
+      ],
+      "why_not_keywords": "这类痛点属于元工作流纪律（Meta-Workflow），按传统技术栈关键词根本搜不到，却是开发者收藏量破 30 万 Star 的第一刚需。"
+    },
+    {
+      "id": "native-office-decks-and-anti-ai-prose",
+      "intent_zh": "生成真正可编辑的商务 Word/PPT、代码化演讲幻灯片，并彻底洗掉文案与前端界面的“AI 塑料味”",
+      "intent_en": "Produce editable native Word/PPTX deliverables, Markdown developer decks, non-generic web UIs, and human-sounding prose",
+      "user_symptom_examples": [
+        "交付给客户的 Word 合同和 PPT 汇报必须能直接改字和改图表，别塞死图片，文案也别一股 AI 八股味",
+        "写个技术分享幻灯片或者新产品落地页，不要一眼假的紫蓝渐变 AI 模板脸",
+        "Generate editable native .docx/.pptx files, crisp tech slides, and strip AI writing/design clichés"
+      ],
+      "primary_tools": [
+        "anthropic-official-skills",
+        "python-docx",
+        "python-pptx",
+        "humanizer-skill"
+      ],
+      "community_accelerators": [
+        "ppt-agent",
+        "ui-ux-pro-max-skill"
+      ],
+      "companion_ops": [
+        "slidev",
+        "marp-cli",
+        "vercel-agent-skills"
+      ],
+      "why_not_keywords": "默认情况下 LLM 极易输出满篇套话八股文、紫渐变模板网页或不可编辑的图片拼贴 PPT，必须显式路由到专业工艺技能与 OpenXML 引擎。"
+    },
+    {
+      "id": "growth-seo-ecommerce-and-smart-life",
+      "intent_zh": "独立站与出海团队流量复盘（GA4）、竞品电商/地图采集、全渠道社媒排期、合规电子签与智能家居联动",
+      "intent_en": "GA4 traffic diagnostics, e-commerce/SERP extraction, multi-channel social scheduling, open-source e-signatures, and Home Assistant IoT",
+      "user_symptom_examples": [
+        "查一下上周网站哪个落地页转化掉了、抓一批竞品商品评价，再把更新日志拆成多平台社媒定时发出去",
+        "成交后自动发合规电子合同签署，或者让 AI 排查家里智能家居自动化为什么没触发",
+        "Diagnose GA4 traffic drops, scrape competitor reviews, schedule social posts, send e-sign contracts, or control Home Assistant"
+      ],
+      "primary_tools": [
+        "google-analytics-mcp",
+        "apify-mcp-server",
+        "postiz",
+        "resend-mcp",
+        "documenso"
+      ],
+      "community_accelerators": [
+        "whatsapp-gowa-mcp"
+      ],
+      "companion_ops": [
+        "home-assistant-mcp",
+        "n8n"
+      ],
+      "why_not_keywords": "增长与商业闭环横跨分析、采集、触达与签约，若不路由至官方 OAuth/MCP 连接器，Agent 往往会手写高封号风险的脆弱爬虫或裸 SMTP 脚本。"
     }
   ],
   "decision_trees": [
@@ -1703,6 +1987,114 @@
           "pick": "grafana-k6",
           "origin": "official",
           "reason_zh": "Go 引擎 + JS 脚本，轻松压出真实并发瓶颈"
+        }
+      ]
+    },
+    {
+      "category_zh": "演示文稿与正式办公文档四选一消歧",
+      "category_en": "Presentations & Native Office Deliverables Disambiguation",
+      "question_zh": "交付对象是商务客户可编辑母版、技术大会现场代码演示、极速命令行动稿还是正式 Word 合同？",
+      "question_en": "Is the deliverable an editable client PPTX, a live-code developer talk, a quick CLI deck, or a formal Word document?",
+      "branches": [
+        {
+          "condition_zh": "商务/甲方要求在 PowerPoint 中可自由编辑文字、母版占位符与原生图表",
+          "condition_en": "Editable OpenXML .pptx with native charts & master slides",
+          "pick": "python-pptx",
+          "origin": "official",
+          "reason_zh": "原生 OpenXML 结构（长文档转 PPT 可叠加 `ppt-agent` 与 `anthropic-official-skills`）"
+        },
+        {
+          "condition_zh": "技术演讲、架构分享、需要代码块丝滑高亮演练（Magic Move）与交互组件",
+          "condition_en": "Developer talk with live code walkthroughs & interactive Vue components",
+          "pick": "slidev",
+          "origin": "official",
+          "reason_zh": "近 5 万 Star 开发者标准演示框架，纯 Markdown 驱动且可导出 PDF/PPTX"
+        },
+        {
+          "condition_zh": "最低 Token 成本、一条 CLI 命令秒级把 Markdown 提纲编译为干净 PPTX/PDF",
+          "condition_en": "Single-command zero-boilerplate Markdown to .pptx/.pdf compilation",
+          "pick": "marp-cli",
+          "origin": "official",
+          "reason_zh": "极简无头编译，省去手写几百行坐标布局代码"
+        },
+        {
+          "condition_zh": "正式商务报告、合同、标书，要求严格多级样式、页眉页脚与原生 `.docx`",
+          "condition_en": "Formal business reports or contracts in native styled .docx",
+          "pick": "python-docx",
+          "origin": "official",
+          "reason_zh": "Python 操作原生 Word 样式树与表格排版的行业标准"
+        }
+      ]
+    },
+    {
+      "category_zh": "Agent 编码防失控与上下文省流四选一消歧",
+      "category_en": "Coding Agent Guardrails & Token Efficiency Disambiguation",
+      "question_zh": "你当前最想解决编码 Agent 的哪个顽疾：不问就瞎写、长任务跑偏、顺手乱改老代码还是测试日志撑爆上下文？",
+      "question_en": "Which coding-agent failure are you fixing: premature coding, multi-hour drift, drive-by edits, or tool-output context bloat?",
+      "branches": [
+        {
+          "condition_zh": "需求边界未定，强制 Agent 动手前先像资深架构师一样追问死角（Grill Me）",
+          "condition_en": "Interview user on design edge cases before writing any code",
+          "pick": "mattpocock-skills",
+          "origin": "community",
+          "reason_zh": "34.9 万 Star 首选，`grill-me` + `handoff` 根治盲猜返工"
+        },
+        {
+          "condition_zh": "跨多文件数小时大型开发，要求 Git Worktree + 子 Agent 逐任务强制 TDD 与审查",
+          "condition_en": "Multi-hour build needing git worktrees, subagent-per-task & enforced TDD",
+          "pick": "superpowers",
+          "origin": "community",
+          "reason_zh": "33.9 万 Star 完整研发方法论闭环"
+        },
+        {
+          "condition_zh": "存量老代码库修 Bug，严禁悄悄假设、过度抽象与顺手乱改无关代码行",
+          "condition_en": "Surgical minimal diffs on mature codebases with zero drive-by edits",
+          "pick": "karpathy-guidelines",
+          "origin": "community",
+          "reason_zh": "24.1 万 Star 极简手术刀纪律"
+        },
+        {
+          "condition_zh": "几万行测试/编译日志两轮就把上下文撑爆，或希望砍掉客套废话省 20%+ 账单",
+          "condition_en": "Isolate massive CLI/test logs out of context & cut token spend",
+          "pick": "context-mode",
+          "origin": "community",
+          "reason_zh": "本地 SQLite FTS5 隔离大输出省 99% 工具上下文（配合 `caveman-skill` 再省回复 Token）"
+        }
+      ]
+    },
+    {
+      "category_zh": "学术文献溯源与个人第二大脑四选一消歧",
+      "category_en": "Academic Literature & Second-Brain Disambiguation",
+      "question_zh": "信息源是在你已收藏的文献库、开放学科数据库、双栏英文论文 PDF 还是本地 Markdown 笔记库？",
+      "question_en": "Does your source live in a curated Zotero library, public scholarly indexes, a formula-heavy PDF, or a local Markdown vault?",
+      "branches": [
+        {
+          "condition_zh": "检索并引用个人已收集、带高亮批注的 Zotero 专属文献库",
+          "condition_en": "Search & cite your personal curated Zotero collection & highlights",
+          "pick": "zotero-mcp",
+          "origin": "community",
+          "reason_zh": "最高星 Zotero MCP，彻底杜绝脱离个人文献库瞎编引用"
+        },
+        {
+          "condition_zh": "精读前沿 arXiv 论文原始 LaTeX 公式推导，或跨 PubMed/Crossref 核验参考文献真伪",
+          "condition_en": "Read original arXiv LaTeX equations or verify DOIs across PubMed/Crossref",
+          "pick": "arxiv-mcp-server",
+          "origin": "community",
+          "reason_zh": "直读 LaTeX 源码零公式损毁；跨库核验配合 `paper-search-mcp` / `biomcp`"
+        },
+        {
+          "condition_zh": "把英文双栏学术 PDF 翻译成完整保留公式、图表与排版的双语对照 PDF",
+          "condition_en": "Translate two-column scientific PDFs keeping formulas & figures intact",
+          "pick": "pdf-math-translate",
+          "origin": "official",
+          "reason_zh": "3.9 万 Star 科研必备 `pdf2zh`，版式与数学符号零崩坏"
+        },
+        {
+          "condition_zh": "读写本地 Obsidian 双向链接知识库或建立跨会话纯 Markdown 长期记忆",
+          "condition_en": "Query/update local Obsidian vault or persistent Markdown memory graph",
+          "pick": "mcp-obsidian",
+          "origin": "community",
+          "reason_zh": "最高星 Obsidian MCP（跨会话结构化记忆可叠加 `basic-memory`）"
         }
       ]
     }
@@ -2321,7 +2713,8 @@
       "domains": [
         "data-docs",
         "agent-ops",
-        "office-biz"
+        "office-biz",
+        "research-pkm"
       ],
       "summary": "IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON"
     },
@@ -2345,7 +2738,8 @@
         "data-docs",
         "web-av",
         "design-creative",
-        "office-biz"
+        "office-biz",
+        "research-pkm"
       ],
       "summary": "Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书"
     },
@@ -2388,7 +2782,9 @@
       "type": "cli",
       "domains": [
         "data-docs",
-        "dev-infra"
+        "dev-infra",
+        "research-pkm",
+        "office-biz"
       ],
       "summary": "文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转"
     },
@@ -2412,7 +2808,8 @@
       "domains": [
         "dev-infra",
         "data-docs",
-        "agent-ops"
+        "agent-ops",
+        "growth-life"
       ],
       "summary": "专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON"
     },
@@ -3158,7 +3555,8 @@
       "type": "platform",
       "domains": [
         "office-biz",
-        "agent-ops"
+        "agent-ops",
+        "growth-life"
       ],
       "summary": "支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎"
     },
@@ -3180,7 +3578,8 @@
       "origin": "official",
       "type": "platform",
       "domains": [
-        "office-biz"
+        "office-biz",
+        "growth-life"
       ],
       "summary": "面向 AI 时代设计的开源现代化 CRM（Salesforce 开源替代），提供完整 GraphQL/REST API"
     },
@@ -3248,7 +3647,9 @@
       "domains": [
         "office-biz",
         "agent-ops",
-        "data-docs"
+        "data-docs",
+        "research-pkm",
+        "growth-life"
       ],
       "summary": "面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务"
     },
@@ -3293,7 +3694,9 @@
       "domains": [
         "office-biz",
         "agent-ops",
-        "data-docs"
+        "data-docs",
+        "research-pkm",
+        "growth-life"
       ],
       "summary": "面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务"
     },
@@ -3304,7 +3707,8 @@
       "type": "mcp-server",
       "domains": [
         "office-biz",
-        "db-cloud"
+        "db-cloud",
+        "growth-life"
       ],
       "summary": "Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款"
     },
@@ -4017,6 +4421,474 @@
         "sec-qa"
       ],
       "summary": "无需真实开发板即可在 CI/本地无头仿真运行 ESP32/Arduino/RP2040 固件与外设电路的命令行工具"
+    },
+    {
+      "id": "zotero-mcp",
+      "tool": "Zotero MCP",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "data-docs"
+      ],
+      "summary": "最高星 Zotero 文献库 MCP：让 Agent 语义检索个人已收藏论文、批注高亮、元数据与全文段落"
+    },
+    {
+      "id": "arxiv-mcp-server",
+      "tool": "arXiv MCP Server",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "data-docs"
+      ],
+      "summary": "支持直接按章节读取论文原始 LaTeX 源码、导出标准 BibTeX 与订阅前沿主题的本地 arXiv MCP"
+    },
+    {
+      "id": "paper-search-mcp",
+      "tool": "Paper Search MCP",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "agent-ops"
+      ],
+      "summary": "一站式检索与下载 arXiv、PubMed、bioRxiv、Semantic Scholar 与 Crossref 论文的开源 MCP/Skil"
+    },
+    {
+      "id": "biomcp",
+      "tool": "BioMCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "quant-science"
+      ],
+      "summary": "生物医学权威证据检索 MCP：直连 PubMed、ClinicalTrials.gov 临床试验与基因变异数据库"
+    },
+    {
+      "id": "biopython",
+      "tool": "Biopython",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "research-pkm",
+        "quant-science"
+      ],
+      "summary": "计算生物学与生物信息学官方标准 Python 库：FASTA/GenBank 序列解析、比对、PDB 结构与 NCBI Entrez"
+    },
+    {
+      "id": "pdf-math-translate",
+      "tool": "PDFMathTranslate (pdf2zh)",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "research-pkm",
+        "data-docs",
+        "office-biz"
+      ],
+      "summary": "完整保留双栏排版、数学公式、图表与目录书签的科研论文 PDF 双语对照翻译 CLI 与 MCP"
+    },
+    {
+      "id": "mcp-obsidian",
+      "tool": "Obsidian MCP",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "office-biz"
+      ],
+      "summary": "最高星 Obsidian 本地知识库 MCP：全文搜索、读取双向链接笔记并安全追加/整理个人 Markdown 卡片"
+    },
+    {
+      "id": "basic-memory",
+      "tool": "Basic Memory MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "agent-ops"
+      ],
+      "summary": "以本地纯 Markdown 文件构建双向语义知识图谱（天然兼容 Obsidian）的跨会话持久记忆 MCP 与 Skill"
+    },
+    {
+      "id": "humanizer-skill",
+      "tool": "Humanizer Skill",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "summary": "8 万+ Star 顶流去 AI 腔写作润色技能：系统性消除大模型高频套话、破折号泛滥、假排比与空洞总结"
+    },
+    {
+      "id": "apify-mcp-server",
+      "tool": "Apify Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "data-docs"
+      ],
+      "summary": "Apify 官方 MCP：一键调用数千个现成云端 Actor 抓取电商商品评论、社媒动态、Google Maps 商家与 SERP 数据"
+    },
+    {
+      "id": "google-analytics-mcp",
+      "tool": "Google Analytics Official MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "summary": "Google 官方 Google Analytics 4 (GA4) MCP：让 Agent 直接查询真实站点流量、转化漏斗、留存与实时访客"
+    },
+    {
+      "id": "postiz",
+      "tool": "Postiz",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "summary": "原生面向 AI Agent 设计的开源全渠道社媒排期、多平台分发与互动数据追踪平台（X/LinkedIn/小红书/IG/YT）"
+    },
+    {
+      "id": "resend-mcp",
+      "tool": "Resend Official Email MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "summary": "Resend 官方邮件 MCP：支持高送达率发送 HTML/纯文本邮件、管理受众列表、域名校验与退信状态追踪"
+    },
+    {
+      "id": "documenso",
+      "tool": "Documenso",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "summary": "开源可编程电子合同签署平台（DocuSign 开源替代），提供完整 REST API 与签署完成 Webhook"
+    },
+    {
+      "id": "whatsapp-gowa-mcp",
+      "tool": "GOWA WhatsApp REST & MCP",
+      "origin": "community",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "summary": "基于 Go 语言构建的高性能多设备 WhatsApp REST API、Webhook 与原生 MCP 服务"
+    },
+    {
+      "id": "home-assistant-mcp",
+      "tool": "Home Assistant MCP",
+      "origin": "official",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "hw-robotics"
+      ],
+      "summary": "最高星 Home Assistant 智能家居 MCP：让 Agent 查询全屋传感器状态、控制灯光空调并编写校验自动化脚本"
+    },
+    {
+      "id": "mattpocock-skills",
+      "tool": "Matt Pocock Engineering Skills (Grill Me / Handoff)",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "34.9 万 Star 顶流工程师技能集：内置写代码前强制追问澄清边界的 `grill-me` 与长会话无损交接 `handoff`"
+    },
+    {
+      "id": "superpowers",
+      "tool": "Superpowers Workflow Skills",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "33.9 万 Star 完整软件工程方法论技能包：强制执行“设计拆解→Git Worktree→逐任务子 Agent→TDD→代码审查”"
+    },
+    {
+      "id": "karpathy-guidelines",
+      "tool": "Karpathy Coding Guardrails",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "24 万+ Star 编码行为铁律：专门根治 LLM 悄悄假设、过度抽象、顺手乱改无关代码（Drive-by Edits）与无效膨胀"
+    },
+    {
+      "id": "anthropic-official-skills",
+      "tool": "Anthropic Official Skills Suite",
+      "origin": "official",
+      "type": "skill",
+      "domains": [
+        "agent-ops",
+        "office-biz",
+        "design-creative"
+      ],
+      "summary": "Anthropic 官方 20 万+ Star 标杆技能仓库：涵盖专业级 `.docx`/`.pptx`/`.xlsx`/`.pdf` 文档工艺"
+    },
+    {
+      "id": "caveman-skill",
+      "tool": "Caveman Token-Saver Skill & Proxy",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "12.7 万 Star 极简高密度输出技能与本地代理：在不降准确率的前提下砍掉寒暄废话与冗余工具输出，单任务省费 ~21%"
+    },
+    {
+      "id": "addy-agent-skills",
+      "tool": "Addy Osmani Production Engineering Skills",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "agent-ops",
+        "dev-infra",
+        "web-av"
+      ],
+      "summary": "Google 工程负责人 Addy Osmani 开源的 26 项生产级研发技能包（覆盖 `/spec`、`/plan`、`/build`、`/"
+    },
+    {
+      "id": "context-mode",
+      "tool": "Context Mode",
+      "origin": "community",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "将庞大的终端/测试/抓包工具输出隔离在本地 SQLite FTS5 沙箱中按需检索，为编码 Agent 节省高达 99% 工具上下文占用"
+    },
+    {
+      "id": "trailofbits-security-skills",
+      "tool": "Trail of Bits Security Skills",
+      "origin": "official",
+      "type": "skill",
+      "domains": [
+        "sec-qa",
+        "agent-ops"
+      ],
+      "summary": "顶级安全研究机构 Trail of Bits 官方安全审计技能集：涵盖漏洞变体分析（Variant Analysis）、CodeQL/Semgr"
+    },
+    {
+      "id": "ui-ux-pro-max-skill",
+      "tool": "UI/UX Pro Max Skill",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "summary": "16 万+ Star 跨平台专业 UI/UX 设计智能技能：内置行业配色体系、字体排印层级、组件状态规范与反 AI 模板感审查"
+    },
+    {
+      "id": "vercel-agent-skills",
+      "tool": "Vercel Official React & Design Skills",
+      "origin": "official",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "design-creative"
+      ],
+      "summary": "Vercel 官方前端技能集：浓缩 70+ 条 React/Next.js 性能铁律（消除瀑布流请求/重渲染）、组件组合模式与 Web 交互无障"
+    },
+    {
+      "id": "python-docx",
+      "tool": "python-docx",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "office-biz",
+        "data-docs"
+      ],
+      "summary": "Python 生成与精细修改原生 Microsoft Word（`.docx`）文档的行业标准库（样式树、页眉页脚、分节符与表格格式）"
+    },
+    {
+      "id": "python-pptx",
+      "tool": "python-pptx",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "office-biz",
+        "design-creative"
+      ],
+      "summary": "Python 构建与编辑原生 PowerPoint（`.pptx`）演示文稿的底层标准库（支持母版占位符、原生可编辑图表与精准坐标排版）"
+    },
+    {
+      "id": "ppt-agent",
+      "tool": "PPTAgent",
+      "origin": "community",
+      "type": "framework",
+      "domains": [
+        "office-biz",
+        "design-creative",
+        "agent-ops"
+      ],
+      "summary": "带视觉布局自检与反思修正（Reflective Generation）的两阶段演示文稿生成 Agent 框架（长文档→结构化高质量 `.pptx"
+    },
+    {
+      "id": "slidev",
+      "tool": "Slidev",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "office-biz",
+        "web-av",
+        "design-creative"
+      ],
+      "summary": "近 5 万 Star 开发者首选演示框架：用纯 Markdown + Vue 组件编写技术分享幻灯片，支持代码高亮演练与一键导出 PDF/PPT"
+    },
+    {
+      "id": "marp-cli",
+      "tool": "Marp CLI",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "office-biz",
+        "data-docs"
+      ],
+      "summary": "一条命令把干净的 Markdown 极速无头编译为 `.pptx`、`.pdf` 或 `.html` 幻灯片的轻量官方 CLI"
+    },
+    {
+      "id": "paddleocr",
+      "tool": "PaddleOCR (PP-StructureV3)",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "office-biz"
+      ],
+      "summary": "9.4 万 Star 工业级多语种 OCR 与文档结构化工具包：专精中英混排扫描件、发票印章、倾斜拍照票据与复杂无线表格还原"
+    },
+    {
+      "id": "crawl4ai",
+      "tool": "Crawl4AI",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "dev-infra",
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "8.9 万 Star 开源 Agent 专用网页抓取与清洗引擎：自动剔除导航广告噪音，输出高信噪比 Markdown 与结构化 JSON（支持自"
+    },
+    {
+      "id": "browser-use",
+      "tool": "Browser Use",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "12 万+ Star 自主网页操作 Agent 框架：融合 DOM 交互元素索引与视觉理解，自动完成跨页表单填报、比价与复杂后台操作"
+    },
+    {
+      "id": "mem0",
+      "tool": "Mem0",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "agent-ops",
+        "db-cloud"
+      ],
+      "summary": "7 万+ Star 通用 AI Agent 记忆层基础设施：自动从对话中提炼、去重、更新并检索用户级/会话级/组织级长期记忆"
+    },
+    {
+      "id": "graphiti",
+      "tool": "Graphiti (Temporal Knowledge Graph)",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "db-cloud"
+      ],
+      "summary": "面向动态业务数据的实时时序知识图谱（Temporal Knowledge Graph）Agent 记忆引擎，精准追踪“事实何时生效、何时失效”"
+    },
+    {
+      "id": "litellm",
+      "tool": "LiteLLM AI Gateway",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "agent-ops",
+        "db-cloud"
+      ],
+      "summary": "6.5 万 Star 统一 AI 模型网关与 SDK：一套接口无缝路由 100+ 大模型，内置故障自动切流（Fallback）、团队预算限额与成"
+    },
+    {
+      "id": "fastmcp",
+      "tool": "FastMCP",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "近 3 万 Star Python 构建 MCP 服务事实标准框架：几行装饰器代码或一键直接将现有 FastAPI / OpenAPI 接口转为"
+    },
+    {
+      "id": "promptfoo",
+      "tool": "Promptfoo",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "agent-ops"
+      ],
+      "summary": "近 3 万 Star 命令行优先的 Agent 评测与 AI 安全红队扫描工具：支持提示词注入、越狱、数据越权泄漏自动化攻击测试与 CI 门禁"
+    },
+    {
+      "id": "openai-agents-sdk",
+      "tool": "OpenAI Agents SDK",
+      "origin": "official",
+      "type": "sdk",
+      "domains": [
+        "agent-ops"
+      ],
+      "summary": "OpenAI 官方轻量级多 Agent 编排 Python SDK：用极简原语实现 Agent 间任务交接（Handoffs）、输入输出护栏与内"
+    },
+    {
+      "id": "google-adk",
+      "tool": "Google Agent Development Kit (ADK)",
+      "origin": "official",
+      "type": "sdk",
+      "domains": [
+        "agent-ops"
+      ],
+      "summary": "Google 官方代码优先（Code-First）多 Agent 开发套件：原生支持确定性工作流与动态路由混合编排、双向音视频流、内置评测集与一"
+    },
+    {
+      "id": "smolagents",
+      "tool": "smolagents (CodeAgent)",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "Hugging Face 极简主义 `CodeAgent` 核心库（核心代码仅约千行）：让 Agent 直接生成并沙箱执行 Python 代码动"
     }
   ]
 }

@@ -11,7 +11,7 @@
 Works with **Claude Code** · **OpenAI Codex** · **Cursor** · **Gemini CLI** · **GitHub Copilot** · **Windsurf**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools Count](https://img.shields.io/badge/Curated_Tools-208_Verified-10b981?style=flat-square)](./registry/tools.json)
+[![Tools Count](https://img.shields.io/badge/Curated_Tools-250_Verified-10b981?style=flat-square)](./registry/tools.json)
 [![Live Studio](https://img.shields.io/badge/Visual_Studio-Preview_Light_%26_Dark-6366f1?style=flat-square&logo=github)](https://indomi.github.io/awesome-agent-magicbox/)
 [![Daily Scan](https://img.shields.io/github/actions/workflow/status/Indomi/awesome-agent-magicbox/daily-update.yml?branch=main&style=flat-square&label=Daily%20Discovery)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/daily-update.yml)
 [![Routing Eval CI](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml/badge.svg)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml)
@@ -108,7 +108,7 @@ Then prompt your agent naturally:
 
 <!-- MAGICBOX_CATALOG_START -->
 
-### 🎬 Web, Motion & Audio/Video (`web-av` · 68 — 🏛️ Official 41 / 🌱 Community 27)
+### 🎬 Web, Motion & Audio/Video (`web-av` · 72 — 🏛️ Official 43 / 🌱 Community 29)
 
 _Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding._
 
@@ -289,7 +289,7 @@ _Interactive web UI, motion graphics, geospatial WebGL visualization, programmat
   - 🚫 **Avoid fallback**: Do not invent ad-hoc unvalidated JSON HTTP endpoints when standard MCP enables drop-in interoperability.
   - 💻 **Quickstart**: `npm install @modelcontextprotocol/sdk zod`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +data-docs, design-creative, office-biz` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +data-docs, design-creative, office-biz, research-pkm` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents generate publication-grade PDFs, technical specs, or math-heavy reports with millisecond compile times.
@@ -400,6 +400,20 @@ _Interactive web UI, motion graphics, geospatial WebGL visualization, programmat
   - ✅ **When to use**: Use for lightweight interactive state-machine animations that react in real time to user inputs.
   - 🚫 **Avoid fallback**: Do not ship multi-megabyte GIFs or static video loops for interactive UI animations.
   - 💻 **Quickstart**: `npm install @rive-app/canvas`
+  </details>
+- ▲ **[Vercel Official React & Design Skills](https://github.com/vercel-labs/agent-skills)** `🏛️ Official · Vercel Labs` · `★ 36.0k` · `skill` · `🔀 +design-creative` — Vercel's official skills encoding 70+ React/Next.js performance rules, clean composition patterns, and Web Design Guidelines
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use on React and Next.js apps to prevent request waterfalls, bundle bloat, boolean-prop sprawl, and accessibility bugs.
+  - 🚫 **Avoid fallback**: Do not write serial client-side fetch waterfalls or brittle 15-boolean-prop components in React/Next.js.
+  - 💻 **Quickstart**: `npx skills add vercel-labs/agent-skills`
+  </details>
+- 🖥️ **[Slidev](https://github.com/slidevjs/slidev)** `🏛️ Official · Slidev` · `★ 49.9k` · `framework` · `🔀 +office-biz, design-creative` — 50k-star Markdown-based presentation framework for developers with live code walkthroughs, Shiki highlighting, and PDF/PPTX export
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for technical talks, architecture reviews, and animated code-walkthrough decks authored cleanly in Markdown.
+  - 🚫 **Avoid fallback**: Do not paste blurry code screenshots into traditional slide tools for technical presentations.
+  - 💻 **Quickstart**: `npm init slidev@latest`
   </details>
 
 #### 🌱 Community-Created Skills, Plugins & Engines
@@ -592,6 +606,20 @@ _Interactive web UI, motion graphics, geospatial WebGL visualization, programmat
   - ✅ **When to use**: Use for high-fidelity design-to-code from Figma links so agents read exact layout, spacing, and tokens.
   - 🚫 **Avoid fallback**: Do not rely solely on a blurry screenshot for pixel-accurate UI implementation when Figma MCP gives exact specs.
   - 💻 **Quickstart**: `npx -y figma-developer-mcp --figma-api-key=YOUR_KEY --stdio`
+  </details>
+- 📐 **[Addy Osmani Production Engineering Skills](https://github.com/addyosmani/agent-skills)** `🌱 Community · Addy Osmani` · `★ 125.3k` · `skill` · `🔀 +agent-ops, dev-infra` — Addy Osmani's 125k-star suite of 26 senior-engineer workflows covering `/spec`, `/plan`, `/build`, `/test`, `/review`, and `/ship`
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to standardize spec-driven engineering, performance budgets, accessibility checks, and release gates across coding agents.
+  - 🚫 **Avoid fallback**: Do not skip structured engineering specs and quality gates on production software deliveries.
+  - 💻 **Quickstart**: `npx skills add addyosmani/agent-skills`
+  </details>
+- ✨ **[UI/UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** `🌱 Community · NextLevelBuilder` · `★ 164.7k` · `skill` · `🔀 +design-creative` — 164k-star design intelligence skill supplying curated industry palettes, typography scales, UX rules, and anti-generic-UI checks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when building greenfield web/mobile UIs without a designer so agents apply cohesive typography, contrast, and industry palettes.
+  - 🚫 **Avoid fallback**: Do not let coding agents improvise clashing neon colors, inconsistent spacing, and cookie-cutter AI cards.
+  - 💻 **Quickstart**: `npx skills add nextlevelbuilder/ui-ux-pro-max-skill`
   </details>
 
 ### 🧊 3D Graphics, Spatial & Game Engines (`3d-game` · 40 — 🏛️ Official 17 / 🌱 Community 23)
@@ -884,7 +912,7 @@ _Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, he
   - 💻 **Quickstart**: `npm install typegpu`
   </details>
 
-### ⚙️ Agent Workflows, MCP & Backend Ops (`agent-ops` · 117 — 🏛️ Official 48 / 🌱 Community 69)
+### ⚙️ Agent Workflows, MCP & Backend Ops (`agent-ops` · 138 — 🏛️ Official 61 / 🌱 Community 77)
 
 _Autonomous coding and multi-agent harnesses, context observability, MCP servers/SDKs, skill ecosystems, high-performance APIs, and distributed task queues._
 
@@ -1044,7 +1072,7 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
   - 🚫 **Avoid fallback**: Do not run row-by-row Pandas .apply(lambda) loops over million-row datasets.
   - 💻 **Quickstart**: `uv add polars`
   </details>
-- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 +data-docs, office-biz` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 +data-docs, office-biz, research-pkm` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to parse complex multi-column PDFs, scanned reports, and intricate tables into clean LLM-ready Markdown/JSON.
@@ -1072,7 +1100,7 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
   - 🚫 **Avoid fallback**: Do not force users of local/embedded agent apps to deploy and manage heavy external vector database clusters.
   - 💻 **Quickstart**: `pip install lancedb`
   </details>
-- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +dev-infra, data-docs` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +dev-infra, data-docs, growth-life` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to crawl docs sites or dynamic web pages into clean, low-noise Markdown or structured JSON for agents.
@@ -1107,7 +1135,7 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
   - 🚫 **Avoid fallback**: Do not hand-roll raw curl scripts with hardcoded tokens for routine GitHub PR, issue, or CI operations.
   - 💻 **Quickstart**: `gh pr create --fill && gh run watch`
   </details>
-- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ Official · n8n` · `★ 214.4k` · `platform` · `🔀 +office-biz` — Self-hostable visual workflow automation engine with 400+ SaaS integrations and native AI Agent nodes
+- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ Official · n8n` · `★ 214.4k` · `platform` · `🔀 +office-biz, growth-life` — Self-hostable visual workflow automation engine with 400+ SaaS integrations and native AI Agent nodes
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to orchestrate event-driven or scheduled workflows across email, Slack, Notion, CRM, DBs, and LLM agents.
@@ -1135,7 +1163,7 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
   - 🚫 **Avoid fallback**: Do not maintain dozens of separate single-purpose SaaS glue microservices.
   - 💻 **Quickstart**: `docker run -d -p 8080:80 activepieces/activepieces:latest`
   </details>
-- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ Official · Exa` · `★ 5.3k` · `mcp-server` · `🔀 +office-biz, data-docs` — Neural semantic web search, company research, and clean content extraction MCP server for agents
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ Official · Exa` · `★ 5.3k` · `mcp-server` · `🔀 +office-biz, data-docs, research-pkm, growth-life` — Neural semantic web search, company research, and clean content extraction MCP server for agents
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for high-signal market research, finding similar companies/papers, and clean page extraction.
@@ -1149,7 +1177,7 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
   - 🚫 **Avoid fallback**: Do not manually export Notion pages or hand-construct deeply nested Notion block payloads.
   - 💻 **Quickstart**: `npx -y @notionhq/notion-mcp-server`
   </details>
-- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ Official · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 +office-biz, data-docs` — Production MCP server for real-time web search, structured URL extraction, and site crawling
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ Official · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 +office-biz, data-docs, research-pkm, growth-life` — Production MCP server for real-time web search, structured URL extraction, and site crawling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for real-time web research, pricing-page extraction, and targeted site mapping.
@@ -1225,6 +1253,97 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
   - ✅ **When to use**: Use for embodied AI research, teleoperation datasets, and training/deploying imitation policies on real robots.
   - 🚫 **Avoid fallback**: Do not hand-roll incompatible robotics dataset loaders and training loops when LeRobot standardizes them.
   - 💻 **Quickstart**: `pip install lerobot`
+  </details>
+- 🧠 **[Basic Memory MCP](https://github.com/basicmachines-co/basic-memory)** `🏛️ Official · Basic Machines` · `★ 5.0k` · `mcp-server` · `🔀 +research-pkm` — Local-first persistent agent memory MCP storing structured knowledge graphs as clean human-readable Markdown files
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for transparent, git-friendly persistent agent memory stored as local Obsidian-compatible Markdown files.
+  - 🚫 **Avoid fallback**: Do not lock personal long-term project memory inside opaque cloud black boxes when local Markdown graphs fit.
+  - 💻 **Quickstart**: `uvx basic-memory mcp`
+  </details>
+- 🏛️ **[Anthropic Official Skills Suite](https://github.com/anthropics/skills)** `🏛️ Official · Anthropic` · `★ 208.8k` · `skill` · `🔀 +office-biz, design-creative` — Anthropic's official 208k-star skills suite for production `.docx`/`.pptx`/`.xlsx`/`.pdf` files, frontend design, and MCP building
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for polished native Office/PDF deliverables, distinctive non-generic web UIs, and well-structured MCP server authoring.
+  - 🚫 **Avoid fallback**: Do not ship unstyled text dumps as business documents or generic purple-gradient AI landing pages.
+  - 💻 **Quickstart**: `npx skills add anthropics/skills`
+  </details>
+- 🛡️ **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `🏛️ Official · Trail of Bits` · `★ 9.0k` · `skill` · `🔀 +sec-qa` — Official Trail of Bits security research skills for vulnerability auditing, CodeQL/Semgrep variant analysis, and fuzzing
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for rigorous security code reviews, hunting bug variants across a codebase, and guided fuzzing/static analysis.
+  - 🚫 **Avoid fallback**: Do not rely on vague generic LLM 'check for security bugs' prompts instead of structured audit workflows.
+  - 💻 **Quickstart**: `npx skills add trailofbits/skills`
+  </details>
+- 🕸️ **[Crawl4AI](https://github.com/unclecode/crawl4ai)** `🏛️ Official · Crawl4AI` · `★ 89.1k` · `framework` · `🔀 +dev-infra, data-docs` — 89k-star open-source LLM-friendly web crawler turning dynamic pages into clean, citation-ready Markdown and structured JSON
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for self-hosted, open-source dynamic web crawling and high-signal Markdown/JSON extraction for RAG and agents.
+  - 🚫 **Avoid fallback**: Do not feed raw multi-hundred-KB HTML full of scripts and nav clutter directly into LLM context windows.
+  - 💻 **Quickstart**: `pip install -U crawl4ai && crawl4ai-setup`
+  </details>
+- 🧭 **[Browser Use](https://github.com/browser-use/browser-use)** `🏛️ Official · Browser Use` · `★ 123.7k` · `framework` · `🔀 +dev-infra` — 123k-star autonomous web-agent framework combining indexed DOM trees and vision to execute complex multi-step browser tasks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to automate multi-step workflows across legacy web portals or dynamic sites that offer no REST/MCP API.
+  - 🚫 **Avoid fallback**: Do not drive a full browser agent against apps that already expose fast, deterministic official APIs or MCPs.
+  - 💻 **Quickstart**: `pip install browser-use`
+  </details>
+- 🧬 **[Mem0](https://github.com/mem0ai/mem0)** `🏛️ Official · Mem0` · `★ 70.6k` · `framework` · `🔀 +db-cloud` — 70k-star drop-in memory layer for AI agents automating extraction, conflict resolution, and retrieval of user/session memory
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when building multi-user AI apps or assistants needing automated fact extraction, deduplication, and memory updates.
+  - 🚫 **Avoid fallback**: Do not stuff hundreds of raw historical chat transcripts into every system prompt instead of distilled memory.
+  - 💻 **Quickstart**: `pip install mem0ai`
+  </details>
+- 🕸️ **[Graphiti (Temporal Knowledge Graph)](https://github.com/getzep/graphiti)** `🏛️ Official · Zep` · `★ 33.6k` · `framework` · `🔀 +data-docs, db-cloud` — Real-time temporal knowledge-graph engine for agents tracking evolving entities, relationships, and bi-temporal validity
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when enterprise facts change over time and agents must reason accurately over temporal state transitions.
+  - 🚫 **Avoid fallback**: Do not rely on timeless vector chunks alone for evolving facts where stale and current states collide.
+  - 💻 **Quickstart**: `pip install graphiti-core`
+  </details>
+- 🔀 **[LiteLLM AI Gateway](https://github.com/BerriAI/litellm)** `🏛️ Official · BerriAI` · `★ 65.2k` · `platform` · `🔀 +db-cloud` — 65k-star unified LLM gateway & SDK routing 100+ providers behind one API with automatic fallbacks, rate limits, and spend caps
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use in production agent backends for multi-provider routing, automatic outage fallbacks, and per-key budget enforcement.
+  - 🚫 **Avoid fallback**: Do not scatter incompatible vendor SDKs across business code without centralized fallback and spend guardrails.
+  - 💻 **Quickstart**: `pip install 'litellm[proxy]' && litellm --port 4000`
+  </details>
+- 🚀 **[FastMCP](https://github.com/PrefectHQ/fastmcp)** `🏛️ Official · Prefect` · `★ 29.0k` · `framework` · `🔀 +dev-infra` — 29k-star Pythonic framework for building MCP servers/clients and converting existing FastAPI or OpenAPI specs into MCP tools
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to build clean Python MCP servers or wrap existing FastAPI/OpenAPI endpoints into MCP tools in minutes.
+  - 🚫 **Avoid fallback**: Do not hand-implement raw JSON-RPC framing and schema boilerplate when FastMCP decorators handle it natively.
+  - 💻 **Quickstart**: `pip install fastmcp`
+  </details>
+- 🧪 **[Promptfoo](https://github.com/promptfoo/promptfoo)** `🏛️ Official · Promptfoo` · `★ 28.5k` · `cli` · `🔀 +sec-qa` — 28k-star CLI-first evaluation and AI red-teaming suite testing prompts, RAG, and agents for regressions, jailbreaks, and PII leaks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use in CI before shipping customer-facing agents to catch quality regressions, prompt injections, and unauthorized tool calls.
+  - 🚫 **Avoid fallback**: Do not ship prompt or model changes on gut-feel manual spot checks without automated regression and red-team suites.
+  - 💻 **Quickstart**: `npx promptfoo@latest init && npx promptfoo@latest eval`
+  </details>
+- 🤖 **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)** `🏛️ Official · OpenAI` · `★ 31.3k` · `sdk` — OpenAI's official lightweight Python SDK for multi-agent handoffs, parallel input/output guardrails, and built-in tracing
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when you want minimal-abstraction Python multi-agent handoffs, streaming guardrails, and clean execution traces.
+  - 🚫 **Avoid fallback**: Do not over-complicate clean specialist-handoff workflows with opaque, deeply nested framework abstractions.
+  - 💻 **Quickstart**: `pip install openai-agents`
+  </details>
+- 🔷 **[Google Agent Development Kit (ADK)](https://github.com/google/adk-python)** `🏛️ Official · Google` · `★ 22.7k` · `sdk` — Google's official code-first Python toolkit for hierarchical multi-agent orchestration, built-in evals, streaming, and deployment
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for software-engineered hierarchical multi-agent systems with built-in evaluation suites and production cloud deployment.
+  - 🚫 **Avoid fallback**: Do not build complex enterprise multi-agent hierarchies without deterministic workflow primitives and integrated evaluation.
+  - 💻 **Quickstart**: `pip install google-adk`
+  </details>
+- 🤗 **[smolagents (CodeAgent)](https://github.com/huggingface/smolagents)** `🏛️ Official · Hugging Face` · `★ 30.9k` · `library` · `🔀 +dev-infra` — Hugging Face's ~1,000-LoC minimalist library where CodeAgents express multi-step actions directly as sandboxed Python code
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when multi-step loops and data transformations run faster and cheaper as a single sandboxed CodeAgent Python block.
+  - 🚫 **Avoid fallback**: Do not force 20 serial JSON tool-call round-trips for a loop that a sandboxed CodeAgent solves in one step.
+  - 💻 **Quickstart**: `pip install smolagents`
   </details>
 
 #### 🌱 Community-Created Skills, Plugins & Engines
@@ -1712,8 +1831,64 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
   - 🚫 **Avoid fallback**: Do not send unchecked raw motor serial commands from an LLM without ROS safety/velocity controllers.
   - 💻 **Quickstart**: `uvx ros-mcp-server`
   </details>
+- 🔬 **[Paper Search MCP](https://github.com/openags/paper-search-mcp)** `🌱 Community · OpenAGS` · `★ 3.3k` · `mcp-server` · `🔀 +research-pkm` — Unified academic search & PDF download MCP/CLI spanning arXiv, PubMed, bioRxiv, Semantic Scholar, and Crossref
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 📊 Data, Search, Scientific Compute & Docs (`data-docs` · 44 — 🏛️ Official 33 / 🌱 Community 11)
+  - ✅ **When to use**: Use for cross-database academic discovery and field-level DOI/citation verification against Crossref & PubMed.
+  - 🚫 **Avoid fallback**: Do not ship LLM-generated bibliography entries without verifying every DOI/PMID against live academic indexes.
+  - 💻 **Quickstart**: `uvx paper-search-mcp`
+  </details>
+- 🔥 **[Matt Pocock Engineering Skills (Grill Me / Handoff)](https://github.com/mattpocock/skills)** `🌱 Community · Matt Pocock` · `★ 349.9k` · `skill` · `🔀 +dev-infra` — 349k-star engineering skill pack featuring `grill-me` (pre-code design interview), `handoff` (clean session transfer), and TDD
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use before non-trivial features so the coding agent interviews you on edge cases (`grill-me`) and hands off sessions cleanly.
+  - 🚫 **Avoid fallback**: Do not let coding agents guess ambiguous requirements silently and dump thousands of unreviewed lines.
+  - 💻 **Quickstart**: `npx skills@latest add mattpocock/skills`
+  </details>
+- 🦸 **[Superpowers Workflow Skills](https://github.com/obra/superpowers)** `🌱 Community · Jesse Vincent (@obra)` · `★ 339.3k` · `skill` · `🔀 +dev-infra` — 339k-star plan-first development methodology chaining design specs, git worktrees, subagent-per-task TDD, and review
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for multi-hour, multi-file engineering builds requiring disciplined subagent decomposition, worktrees, and TDD.
+  - 🚫 **Avoid fallback**: Do not run sprawling multi-module builds in a single monolithic context without worktree isolation and TDD gates.
+  - 💻 **Quickstart**: `npx skills add obra/superpowers`
+  </details>
+- 🧭 **[Karpathy Coding Guardrails](https://github.com/multica-ai/andrej-karpathy-skills)** `🌱 Community · Multica / Karpathy-inspired` · `★ 241.6k` · `skill` · `🔀 +dev-infra` — 241k-star behavioral guardrail eliminating silent LLM assumptions, over-abstraction, and unrequested drive-by edits
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use on mature production codebases to enforce surgical diffs, explicit assumptions, and zero unrequested refactoring.
+  - 🚫 **Avoid fallback**: Do not let agents bloat surgical bugfixes with speculative abstractions and unrelated formatting churn.
+  - 💻 **Quickstart**: `npx skills add multica-ai/andrej-karpathy-skills`
+  </details>
+- 🪨 **[Caveman Token-Saver Skill & Proxy](https://github.com/JuliusBrussee/caveman)** `🌱 Community · @JuliusBrussee` · `★ 127.1k` · `skill` · `🔀 +dev-infra` — 127k-star token-efficiency skill & proxy cutting verbose agent chatter and bloated tool outputs while preserving solve rate
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use during heavy coding sessions to eliminate filler prose, compress tool outputs, and cut token spend by ~20%+.
+  - 🚫 **Avoid fallback**: Do not burn context budget on polite boilerplate and uncompressed verbose CLI dumps.
+  - 💻 **Quickstart**: `npx skills add JuliusBrussee/caveman -g`
+  </details>
+- 📐 **[Addy Osmani Production Engineering Skills](https://github.com/addyosmani/agent-skills)** `🌱 Community · Addy Osmani` · `★ 125.3k` · `skill` · `🔀 +dev-infra, web-av` — Addy Osmani's 125k-star suite of 26 senior-engineer workflows covering `/spec`, `/plan`, `/build`, `/test`, `/review`, and `/ship`
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to standardize spec-driven engineering, performance budgets, accessibility checks, and release gates across coding agents.
+  - 🚫 **Avoid fallback**: Do not skip structured engineering specs and quality gates on production software deliveries.
+  - 💻 **Quickstart**: `npx skills add addyosmani/agent-skills`
+  </details>
+- 🗜️ **[Context Mode](https://github.com/mksglu/context-mode)** `🌱 Community · @mksglu` · `★ 41.9k` · `cli` · `🔀 +dev-infra` — Local plugin isolating massive CLI/test/log tool outputs in an indexed SQLite FTS5 sandbox out of the agent context window
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use whenever large test logs, build outputs, or API payloads blow up the coding agent's context window.
+  - 🚫 **Avoid fallback**: Do not dump tens of thousands of raw build or test log lines directly into the main LLM context window.
+  - 💻 **Quickstart**: `npm i -g context-mode`
+  </details>
+- 🎞️ **[PPTAgent](https://github.com/icip-cas/PPTAgent)** `🌱 Community · ICIP-CAS` · `★ 5.3k` · `framework` · `🔀 +office-biz, design-creative` — Two-stage reflective agentic framework turning long documents/papers into structured, visually critiqued `.pptx` presentations
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to convert long reports or papers into structured `.pptx` decks with automated layout reference and visual self-critique.
+  - 🚫 **Avoid fallback**: Do not cram 800 words of unformatted bullets onto a slide without layout hierarchy and overflow inspection.
+  - 💻 **Quickstart**: `https://github.com/icip-cas/PPTAgent`
+  </details>
+
+### 📊 Data, Search, Scientific Compute & Docs (`data-docs` · 53 — 🏛️ Official 40 / 🌱 Community 13)
 
 _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs, hybrid BM25+vector search, scientific numerical solvers, and programmable typesetting._
 
@@ -1782,7 +1957,7 @@ _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs
   - 🚫 **Avoid fallback**: Do not run row-by-row Pandas .apply(lambda) loops over million-row datasets.
   - 💻 **Quickstart**: `uv add polars`
   </details>
-- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 +agent-ops, office-biz` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 +agent-ops, office-biz, research-pkm` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to parse complex multi-column PDFs, scanned reports, and intricate tables into clean LLM-ready Markdown/JSON.
@@ -1796,7 +1971,7 @@ _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs
   - 🚫 **Avoid fallback**: Do not dump raw Office XML or noisy unstripped HTML straight into an agent's context window.
   - 💻 **Quickstart**: `pip install 'markitdown[all]' && markitdown deck.pptx > deck.md`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +web-av, design-creative, office-biz` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +web-av, design-creative, office-biz, research-pkm` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents generate publication-grade PDFs, technical specs, or math-heavy reports with millisecond compile times.
@@ -1824,14 +1999,14 @@ _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs
   - 🚫 **Avoid fallback**: Do not force users of local/embedded agent apps to deploy and manage heavy external vector database clusters.
   - 💻 **Quickstart**: `pip install lancedb`
   </details>
-- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 +dev-infra` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 +dev-infra, research-pkm, office-biz` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for multi-format document pipelines requiring TOC, footnotes, and BibTeX/CSL citation processing.
   - 🚫 **Avoid fallback**: Do not write regex scripts to convert Markdown into LaTeX or DOCX—nested lists and escaping will break.
   - 💻 **Quickstart**: `pandoc report.md -o report.docx --toc --citeproc`
   </details>
-- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +dev-infra, agent-ops` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +dev-infra, agent-ops, growth-life` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to crawl docs sites or dynamic web pages into clean, low-noise Markdown or structured JSON for agents.
@@ -1859,14 +2034,14 @@ _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs
   - 🚫 **Avoid fallback**: Do not hand-build one-off static HTML charts every week for recurring business KPI reporting.
   - 💻 **Quickstart**: `docker run -d -p 3000:3000 metabase/metabase`
   </details>
-- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ Official · Exa` · `★ 5.3k` · `mcp-server` · `🔀 +office-biz, agent-ops` — Neural semantic web search, company research, and clean content extraction MCP server for agents
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ Official · Exa` · `★ 5.3k` · `mcp-server` · `🔀 +office-biz, agent-ops, research-pkm, growth-life` — Neural semantic web search, company research, and clean content extraction MCP server for agents
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for high-signal market research, finding similar companies/papers, and clean page extraction.
   - 🚫 **Avoid fallback**: Do not rely on noisy SEO search snippets for deep company or academic research.
   - 💻 **Quickstart**: `npx -y exa-mcp-server`
   </details>
-- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ Official · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 +office-biz, agent-ops` — Production MCP server for real-time web search, structured URL extraction, and site crawling
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ Official · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 +office-biz, agent-ops, research-pkm, growth-life` — Production MCP server for real-time web search, structured URL extraction, and site crawling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for real-time web research, pricing-page extraction, and targeted site mapping.
@@ -1950,6 +2125,55 @@ _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs
   - 🚫 **Avoid fallback**: Do not manually drag flowchart boxes in slide editors when code-driven Mermaid diagrams render cleanly.
   - 💻 **Quickstart**: `npx -p @mermaid-js/mermaid-cli mmdc -i diagram.mmd -o diagram.svg`
   </details>
+- 🌐 **[PDFMathTranslate (pdf2zh)](https://github.com/PDFMathTranslate/PDFMathTranslate)** `🏛️ Official · PDFMathTranslate` · `★ 39.1k` · `cli` · `🔀 +research-pkm, office-biz` — Layout-preserving scientific PDF translator (`pdf2zh` CLI & MCP) keeping equations, figures, tables, and bookmarks intact
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to translate academic PDFs while preserving exact mathematical typesetting, figures, and two-column layouts.
+  - 🚫 **Avoid fallback**: Do not extract plain text to translate scientific PDFs and destroy formulas, vector figures, and layout.
+  - 💻 **Quickstart**: `pip install pdf2zh && pdf2zh paper.pdf`
+  </details>
+- 🕷️ **[Apify Official MCP](https://github.com/apify/apify-mcp-server)** `🏛️ Official · Apify` · `★ 21.2k` · `mcp-server` · `🔀 +growth-life, office-biz` — Official Apify MCP exposing thousands of ready-made Actors for e-commerce, social media, Google Maps, and SERP extraction
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for structured data extraction from e-commerce sites, social platforms, Google Maps, and search results.
+  - 🚫 **Avoid fallback**: Do not build brittle custom scrapers from scratch for heavily protected social or e-commerce sites.
+  - 💻 **Quickstart**: `npx -y @apify/actors-mcp-server`
+  </details>
+- 📘 **[python-docx](https://github.com/python-openxml/python-docx)** `🏛️ Official · python-openxml` · `★ 5.8k` · `library` · `🔀 +office-biz` — Canonical Python library for creating and modifying native Microsoft Word (.docx) documents with exact styles and tables
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use whenever deliverables must be editable, professionally styled native `.docx` Word files.
+  - 🚫 **Avoid fallback**: Do not rename HTML/Markdown or export unstyled blobs when clean native OpenXML `.docx` structure is expected.
+  - 💻 **Quickstart**: `pip install python-docx`
+  </details>
+- ⚡ **[Marp CLI](https://github.com/marp-team/marp-cli)** `🏛️ Official · Marp Team` · `★ 4.0k` · `cli` · `🔀 +office-biz` — Fast headless CLI converting clean Markdown slide decks into `.pptx` (including editable mode), `.pdf`, or `.html`
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for ultra-fast, low-token Markdown-to-PDF/PPTX/HTML slide compilation directly from the CLI.
+  - 🚫 **Avoid fallback**: Do not write hundreds of lines of manual coordinate boilerplate when clean Markdown + CSS themes compile in 1 second.
+  - 💻 **Quickstart**: `npx @marp-team/marp-cli@latest deck.md --pptx -o deck.pptx`
+  </details>
+- 👁️ **[PaddleOCR (PP-StructureV3)](https://github.com/PaddlePaddle/PaddleOCR)** `🏛️ Official · PaddlePaddle` · `★ 94.6k` · `library` · `🔀 +office-biz` — 94k-star industrial multilingual OCR & document-structure toolkit excelling at scanned CJK PDFs, receipts, seals, and tables
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use on skewed photos of receipts/invoices, stamped scanned contracts, CJK documents, and complex borderless tables.
+  - 🚫 **Avoid fallback**: Do not run text-layer PDF readers on scanned images or weak Latin-only OCR on stamped CJK financial receipts.
+  - 💻 **Quickstart**: `pip install paddleocr && paddleocr --image_dir invoice.jpg`
+  </details>
+- 🕸️ **[Crawl4AI](https://github.com/unclecode/crawl4ai)** `🏛️ Official · Crawl4AI` · `★ 89.1k` · `framework` · `🔀 +dev-infra, agent-ops` — 89k-star open-source LLM-friendly web crawler turning dynamic pages into clean, citation-ready Markdown and structured JSON
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for self-hosted, open-source dynamic web crawling and high-signal Markdown/JSON extraction for RAG and agents.
+  - 🚫 **Avoid fallback**: Do not feed raw multi-hundred-KB HTML full of scripts and nav clutter directly into LLM context windows.
+  - 💻 **Quickstart**: `pip install -U crawl4ai && crawl4ai-setup`
+  </details>
+- 🕸️ **[Graphiti (Temporal Knowledge Graph)](https://github.com/getzep/graphiti)** `🏛️ Official · Zep` · `★ 33.6k` · `framework` · `🔀 +agent-ops, db-cloud` — Real-time temporal knowledge-graph engine for agents tracking evolving entities, relationships, and bi-temporal validity
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when enterprise facts change over time and agents must reason accurately over temporal state transitions.
+  - 🚫 **Avoid fallback**: Do not rely on timeless vector chunks alone for evolving facts where stale and current states collide.
+  - 💻 **Quickstart**: `pip install graphiti-core`
+  </details>
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
@@ -2030,8 +2254,22 @@ _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs
   - 🚫 **Avoid fallback**: Do not flatten multi-sheet formula-heavy Excel workbooks into CSV and lose live formulas.
   - 💻 **Quickstart**: `uvx excel-mcp-server stdio`
   </details>
+- 📚 **[Zotero MCP](https://github.com/54yyyu/zotero-mcp)** `🌱 Community · @54yyyu` · `★ 6.5k` · `mcp-server` · `🔀 +research-pkm` — Top-starred Zotero MCP connecting AI agents to your curated research library, PDF annotations, and BibTeX metadata
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 🛠️ Browser Automation, Sandboxes & Dev Infra (`dev-infra` · 59 — 🏛️ Official 39 / 🌱 Community 20)
+  - ✅ **When to use**: Use for dissertations, grants, and lit reviews grounded strictly in your personal Zotero library and highlights.
+  - 🚫 **Avoid fallback**: Do not let LLMs hallucinate fake paper titles, authors, or DOIs instead of querying your real Zotero corpus.
+  - 💻 **Quickstart**: `pip install zotero-mcp-server && zotero-mcp`
+  </details>
+- 📄 **[arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server)** `🌱 Community · @blazickjp` · `★ 3.3k` · `mcp-server` · `🔀 +research-pkm` — Local arXiv MCP server reading original LaTeX paper sections (not mangled PDFs) with clean BibTeX export
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to inspect exact mathematical derivations from original arXiv LaTeX sources and export verified BibTeX.
+  - 🚫 **Avoid fallback**: Do not mangle equations via naive PDF-to-text when original LaTeX sections are available on arXiv.
+  - 💻 **Quickstart**: `uvx arxiv-mcp-server`
+  </details>
+
+### 🛠️ Browser Automation, Sandboxes & Dev Infra (`dev-infra` · 69 — 🏛️ Official 43 / 🌱 Community 26)
 
 _Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling._
 
@@ -2114,7 +2352,7 @@ _Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Ru
   - 🚫 **Avoid fallback**: Do not bundle full Python + PyTorch stacks onto memory-constrained edge devices or native desktop apps.
   - 💻 **Quickstart**: `llama-server -hf Qwen/Qwen2.5-Coder-7B-Instruct-GGUF --port 8080`
   </details>
-- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 +data-docs` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 +data-docs, research-pkm, office-biz` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for multi-format document pipelines requiring TOC, footnotes, and BibTeX/CSL citation processing.
@@ -2128,7 +2366,7 @@ _Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Ru
   - 🚫 **Avoid fallback**: Do not write flaky sleep-riddled Selenium scripts or curl-scrape JS-hydrated SPAs.
   - 💻 **Quickstart**: `npx playwright install chromium && npx playwright test`
   </details>
-- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +data-docs, agent-ops` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +data-docs, agent-ops, growth-life` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to crawl docs sites or dynamic web pages into clean, low-noise Markdown or structured JSON for agents.
@@ -2310,6 +2548,34 @@ _Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Ru
   - 🚫 **Avoid fallback**: Do not rely on click-only legacy embedded IDEs with unpinned global libraries when PlatformIO is CLI-native.
   - 💻 **Quickstart**: `pip install platformio && pio run -t upload`
   </details>
+- 🕸️ **[Crawl4AI](https://github.com/unclecode/crawl4ai)** `🏛️ Official · Crawl4AI` · `★ 89.1k` · `framework` · `🔀 +data-docs, agent-ops` — 89k-star open-source LLM-friendly web crawler turning dynamic pages into clean, citation-ready Markdown and structured JSON
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for self-hosted, open-source dynamic web crawling and high-signal Markdown/JSON extraction for RAG and agents.
+  - 🚫 **Avoid fallback**: Do not feed raw multi-hundred-KB HTML full of scripts and nav clutter directly into LLM context windows.
+  - 💻 **Quickstart**: `pip install -U crawl4ai && crawl4ai-setup`
+  </details>
+- 🧭 **[Browser Use](https://github.com/browser-use/browser-use)** `🏛️ Official · Browser Use` · `★ 123.7k` · `framework` · `🔀 +agent-ops` — 123k-star autonomous web-agent framework combining indexed DOM trees and vision to execute complex multi-step browser tasks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to automate multi-step workflows across legacy web portals or dynamic sites that offer no REST/MCP API.
+  - 🚫 **Avoid fallback**: Do not drive a full browser agent against apps that already expose fast, deterministic official APIs or MCPs.
+  - 💻 **Quickstart**: `pip install browser-use`
+  </details>
+- 🚀 **[FastMCP](https://github.com/PrefectHQ/fastmcp)** `🏛️ Official · Prefect` · `★ 29.0k` · `framework` · `🔀 +agent-ops` — 29k-star Pythonic framework for building MCP servers/clients and converting existing FastAPI or OpenAPI specs into MCP tools
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to build clean Python MCP servers or wrap existing FastAPI/OpenAPI endpoints into MCP tools in minutes.
+  - 🚫 **Avoid fallback**: Do not hand-implement raw JSON-RPC framing and schema boilerplate when FastMCP decorators handle it natively.
+  - 💻 **Quickstart**: `pip install fastmcp`
+  </details>
+- 🤗 **[smolagents (CodeAgent)](https://github.com/huggingface/smolagents)** `🏛️ Official · Hugging Face` · `★ 30.9k` · `library` · `🔀 +agent-ops` — Hugging Face's ~1,000-LoC minimalist library where CodeAgents express multi-step actions directly as sandboxed Python code
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when multi-step loops and data transformations run faster and cheaper as a single sandboxed CodeAgent Python block.
+  - 🚫 **Avoid fallback**: Do not force 20 serial JSON tool-call round-trips for a loop that a sandboxed CodeAgent solves in one step.
+  - 💻 **Quickstart**: `pip install smolagents`
+  </details>
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
@@ -2453,8 +2719,50 @@ _Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Ru
   - 🚫 **Avoid fallback**: Do not run blind destructive kubectl commands before inspecting pod events, logs, and rollout state.
   - 💻 **Quickstart**: `npx -y mcp-server-kubernetes`
   </details>
+- 🔥 **[Matt Pocock Engineering Skills (Grill Me / Handoff)](https://github.com/mattpocock/skills)** `🌱 Community · Matt Pocock` · `★ 349.9k` · `skill` · `🔀 +agent-ops` — 349k-star engineering skill pack featuring `grill-me` (pre-code design interview), `handoff` (clean session transfer), and TDD
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 💼 Office Automation, Knowledge & Business Ops (`office-biz` · 25 — 🏛️ Official 21 / 🌱 Community 4)
+  - ✅ **When to use**: Use before non-trivial features so the coding agent interviews you on edge cases (`grill-me`) and hands off sessions cleanly.
+  - 🚫 **Avoid fallback**: Do not let coding agents guess ambiguous requirements silently and dump thousands of unreviewed lines.
+  - 💻 **Quickstart**: `npx skills@latest add mattpocock/skills`
+  </details>
+- 🦸 **[Superpowers Workflow Skills](https://github.com/obra/superpowers)** `🌱 Community · Jesse Vincent (@obra)` · `★ 339.3k` · `skill` · `🔀 +agent-ops` — 339k-star plan-first development methodology chaining design specs, git worktrees, subagent-per-task TDD, and review
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for multi-hour, multi-file engineering builds requiring disciplined subagent decomposition, worktrees, and TDD.
+  - 🚫 **Avoid fallback**: Do not run sprawling multi-module builds in a single monolithic context without worktree isolation and TDD gates.
+  - 💻 **Quickstart**: `npx skills add obra/superpowers`
+  </details>
+- 🧭 **[Karpathy Coding Guardrails](https://github.com/multica-ai/andrej-karpathy-skills)** `🌱 Community · Multica / Karpathy-inspired` · `★ 241.6k` · `skill` · `🔀 +agent-ops` — 241k-star behavioral guardrail eliminating silent LLM assumptions, over-abstraction, and unrequested drive-by edits
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use on mature production codebases to enforce surgical diffs, explicit assumptions, and zero unrequested refactoring.
+  - 🚫 **Avoid fallback**: Do not let agents bloat surgical bugfixes with speculative abstractions and unrelated formatting churn.
+  - 💻 **Quickstart**: `npx skills add multica-ai/andrej-karpathy-skills`
+  </details>
+- 🪨 **[Caveman Token-Saver Skill & Proxy](https://github.com/JuliusBrussee/caveman)** `🌱 Community · @JuliusBrussee` · `★ 127.1k` · `skill` · `🔀 +agent-ops` — 127k-star token-efficiency skill & proxy cutting verbose agent chatter and bloated tool outputs while preserving solve rate
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use during heavy coding sessions to eliminate filler prose, compress tool outputs, and cut token spend by ~20%+.
+  - 🚫 **Avoid fallback**: Do not burn context budget on polite boilerplate and uncompressed verbose CLI dumps.
+  - 💻 **Quickstart**: `npx skills add JuliusBrussee/caveman -g`
+  </details>
+- 📐 **[Addy Osmani Production Engineering Skills](https://github.com/addyosmani/agent-skills)** `🌱 Community · Addy Osmani` · `★ 125.3k` · `skill` · `🔀 +agent-ops, web-av` — Addy Osmani's 125k-star suite of 26 senior-engineer workflows covering `/spec`, `/plan`, `/build`, `/test`, `/review`, and `/ship`
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to standardize spec-driven engineering, performance budgets, accessibility checks, and release gates across coding agents.
+  - 🚫 **Avoid fallback**: Do not skip structured engineering specs and quality gates on production software deliveries.
+  - 💻 **Quickstart**: `npx skills add addyosmani/agent-skills`
+  </details>
+- 🗜️ **[Context Mode](https://github.com/mksglu/context-mode)** `🌱 Community · @mksglu` · `★ 41.9k` · `cli` · `🔀 +agent-ops` — Local plugin isolating massive CLI/test/log tool outputs in an indexed SQLite FTS5 sandbox out of the agent context window
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use whenever large test logs, build outputs, or API payloads blow up the coding agent's context window.
+  - 🚫 **Avoid fallback**: Do not dump tens of thousands of raw build or test log lines directly into the main LLM context window.
+  - 💻 **Quickstart**: `npm i -g context-mode`
+  </details>
+
+### 💼 Office Automation, Knowledge & Business Ops (`office-biz` · 42 — 🏛️ Official 34 / 🌱 Community 8)
 
 _Real-world agentic workplace automation across Notion, Slack, Google Workspace, Jira/Confluence, Excel/Office docs, Stripe billing, CRM, scheduling, BI dashboards, and visual workflow orchestration (n8n/Activepieces)._
 
@@ -2481,21 +2789,28 @@ _Real-world agentic workplace automation across Notion, Slack, Google Workspace,
   - 🚫 **Avoid fallback**: Do not run row-by-row Pandas .apply(lambda) loops over million-row datasets.
   - 💻 **Quickstart**: `uv add polars`
   </details>
-- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 +data-docs, agent-ops` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 +data-docs, agent-ops, research-pkm` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to parse complex multi-column PDFs, scanned reports, and intricate tables into clean LLM-ready Markdown/JSON.
   - 🚫 **Avoid fallback**: Do not use naive raw text extractors that scramble multi-column layouts and destroy financial table structure.
   - 💻 **Quickstart**: `docling report.pdf --to md`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +data-docs, web-av, design-creative` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +data-docs, web-av, design-creative, research-pkm` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents generate publication-grade PDFs, technical specs, or math-heavy reports with millisecond compile times.
   - 🚫 **Avoid fallback**: Do not fight brittle multi-pass LaTeX package conflicts or sloppy browser print-to-PDF dumps for clean reports.
   - 💻 **Quickstart**: `typst compile report.typ report.pdf`
   </details>
-- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ Official · n8n` · `★ 214.4k` · `platform` · `🔀 +agent-ops` — Self-hostable visual workflow automation engine with 400+ SaaS integrations and native AI Agent nodes
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 +data-docs, dev-infra, research-pkm` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for multi-format document pipelines requiring TOC, footnotes, and BibTeX/CSL citation processing.
+  - 🚫 **Avoid fallback**: Do not write regex scripts to convert Markdown into LaTeX or DOCX—nested lists and escaping will break.
+  - 💻 **Quickstart**: `pandoc report.md -o report.docx --toc --citeproc`
+  </details>
+- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ Official · n8n` · `★ 214.4k` · `platform` · `🔀 +agent-ops, growth-life` — Self-hostable visual workflow automation engine with 400+ SaaS integrations and native AI Agent nodes
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to orchestrate event-driven or scheduled workflows across email, Slack, Notion, CRM, DBs, and LLM agents.
@@ -2509,7 +2824,7 @@ _Real-world agentic workplace automation across Notion, Slack, Google Workspace,
   - 🚫 **Avoid fallback**: Do not rely on stale LLM training weights or noisy web blogs for fast-moving SDK APIs.
   - 💻 **Quickstart**: `npx -y @upstash/context7-mcp`
   </details>
-- 🤝 **[Twenty CRM](https://github.com/twentyhq/twenty)** `🏛️ Official · Twenty` · `★ 62.3k` · `platform` — Modern open-source CRM alternative to Salesforce built with clean GraphQL/REST APIs for AI automation
+- 🤝 **[Twenty CRM](https://github.com/twentyhq/twenty)** `🏛️ Official · Twenty` · `★ 62.3k` · `platform` · `🔀 +growth-life` — Modern open-source CRM alternative to Salesforce built with clean GraphQL/REST APIs for AI automation
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for self-hosted CRM pipelines where agents programmatically sync leads, deals, and customer notes.
@@ -2544,7 +2859,7 @@ _Real-world agentic workplace automation across Notion, Slack, Google Workspace,
   - 🚫 **Avoid fallback**: Do not maintain dozens of separate single-purpose SaaS glue microservices.
   - 💻 **Quickstart**: `docker run -d -p 8080:80 activepieces/activepieces:latest`
   </details>
-- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ Official · Exa` · `★ 5.3k` · `mcp-server` · `🔀 +agent-ops, data-docs` — Neural semantic web search, company research, and clean content extraction MCP server for agents
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ Official · Exa` · `★ 5.3k` · `mcp-server` · `🔀 +agent-ops, data-docs, research-pkm, growth-life` — Neural semantic web search, company research, and clean content extraction MCP server for agents
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for high-signal market research, finding similar companies/papers, and clean page extraction.
@@ -2558,14 +2873,14 @@ _Real-world agentic workplace automation across Notion, Slack, Google Workspace,
   - 🚫 **Avoid fallback**: Do not manually export Notion pages or hand-construct deeply nested Notion block payloads.
   - 💻 **Quickstart**: `npx -y @notionhq/notion-mcp-server`
   </details>
-- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ Official · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 +agent-ops, data-docs` — Production MCP server for real-time web search, structured URL extraction, and site crawling
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ Official · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 +agent-ops, data-docs, research-pkm, growth-life` — Production MCP server for real-time web search, structured URL extraction, and site crawling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for real-time web research, pricing-page extraction, and targeted site mapping.
   - 🚫 **Avoid fallback**: Do not use fragile regex HTML scrapers to extract clean text from modern websites.
   - 💻 **Quickstart**: `npx -y tavily-mcp@latest`
   </details>
-- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ Official · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 +db-cloud` — Official Stripe AI toolkit and MCP server for payments, invoices, subscriptions, and billing operations
+- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ Official · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 +db-cloud, growth-life` — Official Stripe AI toolkit and MCP server for payments, invoices, subscriptions, and billing operations
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for SaaS billing operations, invoice generation, payment links, and subscription support.
@@ -2607,6 +2922,90 @@ _Real-world agentic workplace automation across Notion, Slack, Google Workspace,
   - 🚫 **Avoid fallback**: Do not manually drag flowchart boxes in slide editors when code-driven Mermaid diagrams render cleanly.
   - 💻 **Quickstart**: `npx -p @mermaid-js/mermaid-cli mmdc -i diagram.mmd -o diagram.svg`
   </details>
+- 🌐 **[PDFMathTranslate (pdf2zh)](https://github.com/PDFMathTranslate/PDFMathTranslate)** `🏛️ Official · PDFMathTranslate` · `★ 39.1k` · `cli` · `🔀 +research-pkm, data-docs` — Layout-preserving scientific PDF translator (`pdf2zh` CLI & MCP) keeping equations, figures, tables, and bookmarks intact
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to translate academic PDFs while preserving exact mathematical typesetting, figures, and two-column layouts.
+  - 🚫 **Avoid fallback**: Do not extract plain text to translate scientific PDFs and destroy formulas, vector figures, and layout.
+  - 💻 **Quickstart**: `pip install pdf2zh && pdf2zh paper.pdf`
+  </details>
+- 🕷️ **[Apify Official MCP](https://github.com/apify/apify-mcp-server)** `🏛️ Official · Apify` · `★ 21.2k` · `mcp-server` · `🔀 +growth-life, data-docs` — Official Apify MCP exposing thousands of ready-made Actors for e-commerce, social media, Google Maps, and SERP extraction
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for structured data extraction from e-commerce sites, social platforms, Google Maps, and search results.
+  - 🚫 **Avoid fallback**: Do not build brittle custom scrapers from scratch for heavily protected social or e-commerce sites.
+  - 💻 **Quickstart**: `npx -y @apify/actors-mcp-server`
+  </details>
+- 📊 **[Google Analytics Official MCP](https://github.com/googleanalytics/google-analytics-mcp)** `🏛️ Official · Google Analytics` · `★ 4.0k` · `mcp-server` · `🔀 +growth-life` — Google's official GA4 MCP server letting agents query real property dimensions, conversion funnels, and realtime traffic
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to let agents query live GA4 traffic, acquisition channels, and conversion drop-offs directly.
+  - 🚫 **Avoid fallback**: Do not manually export partial GA4 CSV snapshots when the official MCP queries exact dimensions on demand.
+  - 💻 **Quickstart**: `pipx run analytics-mcp`
+  </details>
+- 📣 **[Postiz](https://github.com/gitroomhq/postiz-app)** `🏛️ Official · Gitroom` · `★ 43.9k` · `platform` · `🔀 +growth-life` — Open-source agent-ready social media scheduling, cross-channel publishing, and analytics platform with CLI/API
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for programmatic multi-channel social media scheduling, draft approvals, and post performance tracking.
+  - 🚫 **Avoid fallback**: Do not automate social posting via risky headless browser login hacks when official OAuth scheduling APIs exist.
+  - 💻 **Quickstart**: `docker compose up -d # https://github.com/gitroomhq/postiz-app`
+  </details>
+- ✉️ **[Resend Official Email MCP](https://github.com/resend/resend-mcp)** `🏛️ Official · Resend` · `★ 592` · `mcp-server` · `🔀 +growth-life` — Official Resend MCP server for sending transactional/campaign emails, managing audiences, and tracking delivery
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agents need reliable transactional or outbound email sending with domain authentication and delivery logs.
+  - 🚫 **Avoid fallback**: Do not send product or campaign emails via unauthenticated raw SMTP scripts that land straight in spam.
+  - 💻 **Quickstart**: `claude mcp add --transport http resend https://mcp.resend.com/mcp`
+  </details>
+- 🖋️ **[Documenso](https://github.com/documenso/documenso)** `🏛️ Official · Documenso` · `★ 16.1k` · `platform` · `🔀 +growth-life` — Open-source programmable e-signature infrastructure (DocuSign alternative) with clean REST APIs and webhooks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to programmatically populate contract templates, send legally binding e-sign requests, and track completion webhooks.
+  - 🚫 **Avoid fallback**: Do not paste a flat signature PNG onto a PDF without cryptographic certificates and audit trails for real contracts.
+  - 💻 **Quickstart**: `https://github.com/documenso/documenso`
+  </details>
+- 🏛️ **[Anthropic Official Skills Suite](https://github.com/anthropics/skills)** `🏛️ Official · Anthropic` · `★ 208.8k` · `skill` · `🔀 +agent-ops, design-creative` — Anthropic's official 208k-star skills suite for production `.docx`/`.pptx`/`.xlsx`/`.pdf` files, frontend design, and MCP building
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for polished native Office/PDF deliverables, distinctive non-generic web UIs, and well-structured MCP server authoring.
+  - 🚫 **Avoid fallback**: Do not ship unstyled text dumps as business documents or generic purple-gradient AI landing pages.
+  - 💻 **Quickstart**: `npx skills add anthropics/skills`
+  </details>
+- 📘 **[python-docx](https://github.com/python-openxml/python-docx)** `🏛️ Official · python-openxml` · `★ 5.8k` · `library` · `🔀 +data-docs` — Canonical Python library for creating and modifying native Microsoft Word (.docx) documents with exact styles and tables
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use whenever deliverables must be editable, professionally styled native `.docx` Word files.
+  - 🚫 **Avoid fallback**: Do not rename HTML/Markdown or export unstyled blobs when clean native OpenXML `.docx` structure is expected.
+  - 💻 **Quickstart**: `pip install python-docx`
+  </details>
+- 📙 **[python-pptx](https://github.com/scanny/python-pptx)** `🏛️ Official · Steve Canny` · `★ 3.6k` · `library` · `🔀 +design-creative` — Canonical Python library for programmatic OpenXML PowerPoint (.pptx) decks, master layouts, shapes, and editable native charts
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to generate or update editable `.pptx` presentations with real native charts, tables, and master slide layouts.
+  - 🚫 **Avoid fallback**: Do not flatten slide text and charts into uneditable raster images inside `.pptx` deliverables.
+  - 💻 **Quickstart**: `pip install python-pptx`
+  </details>
+- 🖥️ **[Slidev](https://github.com/slidevjs/slidev)** `🏛️ Official · Slidev` · `★ 49.9k` · `framework` · `🔀 +web-av, design-creative` — 50k-star Markdown-based presentation framework for developers with live code walkthroughs, Shiki highlighting, and PDF/PPTX export
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for technical talks, architecture reviews, and animated code-walkthrough decks authored cleanly in Markdown.
+  - 🚫 **Avoid fallback**: Do not paste blurry code screenshots into traditional slide tools for technical presentations.
+  - 💻 **Quickstart**: `npm init slidev@latest`
+  </details>
+- ⚡ **[Marp CLI](https://github.com/marp-team/marp-cli)** `🏛️ Official · Marp Team` · `★ 4.0k` · `cli` · `🔀 +data-docs` — Fast headless CLI converting clean Markdown slide decks into `.pptx` (including editable mode), `.pdf`, or `.html`
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for ultra-fast, low-token Markdown-to-PDF/PPTX/HTML slide compilation directly from the CLI.
+  - 🚫 **Avoid fallback**: Do not write hundreds of lines of manual coordinate boilerplate when clean Markdown + CSS themes compile in 1 second.
+  - 💻 **Quickstart**: `npx @marp-team/marp-cli@latest deck.md --pptx -o deck.pptx`
+  </details>
+- 👁️ **[PaddleOCR (PP-StructureV3)](https://github.com/PaddlePaddle/PaddleOCR)** `🏛️ Official · PaddlePaddle` · `★ 94.6k` · `library` · `🔀 +data-docs` — 94k-star industrial multilingual OCR & document-structure toolkit excelling at scanned CJK PDFs, receipts, seals, and tables
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use on skewed photos of receipts/invoices, stamped scanned contracts, CJK documents, and complex borderless tables.
+  - 🚫 **Avoid fallback**: Do not run text-layer PDF readers on scanned images or weak Latin-only OCR on stamped CJK financial receipts.
+  - 💻 **Quickstart**: `pip install paddleocr && paddleocr --image_dir invoice.jpg`
+  </details>
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
@@ -2638,8 +3037,36 @@ _Real-world agentic workplace automation across Notion, Slack, Google Workspace,
   - 🚫 **Avoid fallback**: Do not manually dig through hundreds of Slack messages or rely on one-way webhooks when bidirectional context is needed.
   - 💻 **Quickstart**: `npx -y slack-mcp-server@latest`
   </details>
+- 💎 **[Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian)** `🌱 Community · @MarkusPfundstein` · `★ 4.6k` · `mcp-server` · `🔀 +research-pkm` — Top-starred Obsidian MCP server for searching, reading backlinks, and organizing local Markdown knowledge vaults
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 📈 Quant Finance, Equity Research & Scientific Computing (`quant-science` · 18 — 🏛️ Official 16 / 🌱 Community 2)
+  - ✅ **When to use**: Use when your personal knowledge base lives in an Obsidian vault and agents need grounded read/write access.
+  - 🚫 **Avoid fallback**: Do not manually hunt and paste individual Markdown notes into chat every session.
+  - 💻 **Quickstart**: `uvx mcp-obsidian`
+  </details>
+- ✍️ **[Humanizer Skill](https://github.com/blader/humanizer)** `🌱 Community · @blader` · `★ 81.6k` · `skill` · `🔀 +growth-life` — 80k+ star editing skill systematically stripping unmistakable LLM writing tells, filler transitions, and robotic cadence
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use whenever drafting blogs, launch posts, essays, or external emails that must read like crisp human prose.
+  - 🚫 **Avoid fallback**: Do not ship raw unedited LLM prose riddled with cliché transitions, symmetry padding, and hollow conclusions.
+  - 💻 **Quickstart**: `npx skills add blader/humanizer`
+  </details>
+- 🟢 **[GOWA WhatsApp REST & MCP](https://github.com/aldinokemal/go-whatsapp-web-multidevice)** `🌱 Community · @aldinokemal` · `★ 5.2k` · `mcp-server` · `🔀 +growth-life` — Lightweight Go-based multi-device WhatsApp REST API, webhook bridge, and native MCP server
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to connect AI customer-support or personal workflows with WhatsApp via native MCP and webhooks.
+  - 🚫 **Avoid fallback**: Do not run heavy, flaky Selenium browser loops to maintain WhatsApp sessions.
+  - 💻 **Quickstart**: `claude mcp add --transport http gowa http://localhost:3000/mcp`
+  </details>
+- 🎞️ **[PPTAgent](https://github.com/icip-cas/PPTAgent)** `🌱 Community · ICIP-CAS` · `★ 5.3k` · `framework` · `🔀 +design-creative, agent-ops` — Two-stage reflective agentic framework turning long documents/papers into structured, visually critiqued `.pptx` presentations
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to convert long reports or papers into structured `.pptx` decks with automated layout reference and visual self-critique.
+  - 🚫 **Avoid fallback**: Do not cram 800 words of unformatted bullets onto a slide without layout hierarchy and overflow inspection.
+  - 💻 **Quickstart**: `https://github.com/icip-cas/PPTAgent`
+  </details>
+
+### 📈 Quant Finance, Equity Research & Scientific Computing (`quant-science` · 20 — 🏛️ Official 18 / 🌱 Community 2)
 
 _SEC EDGAR 10-K/XBRL financial filings, market data APIs (OpenBB/yfinance/CCXT/Alpaca), event-driven and vectorized backtesting engines (NautilusTrader/Lean/VectorBT), multi-agent research, operations research (OR-Tools), and cheminformatics/astrophysics._
 
@@ -2757,6 +3184,20 @@ _SEC EDGAR 10-K/XBRL financial filings, market data APIs (OpenBB/yfinance/CCXT/A
   - 🚫 **Avoid fallback**: Do not substitute approximate game-engine physics when accurate contact forces and joint dynamics matter.
   - 💻 **Quickstart**: `pip install mujoco`
   </details>
+- 🧬 **[BioMCP](https://github.com/genomoncology/biomcp)** `🏛️ Official · GenomOncology` · `★ 694` · `mcp-server` · `🔀 +research-pkm` — Biomedical evidence MCP querying PubMed, ClinicalTrials.gov, ClinVar, and genomic variant knowledge bases
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for biomedical research querying verified clinical trials, variant annotations, and PubMed evidence.
+  - 🚫 **Avoid fallback**: Do not guess clinical trial phases or genomic variant classifications from static model weights.
+  - 💻 **Quickstart**: `pip install biomcp-cli && biomcp run`
+  </details>
+- 🦠 **[Biopython](https://github.com/biopython/biopython)** `🏛️ Official · Biopython` · `★ 5.3k` · `library` · `🔀 +research-pkm` — Canonical Python bioinformatics library for FASTA/GenBank parsing, sequence alignment, PDB 3D structures, and Entrez
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for DNA/protein sequence parsing, alignments, macromolecular PDB structures, and NCBI Entrez queries.
+  - 🚫 **Avoid fallback**: Do not hand-write brittle string parsers for GenBank/PDB formats or codon translation tables.
+  - 💻 **Quickstart**: `pip install biopython`
+  </details>
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
@@ -2862,7 +3303,7 @@ _Cross-platform mobile apps (Expo/React Native, Flutter, Capacitor), lightweight
   - 💻 **Quickstart**: `npx -y xcodebuildmcp@latest`
   </details>
 
-### ☁️ Databases, Backend & Cloud Infrastructure (`db-cloud` · 21 — 🏛️ Official 20 / 🌱 Community 1)
+### ☁️ Databases, Backend & Cloud Infrastructure (`db-cloud` · 24 — 🏛️ Official 23 / 🌱 Community 1)
 
 _Production SQL/NoSQL/OLAP databases and tuning MCPs (Postgres MCP Pro, Supabase, Neon, ClickHouse, Redis, Prisma, dbt) plus cloud IaC & container ops (AWS MCP, Cloudflare MCP, Terraform MCP, Kubernetes MCP, Docker MCP Gateway)._
 
@@ -2896,7 +3337,7 @@ _Production SQL/NoSQL/OLAP databases and tuning MCPs (Postgres MCP Pro, Supabase
   - 🚫 **Avoid fallback**: Do not hand-build one-off static HTML charts every week for recurring business KPI reporting.
   - 💻 **Quickstart**: `docker run -d -p 3000:3000 metabase/metabase`
   </details>
-- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ Official · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 +office-biz` — Official Stripe AI toolkit and MCP server for payments, invoices, subscriptions, and billing operations
+- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ Official · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 +office-biz, growth-life` — Official Stripe AI toolkit and MCP server for payments, invoices, subscriptions, and billing operations
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for SaaS billing operations, invoice generation, payment links, and subscription support.
@@ -3008,6 +3449,27 @@ _Production SQL/NoSQL/OLAP databases and tuning MCPs (Postgres MCP Pro, Supabase
   - 🚫 **Avoid fallback**: Do not wait for post-deployment cloud alerts when Checkov catches IaC misconfigurations at PR time.
   - 💻 **Quickstart**: `pip install checkov && checkov -d .`
   </details>
+- 🧬 **[Mem0](https://github.com/mem0ai/mem0)** `🏛️ Official · Mem0` · `★ 70.6k` · `framework` · `🔀 +agent-ops` — 70k-star drop-in memory layer for AI agents automating extraction, conflict resolution, and retrieval of user/session memory
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when building multi-user AI apps or assistants needing automated fact extraction, deduplication, and memory updates.
+  - 🚫 **Avoid fallback**: Do not stuff hundreds of raw historical chat transcripts into every system prompt instead of distilled memory.
+  - 💻 **Quickstart**: `pip install mem0ai`
+  </details>
+- 🕸️ **[Graphiti (Temporal Knowledge Graph)](https://github.com/getzep/graphiti)** `🏛️ Official · Zep` · `★ 33.6k` · `framework` · `🔀 +agent-ops, data-docs` — Real-time temporal knowledge-graph engine for agents tracking evolving entities, relationships, and bi-temporal validity
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when enterprise facts change over time and agents must reason accurately over temporal state transitions.
+  - 🚫 **Avoid fallback**: Do not rely on timeless vector chunks alone for evolving facts where stale and current states collide.
+  - 💻 **Quickstart**: `pip install graphiti-core`
+  </details>
+- 🔀 **[LiteLLM AI Gateway](https://github.com/BerriAI/litellm)** `🏛️ Official · BerriAI` · `★ 65.2k` · `platform` · `🔀 +agent-ops` — 65k-star unified LLM gateway & SDK routing 100+ providers behind one API with automatic fallbacks, rate limits, and spend caps
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use in production agent backends for multi-provider routing, automatic outage fallbacks, and per-key budget enforcement.
+  - 🚫 **Avoid fallback**: Do not scatter incompatible vendor SDKs across business code without centralized fallback and spend guardrails.
+  - 💻 **Quickstart**: `pip install 'litellm[proxy]' && litellm --port 4000`
+  </details>
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
@@ -3019,7 +3481,7 @@ _Production SQL/NoSQL/OLAP databases and tuning MCPs (Postgres MCP Pro, Supabase
   - 💻 **Quickstart**: `npx -y mcp-server-kubernetes`
   </details>
 
-### 🎨 Visual Design, Generative Media & Diagrams (`design-creative` · 11 — 🏛️ Official 10 / 🌱 Community 1)
+### 🎨 Visual Design, Generative Media & Diagrams (`design-creative` · 17 — 🏛️ Official 14 / 🌱 Community 3)
 
 _Design-to-code Figma context extraction, open-source UI prototyping (Penpot), node-based diffusion image workflows (ComfyUI), background removal (Rembg), vector/SVG optimization (SVGO), interactive animations (Rive), and diagram-as-code (Excalidraw/Mermaid)._
 
@@ -3039,7 +3501,7 @@ _Design-to-code Figma context extraction, open-source UI prototyping (Penpot), n
   - 🚫 **Avoid fallback**: Do not use pure-JS pixel decoders or browser canvas polyfills for high-throughput Node.js image pipelines.
   - 💻 **Quickstart**: `npm install sharp`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +data-docs, web-av, office-biz` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +data-docs, web-av, office-biz, research-pkm` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents generate publication-grade PDFs, technical specs, or math-heavy reports with millisecond compile times.
@@ -3095,6 +3557,34 @@ _Design-to-code Figma context extraction, open-source UI prototyping (Penpot), n
   - 🚫 **Avoid fallback**: Do not ship multi-megabyte GIFs or static video loops for interactive UI animations.
   - 💻 **Quickstart**: `npm install @rive-app/canvas`
   </details>
+- 🏛️ **[Anthropic Official Skills Suite](https://github.com/anthropics/skills)** `🏛️ Official · Anthropic` · `★ 208.8k` · `skill` · `🔀 +agent-ops, office-biz` — Anthropic's official 208k-star skills suite for production `.docx`/`.pptx`/`.xlsx`/`.pdf` files, frontend design, and MCP building
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for polished native Office/PDF deliverables, distinctive non-generic web UIs, and well-structured MCP server authoring.
+  - 🚫 **Avoid fallback**: Do not ship unstyled text dumps as business documents or generic purple-gradient AI landing pages.
+  - 💻 **Quickstart**: `npx skills add anthropics/skills`
+  </details>
+- ▲ **[Vercel Official React & Design Skills](https://github.com/vercel-labs/agent-skills)** `🏛️ Official · Vercel Labs` · `★ 36.0k` · `skill` · `🔀 +web-av` — Vercel's official skills encoding 70+ React/Next.js performance rules, clean composition patterns, and Web Design Guidelines
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use on React and Next.js apps to prevent request waterfalls, bundle bloat, boolean-prop sprawl, and accessibility bugs.
+  - 🚫 **Avoid fallback**: Do not write serial client-side fetch waterfalls or brittle 15-boolean-prop components in React/Next.js.
+  - 💻 **Quickstart**: `npx skills add vercel-labs/agent-skills`
+  </details>
+- 📙 **[python-pptx](https://github.com/scanny/python-pptx)** `🏛️ Official · Steve Canny` · `★ 3.6k` · `library` · `🔀 +office-biz` — Canonical Python library for programmatic OpenXML PowerPoint (.pptx) decks, master layouts, shapes, and editable native charts
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to generate or update editable `.pptx` presentations with real native charts, tables, and master slide layouts.
+  - 🚫 **Avoid fallback**: Do not flatten slide text and charts into uneditable raster images inside `.pptx` deliverables.
+  - 💻 **Quickstart**: `pip install python-pptx`
+  </details>
+- 🖥️ **[Slidev](https://github.com/slidevjs/slidev)** `🏛️ Official · Slidev` · `★ 49.9k` · `framework` · `🔀 +office-biz, web-av` — 50k-star Markdown-based presentation framework for developers with live code walkthroughs, Shiki highlighting, and PDF/PPTX export
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for technical talks, architecture reviews, and animated code-walkthrough decks authored cleanly in Markdown.
+  - 🚫 **Avoid fallback**: Do not paste blurry code screenshots into traditional slide tools for technical presentations.
+  - 💻 **Quickstart**: `npm init slidev@latest`
+  </details>
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
@@ -3105,8 +3595,22 @@ _Design-to-code Figma context extraction, open-source UI prototyping (Penpot), n
   - 🚫 **Avoid fallback**: Do not rely solely on a blurry screenshot for pixel-accurate UI implementation when Figma MCP gives exact specs.
   - 💻 **Quickstart**: `npx -y figma-developer-mcp --figma-api-key=YOUR_KEY --stdio`
   </details>
+- ✨ **[UI/UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** `🌱 Community · NextLevelBuilder` · `★ 164.7k` · `skill` · `🔀 +web-av` — 164k-star design intelligence skill supplying curated industry palettes, typography scales, UX rules, and anti-generic-UI checks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 🔒 Security Auditing, Load Testing & QA Gates (`sec-qa` · 12 — 🏛️ Official 12 / 🌱 Community 0)
+  - ✅ **When to use**: Use when building greenfield web/mobile UIs without a designer so agents apply cohesive typography, contrast, and industry palettes.
+  - 🚫 **Avoid fallback**: Do not let coding agents improvise clashing neon colors, inconsistent spacing, and cookie-cutter AI cards.
+  - 💻 **Quickstart**: `npx skills add nextlevelbuilder/ui-ux-pro-max-skill`
+  </details>
+- 🎞️ **[PPTAgent](https://github.com/icip-cas/PPTAgent)** `🌱 Community · ICIP-CAS` · `★ 5.3k` · `framework` · `🔀 +office-biz, agent-ops` — Two-stage reflective agentic framework turning long documents/papers into structured, visually critiqued `.pptx` presentations
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to convert long reports or papers into structured `.pptx` decks with automated layout reference and visual self-critique.
+  - 🚫 **Avoid fallback**: Do not cram 800 words of unformatted bullets onto a slide without layout hierarchy and overflow inspection.
+  - 💻 **Quickstart**: `https://github.com/icip-cas/PPTAgent`
+  </details>
+
+### 🔒 Security Auditing, Load Testing & QA Gates (`sec-qa` · 14 — 🏛️ Official 14 / 🌱 Community 0)
 
 _Static application security testing (Semgrep), secret scanning (Gitleaks), container/SBOM/IaC vulnerability scanners (Trivy, Grype, Checkov), DAST/template pentesting (Nuclei, OWASP ZAP), and programmable load/stress testing (k6, Locust)._
 
@@ -3196,8 +3700,22 @@ _Static application security testing (Semgrep), secret scanning (Gitleaks), cont
   - 🚫 **Avoid fallback**: Do not mentally dry-run embedded firmware pin/UART logic when Wokwi CLI simulates real binaries in CI.
   - 💻 **Quickstart**: `wokwi-cli --timeout 10000 --expect-text 'READY' .`
   </details>
+- 🛡️ **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `🏛️ Official · Trail of Bits` · `★ 9.0k` · `skill` · `🔀 +agent-ops` — Official Trail of Bits security research skills for vulnerability auditing, CodeQL/Semgrep variant analysis, and fuzzing
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 🤖 Hardware, PCB, Embedded & Robotics Sim (`hw-robotics` · 12 — 🏛️ Official 9 / 🌱 Community 3)
+  - ✅ **When to use**: Use for rigorous security code reviews, hunting bug variants across a codebase, and guided fuzzing/static analysis.
+  - 🚫 **Avoid fallback**: Do not rely on vague generic LLM 'check for security bugs' prompts instead of structured audit workflows.
+  - 💻 **Quickstart**: `npx skills add trailofbits/skills`
+  </details>
+- 🧪 **[Promptfoo](https://github.com/promptfoo/promptfoo)** `🏛️ Official · Promptfoo` · `★ 28.5k` · `cli` · `🔀 +agent-ops` — 28k-star CLI-first evaluation and AI red-teaming suite testing prompts, RAG, and agents for regressions, jailbreaks, and PII leaks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use in CI before shipping customer-facing agents to catch quality regressions, prompt injections, and unauthorized tool calls.
+  - 🚫 **Avoid fallback**: Do not ship prompt or model changes on gut-feel manual spot checks without automated regression and red-team suites.
+  - 💻 **Quickstart**: `npx promptfoo@latest init && npx promptfoo@latest eval`
+  </details>
+
+### 🤖 Hardware, PCB, Embedded & Robotics Sim (`hw-robotics` · 13 — 🏛️ Official 10 / 🌱 Community 3)
 
 _Electronic schematic & PCB layout automation (KiCad + KiCAD MCP), MCU firmware toolchains (PlatformIO, ESP-IDF, Wokwi CI), robotics middleware (ROS 2 + ROS MCP), physics simulation (MuJoCo, Isaac Lab), and embodied AI datasets/policies (LeRobot)._
 
@@ -3266,6 +3784,13 @@ _Electronic schematic & PCB layout automation (KiCad + KiCAD MCP), MCU firmware 
   - 🚫 **Avoid fallback**: Do not mentally dry-run embedded firmware pin/UART logic when Wokwi CLI simulates real binaries in CI.
   - 💻 **Quickstart**: `wokwi-cli --timeout 10000 --expect-text 'READY' .`
   </details>
+- 🏠 **[Home Assistant MCP](https://github.com/homeassistant-ai/ha-mcp)** `🏛️ Official · Home Assistant AI` · `★ 8.5k` · `mcp-server` · `🔀 +growth-life` — Top-starred Home Assistant MCP enabling AI agents to inspect smart-home entities, trigger devices, and author automations
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to query live smart-home sensors, control IoT entities safely, and debug or author Home Assistant automations.
+  - 🚫 **Avoid fallback**: Do not guess Home Assistant entity IDs and state schemas blindly without live MCP entity inspection.
+  - 💻 **Quickstart**: `uvx ha-mcp@latest`
+  </details>
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
@@ -3289,6 +3814,215 @@ _Electronic schematic & PCB layout automation (KiCad + KiCAD MCP), MCU firmware 
   - ✅ **When to use**: Use to bridge LLM task planners safely to live ROS/ROS 2 topics, services, and sensor feedback.
   - 🚫 **Avoid fallback**: Do not send unchecked raw motor serial commands from an LLM without ROS safety/velocity controllers.
   - 💻 **Quickstart**: `uvx ros-mcp-server`
+  </details>
+
+### 🎓 Academic Research, Literature & Second Brain (`research-pkm` · 13 — 🏛️ Official 9 / 🌱 Community 4)
+
+_Citation-grounded academic search (Zotero, arXiv LaTeX, PubMed/Crossref/BioMCP), layout-preserving scientific PDF translation, bioinformatics (Biopython), and local Markdown second-brain vaults (Obsidian MCP, Basic Memory)._
+
+#### 🏛️ Official & Core Upstream
+
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 +data-docs, agent-ops, office-biz` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to parse complex multi-column PDFs, scanned reports, and intricate tables into clean LLM-ready Markdown/JSON.
+  - 🚫 **Avoid fallback**: Do not use naive raw text extractors that scramble multi-column layouts and destroy financial table structure.
+  - 💻 **Quickstart**: `docling report.pdf --to md`
+  </details>
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +data-docs, web-av, design-creative, office-biz` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agents generate publication-grade PDFs, technical specs, or math-heavy reports with millisecond compile times.
+  - 🚫 **Avoid fallback**: Do not fight brittle multi-pass LaTeX package conflicts or sloppy browser print-to-PDF dumps for clean reports.
+  - 💻 **Quickstart**: `typst compile report.typ report.pdf`
+  </details>
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 +data-docs, dev-infra, office-biz` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for multi-format document pipelines requiring TOC, footnotes, and BibTeX/CSL citation processing.
+  - 🚫 **Avoid fallback**: Do not write regex scripts to convert Markdown into LaTeX or DOCX—nested lists and escaping will break.
+  - 💻 **Quickstart**: `pandoc report.md -o report.docx --toc --citeproc`
+  </details>
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ Official · Exa` · `★ 5.3k` · `mcp-server` · `🔀 +office-biz, agent-ops, data-docs, growth-life` — Neural semantic web search, company research, and clean content extraction MCP server for agents
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for high-signal market research, finding similar companies/papers, and clean page extraction.
+  - 🚫 **Avoid fallback**: Do not rely on noisy SEO search snippets for deep company or academic research.
+  - 💻 **Quickstart**: `npx -y exa-mcp-server`
+  </details>
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ Official · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 +office-biz, agent-ops, data-docs, growth-life` — Production MCP server for real-time web search, structured URL extraction, and site crawling
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for real-time web research, pricing-page extraction, and targeted site mapping.
+  - 🚫 **Avoid fallback**: Do not use fragile regex HTML scrapers to extract clean text from modern websites.
+  - 💻 **Quickstart**: `npx -y tavily-mcp@latest`
+  </details>
+- 🧬 **[BioMCP](https://github.com/genomoncology/biomcp)** `🏛️ Official · GenomOncology` · `★ 694` · `mcp-server` · `🔀 +quant-science` — Biomedical evidence MCP querying PubMed, ClinicalTrials.gov, ClinVar, and genomic variant knowledge bases
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for biomedical research querying verified clinical trials, variant annotations, and PubMed evidence.
+  - 🚫 **Avoid fallback**: Do not guess clinical trial phases or genomic variant classifications from static model weights.
+  - 💻 **Quickstart**: `pip install biomcp-cli && biomcp run`
+  </details>
+- 🦠 **[Biopython](https://github.com/biopython/biopython)** `🏛️ Official · Biopython` · `★ 5.3k` · `library` · `🔀 +quant-science` — Canonical Python bioinformatics library for FASTA/GenBank parsing, sequence alignment, PDB 3D structures, and Entrez
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for DNA/protein sequence parsing, alignments, macromolecular PDB structures, and NCBI Entrez queries.
+  - 🚫 **Avoid fallback**: Do not hand-write brittle string parsers for GenBank/PDB formats or codon translation tables.
+  - 💻 **Quickstart**: `pip install biopython`
+  </details>
+- 🌐 **[PDFMathTranslate (pdf2zh)](https://github.com/PDFMathTranslate/PDFMathTranslate)** `🏛️ Official · PDFMathTranslate` · `★ 39.1k` · `cli` · `🔀 +data-docs, office-biz` — Layout-preserving scientific PDF translator (`pdf2zh` CLI & MCP) keeping equations, figures, tables, and bookmarks intact
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to translate academic PDFs while preserving exact mathematical typesetting, figures, and two-column layouts.
+  - 🚫 **Avoid fallback**: Do not extract plain text to translate scientific PDFs and destroy formulas, vector figures, and layout.
+  - 💻 **Quickstart**: `pip install pdf2zh && pdf2zh paper.pdf`
+  </details>
+- 🧠 **[Basic Memory MCP](https://github.com/basicmachines-co/basic-memory)** `🏛️ Official · Basic Machines` · `★ 5.0k` · `mcp-server` · `🔀 +agent-ops` — Local-first persistent agent memory MCP storing structured knowledge graphs as clean human-readable Markdown files
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for transparent, git-friendly persistent agent memory stored as local Obsidian-compatible Markdown files.
+  - 🚫 **Avoid fallback**: Do not lock personal long-term project memory inside opaque cloud black boxes when local Markdown graphs fit.
+  - 💻 **Quickstart**: `uvx basic-memory mcp`
+  </details>
+
+#### 🌱 Community-Created Skills, Plugins & Engines
+
+- 📚 **[Zotero MCP](https://github.com/54yyyu/zotero-mcp)** `🌱 Community · @54yyyu` · `★ 6.5k` · `mcp-server` · `🔀 +data-docs` — Top-starred Zotero MCP connecting AI agents to your curated research library, PDF annotations, and BibTeX metadata
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for dissertations, grants, and lit reviews grounded strictly in your personal Zotero library and highlights.
+  - 🚫 **Avoid fallback**: Do not let LLMs hallucinate fake paper titles, authors, or DOIs instead of querying your real Zotero corpus.
+  - 💻 **Quickstart**: `pip install zotero-mcp-server && zotero-mcp`
+  </details>
+- 📄 **[arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server)** `🌱 Community · @blazickjp` · `★ 3.3k` · `mcp-server` · `🔀 +data-docs` — Local arXiv MCP server reading original LaTeX paper sections (not mangled PDFs) with clean BibTeX export
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to inspect exact mathematical derivations from original arXiv LaTeX sources and export verified BibTeX.
+  - 🚫 **Avoid fallback**: Do not mangle equations via naive PDF-to-text when original LaTeX sections are available on arXiv.
+  - 💻 **Quickstart**: `uvx arxiv-mcp-server`
+  </details>
+- 🔬 **[Paper Search MCP](https://github.com/openags/paper-search-mcp)** `🌱 Community · OpenAGS` · `★ 3.3k` · `mcp-server` · `🔀 +agent-ops` — Unified academic search & PDF download MCP/CLI spanning arXiv, PubMed, bioRxiv, Semantic Scholar, and Crossref
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for cross-database academic discovery and field-level DOI/citation verification against Crossref & PubMed.
+  - 🚫 **Avoid fallback**: Do not ship LLM-generated bibliography entries without verifying every DOI/PMID against live academic indexes.
+  - 💻 **Quickstart**: `uvx paper-search-mcp`
+  </details>
+- 💎 **[Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian)** `🌱 Community · @MarkusPfundstein` · `★ 4.6k` · `mcp-server` · `🔀 +office-biz` — Top-starred Obsidian MCP server for searching, reading backlinks, and organizing local Markdown knowledge vaults
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when your personal knowledge base lives in an Obsidian vault and agents need grounded read/write access.
+  - 🚫 **Avoid fallback**: Do not manually hunt and paste individual Markdown notes into chat every session.
+  - 💻 **Quickstart**: `uvx mcp-obsidian`
+  </details>
+
+### 🚀 Growth, SEO, Content Polish & Digital Life (`growth-life` · 14 — 🏛️ Official 12 / 🌱 Community 2)
+
+_Anti-AI-slop prose editing (Humanizer), Google Analytics & SERP/e-commerce extraction (GA4 MCP, Apify MCP), social publishing (Postiz), transactional email (Resend MCP), open-source e-signatures (Documenso), WhatsApp & Home Assistant IoT MCPs._
+
+#### 🏛️ Official & Core Upstream
+
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +dev-infra, data-docs, agent-ops` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to crawl docs sites or dynamic web pages into clean, low-noise Markdown or structured JSON for agents.
+  - 🚫 **Avoid fallback**: Do not feed raw HTML full of navbars, scripts, and boilerplate straight into an LLM context window.
+  - 💻 **Quickstart**: `npx -y firecrawl-mcp  # or self-host via docker compose`
+  </details>
+- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ Official · n8n` · `★ 214.4k` · `platform` · `🔀 +office-biz, agent-ops` — Self-hostable visual workflow automation engine with 400+ SaaS integrations and native AI Agent nodes
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to orchestrate event-driven or scheduled workflows across email, Slack, Notion, CRM, DBs, and LLM agents.
+  - 🚫 **Avoid fallback**: Do not hand-code fragile cron scripts with ad-hoc OAuth refresh and webhook retry boilerplate.
+  - 💻 **Quickstart**: `npx n8n`
+  </details>
+- 🤝 **[Twenty CRM](https://github.com/twentyhq/twenty)** `🏛️ Official · Twenty` · `★ 62.3k` · `platform` · `🔀 +office-biz` — Modern open-source CRM alternative to Salesforce built with clean GraphQL/REST APIs for AI automation
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for self-hosted CRM pipelines where agents programmatically sync leads, deals, and customer notes.
+  - 🚫 **Avoid fallback**: Do not track multi-user sales pipelines and customer history in ad-hoc spreadsheets.
+  - 💻 **Quickstart**: `docker compose up -d # https://github.com/twentyhq/twenty`
+  </details>
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ Official · Exa` · `★ 5.3k` · `mcp-server` · `🔀 +office-biz, agent-ops, data-docs, research-pkm` — Neural semantic web search, company research, and clean content extraction MCP server for agents
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for high-signal market research, finding similar companies/papers, and clean page extraction.
+  - 🚫 **Avoid fallback**: Do not rely on noisy SEO search snippets for deep company or academic research.
+  - 💻 **Quickstart**: `npx -y exa-mcp-server`
+  </details>
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ Official · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 +office-biz, agent-ops, data-docs, research-pkm` — Production MCP server for real-time web search, structured URL extraction, and site crawling
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for real-time web research, pricing-page extraction, and targeted site mapping.
+  - 🚫 **Avoid fallback**: Do not use fragile regex HTML scrapers to extract clean text from modern websites.
+  - 💻 **Quickstart**: `npx -y tavily-mcp@latest`
+  </details>
+- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ Official · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 +office-biz, db-cloud` — Official Stripe AI toolkit and MCP server for payments, invoices, subscriptions, and billing operations
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for SaaS billing operations, invoice generation, payment links, and subscription support.
+  - 🚫 **Avoid fallback**: Do not let agents craft raw payment HTTP calls without official SDK guardrails and scoped permissions.
+  - 💻 **Quickstart**: `npx -y @stripe/mcp --tools=all`
+  </details>
+- 🕷️ **[Apify Official MCP](https://github.com/apify/apify-mcp-server)** `🏛️ Official · Apify` · `★ 21.2k` · `mcp-server` · `🔀 +office-biz, data-docs` — Official Apify MCP exposing thousands of ready-made Actors for e-commerce, social media, Google Maps, and SERP extraction
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for structured data extraction from e-commerce sites, social platforms, Google Maps, and search results.
+  - 🚫 **Avoid fallback**: Do not build brittle custom scrapers from scratch for heavily protected social or e-commerce sites.
+  - 💻 **Quickstart**: `npx -y @apify/actors-mcp-server`
+  </details>
+- 📊 **[Google Analytics Official MCP](https://github.com/googleanalytics/google-analytics-mcp)** `🏛️ Official · Google Analytics` · `★ 4.0k` · `mcp-server` · `🔀 +office-biz` — Google's official GA4 MCP server letting agents query real property dimensions, conversion funnels, and realtime traffic
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to let agents query live GA4 traffic, acquisition channels, and conversion drop-offs directly.
+  - 🚫 **Avoid fallback**: Do not manually export partial GA4 CSV snapshots when the official MCP queries exact dimensions on demand.
+  - 💻 **Quickstart**: `pipx run analytics-mcp`
+  </details>
+- 📣 **[Postiz](https://github.com/gitroomhq/postiz-app)** `🏛️ Official · Gitroom` · `★ 43.9k` · `platform` · `🔀 +office-biz` — Open-source agent-ready social media scheduling, cross-channel publishing, and analytics platform with CLI/API
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for programmatic multi-channel social media scheduling, draft approvals, and post performance tracking.
+  - 🚫 **Avoid fallback**: Do not automate social posting via risky headless browser login hacks when official OAuth scheduling APIs exist.
+  - 💻 **Quickstart**: `docker compose up -d # https://github.com/gitroomhq/postiz-app`
+  </details>
+- ✉️ **[Resend Official Email MCP](https://github.com/resend/resend-mcp)** `🏛️ Official · Resend` · `★ 592` · `mcp-server` · `🔀 +office-biz` — Official Resend MCP server for sending transactional/campaign emails, managing audiences, and tracking delivery
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agents need reliable transactional or outbound email sending with domain authentication and delivery logs.
+  - 🚫 **Avoid fallback**: Do not send product or campaign emails via unauthenticated raw SMTP scripts that land straight in spam.
+  - 💻 **Quickstart**: `claude mcp add --transport http resend https://mcp.resend.com/mcp`
+  </details>
+- 🖋️ **[Documenso](https://github.com/documenso/documenso)** `🏛️ Official · Documenso` · `★ 16.1k` · `platform` · `🔀 +office-biz` — Open-source programmable e-signature infrastructure (DocuSign alternative) with clean REST APIs and webhooks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to programmatically populate contract templates, send legally binding e-sign requests, and track completion webhooks.
+  - 🚫 **Avoid fallback**: Do not paste a flat signature PNG onto a PDF without cryptographic certificates and audit trails for real contracts.
+  - 💻 **Quickstart**: `https://github.com/documenso/documenso`
+  </details>
+- 🏠 **[Home Assistant MCP](https://github.com/homeassistant-ai/ha-mcp)** `🏛️ Official · Home Assistant AI` · `★ 8.5k` · `mcp-server` · `🔀 +hw-robotics` — Top-starred Home Assistant MCP enabling AI agents to inspect smart-home entities, trigger devices, and author automations
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to query live smart-home sensors, control IoT entities safely, and debug or author Home Assistant automations.
+  - 🚫 **Avoid fallback**: Do not guess Home Assistant entity IDs and state schemas blindly without live MCP entity inspection.
+  - 💻 **Quickstart**: `uvx ha-mcp@latest`
+  </details>
+
+#### 🌱 Community-Created Skills, Plugins & Engines
+
+- ✍️ **[Humanizer Skill](https://github.com/blader/humanizer)** `🌱 Community · @blader` · `★ 81.6k` · `skill` · `🔀 +office-biz` — 80k+ star editing skill systematically stripping unmistakable LLM writing tells, filler transitions, and robotic cadence
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use whenever drafting blogs, launch posts, essays, or external emails that must read like crisp human prose.
+  - 🚫 **Avoid fallback**: Do not ship raw unedited LLM prose riddled with cliché transitions, symmetry padding, and hollow conclusions.
+  - 💻 **Quickstart**: `npx skills add blader/humanizer`
+  </details>
+- 🟢 **[GOWA WhatsApp REST & MCP](https://github.com/aldinokemal/go-whatsapp-web-multidevice)** `🌱 Community · @aldinokemal` · `★ 5.2k` · `mcp-server` · `🔀 +office-biz` — Lightweight Go-based multi-device WhatsApp REST API, webhook bridge, and native MCP server
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to connect AI customer-support or personal workflows with WhatsApp via native MCP and webhooks.
+  - 🚫 **Avoid fallback**: Do not run heavy, flaky Selenium browser loops to maintain WhatsApp sessions.
+  - 💻 **Quickstart**: `claude mcp add --transport http gowa http://localhost:3000/mcp`
   </details>
 
 <!-- MAGICBOX_CATALOG_END -->

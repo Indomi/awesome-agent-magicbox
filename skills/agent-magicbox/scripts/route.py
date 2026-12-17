@@ -165,6 +165,30 @@ CONCEPT_EXPANSIONS: list[tuple[tuple[str, ...], list[str]]] = [
         ("电路板", "原理图", "pcb", "drc", "gerber", "单片机", "没板子", "开发板", "esp32", "stm32", "固件", "机器人", "机械臂", "具身智能", "接触动力学", "ros", "kicad", "embedded firmware", "robotics sim"),
         ["kicad", "kicad-mcp-server", "platformio", "wokwi-cli", "esp-idf", "mujoco", "ros2", "ros-mcp-server", "lerobot", "isaac-lab"],
     ),
+    (
+        ("论文", "文献", "综述", "假doi", "瞎编引用", "参考文献", "zotero", "arxiv", "pubmed", "bibtex", "双栏翻译", "翻译论文", "obsidian", "第二大脑", "笔记库", "基因", "序列", "临床试验", "literature review", "hallucinated citation", "fake doi", "scientific pdf translation"),
+        ["zotero-mcp", "arxiv-mcp-server", "paper-search-mcp", "pdf-math-translate", "mcp-obsidian", "basic-memory", "biomcp", "biopython"],
+    ),
+    (
+        ("瞎改代码", "不问清楚", "顺手乱改", "过度设计", "闷头写", "日志撑爆", "废话太多", "省token", "drive-by edit", "silent assumption", "grill me", "worktree", "context bloat", "verbose output"),
+        ["mattpocock-skills", "superpowers", "karpathy-guidelines", "context-mode", "caveman-skill", "addy-agent-skills"],
+    ),
+    (
+        ("word文档", "可编辑ppt", "幻灯片", "汇报材料", "母版", "技术分享ppt", "docx", "pptx", "slide deck", "editable slides"),
+        ["python-docx", "python-pptx", "ppt-agent", "slidev", "marp-cli", "anthropic-official-skills"],
+    ),
+    (
+        ("歪拍", "红章", "公章", "印章", "盖了", "无框线", "无线表格", "扫描表格", "扫描件", "空白乱码", "票据识别", "发票识别", "图片转表格", "scanned invoice", "stamped receipt", "skewed receipt", "cjk ocr"),
+        ["paddleocr", "docling"],
+    ),
+    (
+        ("去ai味", "ai八股", "八股文", "塑料感界面", "紫渐变", "模板脸", "网站流量", "转化下跌", "ga4", "社媒排期", "电子签", "签合同", "智能家居", "home assistant", "whatsapp", "ai writing tells", "humanize prose", "cookie-cutter ui", "e-signature"),
+        ["humanizer-skill", "ui-ux-pro-max-skill", "vercel-agent-skills", "anthropic-official-skills", "google-analytics-mcp", "apify-mcp-server", "postiz", "resend-mcp", "documenso", "home-assistant-mcp", "whatsapp-gowa-mcp"],
+    ),
+    (
+        ("长期记忆", "跨会话记住", "时序知识图谱", "多模型网关", "模型宕机切流", "越狱测试", "提示词注入测试", "把fastapi转mcp", "老旧后台填表", "agent memory", "llm gateway", "prompt injection red team", "openapi to mcp"),
+        ["mem0", "graphiti", "litellm", "fastmcp", "promptfoo", "browser-use", "crawl4ai", "google-adk", "openai-agents-sdk", "smolagents"],
+    ),
 ]
 
 # Companion dependency graph: if primary tool X is selected AND workload implies service/batch/media/safety, co-suggest Y

@@ -3,9 +3,9 @@
   "name": "Security Auditing, Load Testing & QA Gates",
   "zh_name": "安全审计、压测与质量门禁",
   "scope": "Static application security testing (Semgrep), secret scanning (Gitleaks), container/SBOM/IaC vulnerability scanners (Trivy, Grype, Checkov), DAST/template pentesting (Nuclei, OWASP ZAP), and programmable load/stress testing (k6, Locust).",
-  "last_updated": "2026-12-17T06:00:09Z",
-  "tool_count": 12,
-  "official_count": 12,
+  "last_updated": "2026-12-17T06:21:42Z",
+  "tool_count": 14,
+  "official_count": 14,
   "community_count": 0,
   "tools": [
     {
@@ -289,6 +289,53 @@
       "avoid_fallback": "不要在没有物理开发板连接时靠肉眼“脑内运行”中断与引脚时序代码。",
       "invoke_hint": "wokwi-cli --timeout 10000 --expect-text 'READY' .",
       "source_url": "https://github.com/wokwi/wokwi-cli",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trailofbits-security-skills",
+      "origin": "official",
+      "maintainer": "Trail of Bits",
+      "task": "顶级安全研究机构 Trail of Bits 官方安全审计技能集：涵盖漏洞变体分析（Variant Analysis）、CodeQL/Semgrep 与模糊测试工作流",
+      "tool": "Trail of Bits Security Skills",
+      "type": "skill",
+      "domains": [
+        "sec-qa",
+        "agent-ops"
+      ],
+      "tags": [
+        "security-audit",
+        "codeql",
+        "variant-analysis",
+        "smart-contracts",
+        "agent-skill"
+      ],
+      "when_to_use": "做深度代码安全审计、发现一个漏洞后全库排查同类变体、或审查加密/权限高危模块时必配。",
+      "avoid_fallback": "不要只让通用模型泛泛“看一眼有没有安全问题”而不走专业的污点追踪与变体分析方法论。",
+      "invoke_hint": "npx skills add trailofbits/skills",
+      "source_url": "https://github.com/trailofbits/skills",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "promptfoo",
+      "origin": "official",
+      "maintainer": "Promptfoo",
+      "task": "近 3 万 Star 命令行优先的 Agent 评测与 AI 安全红队扫描工具：支持提示词注入、越狱、数据越权泄漏自动化攻击测试与 CI 门禁",
+      "tool": "Promptfoo",
+      "type": "cli",
+      "domains": [
+        "sec-qa",
+        "agent-ops"
+      ],
+      "tags": [
+        "llm-evals",
+        "red-teaming",
+        "prompt-injection",
+        "ci-benchmark"
+      ],
+      "when_to_use": "修改 Agent 系统提示词、升级底层模型或将对外客服/办公 Agent 上线公网前，做准确率回归与越狱注入红队压测时必用。",
+      "avoid_fallback": "不要每次改完 System Prompt 只手动聊两句觉得“看着还行”就上线，极易引发隐蔽回归或越权调用。",
+      "invoke_hint": "npx promptfoo@latest init && npx promptfoo@latest eval",
+      "source_url": "https://github.com/promptfoo/promptfoo",
       "last_verified": "2026-12-17"
     }
   ]

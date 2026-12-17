@@ -1665,7 +1665,8 @@
     "domains": [
       "data-docs",
       "agent-ops",
-      "office-biz"
+      "office-biz",
+      "research-pkm"
     ],
     "tags": [
       "pdf",
@@ -1729,7 +1730,8 @@
       "data-docs",
       "web-av",
       "design-creative",
-      "office-biz"
+      "office-biz",
+      "research-pkm"
     ],
     "tags": [
       "pdf",
@@ -1848,7 +1850,9 @@
     "type": "cli",
     "domains": [
       "data-docs",
-      "dev-infra"
+      "dev-infra",
+      "research-pkm",
+      "office-biz"
     ],
     "tags": [
       "document",
@@ -1912,7 +1916,8 @@
     "domains": [
       "dev-infra",
       "data-docs",
-      "agent-ops"
+      "agent-ops",
+      "growth-life"
     ],
     "tags": [
       "crawl",
@@ -3996,7 +4001,8 @@
     "type": "platform",
     "domains": [
       "office-biz",
-      "agent-ops"
+      "agent-ops",
+      "growth-life"
     ],
     "tags": [
       "workflow-automation",
@@ -4050,7 +4056,8 @@
     "tool": "Twenty CRM",
     "type": "platform",
     "domains": [
-      "office-biz"
+      "office-biz",
+      "growth-life"
     ],
     "tags": [
       "crm",
@@ -4216,7 +4223,9 @@
     "domains": [
       "office-biz",
       "agent-ops",
-      "data-docs"
+      "data-docs",
+      "research-pkm",
+      "growth-life"
     ],
     "tags": [
       "semantic-web-search",
@@ -4331,7 +4340,9 @@
     "domains": [
       "office-biz",
       "agent-ops",
-      "data-docs"
+      "data-docs",
+      "research-pkm",
+      "growth-life"
     ],
     "tags": [
       "web-search",
@@ -4359,7 +4370,8 @@
     "type": "mcp-server",
     "domains": [
       "office-biz",
-      "db-cloud"
+      "db-cloud",
+      "growth-life"
     ],
     "tags": [
       "payments",
@@ -6201,5 +6213,1208 @@
     "source_url": "https://github.com/wokwi/wokwi-cli",
     "last_verified": "2026-12-17",
     "stars": 78
+  },
+  {
+    "id": "zotero-mcp",
+    "origin": "community",
+    "maintainer": "@54yyyu",
+    "tool": "Zotero MCP",
+    "type": "mcp-server",
+    "domains": [
+      "research-pkm",
+      "data-docs"
+    ],
+    "tags": [
+      "zotero",
+      "citations",
+      "bibtex",
+      "literature-review",
+      "mcp"
+    ],
+    "icon": "📚",
+    "task": "最高星 Zotero 文献库 MCP：让 Agent 语义检索个人已收藏论文、批注高亮、元数据与全文段落",
+    "task_en": "Top-starred Zotero MCP connecting AI agents to your curated research library, PDF annotations, and BibTeX metadata",
+    "when_to_use": "写学位论文、基金本子或文献综述，需要基于自己已收集精读的 Zotero 文献库做有据可查的引用时必用。",
+    "when_to_use_en": "Use for dissertations, grants, and lit reviews grounded strictly in your personal Zotero library and highlights.",
+    "avoid_fallback": "不要脱离个人文献库让 LLM 凭印象编造不存在的论文标题、年份或假 DOI。",
+    "avoid_fallback_en": "Do not let LLMs hallucinate fake paper titles, authors, or DOIs instead of querying your real Zotero corpus.",
+    "invoke_hint": "pip install zotero-mcp-server && zotero-mcp",
+    "source_url": "https://github.com/54yyyu/zotero-mcp",
+    "last_verified": "2026-12-17",
+    "stars": 6461
+  },
+  {
+    "id": "arxiv-mcp-server",
+    "origin": "community",
+    "maintainer": "@blazickjp",
+    "tool": "arXiv MCP Server",
+    "type": "mcp-server",
+    "domains": [
+      "research-pkm",
+      "data-docs"
+    ],
+    "tags": [
+      "arxiv",
+      "latex-source",
+      "preprints",
+      "bibtex",
+      "mcp"
+    ],
+    "icon": "📄",
+    "task": "支持直接按章节读取论文原始 LaTeX 源码、导出标准 BibTeX 与订阅前沿主题的本地 arXiv MCP",
+    "task_en": "Local arXiv MCP server reading original LaTeX paper sections (not mangled PDFs) with clean BibTeX export",
+    "when_to_use": "需要精读计算机/物理/数学前沿论文的公式推导、实验表格并提取零错位 BibTeX 引用时首选。",
+    "when_to_use_en": "Use to inspect exact mathematical derivations from original arXiv LaTeX sources and export verified BibTeX.",
+    "avoid_fallback": "不要把双栏带复杂公式的 arXiv PDF 硬转纯文本导致上下标和矩阵结构全毁。",
+    "avoid_fallback_en": "Do not mangle equations via naive PDF-to-text when original LaTeX sections are available on arXiv.",
+    "invoke_hint": "uvx arxiv-mcp-server",
+    "source_url": "https://github.com/blazickjp/arxiv-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 3345
+  },
+  {
+    "id": "paper-search-mcp",
+    "origin": "community",
+    "maintainer": "OpenAGS",
+    "tool": "Paper Search MCP",
+    "type": "mcp-server",
+    "domains": [
+      "research-pkm",
+      "agent-ops"
+    ],
+    "tags": [
+      "pubmed",
+      "semantic-scholar",
+      "crossref",
+      "biorxiv",
+      "mcp"
+    ],
+    "icon": "🔬",
+    "task": "一站式检索与下载 arXiv、PubMed、bioRxiv、Semantic Scholar 与 Crossref 论文的开源 MCP/Skill",
+    "task_en": "Unified academic search & PDF download MCP/CLI spanning arXiv, PubMed, bioRxiv, Semantic Scholar, and Crossref",
+    "when_to_use": "跨学科文献调研、逐条核验参考文献 DOI/作者真伪或批量拉取开放获取论文全文时使用。",
+    "when_to_use_en": "Use for cross-database academic discovery and field-level DOI/citation verification against Crossref & PubMed.",
+    "avoid_fallback": "不要直接相信大模型背出来的参考文献列表而不做 Crossref/PubMed 真实元数据核验。",
+    "avoid_fallback_en": "Do not ship LLM-generated bibliography entries without verifying every DOI/PMID against live academic indexes.",
+    "invoke_hint": "uvx paper-search-mcp",
+    "source_url": "https://github.com/openags/paper-search-mcp",
+    "last_verified": "2026-12-17",
+    "stars": 3333
+  },
+  {
+    "id": "biomcp",
+    "origin": "official",
+    "maintainer": "GenomOncology",
+    "tool": "BioMCP",
+    "type": "mcp-server",
+    "domains": [
+      "research-pkm",
+      "quant-science"
+    ],
+    "tags": [
+      "biomedical",
+      "pubmed",
+      "clinical-trials",
+      "genomics",
+      "mcp"
+    ],
+    "icon": "🧬",
+    "task": "生物医学权威证据检索 MCP：直连 PubMed、ClinicalTrials.gov 临床试验与基因变异数据库",
+    "task_en": "Biomedical evidence MCP querying PubMed, ClinicalTrials.gov, ClinVar, and genomic variant knowledge bases",
+    "when_to_use": "生信与医学科研场景需要查询真实临床试验注册号（NCT）、靶点变异证据与同行评审文献时使用。",
+    "when_to_use_en": "Use for biomedical research querying verified clinical trials, variant annotations, and PubMed evidence.",
+    "avoid_fallback": "不要让通用大模型在没有实时权威数据库检索的情况下猜测临床试验状态或基因变异致病性。",
+    "avoid_fallback_en": "Do not guess clinical trial phases or genomic variant classifications from static model weights.",
+    "invoke_hint": "pip install biomcp-cli && biomcp run",
+    "source_url": "https://github.com/genomoncology/biomcp",
+    "last_verified": "2026-12-17",
+    "stars": 694
+  },
+  {
+    "id": "biopython",
+    "origin": "official",
+    "maintainer": "Biopython",
+    "tool": "Biopython",
+    "type": "library",
+    "domains": [
+      "research-pkm",
+      "quant-science"
+    ],
+    "tags": [
+      "bioinformatics",
+      "fasta",
+      "genbank",
+      "pdb",
+      "ncbi"
+    ],
+    "icon": "🦠",
+    "task": "计算生物学与生物信息学官方标准 Python 库：FASTA/GenBank 序列解析、比对、PDB 结构与 NCBI Entrez",
+    "task_en": "Canonical Python bioinformatics library for FASTA/GenBank parsing, sequence alignment, PDB 3D structures, and Entrez",
+    "when_to_use": "处理 DNA/RNA/蛋白质序列文件、三维大分子结构计算或程序化访问 NCBI 生物数据库时必用。",
+    "when_to_use_en": "Use for DNA/protein sequence parsing, alignments, macromolecular PDB structures, and NCBI Entrez queries.",
+    "avoid_fallback": "不要用粗糙的字符串切片自己写反向互补链、密码子翻译或复杂的 GenBank 格式解析器。",
+    "avoid_fallback_en": "Do not hand-write brittle string parsers for GenBank/PDB formats or codon translation tables.",
+    "invoke_hint": "pip install biopython",
+    "source_url": "https://github.com/biopython/biopython",
+    "last_verified": "2026-12-17",
+    "stars": 5300
+  },
+  {
+    "id": "pdf-math-translate",
+    "origin": "official",
+    "maintainer": "PDFMathTranslate",
+    "tool": "PDFMathTranslate (pdf2zh)",
+    "type": "cli",
+    "domains": [
+      "research-pkm",
+      "data-docs",
+      "office-biz"
+    ],
+    "tags": [
+      "paper-translation",
+      "bilingual-pdf",
+      "formulas",
+      "mcp"
+    ],
+    "icon": "🌐",
+    "task": "完整保留双栏排版、数学公式、图表与目录书签的科研论文 PDF 双语对照翻译 CLI 与 MCP",
+    "task_en": "Layout-preserving scientific PDF translator (`pdf2zh` CLI & MCP) keeping equations, figures, tables, and bookmarks intact",
+    "when_to_use": "需要把英文双栏学术论文或技术手册翻译为排版丝毫不乱的中英对照/纯中文 PDF 时首选。",
+    "when_to_use_en": "Use to translate academic PDFs while preserving exact mathematical typesetting, figures, and two-column layouts.",
+    "avoid_fallback": "不要先把论文 PDF 抽成纯文本翻译再塞回新文档导致所有数学公式与配图位置彻底崩坏。",
+    "avoid_fallback_en": "Do not extract plain text to translate scientific PDFs and destroy formulas, vector figures, and layout.",
+    "invoke_hint": "pip install pdf2zh && pdf2zh paper.pdf",
+    "source_url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+    "last_verified": "2026-12-17",
+    "stars": 39099
+  },
+  {
+    "id": "mcp-obsidian",
+    "origin": "community",
+    "maintainer": "@MarkusPfundstein",
+    "tool": "Obsidian MCP",
+    "type": "mcp-server",
+    "domains": [
+      "research-pkm",
+      "office-biz"
+    ],
+    "tags": [
+      "obsidian",
+      "markdown-vault",
+      "second-brain",
+      "pkm",
+      "mcp"
+    ],
+    "icon": "💎",
+    "task": "最高星 Obsidian 本地知识库 MCP：全文搜索、读取双向链接笔记并安全追加/整理个人 Markdown 卡片",
+    "task_en": "Top-starred Obsidian MCP server for searching, reading backlinks, and organizing local Markdown knowledge vaults",
+    "when_to_use": "个人研究笔记、读书卡片或项目沉淀在本地 Obsidian 库，需要 Agent 结合历史笔记回答或归档新洞见时使用。",
+    "when_to_use_en": "Use when your personal knowledge base lives in an Obsidian vault and agents need grounded read/write access.",
+    "avoid_fallback": "不要每次问答都手动去笔记库翻找几个 `.md` 文件复制粘贴到对话框。",
+    "avoid_fallback_en": "Do not manually hunt and paste individual Markdown notes into chat every session.",
+    "invoke_hint": "uvx mcp-obsidian",
+    "source_url": "https://github.com/MarkusPfundstein/mcp-obsidian",
+    "last_verified": "2026-12-17",
+    "stars": 4583
+  },
+  {
+    "id": "basic-memory",
+    "origin": "official",
+    "maintainer": "Basic Machines",
+    "tool": "Basic Memory MCP",
+    "type": "mcp-server",
+    "domains": [
+      "research-pkm",
+      "agent-ops"
+    ],
+    "tags": [
+      "local-memory",
+      "knowledge-graph",
+      "markdown",
+      "obsidian-compatible",
+      "mcp"
+    ],
+    "icon": "🧠",
+    "task": "以本地纯 Markdown 文件构建双向语义知识图谱（天然兼容 Obsidian）的跨会话持久记忆 MCP 与 Skill",
+    "task_en": "Local-first persistent agent memory MCP storing structured knowledge graphs as clean human-readable Markdown files",
+    "when_to_use": "希望 Agent 跨对话长期记住项目架构决策与个人偏好，且所有记忆都以透明可编辑的本地 `.md` 保存时首选。",
+    "when_to_use_en": "Use for transparent, git-friendly persistent agent memory stored as local Obsidian-compatible Markdown files.",
+    "avoid_fallback": "不要把核心个人知识锁死在不可读、不可手工修正的黑盒云端数据库里。",
+    "avoid_fallback_en": "Do not lock personal long-term project memory inside opaque cloud black boxes when local Markdown graphs fit.",
+    "invoke_hint": "uvx basic-memory mcp",
+    "source_url": "https://github.com/basicmachines-co/basic-memory",
+    "last_verified": "2026-12-17",
+    "stars": 4979
+  },
+  {
+    "id": "humanizer-skill",
+    "origin": "community",
+    "maintainer": "@blader",
+    "tool": "Humanizer Skill",
+    "type": "skill",
+    "domains": [
+      "growth-life",
+      "office-biz"
+    ],
+    "tags": [
+      "writing-polish",
+      "anti-ai-slop",
+      "copywriting",
+      "agent-skill"
+    ],
+    "icon": "✍️",
+    "task": "8 万+ Star 顶流去 AI 腔写作润色技能：系统性消除大模型高频套话、破折号泛滥、假排比与空洞总结",
+    "task_en": "80k+ star editing skill systematically stripping unmistakable LLM writing tells, filler transitions, and robotic cadence",
+    "when_to_use": "起草技术博客、公众号长文、产品发布信、对外邮件或商业文案，要求读起来自然真实没有“AI 八股味”时必配。",
+    "when_to_use_en": "Use whenever drafting blogs, launch posts, essays, or external emails that must read like crisp human prose.",
+    "avoid_fallback": "不要直接发布满篇“总而言之/不仅…而且…/赋能生态/至关重要”的一眼假大模型原生腔调。",
+    "avoid_fallback_en": "Do not ship raw unedited LLM prose riddled with cliché transitions, symmetry padding, and hollow conclusions.",
+    "invoke_hint": "npx skills add blader/humanizer",
+    "source_url": "https://github.com/blader/humanizer",
+    "last_verified": "2026-12-17",
+    "stars": 81577
+  },
+  {
+    "id": "apify-mcp-server",
+    "origin": "official",
+    "maintainer": "Apify",
+    "tool": "Apify Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "growth-life",
+      "office-biz",
+      "data-docs"
+    ],
+    "tags": [
+      "ecommerce-scraping",
+      "social-media",
+      "google-maps",
+      "serp",
+      "mcp"
+    ],
+    "icon": "🕷️",
+    "task": "Apify 官方 MCP：一键调用数千个现成云端 Actor 抓取电商商品评论、社媒动态、Google Maps 商家与 SERP 数据",
+    "task_en": "Official Apify MCP exposing thousands of ready-made Actors for e-commerce, social media, Google Maps, and SERP extraction",
+    "when_to_use": "做选品竞品监控、社媒爆款选题分析、本地商户线索挖掘或跨平台评价采集时首选。",
+    "when_to_use_en": "Use for structured data extraction from e-commerce sites, social platforms, Google Maps, and search results.",
+    "avoid_fallback": "不要从零手写针对强反爬电商/社媒平台的代理池、验证码与 DOM 解析脚本。",
+    "avoid_fallback_en": "Do not build brittle custom scrapers from scratch for heavily protected social or e-commerce sites.",
+    "invoke_hint": "npx -y @apify/actors-mcp-server",
+    "source_url": "https://github.com/apify/apify-mcp-server",
+    "last_verified": "2026-12-17",
+    "stars": 21207
+  },
+  {
+    "id": "google-analytics-mcp",
+    "origin": "official",
+    "maintainer": "Google Analytics",
+    "tool": "Google Analytics Official MCP",
+    "type": "mcp-server",
+    "domains": [
+      "growth-life",
+      "office-biz"
+    ],
+    "tags": [
+      "ga4",
+      "web-analytics",
+      "traffic",
+      "conversion",
+      "mcp"
+    ],
+    "icon": "📊",
+    "task": "Google 官方 Google Analytics 4 (GA4) MCP：让 Agent 直接查询真实站点流量、转化漏斗、留存与实时访客",
+    "task_en": "Google's official GA4 MCP server letting agents query real property dimensions, conversion funnels, and realtime traffic",
+    "when_to_use": "复盘网站增长、定位掉量落地页、对比渠道获客 ROI 或生成每周真实流量分析报告时必用。",
+    "when_to_use_en": "Use to let agents query live GA4 traffic, acquisition channels, and conversion drop-offs directly.",
+    "avoid_fallback": "不要手动从 GA4 后台导出一堆残缺 CSV 再喂给模型猜流量下跌原因。",
+    "avoid_fallback_en": "Do not manually export partial GA4 CSV snapshots when the official MCP queries exact dimensions on demand.",
+    "invoke_hint": "pipx run analytics-mcp",
+    "source_url": "https://github.com/googleanalytics/google-analytics-mcp",
+    "last_verified": "2026-12-17",
+    "stars": 3998
+  },
+  {
+    "id": "postiz",
+    "origin": "official",
+    "maintainer": "Gitroom",
+    "tool": "Postiz",
+    "type": "platform",
+    "domains": [
+      "growth-life",
+      "office-biz"
+    ],
+    "tags": [
+      "social-media",
+      "scheduling",
+      "content-marketing",
+      "api"
+    ],
+    "icon": "📣",
+    "task": "原生面向 AI Agent 设计的开源全渠道社媒排期、多平台分发与互动数据追踪平台（X/LinkedIn/小红书/IG/YT）",
+    "task_en": "Open-source agent-ready social media scheduling, cross-channel publishing, and analytics platform with CLI/API",
+    "when_to_use": "独立开发者或营销团队需要让 Agent 自动把更新日志/长文拆成多平台帖子并定时排期发布时使用。",
+    "when_to_use_en": "Use for programmatic multi-channel social media scheduling, draft approvals, and post performance tracking.",
+    "avoid_fallback": "不要用高封号风险的浏览器模拟点击脚本去批量登录各家社媒发帖。",
+    "avoid_fallback_en": "Do not automate social posting via risky headless browser login hacks when official OAuth scheduling APIs exist.",
+    "invoke_hint": "docker compose up -d # https://github.com/gitroomhq/postiz-app",
+    "source_url": "https://github.com/gitroomhq/postiz-app",
+    "last_verified": "2026-12-17",
+    "stars": 43943
+  },
+  {
+    "id": "resend-mcp",
+    "origin": "official",
+    "maintainer": "Resend",
+    "tool": "Resend Official Email MCP",
+    "type": "mcp-server",
+    "domains": [
+      "growth-life",
+      "office-biz"
+    ],
+    "tags": [
+      "email-sending",
+      "transactional-email",
+      "newsletters",
+      "mcp"
+    ],
+    "icon": "✉️",
+    "task": "Resend 官方邮件 MCP：支持高送达率发送 HTML/纯文本邮件、管理受众列表、域名校验与退信状态追踪",
+    "task_en": "Official Resend MCP server for sending transactional/campaign emails, managing audiences, and tracking delivery",
+    "when_to_use": "需要让 Agent 发送带精美排版的通知邮件、客户跟进信或管理产品订阅列表时使用。",
+    "when_to_use_en": "Use when agents need reliable transactional or outbound email sending with domain authentication and delivery logs.",
+    "avoid_fallback": "不要在代码里硬写裸 SMTP 账号密码群发邮件导致直接进垃圾箱。",
+    "avoid_fallback_en": "Do not send product or campaign emails via unauthenticated raw SMTP scripts that land straight in spam.",
+    "invoke_hint": "claude mcp add --transport http resend https://mcp.resend.com/mcp",
+    "source_url": "https://github.com/resend/resend-mcp",
+    "last_verified": "2026-12-17",
+    "stars": 592
+  },
+  {
+    "id": "documenso",
+    "origin": "official",
+    "maintainer": "Documenso",
+    "tool": "Documenso",
+    "type": "platform",
+    "domains": [
+      "growth-life",
+      "office-biz"
+    ],
+    "tags": [
+      "e-signature",
+      "contracts",
+      "legal-ops",
+      "docusign-alt"
+    ],
+    "icon": "🖋️",
+    "task": "开源可编程电子合同签署平台（DocuSign 开源替代），提供完整 REST API 与签署完成 Webhook",
+    "task_en": "Open-source programmable e-signature infrastructure (DocuSign alternative) with clean REST APIs and webhooks",
+    "when_to_use": "销售成交、人事入职或供应商采购流程需要 Agent 自动填充合同模板并发起具有法律效力的电子签署时使用。",
+    "when_to_use_en": "Use to programmatically populate contract templates, send legally binding e-sign requests, and track completion webhooks.",
+    "avoid_fallback": "不要只把一张手写签名透明 PNG 直接贴到 PDF 上冒充合规电子签名（无数字证书与审计链）。",
+    "avoid_fallback_en": "Do not paste a flat signature PNG onto a PDF without cryptographic certificates and audit trails for real contracts.",
+    "invoke_hint": "https://github.com/documenso/documenso",
+    "source_url": "https://github.com/documenso/documenso",
+    "last_verified": "2026-12-17",
+    "stars": 16125
+  },
+  {
+    "id": "whatsapp-gowa-mcp",
+    "origin": "community",
+    "maintainer": "@aldinokemal",
+    "tool": "GOWA WhatsApp REST & MCP",
+    "type": "mcp-server",
+    "domains": [
+      "growth-life",
+      "office-biz"
+    ],
+    "tags": [
+      "whatsapp",
+      "messaging",
+      "customer-support",
+      "mcp"
+    ],
+    "icon": "🟢",
+    "task": "基于 Go 语言构建的高性能多设备 WhatsApp REST API、Webhook 与原生 MCP 服务",
+    "task_en": "Lightweight Go-based multi-device WhatsApp REST API, webhook bridge, and native MCP server",
+    "when_to_use": "出海电商客服、私域通知或个人助理需要连接 WhatsApp 收发消息、媒体与对接工单系统时使用。",
+    "when_to_use_en": "Use to connect AI customer-support or personal workflows with WhatsApp via native MCP and webhooks.",
+    "avoid_fallback": "不要用吃几百 MB 内存且极易掉线的重型 Selenium 脚本维护 WhatsApp 长连接。",
+    "avoid_fallback_en": "Do not run heavy, flaky Selenium browser loops to maintain WhatsApp sessions.",
+    "invoke_hint": "claude mcp add --transport http gowa http://localhost:3000/mcp",
+    "source_url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+    "last_verified": "2026-12-17",
+    "stars": 5225
+  },
+  {
+    "id": "home-assistant-mcp",
+    "origin": "official",
+    "maintainer": "Home Assistant AI",
+    "tool": "Home Assistant MCP",
+    "type": "mcp-server",
+    "domains": [
+      "growth-life",
+      "hw-robotics"
+    ],
+    "tags": [
+      "smart-home",
+      "home-assistant",
+      "iot",
+      "automation",
+      "mcp"
+    ],
+    "icon": "🏠",
+    "task": "最高星 Home Assistant 智能家居 MCP：让 Agent 查询全屋传感器状态、控制灯光空调并编写校验自动化脚本",
+    "task_en": "Top-starred Home Assistant MCP enabling AI agents to inspect smart-home entities, trigger devices, and author automations",
+    "when_to_use": "需要用自然语言排查智能家居失效自动化、联动全屋物联网传感器或生成复杂 YAML 场景时首选。",
+    "when_to_use_en": "Use to query live smart-home sensors, control IoT entities safely, and debug or author Home Assistant automations.",
+    "avoid_fallback": "不要在不知道实体真实 `entity_id` 和状态属性前让 LLM 盲写 Home Assistant 自动化 YAML。",
+    "avoid_fallback_en": "Do not guess Home Assistant entity IDs and state schemas blindly without live MCP entity inspection.",
+    "invoke_hint": "uvx ha-mcp@latest",
+    "source_url": "https://github.com/homeassistant-ai/ha-mcp",
+    "last_verified": "2026-12-17",
+    "stars": 8467
+  },
+  {
+    "id": "mattpocock-skills",
+    "origin": "community",
+    "maintainer": "Matt Pocock",
+    "tool": "Matt Pocock Engineering Skills (Grill Me / Handoff)",
+    "type": "skill",
+    "domains": [
+      "agent-ops",
+      "dev-infra"
+    ],
+    "tags": [
+      "plan-first",
+      "grill-me",
+      "handoff",
+      "tdd",
+      "agent-skill"
+    ],
+    "icon": "🔥",
+    "task": "34.9 万 Star 顶流工程师技能集：内置写代码前强制追问澄清边界的 `grill-me` 与长会话无损交接 `handoff`",
+    "task_en": "349k-star engineering skill pack featuring `grill-me` (pre-code design interview), `handoff` (clean session transfer), and TDD",
+    "when_to_use": "开启复杂新特性或架构重构前，防止编码 Agent 一上来就自以为是闷头写错几千行代码时必装。",
+    "when_to_use_en": "Use before non-trivial features so the coding agent interviews you on edge cases (`grill-me`) and hands off sessions cleanly.",
+    "avoid_fallback": "不要在需求边界模糊时直接放任 Agent 盲猜数据结构并一次性糊出整坨难以返工的代码。",
+    "avoid_fallback_en": "Do not let coding agents guess ambiguous requirements silently and dump thousands of unreviewed lines.",
+    "invoke_hint": "npx skills@latest add mattpocock/skills",
+    "source_url": "https://github.com/mattpocock/skills",
+    "last_verified": "2026-12-17",
+    "stars": 349932
+  },
+  {
+    "id": "superpowers",
+    "origin": "community",
+    "maintainer": "Jesse Vincent (@obra)",
+    "tool": "Superpowers Workflow Skills",
+    "type": "skill",
+    "domains": [
+      "agent-ops",
+      "dev-infra"
+    ],
+    "tags": [
+      "subagents",
+      "git-worktree",
+      "tdd",
+      "code-review",
+      "agent-skill"
+    ],
+    "icon": "🦸",
+    "task": "33.9 万 Star 完整软件工程方法论技能包：强制执行“设计拆解→Git Worktree→逐任务子 Agent→TDD→代码审查”",
+    "task_en": "339k-star plan-first development methodology chaining design specs, git worktrees, subagent-per-task TDD, and review",
+    "when_to_use": "跨多模块、耗时数小时的中大型研发任务，需要让 Agent 全程不跑偏、每步都有单测兜底时首选。",
+    "when_to_use_en": "Use for multi-hour, multi-file engineering builds requiring disciplined subagent decomposition, worktrees, and TDD.",
+    "avoid_fallback": "不要在单次超长上下文里让同一个 Agent 边想边改十几个模块而没有任何阶段性计划与测试门禁。",
+    "avoid_fallback_en": "Do not run sprawling multi-module builds in a single monolithic context without worktree isolation and TDD gates.",
+    "invoke_hint": "npx skills add obra/superpowers",
+    "source_url": "https://github.com/obra/superpowers",
+    "last_verified": "2026-12-17",
+    "stars": 339311
+  },
+  {
+    "id": "karpathy-guidelines",
+    "origin": "community",
+    "maintainer": "Multica / Karpathy-inspired",
+    "tool": "Karpathy Coding Guardrails",
+    "type": "skill",
+    "domains": [
+      "agent-ops",
+      "dev-infra"
+    ],
+    "tags": [
+      "coding-discipline",
+      "anti-bloat",
+      "minimal-diff",
+      "claude-md",
+      "agent-skill"
+    ],
+    "icon": "🧭",
+    "task": "24 万+ Star 编码行为铁律：专门根治 LLM 悄悄假设、过度抽象、顺手乱改无关代码（Drive-by Edits）与无效膨胀",
+    "task_en": "241k-star behavioral guardrail eliminating silent LLM assumptions, over-abstraction, and unrequested drive-by edits",
+    "when_to_use": "维护存量成熟代码库、修线上 Bug 或要求提交极小干净 Diff 时作为全局默认纪律注入。",
+    "when_to_use_en": "Use on mature production codebases to enforce surgical diffs, explicit assumptions, and zero unrequested refactoring.",
+    "avoid_fallback": "不要容忍 Agent 为了修一个 5 行 Bug 顺手把整个文件格式化一遍并塞进三个没人要的抽象基类。",
+    "avoid_fallback_en": "Do not let agents bloat surgical bugfixes with speculative abstractions and unrelated formatting churn.",
+    "invoke_hint": "npx skills add multica-ai/andrej-karpathy-skills",
+    "source_url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "last_verified": "2026-12-17",
+    "stars": 241618
+  },
+  {
+    "id": "anthropic-official-skills",
+    "origin": "official",
+    "maintainer": "Anthropic",
+    "tool": "Anthropic Official Skills Suite",
+    "type": "skill",
+    "domains": [
+      "agent-ops",
+      "office-biz",
+      "design-creative"
+    ],
+    "tags": [
+      "docx",
+      "pptx",
+      "xlsx",
+      "frontend-design",
+      "mcp-builder"
+    ],
+    "icon": "🏛️",
+    "task": "Anthropic 官方 20 万+ Star 标杆技能仓库：涵盖专业级 `.docx`/`.pptx`/`.xlsx`/`.pdf` 文档工艺、去 AI 感前端设计与 MCP 构建规范",
+    "task_en": "Anthropic's official 208k-star skills suite for production `.docx`/`.pptx`/`.xlsx`/`.pdf` files, frontend design, and MCP building",
+    "when_to_use": "需要产出商业级排版 Word/PPT/Excel 文档、摆脱紫渐变塑料感网页或按最佳实践开发新 MCP 服务时必参考。",
+    "when_to_use_en": "Use for polished native Office/PDF deliverables, distinctive non-generic web UIs, and well-structured MCP server authoring.",
+    "avoid_fallback": "不要用简陋的纯文本拼凑充当正式商务文档，也不要默认生成千篇一律的紫蓝渐变 AI 模板网页。",
+    "avoid_fallback_en": "Do not ship unstyled text dumps as business documents or generic purple-gradient AI landing pages.",
+    "invoke_hint": "npx skills add anthropics/skills",
+    "source_url": "https://github.com/anthropics/skills",
+    "last_verified": "2026-12-17",
+    "stars": 208820
+  },
+  {
+    "id": "caveman-skill",
+    "origin": "community",
+    "maintainer": "@JuliusBrussee",
+    "tool": "Caveman Token-Saver Skill & Proxy",
+    "type": "skill",
+    "domains": [
+      "agent-ops",
+      "dev-infra"
+    ],
+    "tags": [
+      "token-saving",
+      "concise-output",
+      "cost-reduction",
+      "agent-skill"
+    ],
+    "icon": "🪨",
+    "task": "12.7 万 Star 极简高密度输出技能与本地代理：在不降准确率的前提下砍掉寒暄废话与冗余工具输出，单任务省费 ~21%",
+    "task_en": "127k-star token-efficiency skill & proxy cutting verbose agent chatter and bloated tool outputs while preserving solve rate",
+    "when_to_use": "高频重度使用 Claude Code / Codex 且希望响应更快、废话清零、API 账单显著下降时启用。",
+    "when_to_use_en": "Use during heavy coding sessions to eliminate filler prose, compress tool outputs, and cut token spend by ~20%+.",
+    "avoid_fallback": "不要为每轮几百字的客套废话和未裁剪的冗长命令回显白白支付昂贵的上下文 Token。",
+    "avoid_fallback_en": "Do not burn context budget on polite boilerplate and uncompressed verbose CLI dumps.",
+    "invoke_hint": "npx skills add JuliusBrussee/caveman -g",
+    "source_url": "https://github.com/JuliusBrussee/caveman",
+    "last_verified": "2026-12-17",
+    "stars": 127127
+  },
+  {
+    "id": "addy-agent-skills",
+    "origin": "community",
+    "maintainer": "Addy Osmani",
+    "tool": "Addy Osmani Production Engineering Skills",
+    "type": "skill",
+    "domains": [
+      "agent-ops",
+      "dev-infra",
+      "web-av"
+    ],
+    "tags": [
+      "spec-driven",
+      "code-quality",
+      "shipping",
+      "agent-skill"
+    ],
+    "icon": "📐",
+    "task": "Google 工程负责人 Addy Osmani 开源的 26 项生产级研发技能包（覆盖 `/spec`、`/plan`、`/build`、`/test`、`/review`、`/ship`）",
+    "task_en": "Addy Osmani's 125k-star suite of 26 senior-engineer workflows covering `/spec`, `/plan`, `/build`, `/test`, `/review`, and `/ship`",
+    "when_to_use": "需要把资深工程师的规格先行（Spec-Driven）、无障碍检查、性能预算与上线清单标准化赋能给团队 Agent 时使用。",
+    "when_to_use_en": "Use to standardize spec-driven engineering, performance budgets, accessibility checks, and release gates across coding agents.",
+    "avoid_fallback": "不要跳过技术规格文档（Spec）直接让团队成员各自用零散提示词拼生产系统。",
+    "avoid_fallback_en": "Do not skip structured engineering specs and quality gates on production software deliveries.",
+    "invoke_hint": "npx skills add addyosmani/agent-skills",
+    "source_url": "https://github.com/addyosmani/agent-skills",
+    "last_verified": "2026-12-17",
+    "stars": 125348
+  },
+  {
+    "id": "context-mode",
+    "origin": "community",
+    "maintainer": "@mksglu",
+    "tool": "Context Mode",
+    "type": "cli",
+    "domains": [
+      "agent-ops",
+      "dev-infra"
+    ],
+    "tags": [
+      "context-compression",
+      "sqlite-fts5",
+      "log-isolation",
+      "coding-agent"
+    ],
+    "icon": "🗜️",
+    "task": "将庞大的终端/测试/抓包工具输出隔离在本地 SQLite FTS5 沙箱中按需检索，为编码 Agent 节省高达 99% 工具上下文占用",
+    "task_en": "Local plugin isolating massive CLI/test/log tool outputs in an indexed SQLite FTS5 sandbox out of the agent context window",
+    "when_to_use": "跑全量测试套件、分析几万行构建报错或抓取大 JSON 响应导致 Agent 两三轮就触发上下文压缩失忆时必装。",
+    "when_to_use_en": "Use whenever large test logs, build outputs, or API payloads blow up the coding agent's context window.",
+    "avoid_fallback": "不要把几万行 `pytest` / `cargo build` 原始日志整坨直接塞进主对话上下文。",
+    "avoid_fallback_en": "Do not dump tens of thousands of raw build or test log lines directly into the main LLM context window.",
+    "invoke_hint": "npm i -g context-mode",
+    "source_url": "https://github.com/mksglu/context-mode",
+    "last_verified": "2026-12-17",
+    "stars": 41863
+  },
+  {
+    "id": "trailofbits-security-skills",
+    "origin": "official",
+    "maintainer": "Trail of Bits",
+    "tool": "Trail of Bits Security Skills",
+    "type": "skill",
+    "domains": [
+      "sec-qa",
+      "agent-ops"
+    ],
+    "tags": [
+      "security-audit",
+      "codeql",
+      "variant-analysis",
+      "smart-contracts",
+      "agent-skill"
+    ],
+    "icon": "🛡️",
+    "task": "顶级安全研究机构 Trail of Bits 官方安全审计技能集：涵盖漏洞变体分析（Variant Analysis）、CodeQL/Semgrep 与模糊测试工作流",
+    "task_en": "Official Trail of Bits security research skills for vulnerability auditing, CodeQL/Semgrep variant analysis, and fuzzing",
+    "when_to_use": "做深度代码安全审计、发现一个漏洞后全库排查同类变体、或审查加密/权限高危模块时必配。",
+    "when_to_use_en": "Use for rigorous security code reviews, hunting bug variants across a codebase, and guided fuzzing/static analysis.",
+    "avoid_fallback": "不要只让通用模型泛泛“看一眼有没有安全问题”而不走专业的污点追踪与变体分析方法论。",
+    "avoid_fallback_en": "Do not rely on vague generic LLM 'check for security bugs' prompts instead of structured audit workflows.",
+    "invoke_hint": "npx skills add trailofbits/skills",
+    "source_url": "https://github.com/trailofbits/skills",
+    "last_verified": "2026-12-17",
+    "stars": 8984
+  },
+  {
+    "id": "ui-ux-pro-max-skill",
+    "origin": "community",
+    "maintainer": "NextLevelBuilder",
+    "tool": "UI/UX Pro Max Skill",
+    "type": "skill",
+    "domains": [
+      "design-creative",
+      "web-av"
+    ],
+    "tags": [
+      "ui-design",
+      "design-system",
+      "typography",
+      "color-palettes",
+      "agent-skill"
+    ],
+    "icon": "✨",
+    "task": "16 万+ Star 跨平台专业 UI/UX 设计智能技能：内置行业配色体系、字体排印层级、组件状态规范与反 AI 模板感审查",
+    "task_en": "164k-star design intelligence skill supplying curated industry palettes, typography scales, UX rules, and anti-generic-UI checks",
+    "when_to_use": "从零生成 SaaS 后台、移动端界面、着陆页或数据看板，且没有现成设计师出 Figma 稿时必配。",
+    "when_to_use_en": "Use when building greenfield web/mobile UIs without a designer so agents apply cohesive typography, contrast, and industry palettes.",
+    "avoid_fallback": "不要让编码 Agent 自由发挥写出配色刺眼、间距混乱、满屏发光紫框的廉价感界面。",
+    "avoid_fallback_en": "Do not let coding agents improvise clashing neon colors, inconsistent spacing, and cookie-cutter AI cards.",
+    "invoke_hint": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill",
+    "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "last_verified": "2026-12-17",
+    "stars": 164683
+  },
+  {
+    "id": "vercel-agent-skills",
+    "origin": "official",
+    "maintainer": "Vercel Labs",
+    "tool": "Vercel Official React & Design Skills",
+    "type": "skill",
+    "domains": [
+      "web-av",
+      "design-creative"
+    ],
+    "tags": [
+      "react",
+      "nextjs",
+      "performance",
+      "accessibility",
+      "web-guidelines"
+    ],
+    "icon": "▲",
+    "task": "Vercel 官方前端技能集：浓缩 70+ 条 React/Next.js 性能铁律（消除瀑布流请求/重渲染）、组件组合模式与 Web 交互无障碍规范",
+    "task_en": "Vercel's official skills encoding 70+ React/Next.js performance rules, clean composition patterns, and Web Design Guidelines",
+    "when_to_use": "开发或重构 React / Next.js 生产应用、审查前端性能瓶颈与交互无障碍（a11y）合规性时必装。",
+    "when_to_use_en": "Use on React and Next.js apps to prevent request waterfalls, bundle bloat, boolean-prop sprawl, and accessibility bugs.",
+    "avoid_fallback": "不要在 React 组件里写满串行 `await` 请求瀑布流或堆砌十几个布尔属性（Boolean Prop Sprawl）。",
+    "avoid_fallback_en": "Do not write serial client-side fetch waterfalls or brittle 15-boolean-prop components in React/Next.js.",
+    "invoke_hint": "npx skills add vercel-labs/agent-skills",
+    "source_url": "https://github.com/vercel-labs/agent-skills",
+    "last_verified": "2026-12-17",
+    "stars": 36016
+  },
+  {
+    "id": "python-docx",
+    "origin": "official",
+    "maintainer": "python-openxml",
+    "tool": "python-docx",
+    "type": "library",
+    "domains": [
+      "office-biz",
+      "data-docs"
+    ],
+    "tags": [
+      "word",
+      "docx",
+      "openxml",
+      "business-docs",
+      "reports"
+    ],
+    "icon": "📘",
+    "task": "Python 生成与精细修改原生 Microsoft Word（`.docx`）文档的行业标准库（样式树、页眉页脚、分节符与表格格式）",
+    "task_en": "Canonical Python library for creating and modifying native Microsoft Word (.docx) documents with exact styles and tables",
+    "when_to_use": "客户或法务要求交付可编辑、带标准字号行距、页眉页脚与多级标题样式的原生 `.docx` 正式文档时必用。",
+    "when_to_use_en": "Use whenever deliverables must be editable, professionally styled native `.docx` Word files.",
+    "avoid_fallback": "不要把 Markdown 粗暴改后缀或用简陋 HTML 转 Word 导致表格边框、字体与分页全部变形。",
+    "avoid_fallback_en": "Do not rename HTML/Markdown or export unstyled blobs when clean native OpenXML `.docx` structure is expected.",
+    "invoke_hint": "pip install python-docx",
+    "source_url": "https://github.com/python-openxml/python-docx",
+    "last_verified": "2026-12-17",
+    "stars": 5794
+  },
+  {
+    "id": "python-pptx",
+    "origin": "official",
+    "maintainer": "Steve Canny",
+    "tool": "python-pptx",
+    "type": "library",
+    "domains": [
+      "office-biz",
+      "design-creative"
+    ],
+    "tags": [
+      "powerpoint",
+      "pptx",
+      "slides",
+      "native-charts",
+      "decks"
+    ],
+    "icon": "📙",
+    "task": "Python 构建与编辑原生 PowerPoint（`.pptx`）演示文稿的底层标准库（支持母版占位符、原生可编辑图表与精准坐标排版）",
+    "task_en": "Canonical Python library for programmatic OpenXML PowerPoint (.pptx) decks, master layouts, shapes, and editable native charts",
+    "when_to_use": "需要按企业母版批量生成可由业务人员在 PowerPoint 中继续编辑文字和图表的 `.pptx` 汇报材料时必用。",
+    "when_to_use_en": "Use to generate or update editable `.pptx` presentations with real native charts, tables, and master slide layouts.",
+    "avoid_fallback": "不要把整页幻灯片渲染成一张死图片塞进 PPT 导致用户连一个错别字和图表数字都改不了。",
+    "avoid_fallback_en": "Do not flatten slide text and charts into uneditable raster images inside `.pptx` deliverables.",
+    "invoke_hint": "pip install python-pptx",
+    "source_url": "https://github.com/scanny/python-pptx",
+    "last_verified": "2026-12-17",
+    "stars": 3616
+  },
+  {
+    "id": "ppt-agent",
+    "origin": "community",
+    "maintainer": "ICIP-CAS",
+    "tool": "PPTAgent",
+    "type": "framework",
+    "domains": [
+      "office-biz",
+      "design-creative",
+      "agent-ops"
+    ],
+    "tags": [
+      "presentation-generation",
+      "pptx",
+      "layout-critique",
+      "slides"
+    ],
+    "icon": "🎞️",
+    "task": "带视觉布局自检与反思修正（Reflective Generation）的两阶段演示文稿生成 Agent 框架（长文档→结构化高质量 `.pptx`）",
+    "task_en": "Two-stage reflective agentic framework turning long documents/papers into structured, visually critiqued `.pptx` presentations",
+    "when_to_use": "需要把几十页研究报告、论文或项目方案自动提炼大纲、匹配参考母版并做视觉溢出自检生成 PPT 时使用。",
+    "when_to_use_en": "Use to convert long reports or papers into structured `.pptx` decks with automated layout reference and visual self-critique.",
+    "avoid_fallback": "不要一页幻灯片硬塞 800 字密密麻麻的项目符号且不做任何文本框溢出视觉检查。",
+    "avoid_fallback_en": "Do not cram 800 words of unformatted bullets onto a slide without layout hierarchy and overflow inspection.",
+    "invoke_hint": "https://github.com/icip-cas/PPTAgent",
+    "source_url": "https://github.com/icip-cas/PPTAgent",
+    "last_verified": "2026-12-17",
+    "stars": 5320
+  },
+  {
+    "id": "slidev",
+    "origin": "official",
+    "maintainer": "Slidev",
+    "tool": "Slidev",
+    "type": "framework",
+    "domains": [
+      "office-biz",
+      "web-av",
+      "design-creative"
+    ],
+    "tags": [
+      "markdown-slides",
+      "developer-decks",
+      "live-code",
+      "pdf-export"
+    ],
+    "icon": "🖥️",
+    "task": "近 5 万 Star 开发者首选演示框架：用纯 Markdown + Vue 组件编写技术分享幻灯片，支持代码高亮演练与一键导出 PDF/PPTX",
+    "task_en": "50k-star Markdown-based presentation framework for developers with live code walkthroughs, Shiki highlighting, and PDF/PPTX export",
+    "when_to_use": "做技术大会演讲、架构评审、代码演练（Magic Move 动画）或在线交互式分享幻灯片时首选。",
+    "when_to_use_en": "Use for technical talks, architecture reviews, and animated code-walkthrough decks authored cleanly in Markdown.",
+    "avoid_fallback": "不要在传统 PPT 里截图贴模糊的代码块导致改一行代码就要重新截十几张图。",
+    "avoid_fallback_en": "Do not paste blurry code screenshots into traditional slide tools for technical presentations.",
+    "invoke_hint": "npm init slidev@latest",
+    "source_url": "https://github.com/slidevjs/slidev",
+    "last_verified": "2026-12-17",
+    "stars": 49867
+  },
+  {
+    "id": "marp-cli",
+    "origin": "official",
+    "maintainer": "Marp Team",
+    "tool": "Marp CLI",
+    "type": "cli",
+    "domains": [
+      "office-biz",
+      "data-docs"
+    ],
+    "tags": [
+      "markdown-to-pptx",
+      "slides-as-code",
+      "headless-cli",
+      "pdf-slides"
+    ],
+    "icon": "⚡",
+    "task": "一条命令把干净的 Markdown 极速无头编译为 `.pptx`、`.pdf` 或 `.html` 幻灯片的轻量官方 CLI",
+    "task_en": "Fast headless CLI converting clean Markdown slide decks into `.pptx` (including editable mode), `.pdf`, or `.html`",
+    "when_to_use": "需要 Agent 在 CI 或命令行中以最少 Token 成本秒级把结构化 Markdown 提纲转成干净幻灯片讲稿时首选。",
+    "when_to_use_en": "Use for ultra-fast, low-token Markdown-to-PDF/PPTX/HTML slide compilation directly from the CLI.",
+    "avoid_fallback": "不要为了出一份简洁清晰的内部技术简报去手写几百行繁琐的坐标定位脚本。",
+    "avoid_fallback_en": "Do not write hundreds of lines of manual coordinate boilerplate when clean Markdown + CSS themes compile in 1 second.",
+    "invoke_hint": "npx @marp-team/marp-cli@latest deck.md --pptx -o deck.pptx",
+    "source_url": "https://github.com/marp-team/marp-cli",
+    "last_verified": "2026-12-17",
+    "stars": 3970
+  },
+  {
+    "id": "paddleocr",
+    "origin": "official",
+    "maintainer": "PaddlePaddle",
+    "tool": "PaddleOCR (PP-StructureV3)",
+    "type": "library",
+    "domains": [
+      "data-docs",
+      "office-biz"
+    ],
+    "tags": [
+      "ocr",
+      "scanned-pdf",
+      "invoices",
+      "table-recognition",
+      "multilingual"
+    ],
+    "icon": "👁️",
+    "task": "9.4 万 Star 工业级多语种 OCR 与文档结构化工具包：专精中英混排扫描件、发票印章、倾斜拍照票据与复杂无线表格还原",
+    "task_en": "94k-star industrial multilingual OCR & document-structure toolkit excelling at scanned CJK PDFs, receipts, seals, and tables",
+    "when_to_use": "遇到手机歪拍的报销发票、盖红章的扫描合同、老旧模糊中文扫描 PDF 或跨页复杂表格提取时必用。",
+    "when_to_use_en": "Use on skewed photos of receipts/invoices, stamped scanned contracts, CJK documents, and complex borderless tables.",
+    "avoid_fallback": "不要拿 `pypdf` 硬读纯图片扫描件（结果为空），也不要用英文弱 OCR 硬啃盖章中文财务票据。",
+    "avoid_fallback_en": "Do not run text-layer PDF readers on scanned images or weak Latin-only OCR on stamped CJK financial receipts.",
+    "invoke_hint": "pip install paddleocr && paddleocr --image_dir invoice.jpg",
+    "source_url": "https://github.com/PaddlePaddle/PaddleOCR",
+    "last_verified": "2026-12-17",
+    "stars": 94568
+  },
+  {
+    "id": "crawl4ai",
+    "origin": "official",
+    "maintainer": "Crawl4AI",
+    "tool": "Crawl4AI",
+    "type": "framework",
+    "domains": [
+      "dev-infra",
+      "data-docs",
+      "agent-ops"
+    ],
+    "tags": [
+      "web-crawling",
+      "llm-markdown",
+      "structured-extraction",
+      "mcp"
+    ],
+    "icon": "🕸️",
+    "task": "8.9 万 Star 开源 Agent 专用网页抓取与清洗引擎：自动剔除导航广告噪音，输出高信噪比 Markdown 与结构化 JSON（支持自托管与 MCP）",
+    "task_en": "89k-star open-source LLM-friendly web crawler turning dynamic pages into clean, citation-ready Markdown and structured JSON",
+    "when_to_use": "需要完全开源免费、本地自托管地批量把动态文档站或网页清洗成干净 LLM 训练/RAG 输入时首选。",
+    "when_to_use_en": "Use for self-hosted, open-source dynamic web crawling and high-signal Markdown/JSON extraction for RAG and agents.",
+    "avoid_fallback": "不要把整页带几百个 `<script>` 和导航栏的原始几百 KB HTML 直接喂进大模型上下文。",
+    "avoid_fallback_en": "Do not feed raw multi-hundred-KB HTML full of scripts and nav clutter directly into LLM context windows.",
+    "invoke_hint": "pip install -U crawl4ai && crawl4ai-setup",
+    "source_url": "https://github.com/unclecode/crawl4ai",
+    "last_verified": "2026-12-17",
+    "stars": 89091
+  },
+  {
+    "id": "browser-use",
+    "origin": "official",
+    "maintainer": "Browser Use",
+    "tool": "Browser Use",
+    "type": "framework",
+    "domains": [
+      "dev-infra",
+      "agent-ops"
+    ],
+    "tags": [
+      "web-agent",
+      "browser-automation",
+      "multi-step-forms",
+      "dom-vision"
+    ],
+    "icon": "🧭",
+    "task": "12 万+ Star 自主网页操作 Agent 框架：融合 DOM 交互元素索引与视觉理解，自动完成跨页表单填报、比价与复杂后台操作",
+    "task_en": "123k-star autonomous web-agent framework combining indexed DOM trees and vision to execute complex multi-step browser tasks",
+    "when_to_use": "面对没有开放 API 的老旧后台系统、跨站订票比价或多步动态表单填报，需要自然语言驱动浏览器自动跑通时使用。",
+    "when_to_use_en": "Use to automate multi-step workflows across legacy web portals or dynamic sites that offer no REST/MCP API.",
+    "avoid_fallback": "如果目标平台已有官方稳定 API 或 MCP（如 GitHub/Notion/Stripe），不要舍近求远去跑慢且贵的视觉浏览器点击。",
+    "avoid_fallback_en": "Do not drive a full browser agent against apps that already expose fast, deterministic official APIs or MCPs.",
+    "invoke_hint": "pip install browser-use",
+    "source_url": "https://github.com/browser-use/browser-use",
+    "last_verified": "2026-12-17",
+    "stars": 123709
+  },
+  {
+    "id": "mem0",
+    "origin": "official",
+    "maintainer": "Mem0",
+    "tool": "Mem0",
+    "type": "framework",
+    "domains": [
+      "agent-ops",
+      "db-cloud"
+    ],
+    "tags": [
+      "agent-memory",
+      "personalization",
+      "long-term-memory",
+      "mcp"
+    ],
+    "icon": "🧬",
+    "task": "7 万+ Star 通用 AI Agent 记忆层基础设施：自动从对话中提炼、去重、更新并检索用户级/会话级/组织级长期记忆",
+    "task_en": "70k-star drop-in memory layer for AI agents automating extraction, conflict resolution, and retrieval of user/session memory",
+    "when_to_use": "构建面向多用户的 AI 客服、私人助理或个性化产品，需要开箱即用的偏好记忆更新与冲突消解机制时首选。",
+    "when_to_use_en": "Use when building multi-user AI apps or assistants needing automated fact extraction, deduplication, and memory updates.",
+    "avoid_fallback": "不要把用户过去一百轮原始历史聊天记录不加提炼地每次全量塞进 System Prompt。",
+    "avoid_fallback_en": "Do not stuff hundreds of raw historical chat transcripts into every system prompt instead of distilled memory.",
+    "invoke_hint": "pip install mem0ai",
+    "source_url": "https://github.com/mem0ai/mem0",
+    "last_verified": "2026-12-17",
+    "stars": 70603
+  },
+  {
+    "id": "graphiti",
+    "origin": "official",
+    "maintainer": "Zep",
+    "tool": "Graphiti (Temporal Knowledge Graph)",
+    "type": "framework",
+    "domains": [
+      "agent-ops",
+      "data-docs",
+      "db-cloud"
+    ],
+    "tags": [
+      "temporal-knowledge-graph",
+      "agent-memory",
+      "entity-relations"
+    ],
+    "icon": "🕸️",
+    "task": "面向动态业务数据的实时时序知识图谱（Temporal Knowledge Graph）Agent 记忆引擎，精准追踪“事实何时生效、何时失效”",
+    "task_en": "Real-time temporal knowledge-graph engine for agents tracking evolving entities, relationships, and bi-temporal validity",
+    "when_to_use": "企业业务状态频繁变更（如客户换岗、需求改版、价格调整），需要 Agent 区分历史旧状态与当前最新事实时必用。",
+    "when_to_use_en": "Use when enterprise facts change over time and agents must reason accurately over temporal state transitions.",
+    "avoid_fallback": "不要只用纯静态向量库存动态变更的业务事实（会导致过时旧事实与新事实同时被搜出来打架）。",
+    "avoid_fallback_en": "Do not rely on timeless vector chunks alone for evolving facts where stale and current states collide.",
+    "invoke_hint": "pip install graphiti-core",
+    "source_url": "https://github.com/getzep/graphiti",
+    "last_verified": "2026-12-17",
+    "stars": 33624
+  },
+  {
+    "id": "litellm",
+    "origin": "official",
+    "maintainer": "BerriAI",
+    "tool": "LiteLLM AI Gateway",
+    "type": "platform",
+    "domains": [
+      "agent-ops",
+      "db-cloud"
+    ],
+    "tags": [
+      "llm-gateway",
+      "multi-model-routing",
+      "cost-budget",
+      "fallback"
+    ],
+    "icon": "🔀",
+    "task": "6.5 万 Star 统一 AI 模型网关与 SDK：一套接口无缝路由 100+ 大模型，内置故障自动切流（Fallback）、团队预算限额与成本审计",
+    "task_en": "65k-star unified LLM gateway & SDK routing 100+ providers behind one API with automatic fallbacks, rate limits, and spend caps",
+    "when_to_use": "生产级 Agent 系统需要多模型混用（主力大模型 + 便宜小模型路由）、防单一厂商宕机以及严格按用户控制 Token 预算时必配。",
+    "when_to_use_en": "Use in production agent backends for multi-provider routing, automatic outage fallbacks, and per-key budget enforcement.",
+    "avoid_fallback": "不要在几十个业务文件里散落硬编码三四家不同模型厂商各不兼容的 SDK 与重试逻辑。",
+    "avoid_fallback_en": "Do not scatter incompatible vendor SDKs across business code without centralized fallback and spend guardrails.",
+    "invoke_hint": "pip install 'litellm[proxy]' && litellm --port 4000",
+    "source_url": "https://github.com/BerriAI/litellm",
+    "last_verified": "2026-12-17",
+    "stars": 65179
+  },
+  {
+    "id": "fastmcp",
+    "origin": "official",
+    "maintainer": "Prefect",
+    "tool": "FastMCP",
+    "type": "framework",
+    "domains": [
+      "agent-ops",
+      "dev-infra"
+    ],
+    "tags": [
+      "mcp-framework",
+      "openapi-to-mcp",
+      "python",
+      "tool-authoring"
+    ],
+    "icon": "🚀",
+    "task": "近 3 万 Star Python 构建 MCP 服务事实标准框架：几行装饰器代码或一键直接将现有 FastAPI / OpenAPI 接口转为标准 MCP 服务",
+    "task_en": "29k-star Pythonic framework for building MCP servers/clients and converting existing FastAPI or OpenAPI specs into MCP tools",
+    "when_to_use": "需要把公司内部现成的 REST/FastAPI 微服务快速封装成高可用 MCP 暴露给内部 Agent 时首选。",
+    "when_to_use_en": "Use to build clean Python MCP servers or wrap existing FastAPI/OpenAPI endpoints into MCP tools in minutes.",
+    "avoid_fallback": "不要从零手写底层 JSON-RPC stdio/SSE 帧解析和 Schema 序列化样板代码。",
+    "avoid_fallback_en": "Do not hand-implement raw JSON-RPC framing and schema boilerplate when FastMCP decorators handle it natively.",
+    "invoke_hint": "pip install fastmcp",
+    "source_url": "https://github.com/PrefectHQ/fastmcp",
+    "last_verified": "2026-12-17",
+    "stars": 29033
+  },
+  {
+    "id": "promptfoo",
+    "origin": "official",
+    "maintainer": "Promptfoo",
+    "tool": "Promptfoo",
+    "type": "cli",
+    "domains": [
+      "sec-qa",
+      "agent-ops"
+    ],
+    "tags": [
+      "llm-evals",
+      "red-teaming",
+      "prompt-injection",
+      "ci-benchmark"
+    ],
+    "icon": "🧪",
+    "task": "近 3 万 Star 命令行优先的 Agent 评测与 AI 安全红队扫描工具：支持提示词注入、越狱、数据越权泄漏自动化攻击测试与 CI 门禁",
+    "task_en": "28k-star CLI-first evaluation and AI red-teaming suite testing prompts, RAG, and agents for regressions, jailbreaks, and PII leaks",
+    "when_to_use": "修改 Agent 系统提示词、升级底层模型或将对外客服/办公 Agent 上线公网前，做准确率回归与越狱注入红队压测时必用。",
+    "when_to_use_en": "Use in CI before shipping customer-facing agents to catch quality regressions, prompt injections, and unauthorized tool calls.",
+    "avoid_fallback": "不要每次改完 System Prompt 只手动聊两句觉得“看着还行”就上线，极易引发隐蔽回归或越权调用。",
+    "avoid_fallback_en": "Do not ship prompt or model changes on gut-feel manual spot checks without automated regression and red-team suites.",
+    "invoke_hint": "npx promptfoo@latest init && npx promptfoo@latest eval",
+    "source_url": "https://github.com/promptfoo/promptfoo",
+    "last_verified": "2026-12-17",
+    "stars": 28527
+  },
+  {
+    "id": "openai-agents-sdk",
+    "origin": "official",
+    "maintainer": "OpenAI",
+    "tool": "OpenAI Agents SDK",
+    "type": "sdk",
+    "domains": [
+      "agent-ops"
+    ],
+    "tags": [
+      "multi-agent",
+      "handoffs",
+      "guardrails",
+      "tracing",
+      "python"
+    ],
+    "icon": "🤖",
+    "task": "OpenAI 官方轻量级多 Agent 编排 Python SDK：用极简原语实现 Agent 间任务交接（Handoffs）、输入输出护栏与内置全链路追踪",
+    "task_en": "OpenAI's official lightweight Python SDK for multi-agent handoffs, parallel input/output guardrails, and built-in tracing",
+    "when_to_use": "希望避免重型框架黑盒魔法、用最干净的原生 Python 函数和 Handoff 原语搭建多角色协作 Agent 时使用。",
+    "when_to_use_en": "Use when you want minimal-abstraction Python multi-agent handoffs, streaming guardrails, and clean execution traces.",
+    "avoid_fallback": "不要为了简单的“分流客服→专员处理”流程引入几万行过度封装、难以断点调试的重型图框架。",
+    "avoid_fallback_en": "Do not over-complicate clean specialist-handoff workflows with opaque, deeply nested framework abstractions.",
+    "invoke_hint": "pip install openai-agents",
+    "source_url": "https://github.com/openai/openai-agents-python",
+    "last_verified": "2026-12-17",
+    "stars": 31315
+  },
+  {
+    "id": "google-adk",
+    "origin": "official",
+    "maintainer": "Google",
+    "tool": "Google Agent Development Kit (ADK)",
+    "type": "sdk",
+    "domains": [
+      "agent-ops"
+    ],
+    "tags": [
+      "multi-agent",
+      "code-first",
+      "evaluation",
+      "a2a",
+      "bidirectional-streaming"
+    ],
+    "icon": "🔷",
+    "task": "Google 官方代码优先（Code-First）多 Agent 开发套件：原生支持确定性工作流与动态路由混合编排、双向音视频流、内置评测集与一键容器部署",
+    "task_en": "Google's official code-first Python toolkit for hierarchical multi-agent orchestration, built-in evals, streaming, and deployment",
+    "when_to_use": "构建需要严格工程可控性、子 Agent 层级委派、原生评测闭环或对接多模态实时流与企业云部署的复杂 Agent 系统时首选。",
+    "when_to_use_en": "Use for software-engineered hierarchical multi-agent systems with built-in evaluation suites and production cloud deployment.",
+    "avoid_fallback": "不要用缺少内置评测（Eval）和确定性步骤控制（Sequential/Parallel/Loop）的玩具脚本硬撑企业级复杂多智能体应用。",
+    "avoid_fallback_en": "Do not build complex enterprise multi-agent hierarchies without deterministic workflow primitives and integrated evaluation.",
+    "invoke_hint": "pip install google-adk",
+    "source_url": "https://github.com/google/adk-python",
+    "last_verified": "2026-12-17",
+    "stars": 22693
+  },
+  {
+    "id": "smolagents",
+    "origin": "official",
+    "maintainer": "Hugging Face",
+    "tool": "smolagents (CodeAgent)",
+    "type": "library",
+    "domains": [
+      "agent-ops",
+      "dev-infra"
+    ],
+    "tags": [
+      "code-agent",
+      "minimalist",
+      "sandboxed-execution",
+      "open-models"
+    ],
+    "icon": "🤗",
+    "task": "Hugging Face 极简主义 `CodeAgent` 核心库（核心代码仅约千行）：让 Agent 直接生成并沙箱执行 Python 代码动作，比传统多次 JSON Tool Call 省步数且更强",
+    "task_en": "Hugging Face's ~1,000-LoC minimalist library where CodeAgents express multi-step actions directly as sandboxed Python code",
+    "when_to_use": "多步计算、循环批处理或开源模型工具调用场景，希望一次性用一段沙箱 Python 代码替代十几次繁琐 JSON 往返调用时使用。",
+    "when_to_use_en": "Use when multi-step loops and data transformations run faster and cheaper as a single sandboxed CodeAgent Python block.",
+    "avoid_fallback": "不要让 Agent 为了循环处理 20 条记录傻傻发起 20 轮串行 JSON Tool Call 耗光延迟与上下文。",
+    "avoid_fallback_en": "Do not force 20 serial JSON tool-call round-trips for a loop that a sandboxed CodeAgent solves in one step.",
+    "invoke_hint": "pip install smolagents",
+    "source_url": "https://github.com/huggingface/smolagents",
+    "last_verified": "2026-12-17",
+    "stars": 30856
   }
 ]

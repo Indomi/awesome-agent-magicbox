@@ -3,9 +3,9 @@
   "name": "Quant Finance, Equity Research & Scientific Computing",
   "zh_name": "量化金融、财报投研与科学计算",
   "scope": "SEC EDGAR 10-K/XBRL financial filings, market data APIs (OpenBB/yfinance/CCXT/Alpaca), event-driven and vectorized backtesting engines (NautilusTrader/Lean/VectorBT), multi-agent research, operations research (OR-Tools), and cheminformatics/astrophysics.",
-  "last_updated": "2026-12-17T06:00:09Z",
-  "tool_count": 18,
-  "official_count": 16,
+  "last_updated": "2026-12-17T06:21:42Z",
+  "tool_count": 20,
+  "official_count": 18,
   "community_count": 2,
   "tools": [
     {
@@ -435,6 +435,54 @@
       "avoid_fallback": "不要用偏视觉特效的游戏物理引擎替代需要精确接触力矩与关节约束的机器人控制仿真。",
       "invoke_hint": "pip install mujoco",
       "source_url": "https://github.com/google-deepmind/mujoco",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "biomcp",
+      "origin": "official",
+      "maintainer": "GenomOncology",
+      "task": "生物医学权威证据检索 MCP：直连 PubMed、ClinicalTrials.gov 临床试验与基因变异数据库",
+      "tool": "BioMCP",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "quant-science"
+      ],
+      "tags": [
+        "biomedical",
+        "pubmed",
+        "clinical-trials",
+        "genomics",
+        "mcp"
+      ],
+      "when_to_use": "生信与医学科研场景需要查询真实临床试验注册号（NCT）、靶点变异证据与同行评审文献时使用。",
+      "avoid_fallback": "不要让通用大模型在没有实时权威数据库检索的情况下猜测临床试验状态或基因变异致病性。",
+      "invoke_hint": "pip install biomcp-cli && biomcp run",
+      "source_url": "https://github.com/genomoncology/biomcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "biopython",
+      "origin": "official",
+      "maintainer": "Biopython",
+      "task": "计算生物学与生物信息学官方标准 Python 库：FASTA/GenBank 序列解析、比对、PDB 结构与 NCBI Entrez",
+      "tool": "Biopython",
+      "type": "library",
+      "domains": [
+        "research-pkm",
+        "quant-science"
+      ],
+      "tags": [
+        "bioinformatics",
+        "fasta",
+        "genbank",
+        "pdb",
+        "ncbi"
+      ],
+      "when_to_use": "处理 DNA/RNA/蛋白质序列文件、三维大分子结构计算或程序化访问 NCBI 生物数据库时必用。",
+      "avoid_fallback": "不要用粗糙的字符串切片自己写反向互补链、密码子翻译或复杂的 GenBank 格式解析器。",
+      "invoke_hint": "pip install biopython",
+      "source_url": "https://github.com/biopython/biopython",
       "last_verified": "2026-12-17"
     }
   ]

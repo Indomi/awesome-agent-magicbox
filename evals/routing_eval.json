@@ -1,6 +1,6 @@
 {
   "suite_name": "agent-magicbox-zero-keyword-routing-eval",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Evaluates symptom-to-stack recall, companion co-retrieval, disambiguation tree surfacing, and official-only provenance enforcement on prompts containing ZERO tool names.",
   "cases": [
     {
@@ -282,6 +282,88 @@
         "kicad",
         "wokwi-cli",
         "platformio"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-academic-fake-doi-zotero-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "写学术文献综述最怕大模型瞎编引用和假 DOI，怎么直接连我自己收藏批注的文献库并核验真实论文",
+      "top": 5,
+      "must_include_any": [
+        "zotero-mcp",
+        "paper-search-mcp",
+        "arxiv-mcp-server"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-bilingual-paper-formula-pdf-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "把一篇英文双栏带满数学公式的科研论文翻成中文对照版，绝对不能把公式和图表排版弄乱",
+      "top": 5,
+      "must_include_any": [
+        "pdf-math-translate"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-coding-agent-driveby-bloat-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "编码助手老是不问清楚边界就闷头瞎改代码、顺手乱动无关文件，而且跑测试几万行日志两轮就把上下文撑爆了",
+      "top": 5,
+      "must_include_any": [
+        "mattpocock-skills",
+        "karpathy-guidelines",
+        "context-mode",
+        "superpowers"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-editable-client-word-ppt-zh",
+      "category": "blind-spot-2-disambiguation",
+      "query": "给甲方交付可自由编辑母版图表和文字的正式汇报幻灯片与合同文档，千万别塞死图片进去",
+      "top": 5,
+      "must_include_any": [
+        "python-pptx",
+        "python-docx",
+        "ppt-agent",
+        "anthropic-official-skills"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-anti-ai-writing-and-ui-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "写出来的公众号文章一股大模型八股文腔调，做出来的落地页也是千篇一律紫渐变塑料感模板脸，怎么根治",
+      "top": 5,
+      "must_include_any": [
+        "humanizer-skill",
+        "ui-ux-pro-max-skill",
+        "anthropic-official-skills"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-scanned-stamped-invoices-ocr-zh",
+      "category": "blind-spot-2-disambiguation",
+      "query": "财务收到几百张手机歪拍且盖了红章的中文报销发票和无框线扫描表格，普通读取出来的全是空白乱码",
+      "top": 5,
+      "must_include_any": [
+        "paddleocr"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-growth-ga4-social-esign-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "查一下上周独立站流量转化跌在哪，把产品更新定时发到各家社媒，再给成交客户自动发合规电子签合同",
+      "top": 5,
+      "must_include_any": [
+        "google-analytics-mcp",
+        "postiz",
+        "documenso"
       ],
       "expect_avoid_fallback": true
     }

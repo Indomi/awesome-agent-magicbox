@@ -49,6 +49,22 @@ USER_AGENT = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.
 # Atomic, high-precision vertical search profiles across all 5 domains
 SEARCH_PROFILES: list[dict[str, Any]] = [
     {
+        "name": "academic-pkm-mcp",
+        "query": "zotero mcp",
+        "domains": ["research-pkm"],
+        "default_type": "mcp-server",
+        "min_stars_new": 150,
+        "min_stars_active": 500,
+    },
+    {
+        "name": "growth-analytics-mcp",
+        "query": "analytics mcp",
+        "domains": ["growth-life", "office-biz"],
+        "default_type": "mcp-server",
+        "min_stars_new": 150,
+        "min_stars_active": 500,
+    },
+    {
         "name": "mcp-servers",
         "query": "mcp server",
         "domains": ["agent-ops"],

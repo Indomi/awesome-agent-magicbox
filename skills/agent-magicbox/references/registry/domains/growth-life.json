@@ -1,0 +1,348 @@
+{
+  "domain": "growth-life",
+  "name": "Growth, SEO, Content Polish & Digital Life",
+  "zh_name": "电商增长、去AI味写作与数字生活",
+  "scope": "Anti-AI-slop prose editing (Humanizer), Google Analytics & SERP/e-commerce extraction (GA4 MCP, Apify MCP), social publishing (Postiz), transactional email (Resend MCP), open-source e-signatures (Documenso), WhatsApp & Home Assistant IoT MCPs.",
+  "last_updated": "2026-12-17T06:21:42Z",
+  "tool_count": 14,
+  "official_count": 12,
+  "community_count": 2,
+  "tools": [
+    {
+      "id": "firecrawl",
+      "origin": "official",
+      "maintainer": "Firecrawl (Mendable)",
+      "task": "专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON",
+      "tool": "Firecrawl",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "data-docs",
+        "agent-ops",
+        "growth-life"
+      ],
+      "tags": [
+        "crawl",
+        "scrape",
+        "markdown",
+        "web-to-llm",
+        "mcp",
+        "structured-extraction"
+      ],
+      "when_to_use": "需要将文档站点、竞品官网或动态页面批量清洗为低噪 Markdown/Schema 数据喂给 Agent 时使用。",
+      "avoid_fallback": "不要把包含上万行导航栏、脚本和广告标签的原始 HTML 直接灌入上下文浪费 80% Token。",
+      "invoke_hint": "npx -y firecrawl-mcp  # or self-host via docker compose",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "n8n",
+      "origin": "official",
+      "maintainer": "n8n",
+      "task": "支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎",
+      "tool": "n8n",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "growth-life"
+      ],
+      "tags": [
+        "workflow-automation",
+        "ai-agents",
+        "integrations"
+      ],
+      "when_to_use": "需要把邮件、Slack、Notion、CRM、数据库与 AI 摘要串成可观测的定时或事件触发自动化流程时使用。",
+      "avoid_fallback": "不要用脆弱的定时 cron 脚本手写一堆 OAuth 刷新与 Webhook 重试逻辑。",
+      "invoke_hint": "npx n8n",
+      "source_url": "https://github.com/n8n-io/n8n",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "twenty-crm",
+      "origin": "official",
+      "maintainer": "Twenty",
+      "task": "面向 AI 时代设计的开源现代化 CRM（Salesforce 开源替代），提供完整 GraphQL/REST API",
+      "tool": "Twenty CRM",
+      "type": "platform",
+      "domains": [
+        "office-biz",
+        "growth-life"
+      ],
+      "tags": [
+        "crm",
+        "sales-ops",
+        "open-source"
+      ],
+      "when_to_use": "需要自托管客户关系管理、销售漏斗跟踪，并让 Agent 通过 API 自动同步线索与跟进记录时使用。",
+      "avoid_fallback": "不要用散落的 CSV/Excel 表格凑合维护多人协作的客户跟进与商机状态。",
+      "invoke_hint": "docker compose up -d # https://github.com/twentyhq/twenty",
+      "source_url": "https://github.com/twentyhq/twenty",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "exa-mcp-server",
+      "origin": "official",
+      "maintainer": "Exa",
+      "task": "面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务",
+      "tool": "Exa Search MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs",
+        "research-pkm",
+        "growth-life"
+      ],
+      "tags": [
+        "semantic-web-search",
+        "research",
+        "mcp"
+      ],
+      "when_to_use": "做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。",
+      "avoid_fallback": "不要用普通关键词搜索拼接一堆广告页和截断摘要去做深度行业研究。",
+      "invoke_hint": "npx -y exa-mcp-server",
+      "source_url": "https://github.com/exa-labs/exa-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tavily-mcp",
+      "origin": "official",
+      "maintainer": "Tavily",
+      "task": "面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务",
+      "tool": "Tavily Research MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs",
+        "research-pkm",
+        "growth-life"
+      ],
+      "tags": [
+        "web-search",
+        "extract",
+        "crawl",
+        "mcp"
+      ],
+      "when_to_use": "需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。",
+      "avoid_fallback": "不要用脆弱的正则 HTML 解析器去硬抠现代动态网站的文字内容。",
+      "invoke_hint": "npx -y tavily-mcp@latest",
+      "source_url": "https://github.com/tavily-ai/tavily-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "stripe-agent-toolkit",
+      "origin": "official",
+      "maintainer": "Stripe",
+      "task": "Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款",
+      "tool": "Stripe Agent Toolkit & MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "db-cloud",
+        "growth-life"
+      ],
+      "tags": [
+        "payments",
+        "billing",
+        "invoices",
+        "subscriptions",
+        "mcp"
+      ],
+      "when_to_use": "SaaS 运营、财务对账或 AI 客服需要查订单、开具发票、管理订阅或创建收款链接时使用。",
+      "avoid_fallback": "不要让 Agent 手拼未校验幂等键（Idempotency Key）的原始支付 HTTP 请求。",
+      "invoke_hint": "npx -y @stripe/mcp --tools=all",
+      "source_url": "https://github.com/stripe/ai",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "humanizer-skill",
+      "origin": "community",
+      "maintainer": "@blader",
+      "task": "8 万+ Star 顶流去 AI 腔写作润色技能：系统性消除大模型高频套话、破折号泛滥、假排比与空洞总结",
+      "tool": "Humanizer Skill",
+      "type": "skill",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "tags": [
+        "writing-polish",
+        "anti-ai-slop",
+        "copywriting",
+        "agent-skill"
+      ],
+      "when_to_use": "起草技术博客、公众号长文、产品发布信、对外邮件或商业文案，要求读起来自然真实没有“AI 八股味”时必配。",
+      "avoid_fallback": "不要直接发布满篇“总而言之/不仅…而且…/赋能生态/至关重要”的一眼假大模型原生腔调。",
+      "invoke_hint": "npx skills add blader/humanizer",
+      "source_url": "https://github.com/blader/humanizer",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "apify-mcp-server",
+      "origin": "official",
+      "maintainer": "Apify",
+      "task": "Apify 官方 MCP：一键调用数千个现成云端 Actor 抓取电商商品评论、社媒动态、Google Maps 商家与 SERP 数据",
+      "tool": "Apify Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "data-docs"
+      ],
+      "tags": [
+        "ecommerce-scraping",
+        "social-media",
+        "google-maps",
+        "serp",
+        "mcp"
+      ],
+      "when_to_use": "做选品竞品监控、社媒爆款选题分析、本地商户线索挖掘或跨平台评价采集时首选。",
+      "avoid_fallback": "不要从零手写针对强反爬电商/社媒平台的代理池、验证码与 DOM 解析脚本。",
+      "invoke_hint": "npx -y @apify/actors-mcp-server",
+      "source_url": "https://github.com/apify/apify-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "google-analytics-mcp",
+      "origin": "official",
+      "maintainer": "Google Analytics",
+      "task": "Google 官方 Google Analytics 4 (GA4) MCP：让 Agent 直接查询真实站点流量、转化漏斗、留存与实时访客",
+      "tool": "Google Analytics Official MCP",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "tags": [
+        "ga4",
+        "web-analytics",
+        "traffic",
+        "conversion",
+        "mcp"
+      ],
+      "when_to_use": "复盘网站增长、定位掉量落地页、对比渠道获客 ROI 或生成每周真实流量分析报告时必用。",
+      "avoid_fallback": "不要手动从 GA4 后台导出一堆残缺 CSV 再喂给模型猜流量下跌原因。",
+      "invoke_hint": "pipx run analytics-mcp",
+      "source_url": "https://github.com/googleanalytics/google-analytics-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "postiz",
+      "origin": "official",
+      "maintainer": "Gitroom",
+      "task": "原生面向 AI Agent 设计的开源全渠道社媒排期、多平台分发与互动数据追踪平台（X/LinkedIn/小红书/IG/YT）",
+      "tool": "Postiz",
+      "type": "platform",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "tags": [
+        "social-media",
+        "scheduling",
+        "content-marketing",
+        "api"
+      ],
+      "when_to_use": "独立开发者或营销团队需要让 Agent 自动把更新日志/长文拆成多平台帖子并定时排期发布时使用。",
+      "avoid_fallback": "不要用高封号风险的浏览器模拟点击脚本去批量登录各家社媒发帖。",
+      "invoke_hint": "docker compose up -d # https://github.com/gitroomhq/postiz-app",
+      "source_url": "https://github.com/gitroomhq/postiz-app",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "resend-mcp",
+      "origin": "official",
+      "maintainer": "Resend",
+      "task": "Resend 官方邮件 MCP：支持高送达率发送 HTML/纯文本邮件、管理受众列表、域名校验与退信状态追踪",
+      "tool": "Resend Official Email MCP",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "tags": [
+        "email-sending",
+        "transactional-email",
+        "newsletters",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 发送带精美排版的通知邮件、客户跟进信或管理产品订阅列表时使用。",
+      "avoid_fallback": "不要在代码里硬写裸 SMTP 账号密码群发邮件导致直接进垃圾箱。",
+      "invoke_hint": "claude mcp add --transport http resend https://mcp.resend.com/mcp",
+      "source_url": "https://github.com/resend/resend-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "documenso",
+      "origin": "official",
+      "maintainer": "Documenso",
+      "task": "开源可编程电子合同签署平台（DocuSign 开源替代），提供完整 REST API 与签署完成 Webhook",
+      "tool": "Documenso",
+      "type": "platform",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "tags": [
+        "e-signature",
+        "contracts",
+        "legal-ops",
+        "docusign-alt"
+      ],
+      "when_to_use": "销售成交、人事入职或供应商采购流程需要 Agent 自动填充合同模板并发起具有法律效力的电子签署时使用。",
+      "avoid_fallback": "不要只把一张手写签名透明 PNG 直接贴到 PDF 上冒充合规电子签名（无数字证书与审计链）。",
+      "invoke_hint": "https://github.com/documenso/documenso",
+      "source_url": "https://github.com/documenso/documenso",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "whatsapp-gowa-mcp",
+      "origin": "community",
+      "maintainer": "@aldinokemal",
+      "task": "基于 Go 语言构建的高性能多设备 WhatsApp REST API、Webhook 与原生 MCP 服务",
+      "tool": "GOWA WhatsApp REST & MCP",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "office-biz"
+      ],
+      "tags": [
+        "whatsapp",
+        "messaging",
+        "customer-support",
+        "mcp"
+      ],
+      "when_to_use": "出海电商客服、私域通知或个人助理需要连接 WhatsApp 收发消息、媒体与对接工单系统时使用。",
+      "avoid_fallback": "不要用吃几百 MB 内存且极易掉线的重型 Selenium 脚本维护 WhatsApp 长连接。",
+      "invoke_hint": "claude mcp add --transport http gowa http://localhost:3000/mcp",
+      "source_url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "home-assistant-mcp",
+      "origin": "official",
+      "maintainer": "Home Assistant AI",
+      "task": "最高星 Home Assistant 智能家居 MCP：让 Agent 查询全屋传感器状态、控制灯光空调并编写校验自动化脚本",
+      "tool": "Home Assistant MCP",
+      "type": "mcp-server",
+      "domains": [
+        "growth-life",
+        "hw-robotics"
+      ],
+      "tags": [
+        "smart-home",
+        "home-assistant",
+        "iot",
+        "automation",
+        "mcp"
+      ],
+      "when_to_use": "需要用自然语言排查智能家居失效自动化、联动全屋物联网传感器或生成复杂 YAML 场景时首选。",
+      "avoid_fallback": "不要在不知道实体真实 `entity_id` 和状态属性前让 LLM 盲写 Home Assistant 自动化 YAML。",
+      "invoke_hint": "uvx ha-mcp@latest",
+      "source_url": "https://github.com/homeassistant-ai/ha-mcp",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

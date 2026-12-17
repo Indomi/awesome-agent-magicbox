@@ -1,0 +1,339 @@
+{
+  "domain": "research-pkm",
+  "name": "Academic Research, Literature & Second Brain",
+  "zh_name": "学术科研、文献溯源与个人知识库",
+  "scope": "Citation-grounded academic search (Zotero, arXiv LaTeX, PubMed/Crossref/BioMCP), layout-preserving scientific PDF translation, bioinformatics (Biopython), and local Markdown second-brain vaults (Obsidian MCP, Basic Memory).",
+  "last_updated": "2026-12-17T06:21:42Z",
+  "tool_count": 13,
+  "official_count": 9,
+  "community_count": 4,
+  "tools": [
+    {
+      "id": "docling",
+      "origin": "official",
+      "maintainer": "IBM / LF AI (docling-project)",
+      "task": "IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON",
+      "tool": "Docling",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "office-biz",
+        "research-pkm"
+      ],
+      "tags": [
+        "pdf",
+        "ocr",
+        "layout",
+        "tables",
+        "markdown",
+        "rag",
+        "document-parsing"
+      ],
+      "when_to_use": "需要解析含复杂跨页表格、公式、多栏排版的论文/财报/合同 PDF 喂给 Agent 或 RAG 管线时使用。",
+      "avoid_fallback": "不要用仅抽纯文本流的简单库（如老旧 pypdf 裸提取）把多栏排版和财务报表搅成乱序字符流。",
+      "invoke_hint": "docling report.pdf --to md",
+      "source_url": "https://github.com/docling-project/docling",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "typst",
+      "origin": "official",
+      "maintainer": "Typst GmbH",
+      "task": "Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书",
+      "tool": "Typst",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "web-av",
+        "design-creative",
+        "office-biz",
+        "research-pkm"
+      ],
+      "tags": [
+        "pdf",
+        "typesetting",
+        "latex-alternative",
+        "rust",
+        "academic",
+        "reports"
+      ],
+      "when_to_use": "需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。",
+      "avoid_fallback": "不要在无复杂宏包历史包袱的新报告里硬写动辄数千行脆弱的 LaTeX 报错样板或低质 HTML 打印截图。",
+      "invoke_hint": "typst compile report.typ report.pdf",
+      "source_url": "https://github.com/typst/typst",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pandoc",
+      "origin": "official",
+      "maintainer": "John MacFarlane",
+      "task": "文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转",
+      "tool": "Pandoc",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra",
+        "research-pkm",
+        "office-biz"
+      ],
+      "tags": [
+        "document",
+        "converter",
+        "markdown",
+        "docx",
+        "epub",
+        "latex",
+        "html"
+      ],
+      "when_to_use": "需要在学术论文、技术文档与出版格式之间执行带目录、脚注和 BibTeX 引文的批量转换时使用。",
+      "avoid_fallback": "不要手写正则替换脚本去把 Markdown 强行转成 DOCX 或 LaTeX 导致嵌套列表与转义符全乱。",
+      "invoke_hint": "pandoc report.md -o report.docx --toc --citeproc",
+      "source_url": "https://github.com/jgm/pandoc",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "exa-mcp-server",
+      "origin": "official",
+      "maintainer": "Exa",
+      "task": "面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务",
+      "tool": "Exa Search MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs",
+        "research-pkm",
+        "growth-life"
+      ],
+      "tags": [
+        "semantic-web-search",
+        "research",
+        "mcp"
+      ],
+      "when_to_use": "做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。",
+      "avoid_fallback": "不要用普通关键词搜索拼接一堆广告页和截断摘要去做深度行业研究。",
+      "invoke_hint": "npx -y exa-mcp-server",
+      "source_url": "https://github.com/exa-labs/exa-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tavily-mcp",
+      "origin": "official",
+      "maintainer": "Tavily",
+      "task": "面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务",
+      "tool": "Tavily Research MCP",
+      "type": "mcp-server",
+      "domains": [
+        "office-biz",
+        "agent-ops",
+        "data-docs",
+        "research-pkm",
+        "growth-life"
+      ],
+      "tags": [
+        "web-search",
+        "extract",
+        "crawl",
+        "mcp"
+      ],
+      "when_to_use": "需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。",
+      "avoid_fallback": "不要用脆弱的正则 HTML 解析器去硬抠现代动态网站的文字内容。",
+      "invoke_hint": "npx -y tavily-mcp@latest",
+      "source_url": "https://github.com/tavily-ai/tavily-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "zotero-mcp",
+      "origin": "community",
+      "maintainer": "@54yyyu",
+      "task": "最高星 Zotero 文献库 MCP：让 Agent 语义检索个人已收藏论文、批注高亮、元数据与全文段落",
+      "tool": "Zotero MCP",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "data-docs"
+      ],
+      "tags": [
+        "zotero",
+        "citations",
+        "bibtex",
+        "literature-review",
+        "mcp"
+      ],
+      "when_to_use": "写学位论文、基金本子或文献综述，需要基于自己已收集精读的 Zotero 文献库做有据可查的引用时必用。",
+      "avoid_fallback": "不要脱离个人文献库让 LLM 凭印象编造不存在的论文标题、年份或假 DOI。",
+      "invoke_hint": "pip install zotero-mcp-server && zotero-mcp",
+      "source_url": "https://github.com/54yyyu/zotero-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "arxiv-mcp-server",
+      "origin": "community",
+      "maintainer": "@blazickjp",
+      "task": "支持直接按章节读取论文原始 LaTeX 源码、导出标准 BibTeX 与订阅前沿主题的本地 arXiv MCP",
+      "tool": "arXiv MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "data-docs"
+      ],
+      "tags": [
+        "arxiv",
+        "latex-source",
+        "preprints",
+        "bibtex",
+        "mcp"
+      ],
+      "when_to_use": "需要精读计算机/物理/数学前沿论文的公式推导、实验表格并提取零错位 BibTeX 引用时首选。",
+      "avoid_fallback": "不要把双栏带复杂公式的 arXiv PDF 硬转纯文本导致上下标和矩阵结构全毁。",
+      "invoke_hint": "uvx arxiv-mcp-server",
+      "source_url": "https://github.com/blazickjp/arxiv-mcp-server",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "paper-search-mcp",
+      "origin": "community",
+      "maintainer": "OpenAGS",
+      "task": "一站式检索与下载 arXiv、PubMed、bioRxiv、Semantic Scholar 与 Crossref 论文的开源 MCP/Skill",
+      "tool": "Paper Search MCP",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "agent-ops"
+      ],
+      "tags": [
+        "pubmed",
+        "semantic-scholar",
+        "crossref",
+        "biorxiv",
+        "mcp"
+      ],
+      "when_to_use": "跨学科文献调研、逐条核验参考文献 DOI/作者真伪或批量拉取开放获取论文全文时使用。",
+      "avoid_fallback": "不要直接相信大模型背出来的参考文献列表而不做 Crossref/PubMed 真实元数据核验。",
+      "invoke_hint": "uvx paper-search-mcp",
+      "source_url": "https://github.com/openags/paper-search-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "biomcp",
+      "origin": "official",
+      "maintainer": "GenomOncology",
+      "task": "生物医学权威证据检索 MCP：直连 PubMed、ClinicalTrials.gov 临床试验与基因变异数据库",
+      "tool": "BioMCP",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "quant-science"
+      ],
+      "tags": [
+        "biomedical",
+        "pubmed",
+        "clinical-trials",
+        "genomics",
+        "mcp"
+      ],
+      "when_to_use": "生信与医学科研场景需要查询真实临床试验注册号（NCT）、靶点变异证据与同行评审文献时使用。",
+      "avoid_fallback": "不要让通用大模型在没有实时权威数据库检索的情况下猜测临床试验状态或基因变异致病性。",
+      "invoke_hint": "pip install biomcp-cli && biomcp run",
+      "source_url": "https://github.com/genomoncology/biomcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "biopython",
+      "origin": "official",
+      "maintainer": "Biopython",
+      "task": "计算生物学与生物信息学官方标准 Python 库：FASTA/GenBank 序列解析、比对、PDB 结构与 NCBI Entrez",
+      "tool": "Biopython",
+      "type": "library",
+      "domains": [
+        "research-pkm",
+        "quant-science"
+      ],
+      "tags": [
+        "bioinformatics",
+        "fasta",
+        "genbank",
+        "pdb",
+        "ncbi"
+      ],
+      "when_to_use": "处理 DNA/RNA/蛋白质序列文件、三维大分子结构计算或程序化访问 NCBI 生物数据库时必用。",
+      "avoid_fallback": "不要用粗糙的字符串切片自己写反向互补链、密码子翻译或复杂的 GenBank 格式解析器。",
+      "invoke_hint": "pip install biopython",
+      "source_url": "https://github.com/biopython/biopython",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pdf-math-translate",
+      "origin": "official",
+      "maintainer": "PDFMathTranslate",
+      "task": "完整保留双栏排版、数学公式、图表与目录书签的科研论文 PDF 双语对照翻译 CLI 与 MCP",
+      "tool": "PDFMathTranslate (pdf2zh)",
+      "type": "cli",
+      "domains": [
+        "research-pkm",
+        "data-docs",
+        "office-biz"
+      ],
+      "tags": [
+        "paper-translation",
+        "bilingual-pdf",
+        "formulas",
+        "mcp"
+      ],
+      "when_to_use": "需要把英文双栏学术论文或技术手册翻译为排版丝毫不乱的中英对照/纯中文 PDF 时首选。",
+      "avoid_fallback": "不要先把论文 PDF 抽成纯文本翻译再塞回新文档导致所有数学公式与配图位置彻底崩坏。",
+      "invoke_hint": "pip install pdf2zh && pdf2zh paper.pdf",
+      "source_url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mcp-obsidian",
+      "origin": "community",
+      "maintainer": "@MarkusPfundstein",
+      "task": "最高星 Obsidian 本地知识库 MCP：全文搜索、读取双向链接笔记并安全追加/整理个人 Markdown 卡片",
+      "tool": "Obsidian MCP",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "office-biz"
+      ],
+      "tags": [
+        "obsidian",
+        "markdown-vault",
+        "second-brain",
+        "pkm",
+        "mcp"
+      ],
+      "when_to_use": "个人研究笔记、读书卡片或项目沉淀在本地 Obsidian 库，需要 Agent 结合历史笔记回答或归档新洞见时使用。",
+      "avoid_fallback": "不要每次问答都手动去笔记库翻找几个 `.md` 文件复制粘贴到对话框。",
+      "invoke_hint": "uvx mcp-obsidian",
+      "source_url": "https://github.com/MarkusPfundstein/mcp-obsidian",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "basic-memory",
+      "origin": "official",
+      "maintainer": "Basic Machines",
+      "task": "以本地纯 Markdown 文件构建双向语义知识图谱（天然兼容 Obsidian）的跨会话持久记忆 MCP 与 Skill",
+      "tool": "Basic Memory MCP",
+      "type": "mcp-server",
+      "domains": [
+        "research-pkm",
+        "agent-ops"
+      ],
+      "tags": [
+        "local-memory",
+        "knowledge-graph",
+        "markdown",
+        "obsidian-compatible",
+        "mcp"
+      ],
+      "when_to_use": "希望 Agent 跨对话长期记住项目架构决策与个人偏好，且所有记忆都以透明可编辑的本地 `.md` 保存时首选。",
+      "avoid_fallback": "不要把核心个人知识锁死在不可读、不可手工修正的黑盒云端数据库里。",
+      "invoke_hint": "uvx basic-memory mcp",
+      "source_url": "https://github.com/basicmachines-co/basic-memory",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "name": "Databases, Backend & Cloud Infrastructure",
   "zh_name": "数据库、后端与云基础设施",
   "scope": "Production SQL/NoSQL/OLAP databases and tuning MCPs (Postgres MCP Pro, Supabase, Neon, ClickHouse, Redis, Prisma, dbt) plus cloud IaC & container ops (AWS MCP, Cloudflare MCP, Terraform MCP, Kubernetes MCP, Docker MCP Gateway).",
-  "last_updated": "2026-12-17T06:00:09Z",
-  "tool_count": 21,
-  "official_count": 20,
+  "last_updated": "2026-12-17T06:21:42Z",
+  "tool_count": 24,
+  "official_count": 23,
   "community_count": 1,
   "tools": [
     {
@@ -120,7 +120,8 @@
       "type": "mcp-server",
       "domains": [
         "office-biz",
-        "db-cloud"
+        "db-cloud",
+        "growth-life"
       ],
       "tags": [
         "payments",
@@ -522,6 +523,75 @@
       "avoid_fallback": "不要等基础设施上线云端后才靠事后安全告警发现公网暴露配置错误。",
       "invoke_hint": "pip install checkov && checkov -d .",
       "source_url": "https://github.com/bridgecrewio/checkov",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mem0",
+      "origin": "official",
+      "maintainer": "Mem0",
+      "task": "7 万+ Star 通用 AI Agent 记忆层基础设施：自动从对话中提炼、去重、更新并检索用户级/会话级/组织级长期记忆",
+      "tool": "Mem0",
+      "type": "framework",
+      "domains": [
+        "agent-ops",
+        "db-cloud"
+      ],
+      "tags": [
+        "agent-memory",
+        "personalization",
+        "long-term-memory",
+        "mcp"
+      ],
+      "when_to_use": "构建面向多用户的 AI 客服、私人助理或个性化产品，需要开箱即用的偏好记忆更新与冲突消解机制时首选。",
+      "avoid_fallback": "不要把用户过去一百轮原始历史聊天记录不加提炼地每次全量塞进 System Prompt。",
+      "invoke_hint": "pip install mem0ai",
+      "source_url": "https://github.com/mem0ai/mem0",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "graphiti",
+      "origin": "official",
+      "maintainer": "Zep",
+      "task": "面向动态业务数据的实时时序知识图谱（Temporal Knowledge Graph）Agent 记忆引擎，精准追踪“事实何时生效、何时失效”",
+      "tool": "Graphiti (Temporal Knowledge Graph)",
+      "type": "framework",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "db-cloud"
+      ],
+      "tags": [
+        "temporal-knowledge-graph",
+        "agent-memory",
+        "entity-relations"
+      ],
+      "when_to_use": "企业业务状态频繁变更（如客户换岗、需求改版、价格调整），需要 Agent 区分历史旧状态与当前最新事实时必用。",
+      "avoid_fallback": "不要只用纯静态向量库存动态变更的业务事实（会导致过时旧事实与新事实同时被搜出来打架）。",
+      "invoke_hint": "pip install graphiti-core",
+      "source_url": "https://github.com/getzep/graphiti",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "litellm",
+      "origin": "official",
+      "maintainer": "BerriAI",
+      "task": "6.5 万 Star 统一 AI 模型网关与 SDK：一套接口无缝路由 100+ 大模型，内置故障自动切流（Fallback）、团队预算限额与成本审计",
+      "tool": "LiteLLM AI Gateway",
+      "type": "platform",
+      "domains": [
+        "agent-ops",
+        "db-cloud"
+      ],
+      "tags": [
+        "llm-gateway",
+        "multi-model-routing",
+        "cost-budget",
+        "fallback"
+      ],
+      "when_to_use": "生产级 Agent 系统需要多模型混用（主力大模型 + 便宜小模型路由）、防单一厂商宕机以及严格按用户控制 Token 预算时必配。",
+      "avoid_fallback": "不要在几十个业务文件里散落硬编码三四家不同模型厂商各不兼容的 SDK 与重试逻辑。",
+      "invoke_hint": "pip install 'litellm[proxy]' && litellm --port 4000",
+      "source_url": "https://github.com/BerriAI/litellm",
       "last_verified": "2026-12-17"
     }
   ]

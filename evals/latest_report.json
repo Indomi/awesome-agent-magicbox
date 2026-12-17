@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T06:00:10Z",
-  "passed": 25,
-  "total": 25,
+  "generated_at": "2026-12-17T06:21:43Z",
+  "passed": 32,
+  "total": 32,
   "pass_rate": 100.0,
   "results": [
     {
@@ -62,10 +62,10 @@
         "langfuse",
         "deepseek-harness",
         "codex-agent-workflow",
-        "dsh-desktop"
+        "context-mode"
       ],
       "companions": [],
-      "decision_trees": 0,
+      "decision_trees": 1,
       "errors": []
     },
     {
@@ -90,9 +90,9 @@
       "recommended": [
         "edgartools",
         "docling",
+        "typst",
         "yfinance",
-        "openbb",
-        "google-or-tools"
+        "openbb"
       ],
       "companions": [],
       "decision_trees": 2,
@@ -231,10 +231,10 @@
         "temporal",
         "fastapi",
         "langgraph",
-        "pdfctx"
+        "graphiti"
       ],
       "companions": [],
-      "decision_trees": 1,
+      "decision_trees": 0,
       "errors": []
     },
     {
@@ -388,6 +388,111 @@
         "kicad",
         "ros-mcp-server",
         "platformio"
+      ],
+      "companions": [],
+      "decision_trees": 0,
+      "errors": []
+    },
+    {
+      "id": "symptom-academic-fake-doi-zotero-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "zotero-mcp",
+        "paper-search-mcp",
+        "pdf-math-translate",
+        "arxiv-mcp-server",
+        "biomcp"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-bilingual-paper-formula-pdf-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "pdf-math-translate",
+        "arxiv-mcp-server",
+        "zotero-mcp",
+        "paper-search-mcp",
+        "typst"
+      ],
+      "companions": [],
+      "decision_trees": 2,
+      "errors": []
+    },
+    {
+      "id": "symptom-coding-agent-driveby-bloat-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "context-mode",
+        "karpathy-guidelines",
+        "mattpocock-skills",
+        "superpowers",
+        "caveman-skill"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-editable-client-word-ppt-zh",
+      "category": "blind-spot-2-disambiguation",
+      "passed": true,
+      "recommended": [
+        "python-pptx",
+        "python-docx",
+        "anthropic-official-skills",
+        "ppt-agent",
+        "slidev"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-anti-ai-writing-and-ui-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "anthropic-official-skills",
+        "humanizer-skill",
+        "ui-ux-pro-max-skill",
+        "vercel-agent-skills",
+        "google-analytics-mcp"
+      ],
+      "companions": [],
+      "decision_trees": 0,
+      "errors": []
+    },
+    {
+      "id": "symptom-scanned-stamped-invoices-ocr-zh",
+      "category": "blind-spot-2-disambiguation",
+      "passed": true,
+      "recommended": [
+        "paddleocr",
+        "docling",
+        "excel-mcp-server",
+        "n8n",
+        "notion-mcp-server"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-growth-ga4-social-esign-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "documenso",
+        "postiz",
+        "google-analytics-mcp",
+        "resend-mcp",
+        "apify-mcp-server"
       ],
       "companions": [],
       "decision_trees": 0,

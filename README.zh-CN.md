@@ -11,7 +11,7 @@
 原生支持 **Claude Code** · **OpenAI Codex** · **Cursor** · **Gemini CLI** · **GitHub Copilot** · **Windsurf**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![已收录工具](https://img.shields.io/badge/已验证核心工具-208_项-10b981?style=flat-square)](./registry/tools.json)
+[![已收录工具](https://img.shields.io/badge/已验证核心工具-250_项-10b981?style=flat-square)](./registry/tools.json)
 [![可视化沙盘](https://img.shields.io/badge/可视化路由工坊-暗黑_%26_纸感双主题-6366f1?style=flat-square&logo=github)](https://indomi.github.io/awesome-agent-magicbox/)
 [![每日扫描](https://img.shields.io/github/actions/workflow/status/Indomi/awesome-agent-magicbox/daily-update.yml?branch=main&style=flat-square&label=Daily%20Discovery)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/daily-update.yml)
 [![零关键词路由评测 CI](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml/badge.svg)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml)
@@ -108,7 +108,7 @@ npx skills add Indomi/awesome-agent-magicbox
 
 <!-- MAGICBOX_CATALOG_START -->
 
-### 🎬 Web 交互、动效与音视频 (`web-av` · 68 — 🏛️ 官方 41 / 🌱 社区 27)
+### 🎬 Web 交互、动效与音视频 (`web-av` · 72 — 🏛️ 官方 43 / 🌱 社区 29)
 
 _覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视化、代码驱动视频渲染、语音合成/对齐转写与音视频流水线。_
 
@@ -289,7 +289,7 @@ _覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视
   - 🚫 **禁止退化**: 不要用裸 Express 路由拼装未经 Schema 校验的自定义工具调用端点替代标准 MCP 协议。
   - 💻 **快速调用**: `npm install @modelcontextprotocol/sdk zod`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ 官方出品 · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 跨领域: +data-docs, design-creative, office-biz` — Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ 官方出品 · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 跨领域: +data-docs, design-creative, office-biz, research-pkm` — Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。
@@ -400,6 +400,20 @@ _覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视
   - ✅ **何时使用**: 需要随鼠标/点击/加载进度实时响应的状态机微交互动效（按钮、引导角色、加载器）时使用。
   - 🚫 **禁止退化**: 不要用几 MB 的大体积视频/GIF 或无法响应交互状态的笨重帧动画做 UI 微交互。
   - 💻 **快速调用**: `npm install @rive-app/canvas`
+  </details>
+- ▲ **[Vercel Official React & Design Skills](https://github.com/vercel-labs/agent-skills)** `🏛️ 官方出品 · Vercel Labs` · `★ 36.0k` · `skill` · `🔀 跨领域: +design-creative` — Vercel 官方前端技能集：浓缩 70+ 条 React/Next.js 性能铁律（消除瀑布流请求/重渲染）、组件组合模式与 Web 交互无障碍规范
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 开发或重构 React / Next.js 生产应用、审查前端性能瓶颈与交互无障碍（a11y）合规性时必装。
+  - 🚫 **禁止退化**: 不要在 React 组件里写满串行 `await` 请求瀑布流或堆砌十几个布尔属性（Boolean Prop Sprawl）。
+  - 💻 **快速调用**: `npx skills add vercel-labs/agent-skills`
+  </details>
+- 🖥️ **[Slidev](https://github.com/slidevjs/slidev)** `🏛️ 官方出品 · Slidev` · `★ 49.9k` · `framework` · `🔀 跨领域: +office-biz, design-creative` — 近 5 万 Star 开发者首选演示框架：用纯 Markdown + Vue 组件编写技术分享幻灯片，支持代码高亮演练与一键导出 PDF/PPTX
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 做技术大会演讲、架构评审、代码演练（Magic Move 动画）或在线交互式分享幻灯片时首选。
+  - 🚫 **禁止退化**: 不要在传统 PPT 里截图贴模糊的代码块导致改一行代码就要重新截十几张图。
+  - 💻 **快速调用**: `npm init slidev@latest`
   </details>
 
 #### 🌱 社区创造（Community Skills / MCP / 原生引擎）
@@ -592,6 +606,20 @@ _覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视
   - ✅ **何时使用**: 需要将 Figma 设计稿高精度还原为 React/Tailwind/Flutter 代码时必用，彻底告别截图猜样式。
   - 🚫 **禁止退化**: 不要只贴一张模糊的设计稿截图让编码 Agent 靠猜去写像素级还原页面。
   - 💻 **快速调用**: `npx -y figma-developer-mcp --figma-api-key=YOUR_KEY --stdio`
+  </details>
+- 📐 **[Addy Osmani Production Engineering Skills](https://github.com/addyosmani/agent-skills)** `🌱 社区创造 · Addy Osmani` · `★ 125.3k` · `skill` · `🔀 跨领域: +agent-ops, dev-infra` — Google 工程负责人 Addy Osmani 开源的 26 项生产级研发技能包（覆盖 `/spec`、`/plan`、`/build`、`/test`、`/review`、`/ship`）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把资深工程师的规格先行（Spec-Driven）、无障碍检查、性能预算与上线清单标准化赋能给团队 Agent 时使用。
+  - 🚫 **禁止退化**: 不要跳过技术规格文档（Spec）直接让团队成员各自用零散提示词拼生产系统。
+  - 💻 **快速调用**: `npx skills add addyosmani/agent-skills`
+  </details>
+- ✨ **[UI/UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** `🌱 社区创造 · NextLevelBuilder` · `★ 164.7k` · `skill` · `🔀 跨领域: +design-creative` — 16 万+ Star 跨平台专业 UI/UX 设计智能技能：内置行业配色体系、字体排印层级、组件状态规范与反 AI 模板感审查
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 从零生成 SaaS 后台、移动端界面、着陆页或数据看板，且没有现成设计师出 Figma 稿时必配。
+  - 🚫 **禁止退化**: 不要让编码 Agent 自由发挥写出配色刺眼、间距混乱、满屏发光紫框的廉价感界面。
+  - 💻 **快速调用**: `npx skills add nextlevelbuilder/ui-ux-pro-max-skill`
   </details>
 
 ### 🧊 3D 渲染、空间计算与游戏引擎 (`3d-game` · 40 — 🏛️ 官方 17 / 🌱 社区 23)
@@ -884,7 +912,7 @@ _覆盖浏览器实时 3D 场景、参数化 CAD/CSG、3D 高斯泼溅、无头 
   - 💻 **快速调用**: `npm install typegpu`
   </details>
 
-### ⚙️ Agent 编排、MCP 与后端服务 (`agent-ops` · 117 — 🏛️ 官方 48 / 🌱 社区 69)
+### ⚙️ Agent 编排、MCP 与后端服务 (`agent-ops` · 138 — 🏛️ 官方 61 / 🌱 社区 77)
 
 _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观测性、高性能异步 API 网关、分布式任务队列与本地/GPU 模型推理。_
 
@@ -1044,7 +1072,7 @@ _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观�
   - 🚫 **禁止退化**: 不要在百万行以上数据清洗中使用 Pandas 逐行 apply(lambda) 导致单核阻塞数十分钟。
   - 💻 **快速调用**: `uv add polars`
   </details>
-- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ 官方出品 · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 跨领域: +data-docs, office-biz` — IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ 官方出品 · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 跨领域: +data-docs, office-biz, research-pkm` — IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要解析含复杂跨页表格、公式、多栏排版的论文/财报/合同 PDF 喂给 Agent 或 RAG 管线时使用。
@@ -1072,7 +1100,7 @@ _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观�
   - 🚫 **禁止退化**: 不要为了单机桌面或嵌入式 Agent 项目强制要求用户额外安装和维护重型分布式数据库集群。
   - 💻 **快速调用**: `pip install lancedb`
   </details>
-- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ 官方出品 · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 跨领域: +dev-infra, data-docs` — 专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ 官方出品 · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 跨领域: +dev-infra, data-docs, growth-life` — 专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要将文档站点、竞品官网或动态页面批量清洗为低噪 Markdown/Schema 数据喂给 Agent 时使用。
@@ -1107,7 +1135,7 @@ _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观�
   - 🚫 **禁止退化**: 不要手写脆弱的 curl + 明文 Token 拼接脚本来重复实现 PR/Issue/Actions 状态查询。
   - 💻 **快速调用**: `gh pr create --fill && gh run watch`
   </details>
-- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ 官方出品 · n8n` · `★ 214.4k` · `platform` · `🔀 跨领域: +office-biz` — 支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎
+- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ 官方出品 · n8n` · `★ 214.4k` · `platform` · `🔀 跨领域: +office-biz, growth-life` — 支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要把邮件、Slack、Notion、CRM、数据库与 AI 摘要串成可观测的定时或事件触发自动化流程时使用。
@@ -1135,7 +1163,7 @@ _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观�
   - 🚫 **禁止退化**: 不要为每个办公 SaaS 分别维护一套鉴权与胶水微服务。
   - 💻 **快速调用**: `docker run -d -p 8080:80 activepieces/activepieces:latest`
   </details>
-- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ 官方出品 · Exa` · `★ 5.3k` · `mcp-server` · `🔀 跨领域: +office-biz, data-docs` — 面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ 官方出品 · Exa` · `★ 5.3k` · `mcp-server` · `🔀 跨领域: +office-biz, data-docs, research-pkm, growth-life` — 面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。
@@ -1149,7 +1177,7 @@ _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观�
   - 🚫 **禁止退化**: 不要手工导出 Markdown 再传给 Agent 或手写复杂的 Notion Block 嵌套 JSON。
   - 💻 **快速调用**: `npx -y @notionhq/notion-mcp-server`
   </details>
-- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ 官方出品 · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 跨领域: +office-biz, data-docs` — 面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ 官方出品 · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 跨领域: +office-biz, data-docs, research-pkm, growth-life` — 面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。
@@ -1225,6 +1253,97 @@ _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观�
   - ✅ **何时使用**: 开展具身智能研究、采集遥操作轨迹、训练 ACT/Diffusion Policy 或驱动低成本开源机械臂时首选。
   - 🚫 **禁止退化**: 不要从零拼凑不兼容的机器人视频数据加载器与底层串口控制脚本。
   - 💻 **快速调用**: `pip install lerobot`
+  </details>
+- 🧠 **[Basic Memory MCP](https://github.com/basicmachines-co/basic-memory)** `🏛️ 官方出品 · Basic Machines` · `★ 5.0k` · `mcp-server` · `🔀 跨领域: +research-pkm` — 以本地纯 Markdown 文件构建双向语义知识图谱（天然兼容 Obsidian）的跨会话持久记忆 MCP 与 Skill
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 希望 Agent 跨对话长期记住项目架构决策与个人偏好，且所有记忆都以透明可编辑的本地 `.md` 保存时首选。
+  - 🚫 **禁止退化**: 不要把核心个人知识锁死在不可读、不可手工修正的黑盒云端数据库里。
+  - 💻 **快速调用**: `uvx basic-memory mcp`
+  </details>
+- 🏛️ **[Anthropic Official Skills Suite](https://github.com/anthropics/skills)** `🏛️ 官方出品 · Anthropic` · `★ 208.8k` · `skill` · `🔀 跨领域: +office-biz, design-creative` — Anthropic 官方 20 万+ Star 标杆技能仓库：涵盖专业级 `.docx`/`.pptx`/`.xlsx`/`.pdf` 文档工艺、去 AI 感前端设计与 MCP 构建规范
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要产出商业级排版 Word/PPT/Excel 文档、摆脱紫渐变塑料感网页或按最佳实践开发新 MCP 服务时必参考。
+  - 🚫 **禁止退化**: 不要用简陋的纯文本拼凑充当正式商务文档，也不要默认生成千篇一律的紫蓝渐变 AI 模板网页。
+  - 💻 **快速调用**: `npx skills add anthropics/skills`
+  </details>
+- 🛡️ **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `🏛️ 官方出品 · Trail of Bits` · `★ 9.0k` · `skill` · `🔀 跨领域: +sec-qa` — 顶级安全研究机构 Trail of Bits 官方安全审计技能集：涵盖漏洞变体分析（Variant Analysis）、CodeQL/Semgrep 与模糊测试工作流
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 做深度代码安全审计、发现一个漏洞后全库排查同类变体、或审查加密/权限高危模块时必配。
+  - 🚫 **禁止退化**: 不要只让通用模型泛泛“看一眼有没有安全问题”而不走专业的污点追踪与变体分析方法论。
+  - 💻 **快速调用**: `npx skills add trailofbits/skills`
+  </details>
+- 🕸️ **[Crawl4AI](https://github.com/unclecode/crawl4ai)** `🏛️ 官方出品 · Crawl4AI` · `★ 89.1k` · `framework` · `🔀 跨领域: +dev-infra, data-docs` — 8.9 万 Star 开源 Agent 专用网页抓取与清洗引擎：自动剔除导航广告噪音，输出高信噪比 Markdown 与结构化 JSON（支持自托管与 MCP）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要完全开源免费、本地自托管地批量把动态文档站或网页清洗成干净 LLM 训练/RAG 输入时首选。
+  - 🚫 **禁止退化**: 不要把整页带几百个 `<script>` 和导航栏的原始几百 KB HTML 直接喂进大模型上下文。
+  - 💻 **快速调用**: `pip install -U crawl4ai && crawl4ai-setup`
+  </details>
+- 🧭 **[Browser Use](https://github.com/browser-use/browser-use)** `🏛️ 官方出品 · Browser Use` · `★ 123.7k` · `framework` · `🔀 跨领域: +dev-infra` — 12 万+ Star 自主网页操作 Agent 框架：融合 DOM 交互元素索引与视觉理解，自动完成跨页表单填报、比价与复杂后台操作
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 面对没有开放 API 的老旧后台系统、跨站订票比价或多步动态表单填报，需要自然语言驱动浏览器自动跑通时使用。
+  - 🚫 **禁止退化**: 如果目标平台已有官方稳定 API 或 MCP（如 GitHub/Notion/Stripe），不要舍近求远去跑慢且贵的视觉浏览器点击。
+  - 💻 **快速调用**: `pip install browser-use`
+  </details>
+- 🧬 **[Mem0](https://github.com/mem0ai/mem0)** `🏛️ 官方出品 · Mem0` · `★ 70.6k` · `framework` · `🔀 跨领域: +db-cloud` — 7 万+ Star 通用 AI Agent 记忆层基础设施：自动从对话中提炼、去重、更新并检索用户级/会话级/组织级长期记忆
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 构建面向多用户的 AI 客服、私人助理或个性化产品，需要开箱即用的偏好记忆更新与冲突消解机制时首选。
+  - 🚫 **禁止退化**: 不要把用户过去一百轮原始历史聊天记录不加提炼地每次全量塞进 System Prompt。
+  - 💻 **快速调用**: `pip install mem0ai`
+  </details>
+- 🕸️ **[Graphiti (Temporal Knowledge Graph)](https://github.com/getzep/graphiti)** `🏛️ 官方出品 · Zep` · `★ 33.6k` · `framework` · `🔀 跨领域: +data-docs, db-cloud` — 面向动态业务数据的实时时序知识图谱（Temporal Knowledge Graph）Agent 记忆引擎，精准追踪“事实何时生效、何时失效”
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 企业业务状态频繁变更（如客户换岗、需求改版、价格调整），需要 Agent 区分历史旧状态与当前最新事实时必用。
+  - 🚫 **禁止退化**: 不要只用纯静态向量库存动态变更的业务事实（会导致过时旧事实与新事实同时被搜出来打架）。
+  - 💻 **快速调用**: `pip install graphiti-core`
+  </details>
+- 🔀 **[LiteLLM AI Gateway](https://github.com/BerriAI/litellm)** `🏛️ 官方出品 · BerriAI` · `★ 65.2k` · `platform` · `🔀 跨领域: +db-cloud` — 6.5 万 Star 统一 AI 模型网关与 SDK：一套接口无缝路由 100+ 大模型，内置故障自动切流（Fallback）、团队预算限额与成本审计
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 生产级 Agent 系统需要多模型混用（主力大模型 + 便宜小模型路由）、防单一厂商宕机以及严格按用户控制 Token 预算时必配。
+  - 🚫 **禁止退化**: 不要在几十个业务文件里散落硬编码三四家不同模型厂商各不兼容的 SDK 与重试逻辑。
+  - 💻 **快速调用**: `pip install 'litellm[proxy]' && litellm --port 4000`
+  </details>
+- 🚀 **[FastMCP](https://github.com/PrefectHQ/fastmcp)** `🏛️ 官方出品 · Prefect` · `★ 29.0k` · `framework` · `🔀 跨领域: +dev-infra` — 近 3 万 Star Python 构建 MCP 服务事实标准框架：几行装饰器代码或一键直接将现有 FastAPI / OpenAPI 接口转为标准 MCP 服务
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把公司内部现成的 REST/FastAPI 微服务快速封装成高可用 MCP 暴露给内部 Agent 时首选。
+  - 🚫 **禁止退化**: 不要从零手写底层 JSON-RPC stdio/SSE 帧解析和 Schema 序列化样板代码。
+  - 💻 **快速调用**: `pip install fastmcp`
+  </details>
+- 🧪 **[Promptfoo](https://github.com/promptfoo/promptfoo)** `🏛️ 官方出品 · Promptfoo` · `★ 28.5k` · `cli` · `🔀 跨领域: +sec-qa` — 近 3 万 Star 命令行优先的 Agent 评测与 AI 安全红队扫描工具：支持提示词注入、越狱、数据越权泄漏自动化攻击测试与 CI 门禁
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 修改 Agent 系统提示词、升级底层模型或将对外客服/办公 Agent 上线公网前，做准确率回归与越狱注入红队压测时必用。
+  - 🚫 **禁止退化**: 不要每次改完 System Prompt 只手动聊两句觉得“看着还行”就上线，极易引发隐蔽回归或越权调用。
+  - 💻 **快速调用**: `npx promptfoo@latest init && npx promptfoo@latest eval`
+  </details>
+- 🤖 **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)** `🏛️ 官方出品 · OpenAI` · `★ 31.3k` · `sdk` — OpenAI 官方轻量级多 Agent 编排 Python SDK：用极简原语实现 Agent 间任务交接（Handoffs）、输入输出护栏与内置全链路追踪
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 希望避免重型框架黑盒魔法、用最干净的原生 Python 函数和 Handoff 原语搭建多角色协作 Agent 时使用。
+  - 🚫 **禁止退化**: 不要为了简单的“分流客服→专员处理”流程引入几万行过度封装、难以断点调试的重型图框架。
+  - 💻 **快速调用**: `pip install openai-agents`
+  </details>
+- 🔷 **[Google Agent Development Kit (ADK)](https://github.com/google/adk-python)** `🏛️ 官方出品 · Google` · `★ 22.7k` · `sdk` — Google 官方代码优先（Code-First）多 Agent 开发套件：原生支持确定性工作流与动态路由混合编排、双向音视频流、内置评测集与一键容器部署
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 构建需要严格工程可控性、子 Agent 层级委派、原生评测闭环或对接多模态实时流与企业云部署的复杂 Agent 系统时首选。
+  - 🚫 **禁止退化**: 不要用缺少内置评测（Eval）和确定性步骤控制（Sequential/Parallel/Loop）的玩具脚本硬撑企业级复杂多智能体应用。
+  - 💻 **快速调用**: `pip install google-adk`
+  </details>
+- 🤗 **[smolagents (CodeAgent)](https://github.com/huggingface/smolagents)** `🏛️ 官方出品 · Hugging Face` · `★ 30.9k` · `library` · `🔀 跨领域: +dev-infra` — Hugging Face 极简主义 `CodeAgent` 核心库（核心代码仅约千行）：让 Agent 直接生成并沙箱执行 Python 代码动作，比传统多次 JSON Tool Call 省步数且更强
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 多步计算、循环批处理或开源模型工具调用场景，希望一次性用一段沙箱 Python 代码替代十几次繁琐 JSON 往返调用时使用。
+  - 🚫 **禁止退化**: 不要让 Agent 为了循环处理 20 条记录傻傻发起 20 轮串行 JSON Tool Call 耗光延迟与上下文。
+  - 💻 **快速调用**: `pip install smolagents`
   </details>
 
 #### 🌱 社区创造（Community Skills / MCP / 原生引擎）
@@ -1712,8 +1831,64 @@ _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观�
   - 🚫 **禁止退化**: 不要让 LLM 直接拼接未做安全限速校验的原始串口电机指令控制实体机器人。
   - 💻 **快速调用**: `uvx ros-mcp-server`
   </details>
+- 🔬 **[Paper Search MCP](https://github.com/openags/paper-search-mcp)** `🌱 社区创造 · OpenAGS` · `★ 3.3k` · `mcp-server` · `🔀 跨领域: +research-pkm` — 一站式检索与下载 arXiv、PubMed、bioRxiv、Semantic Scholar 与 Crossref 论文的开源 MCP/Skill
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 📊 数据工程、检索、科学计算与文档解析 (`data-docs` · 44 — 🏛️ 官方 33 / 🌱 社区 11)
+  - ✅ **何时使用**: 跨学科文献调研、逐条核验参考文献 DOI/作者真伪或批量拉取开放获取论文全文时使用。
+  - 🚫 **禁止退化**: 不要直接相信大模型背出来的参考文献列表而不做 Crossref/PubMed 真实元数据核验。
+  - 💻 **快速调用**: `uvx paper-search-mcp`
+  </details>
+- 🔥 **[Matt Pocock Engineering Skills (Grill Me / Handoff)](https://github.com/mattpocock/skills)** `🌱 社区创造 · Matt Pocock` · `★ 349.9k` · `skill` · `🔀 跨领域: +dev-infra` — 34.9 万 Star 顶流工程师技能集：内置写代码前强制追问澄清边界的 `grill-me` 与长会话无损交接 `handoff`
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 开启复杂新特性或架构重构前，防止编码 Agent 一上来就自以为是闷头写错几千行代码时必装。
+  - 🚫 **禁止退化**: 不要在需求边界模糊时直接放任 Agent 盲猜数据结构并一次性糊出整坨难以返工的代码。
+  - 💻 **快速调用**: `npx skills@latest add mattpocock/skills`
+  </details>
+- 🦸 **[Superpowers Workflow Skills](https://github.com/obra/superpowers)** `🌱 社区创造 · Jesse Vincent (@obra)` · `★ 339.3k` · `skill` · `🔀 跨领域: +dev-infra` — 33.9 万 Star 完整软件工程方法论技能包：强制执行“设计拆解→Git Worktree→逐任务子 Agent→TDD→代码审查”
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 跨多模块、耗时数小时的中大型研发任务，需要让 Agent 全程不跑偏、每步都有单测兜底时首选。
+  - 🚫 **禁止退化**: 不要在单次超长上下文里让同一个 Agent 边想边改十几个模块而没有任何阶段性计划与测试门禁。
+  - 💻 **快速调用**: `npx skills add obra/superpowers`
+  </details>
+- 🧭 **[Karpathy Coding Guardrails](https://github.com/multica-ai/andrej-karpathy-skills)** `🌱 社区创造 · Multica / Karpathy-inspired` · `★ 241.6k` · `skill` · `🔀 跨领域: +dev-infra` — 24 万+ Star 编码行为铁律：专门根治 LLM 悄悄假设、过度抽象、顺手乱改无关代码（Drive-by Edits）与无效膨胀
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 维护存量成熟代码库、修线上 Bug 或要求提交极小干净 Diff 时作为全局默认纪律注入。
+  - 🚫 **禁止退化**: 不要容忍 Agent 为了修一个 5 行 Bug 顺手把整个文件格式化一遍并塞进三个没人要的抽象基类。
+  - 💻 **快速调用**: `npx skills add multica-ai/andrej-karpathy-skills`
+  </details>
+- 🪨 **[Caveman Token-Saver Skill & Proxy](https://github.com/JuliusBrussee/caveman)** `🌱 社区创造 · @JuliusBrussee` · `★ 127.1k` · `skill` · `🔀 跨领域: +dev-infra` — 12.7 万 Star 极简高密度输出技能与本地代理：在不降准确率的前提下砍掉寒暄废话与冗余工具输出，单任务省费 ~21%
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 高频重度使用 Claude Code / Codex 且希望响应更快、废话清零、API 账单显著下降时启用。
+  - 🚫 **禁止退化**: 不要为每轮几百字的客套废话和未裁剪的冗长命令回显白白支付昂贵的上下文 Token。
+  - 💻 **快速调用**: `npx skills add JuliusBrussee/caveman -g`
+  </details>
+- 📐 **[Addy Osmani Production Engineering Skills](https://github.com/addyosmani/agent-skills)** `🌱 社区创造 · Addy Osmani` · `★ 125.3k` · `skill` · `🔀 跨领域: +dev-infra, web-av` — Google 工程负责人 Addy Osmani 开源的 26 项生产级研发技能包（覆盖 `/spec`、`/plan`、`/build`、`/test`、`/review`、`/ship`）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把资深工程师的规格先行（Spec-Driven）、无障碍检查、性能预算与上线清单标准化赋能给团队 Agent 时使用。
+  - 🚫 **禁止退化**: 不要跳过技术规格文档（Spec）直接让团队成员各自用零散提示词拼生产系统。
+  - 💻 **快速调用**: `npx skills add addyosmani/agent-skills`
+  </details>
+- 🗜️ **[Context Mode](https://github.com/mksglu/context-mode)** `🌱 社区创造 · @mksglu` · `★ 41.9k` · `cli` · `🔀 跨领域: +dev-infra` — 将庞大的终端/测试/抓包工具输出隔离在本地 SQLite FTS5 沙箱中按需检索，为编码 Agent 节省高达 99% 工具上下文占用
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 跑全量测试套件、分析几万行构建报错或抓取大 JSON 响应导致 Agent 两三轮就触发上下文压缩失忆时必装。
+  - 🚫 **禁止退化**: 不要把几万行 `pytest` / `cargo build` 原始日志整坨直接塞进主对话上下文。
+  - 💻 **快速调用**: `npm i -g context-mode`
+  </details>
+- 🎞️ **[PPTAgent](https://github.com/icip-cas/PPTAgent)** `🌱 社区创造 · ICIP-CAS` · `★ 5.3k` · `framework` · `🔀 跨领域: +office-biz, design-creative` — 带视觉布局自检与反思修正（Reflective Generation）的两阶段演示文稿生成 Agent 框架（长文档→结构化高质量 `.pptx`）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把几十页研究报告、论文或项目方案自动提炼大纲、匹配参考母版并做视觉溢出自检生成 PPT 时使用。
+  - 🚫 **禁止退化**: 不要一页幻灯片硬塞 800 字密密麻麻的项目符号且不做任何文本框溢出视觉检查。
+  - 💻 **快速调用**: `https://github.com/icip-cas/PPTAgent`
+  </details>
+
+### 📊 数据工程、检索、科学计算与文档解析 (`data-docs` · 53 — 🏛️ 官方 40 / 🌱 社区 13)
 
 _覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析、BM25+向量混合检索、科学计算与可编程出版级排版。_
 
@@ -1782,7 +1957,7 @@ _覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析�
   - 🚫 **禁止退化**: 不要在百万行以上数据清洗中使用 Pandas 逐行 apply(lambda) 导致单核阻塞数十分钟。
   - 💻 **快速调用**: `uv add polars`
   </details>
-- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ 官方出品 · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 跨领域: +agent-ops, office-biz` — IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ 官方出品 · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 跨领域: +agent-ops, office-biz, research-pkm` — IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要解析含复杂跨页表格、公式、多栏排版的论文/财报/合同 PDF 喂给 Agent 或 RAG 管线时使用。
@@ -1796,7 +1971,7 @@ _覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析�
   - 🚫 **禁止退化**: 不要把原始 XML/二进制 Office 文件或满是样板标签的裸 HTML 直接塞进模型上下文。
   - 💻 **快速调用**: `pip install 'markitdown[all]' && markitdown deck.pptx > deck.md`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ 官方出品 · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 跨领域: +web-av, design-creative, office-biz` — Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ 官方出品 · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 跨领域: +web-av, design-creative, office-biz, research-pkm` — Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。
@@ -1824,14 +1999,14 @@ _覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析�
   - 🚫 **禁止退化**: 不要为了单机桌面或嵌入式 Agent 项目强制要求用户额外安装和维护重型分布式数据库集群。
   - 💻 **快速调用**: `pip install lancedb`
   </details>
-- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ 官方出品 · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 跨领域: +dev-infra` — 文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ 官方出品 · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 跨领域: +dev-infra, research-pkm, office-biz` — 文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要在学术论文、技术文档与出版格式之间执行带目录、脚注和 BibTeX 引文的批量转换时使用。
   - 🚫 **禁止退化**: 不要手写正则替换脚本去把 Markdown 强行转成 DOCX 或 LaTeX 导致嵌套列表与转义符全乱。
   - 💻 **快速调用**: `pandoc report.md -o report.docx --toc --citeproc`
   </details>
-- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ 官方出品 · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 跨领域: +dev-infra, agent-ops` — 专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ 官方出品 · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 跨领域: +dev-infra, agent-ops, growth-life` — 专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要将文档站点、竞品官网或动态页面批量清洗为低噪 Markdown/Schema 数据喂给 Agent 时使用。
@@ -1859,14 +2034,14 @@ _覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析�
   - 🚫 **禁止退化**: 不要每次业务要看周报趋势都让 Agent 临时手写静态 HTML 图表或手动导出 CSV。
   - 💻 **快速调用**: `docker run -d -p 3000:3000 metabase/metabase`
   </details>
-- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ 官方出品 · Exa` · `★ 5.3k` · `mcp-server` · `🔀 跨领域: +office-biz, agent-ops` — 面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ 官方出品 · Exa` · `★ 5.3k` · `mcp-server` · `🔀 跨领域: +office-biz, agent-ops, research-pkm, growth-life` — 面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。
   - 🚫 **禁止退化**: 不要用普通关键词搜索拼接一堆广告页和截断摘要去做深度行业研究。
   - 💻 **快速调用**: `npx -y exa-mcp-server`
   </details>
-- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ 官方出品 · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 跨领域: +office-biz, agent-ops` — 面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ 官方出品 · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 跨领域: +office-biz, agent-ops, research-pkm, growth-life` — 面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。
@@ -1950,6 +2125,55 @@ _覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析�
   - 🚫 **禁止退化**: 不要在 Word/PPT 里手动拖拽几十个箭头框画流程图导致每次改需求都要重画。
   - 💻 **快速调用**: `npx -p @mermaid-js/mermaid-cli mmdc -i diagram.mmd -o diagram.svg`
   </details>
+- 🌐 **[PDFMathTranslate (pdf2zh)](https://github.com/PDFMathTranslate/PDFMathTranslate)** `🏛️ 官方出品 · PDFMathTranslate` · `★ 39.1k` · `cli` · `🔀 跨领域: +research-pkm, office-biz` — 完整保留双栏排版、数学公式、图表与目录书签的科研论文 PDF 双语对照翻译 CLI 与 MCP
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把英文双栏学术论文或技术手册翻译为排版丝毫不乱的中英对照/纯中文 PDF 时首选。
+  - 🚫 **禁止退化**: 不要先把论文 PDF 抽成纯文本翻译再塞回新文档导致所有数学公式与配图位置彻底崩坏。
+  - 💻 **快速调用**: `pip install pdf2zh && pdf2zh paper.pdf`
+  </details>
+- 🕷️ **[Apify Official MCP](https://github.com/apify/apify-mcp-server)** `🏛️ 官方出品 · Apify` · `★ 21.2k` · `mcp-server` · `🔀 跨领域: +growth-life, office-biz` — Apify 官方 MCP：一键调用数千个现成云端 Actor 抓取电商商品评论、社媒动态、Google Maps 商家与 SERP 数据
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 做选品竞品监控、社媒爆款选题分析、本地商户线索挖掘或跨平台评价采集时首选。
+  - 🚫 **禁止退化**: 不要从零手写针对强反爬电商/社媒平台的代理池、验证码与 DOM 解析脚本。
+  - 💻 **快速调用**: `npx -y @apify/actors-mcp-server`
+  </details>
+- 📘 **[python-docx](https://github.com/python-openxml/python-docx)** `🏛️ 官方出品 · python-openxml` · `★ 5.8k` · `library` · `🔀 跨领域: +office-biz` — Python 生成与精细修改原生 Microsoft Word（`.docx`）文档的行业标准库（样式树、页眉页脚、分节符与表格格式）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 客户或法务要求交付可编辑、带标准字号行距、页眉页脚与多级标题样式的原生 `.docx` 正式文档时必用。
+  - 🚫 **禁止退化**: 不要把 Markdown 粗暴改后缀或用简陋 HTML 转 Word 导致表格边框、字体与分页全部变形。
+  - 💻 **快速调用**: `pip install python-docx`
+  </details>
+- ⚡ **[Marp CLI](https://github.com/marp-team/marp-cli)** `🏛️ 官方出品 · Marp Team` · `★ 4.0k` · `cli` · `🔀 跨领域: +office-biz` — 一条命令把干净的 Markdown 极速无头编译为 `.pptx`、`.pdf` 或 `.html` 幻灯片的轻量官方 CLI
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要 Agent 在 CI 或命令行中以最少 Token 成本秒级把结构化 Markdown 提纲转成干净幻灯片讲稿时首选。
+  - 🚫 **禁止退化**: 不要为了出一份简洁清晰的内部技术简报去手写几百行繁琐的坐标定位脚本。
+  - 💻 **快速调用**: `npx @marp-team/marp-cli@latest deck.md --pptx -o deck.pptx`
+  </details>
+- 👁️ **[PaddleOCR (PP-StructureV3)](https://github.com/PaddlePaddle/PaddleOCR)** `🏛️ 官方出品 · PaddlePaddle` · `★ 94.6k` · `library` · `🔀 跨领域: +office-biz` — 9.4 万 Star 工业级多语种 OCR 与文档结构化工具包：专精中英混排扫描件、发票印章、倾斜拍照票据与复杂无线表格还原
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 遇到手机歪拍的报销发票、盖红章的扫描合同、老旧模糊中文扫描 PDF 或跨页复杂表格提取时必用。
+  - 🚫 **禁止退化**: 不要拿 `pypdf` 硬读纯图片扫描件（结果为空），也不要用英文弱 OCR 硬啃盖章中文财务票据。
+  - 💻 **快速调用**: `pip install paddleocr && paddleocr --image_dir invoice.jpg`
+  </details>
+- 🕸️ **[Crawl4AI](https://github.com/unclecode/crawl4ai)** `🏛️ 官方出品 · Crawl4AI` · `★ 89.1k` · `framework` · `🔀 跨领域: +dev-infra, agent-ops` — 8.9 万 Star 开源 Agent 专用网页抓取与清洗引擎：自动剔除导航广告噪音，输出高信噪比 Markdown 与结构化 JSON（支持自托管与 MCP）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要完全开源免费、本地自托管地批量把动态文档站或网页清洗成干净 LLM 训练/RAG 输入时首选。
+  - 🚫 **禁止退化**: 不要把整页带几百个 `<script>` 和导航栏的原始几百 KB HTML 直接喂进大模型上下文。
+  - 💻 **快速调用**: `pip install -U crawl4ai && crawl4ai-setup`
+  </details>
+- 🕸️ **[Graphiti (Temporal Knowledge Graph)](https://github.com/getzep/graphiti)** `🏛️ 官方出品 · Zep` · `★ 33.6k` · `framework` · `🔀 跨领域: +agent-ops, db-cloud` — 面向动态业务数据的实时时序知识图谱（Temporal Knowledge Graph）Agent 记忆引擎，精准追踪“事实何时生效、何时失效”
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 企业业务状态频繁变更（如客户换岗、需求改版、价格调整），需要 Agent 区分历史旧状态与当前最新事实时必用。
+  - 🚫 **禁止退化**: 不要只用纯静态向量库存动态变更的业务事实（会导致过时旧事实与新事实同时被搜出来打架）。
+  - 💻 **快速调用**: `pip install graphiti-core`
+  </details>
 
 #### 🌱 社区创造（Community Skills / MCP / 原生引擎）
 
@@ -2030,8 +2254,22 @@ _覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析�
   - 🚫 **禁止退化**: 不要把带复杂公式的财务 Excel 转成纯 CSV 处理导致公式与多 Sheet 格式全部丢失。
   - 💻 **快速调用**: `uvx excel-mcp-server stdio`
   </details>
+- 📚 **[Zotero MCP](https://github.com/54yyyu/zotero-mcp)** `🌱 社区创造 · @54yyyu` · `★ 6.5k` · `mcp-server` · `🔀 跨领域: +research-pkm` — 最高星 Zotero 文献库 MCP：让 Agent 语义检索个人已收藏论文、批注高亮、元数据与全文段落
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 🛠️ 浏览器自动化、沙箱安全与工程效能 (`dev-infra` · 59 — 🏛️ 官方 39 / 🌱 社区 20)
+  - ✅ **何时使用**: 写学位论文、基金本子或文献综述，需要基于自己已收集精读的 Zotero 文献库做有据可查的引用时必用。
+  - 🚫 **禁止退化**: 不要脱离个人文献库让 LLM 凭印象编造不存在的论文标题、年份或假 DOI。
+  - 💻 **快速调用**: `pip install zotero-mcp-server && zotero-mcp`
+  </details>
+- 📄 **[arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server)** `🌱 社区创造 · @blazickjp` · `★ 3.3k` · `mcp-server` · `🔀 跨领域: +research-pkm` — 支持直接按章节读取论文原始 LaTeX 源码、导出标准 BibTeX 与订阅前沿主题的本地 arXiv MCP
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要精读计算机/物理/数学前沿论文的公式推导、实验表格并提取零错位 BibTeX 引用时首选。
+  - 🚫 **禁止退化**: 不要把双栏带复杂公式的 arXiv PDF 硬转纯文本导致上下标和矩阵结构全毁。
+  - 💻 **快速调用**: `uvx arxiv-mcp-server`
+  </details>
+
+### 🛠️ 浏览器自动化、沙箱安全与工程效能 (`dev-infra` · 69 — 🏛️ 官方 43 / 🌱 社区 26)
 
 _覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码搜索与 AST 语法树重构、现代运行时与性能安全审计。_
 
@@ -2114,7 +2352,7 @@ _覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码
   - 🚫 **禁止退化**: 不要在内存受限的边缘设备或纯 C++ 客户端里强塞完整的 Python + PyTorch 运行时。
   - 💻 **快速调用**: `llama-server -hf Qwen/Qwen2.5-Coder-7B-Instruct-GGUF --port 8080`
   </details>
-- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ 官方出品 · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 跨领域: +data-docs` — 文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ 官方出品 · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 跨领域: +data-docs, research-pkm, office-biz` — 文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要在学术论文、技术文档与出版格式之间执行带目录、脚注和 BibTeX 引文的批量转换时使用。
@@ -2128,7 +2366,7 @@ _覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码
   - 🚫 **禁止退化**: 不要用脆弱的 sleep(5) 硬编码 Selenium 旧脚本，也不要用 curl 尝试抓取重度 JS 渲染的单页应用。
   - 💻 **快速调用**: `npx playwright install chromium && npx playwright test`
   </details>
-- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ 官方出品 · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 跨领域: +data-docs, agent-ops` — 专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ 官方出品 · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 跨领域: +data-docs, agent-ops, growth-life` — 专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要将文档站点、竞品官网或动态页面批量清洗为低噪 Markdown/Schema 数据喂给 Agent 时使用。
@@ -2310,6 +2548,34 @@ _覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码
   - 🚫 **禁止退化**: 不要依赖必须人工点 GUI 按钮、库版本不可锁定的传统 IDE 手动编译嵌入式工程。
   - 💻 **快速调用**: `pip install platformio && pio run -t upload`
   </details>
+- 🕸️ **[Crawl4AI](https://github.com/unclecode/crawl4ai)** `🏛️ 官方出品 · Crawl4AI` · `★ 89.1k` · `framework` · `🔀 跨领域: +data-docs, agent-ops` — 8.9 万 Star 开源 Agent 专用网页抓取与清洗引擎：自动剔除导航广告噪音，输出高信噪比 Markdown 与结构化 JSON（支持自托管与 MCP）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要完全开源免费、本地自托管地批量把动态文档站或网页清洗成干净 LLM 训练/RAG 输入时首选。
+  - 🚫 **禁止退化**: 不要把整页带几百个 `<script>` 和导航栏的原始几百 KB HTML 直接喂进大模型上下文。
+  - 💻 **快速调用**: `pip install -U crawl4ai && crawl4ai-setup`
+  </details>
+- 🧭 **[Browser Use](https://github.com/browser-use/browser-use)** `🏛️ 官方出品 · Browser Use` · `★ 123.7k` · `framework` · `🔀 跨领域: +agent-ops` — 12 万+ Star 自主网页操作 Agent 框架：融合 DOM 交互元素索引与视觉理解，自动完成跨页表单填报、比价与复杂后台操作
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 面对没有开放 API 的老旧后台系统、跨站订票比价或多步动态表单填报，需要自然语言驱动浏览器自动跑通时使用。
+  - 🚫 **禁止退化**: 如果目标平台已有官方稳定 API 或 MCP（如 GitHub/Notion/Stripe），不要舍近求远去跑慢且贵的视觉浏览器点击。
+  - 💻 **快速调用**: `pip install browser-use`
+  </details>
+- 🚀 **[FastMCP](https://github.com/PrefectHQ/fastmcp)** `🏛️ 官方出品 · Prefect` · `★ 29.0k` · `framework` · `🔀 跨领域: +agent-ops` — 近 3 万 Star Python 构建 MCP 服务事实标准框架：几行装饰器代码或一键直接将现有 FastAPI / OpenAPI 接口转为标准 MCP 服务
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把公司内部现成的 REST/FastAPI 微服务快速封装成高可用 MCP 暴露给内部 Agent 时首选。
+  - 🚫 **禁止退化**: 不要从零手写底层 JSON-RPC stdio/SSE 帧解析和 Schema 序列化样板代码。
+  - 💻 **快速调用**: `pip install fastmcp`
+  </details>
+- 🤗 **[smolagents (CodeAgent)](https://github.com/huggingface/smolagents)** `🏛️ 官方出品 · Hugging Face` · `★ 30.9k` · `library` · `🔀 跨领域: +agent-ops` — Hugging Face 极简主义 `CodeAgent` 核心库（核心代码仅约千行）：让 Agent 直接生成并沙箱执行 Python 代码动作，比传统多次 JSON Tool Call 省步数且更强
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 多步计算、循环批处理或开源模型工具调用场景，希望一次性用一段沙箱 Python 代码替代十几次繁琐 JSON 往返调用时使用。
+  - 🚫 **禁止退化**: 不要让 Agent 为了循环处理 20 条记录傻傻发起 20 轮串行 JSON Tool Call 耗光延迟与上下文。
+  - 💻 **快速调用**: `pip install smolagents`
+  </details>
 
 #### 🌱 社区创造（Community Skills / MCP / 原生引擎）
 
@@ -2453,8 +2719,50 @@ _覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码
   - 🚫 **禁止退化**: 不要让 Agent 在生产集群随意执行破坏性 `kubectl delete` 而不先做只读事件与日志排查。
   - 💻 **快速调用**: `npx -y mcp-server-kubernetes`
   </details>
+- 🔥 **[Matt Pocock Engineering Skills (Grill Me / Handoff)](https://github.com/mattpocock/skills)** `🌱 社区创造 · Matt Pocock` · `★ 349.9k` · `skill` · `🔀 跨领域: +agent-ops` — 34.9 万 Star 顶流工程师技能集：内置写代码前强制追问澄清边界的 `grill-me` 与长会话无损交接 `handoff`
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 💼 办公自动化、知识协作与商业运营 (`office-biz` · 25 — 🏛️ 官方 21 / 🌱 社区 4)
+  - ✅ **何时使用**: 开启复杂新特性或架构重构前，防止编码 Agent 一上来就自以为是闷头写错几千行代码时必装。
+  - 🚫 **禁止退化**: 不要在需求边界模糊时直接放任 Agent 盲猜数据结构并一次性糊出整坨难以返工的代码。
+  - 💻 **快速调用**: `npx skills@latest add mattpocock/skills`
+  </details>
+- 🦸 **[Superpowers Workflow Skills](https://github.com/obra/superpowers)** `🌱 社区创造 · Jesse Vincent (@obra)` · `★ 339.3k` · `skill` · `🔀 跨领域: +agent-ops` — 33.9 万 Star 完整软件工程方法论技能包：强制执行“设计拆解→Git Worktree→逐任务子 Agent→TDD→代码审查”
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 跨多模块、耗时数小时的中大型研发任务，需要让 Agent 全程不跑偏、每步都有单测兜底时首选。
+  - 🚫 **禁止退化**: 不要在单次超长上下文里让同一个 Agent 边想边改十几个模块而没有任何阶段性计划与测试门禁。
+  - 💻 **快速调用**: `npx skills add obra/superpowers`
+  </details>
+- 🧭 **[Karpathy Coding Guardrails](https://github.com/multica-ai/andrej-karpathy-skills)** `🌱 社区创造 · Multica / Karpathy-inspired` · `★ 241.6k` · `skill` · `🔀 跨领域: +agent-ops` — 24 万+ Star 编码行为铁律：专门根治 LLM 悄悄假设、过度抽象、顺手乱改无关代码（Drive-by Edits）与无效膨胀
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 维护存量成熟代码库、修线上 Bug 或要求提交极小干净 Diff 时作为全局默认纪律注入。
+  - 🚫 **禁止退化**: 不要容忍 Agent 为了修一个 5 行 Bug 顺手把整个文件格式化一遍并塞进三个没人要的抽象基类。
+  - 💻 **快速调用**: `npx skills add multica-ai/andrej-karpathy-skills`
+  </details>
+- 🪨 **[Caveman Token-Saver Skill & Proxy](https://github.com/JuliusBrussee/caveman)** `🌱 社区创造 · @JuliusBrussee` · `★ 127.1k` · `skill` · `🔀 跨领域: +agent-ops` — 12.7 万 Star 极简高密度输出技能与本地代理：在不降准确率的前提下砍掉寒暄废话与冗余工具输出，单任务省费 ~21%
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 高频重度使用 Claude Code / Codex 且希望响应更快、废话清零、API 账单显著下降时启用。
+  - 🚫 **禁止退化**: 不要为每轮几百字的客套废话和未裁剪的冗长命令回显白白支付昂贵的上下文 Token。
+  - 💻 **快速调用**: `npx skills add JuliusBrussee/caveman -g`
+  </details>
+- 📐 **[Addy Osmani Production Engineering Skills](https://github.com/addyosmani/agent-skills)** `🌱 社区创造 · Addy Osmani` · `★ 125.3k` · `skill` · `🔀 跨领域: +agent-ops, web-av` — Google 工程负责人 Addy Osmani 开源的 26 项生产级研发技能包（覆盖 `/spec`、`/plan`、`/build`、`/test`、`/review`、`/ship`）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把资深工程师的规格先行（Spec-Driven）、无障碍检查、性能预算与上线清单标准化赋能给团队 Agent 时使用。
+  - 🚫 **禁止退化**: 不要跳过技术规格文档（Spec）直接让团队成员各自用零散提示词拼生产系统。
+  - 💻 **快速调用**: `npx skills add addyosmani/agent-skills`
+  </details>
+- 🗜️ **[Context Mode](https://github.com/mksglu/context-mode)** `🌱 社区创造 · @mksglu` · `★ 41.9k` · `cli` · `🔀 跨领域: +agent-ops` — 将庞大的终端/测试/抓包工具输出隔离在本地 SQLite FTS5 沙箱中按需检索，为编码 Agent 节省高达 99% 工具上下文占用
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 跑全量测试套件、分析几万行构建报错或抓取大 JSON 响应导致 Agent 两三轮就触发上下文压缩失忆时必装。
+  - 🚫 **禁止退化**: 不要把几万行 `pytest` / `cargo build` 原始日志整坨直接塞进主对话上下文。
+  - 💻 **快速调用**: `npm i -g context-mode`
+  </details>
+
+### 💼 办公自动化、知识协作与商业运营 (`office-biz` · 42 — 🏛️ 官方 34 / 🌱 社区 8)
 
 _覆盖 2026 真实职场高频 Agent 场景：Notion/Slack/Google Workspace/Jira/Excel 办公自动化、Stripe 账单、CRM、BI 看板与 n8n 工作流。_
 
@@ -2481,21 +2789,28 @@ _覆盖 2026 真实职场高频 Agent 场景：Notion/Slack/Google Workspace/Jir
   - 🚫 **禁止退化**: 不要在百万行以上数据清洗中使用 Pandas 逐行 apply(lambda) 导致单核阻塞数十分钟。
   - 💻 **快速调用**: `uv add polars`
   </details>
-- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ 官方出品 · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 跨领域: +data-docs, agent-ops` — IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ 官方出品 · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 跨领域: +data-docs, agent-ops, research-pkm` — IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要解析含复杂跨页表格、公式、多栏排版的论文/财报/合同 PDF 喂给 Agent 或 RAG 管线时使用。
   - 🚫 **禁止退化**: 不要用仅抽纯文本流的简单库（如老旧 pypdf 裸提取）把多栏排版和财务报表搅成乱序字符流。
   - 💻 **快速调用**: `docling report.pdf --to md`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ 官方出品 · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 跨领域: +data-docs, web-av, design-creative` — Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ 官方出品 · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 跨领域: +data-docs, web-av, design-creative, research-pkm` — Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。
   - 🚫 **禁止退化**: 不要在无复杂宏包历史包袱的新报告里硬写动辄数千行脆弱的 LaTeX 报错样板或低质 HTML 打印截图。
   - 💻 **快速调用**: `typst compile report.typ report.pdf`
   </details>
-- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ 官方出品 · n8n` · `★ 214.4k` · `platform` · `🔀 跨领域: +agent-ops` — 支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ 官方出品 · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 跨领域: +data-docs, dev-infra, research-pkm` — 文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在学术论文、技术文档与出版格式之间执行带目录、脚注和 BibTeX 引文的批量转换时使用。
+  - 🚫 **禁止退化**: 不要手写正则替换脚本去把 Markdown 强行转成 DOCX 或 LaTeX 导致嵌套列表与转义符全乱。
+  - 💻 **快速调用**: `pandoc report.md -o report.docx --toc --citeproc`
+  </details>
+- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ 官方出品 · n8n` · `★ 214.4k` · `platform` · `🔀 跨领域: +agent-ops, growth-life` — 支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要把邮件、Slack、Notion、CRM、数据库与 AI 摘要串成可观测的定时或事件触发自动化流程时使用。
@@ -2509,7 +2824,7 @@ _覆盖 2026 真实职场高频 Agent 场景：Notion/Slack/Google Workspace/Jir
   - 🚫 **禁止退化**: 不要靠模型过时的训练记忆盲写高频迭代框架的 API 或让它去网页乱搜过时博客。
   - 💻 **快速调用**: `npx -y @upstash/context7-mcp`
   </details>
-- 🤝 **[Twenty CRM](https://github.com/twentyhq/twenty)** `🏛️ 官方出品 · Twenty` · `★ 62.3k` · `platform` — 面向 AI 时代设计的开源现代化 CRM（Salesforce 开源替代），提供完整 GraphQL/REST API
+- 🤝 **[Twenty CRM](https://github.com/twentyhq/twenty)** `🏛️ 官方出品 · Twenty` · `★ 62.3k` · `platform` · `🔀 跨领域: +growth-life` — 面向 AI 时代设计的开源现代化 CRM（Salesforce 开源替代），提供完整 GraphQL/REST API
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要自托管客户关系管理、销售漏斗跟踪，并让 Agent 通过 API 自动同步线索与跟进记录时使用。
@@ -2544,7 +2859,7 @@ _覆盖 2026 真实职场高频 Agent 场景：Notion/Slack/Google Workspace/Jir
   - 🚫 **禁止退化**: 不要为每个办公 SaaS 分别维护一套鉴权与胶水微服务。
   - 💻 **快速调用**: `docker run -d -p 8080:80 activepieces/activepieces:latest`
   </details>
-- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ 官方出品 · Exa` · `★ 5.3k` · `mcp-server` · `🔀 跨领域: +agent-ops, data-docs` — 面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ 官方出品 · Exa` · `★ 5.3k` · `mcp-server` · `🔀 跨领域: +agent-ops, data-docs, research-pkm, growth-life` — 面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。
@@ -2558,14 +2873,14 @@ _覆盖 2026 真实职场高频 Agent 场景：Notion/Slack/Google Workspace/Jir
   - 🚫 **禁止退化**: 不要手工导出 Markdown 再传给 Agent 或手写复杂的 Notion Block 嵌套 JSON。
   - 💻 **快速调用**: `npx -y @notionhq/notion-mcp-server`
   </details>
-- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ 官方出品 · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 跨领域: +agent-ops, data-docs` — 面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ 官方出品 · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 跨领域: +agent-ops, data-docs, research-pkm, growth-life` — 面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。
   - 🚫 **禁止退化**: 不要用脆弱的正则 HTML 解析器去硬抠现代动态网站的文字内容。
   - 💻 **快速调用**: `npx -y tavily-mcp@latest`
   </details>
-- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ 官方出品 · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 跨领域: +db-cloud` — Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款
+- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ 官方出品 · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 跨领域: +db-cloud, growth-life` — Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: SaaS 运营、财务对账或 AI 客服需要查订单、开具发票、管理订阅或创建收款链接时使用。
@@ -2607,6 +2922,90 @@ _覆盖 2026 真实职场高频 Agent 场景：Notion/Slack/Google Workspace/Jir
   - 🚫 **禁止退化**: 不要在 Word/PPT 里手动拖拽几十个箭头框画流程图导致每次改需求都要重画。
   - 💻 **快速调用**: `npx -p @mermaid-js/mermaid-cli mmdc -i diagram.mmd -o diagram.svg`
   </details>
+- 🌐 **[PDFMathTranslate (pdf2zh)](https://github.com/PDFMathTranslate/PDFMathTranslate)** `🏛️ 官方出品 · PDFMathTranslate` · `★ 39.1k` · `cli` · `🔀 跨领域: +research-pkm, data-docs` — 完整保留双栏排版、数学公式、图表与目录书签的科研论文 PDF 双语对照翻译 CLI 与 MCP
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把英文双栏学术论文或技术手册翻译为排版丝毫不乱的中英对照/纯中文 PDF 时首选。
+  - 🚫 **禁止退化**: 不要先把论文 PDF 抽成纯文本翻译再塞回新文档导致所有数学公式与配图位置彻底崩坏。
+  - 💻 **快速调用**: `pip install pdf2zh && pdf2zh paper.pdf`
+  </details>
+- 🕷️ **[Apify Official MCP](https://github.com/apify/apify-mcp-server)** `🏛️ 官方出品 · Apify` · `★ 21.2k` · `mcp-server` · `🔀 跨领域: +growth-life, data-docs` — Apify 官方 MCP：一键调用数千个现成云端 Actor 抓取电商商品评论、社媒动态、Google Maps 商家与 SERP 数据
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 做选品竞品监控、社媒爆款选题分析、本地商户线索挖掘或跨平台评价采集时首选。
+  - 🚫 **禁止退化**: 不要从零手写针对强反爬电商/社媒平台的代理池、验证码与 DOM 解析脚本。
+  - 💻 **快速调用**: `npx -y @apify/actors-mcp-server`
+  </details>
+- 📊 **[Google Analytics Official MCP](https://github.com/googleanalytics/google-analytics-mcp)** `🏛️ 官方出品 · Google Analytics` · `★ 4.0k` · `mcp-server` · `🔀 跨领域: +growth-life` — Google 官方 Google Analytics 4 (GA4) MCP：让 Agent 直接查询真实站点流量、转化漏斗、留存与实时访客
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 复盘网站增长、定位掉量落地页、对比渠道获客 ROI 或生成每周真实流量分析报告时必用。
+  - 🚫 **禁止退化**: 不要手动从 GA4 后台导出一堆残缺 CSV 再喂给模型猜流量下跌原因。
+  - 💻 **快速调用**: `pipx run analytics-mcp`
+  </details>
+- 📣 **[Postiz](https://github.com/gitroomhq/postiz-app)** `🏛️ 官方出品 · Gitroom` · `★ 43.9k` · `platform` · `🔀 跨领域: +growth-life` — 原生面向 AI Agent 设计的开源全渠道社媒排期、多平台分发与互动数据追踪平台（X/LinkedIn/小红书/IG/YT）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 独立开发者或营销团队需要让 Agent 自动把更新日志/长文拆成多平台帖子并定时排期发布时使用。
+  - 🚫 **禁止退化**: 不要用高封号风险的浏览器模拟点击脚本去批量登录各家社媒发帖。
+  - 💻 **快速调用**: `docker compose up -d # https://github.com/gitroomhq/postiz-app`
+  </details>
+- ✉️ **[Resend Official Email MCP](https://github.com/resend/resend-mcp)** `🏛️ 官方出品 · Resend` · `★ 592` · `mcp-server` · `🔀 跨领域: +growth-life` — Resend 官方邮件 MCP：支持高送达率发送 HTML/纯文本邮件、管理受众列表、域名校验与退信状态追踪
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Agent 发送带精美排版的通知邮件、客户跟进信或管理产品订阅列表时使用。
+  - 🚫 **禁止退化**: 不要在代码里硬写裸 SMTP 账号密码群发邮件导致直接进垃圾箱。
+  - 💻 **快速调用**: `claude mcp add --transport http resend https://mcp.resend.com/mcp`
+  </details>
+- 🖋️ **[Documenso](https://github.com/documenso/documenso)** `🏛️ 官方出品 · Documenso` · `★ 16.1k` · `platform` · `🔀 跨领域: +growth-life` — 开源可编程电子合同签署平台（DocuSign 开源替代），提供完整 REST API 与签署完成 Webhook
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 销售成交、人事入职或供应商采购流程需要 Agent 自动填充合同模板并发起具有法律效力的电子签署时使用。
+  - 🚫 **禁止退化**: 不要只把一张手写签名透明 PNG 直接贴到 PDF 上冒充合规电子签名（无数字证书与审计链）。
+  - 💻 **快速调用**: `https://github.com/documenso/documenso`
+  </details>
+- 🏛️ **[Anthropic Official Skills Suite](https://github.com/anthropics/skills)** `🏛️ 官方出品 · Anthropic` · `★ 208.8k` · `skill` · `🔀 跨领域: +agent-ops, design-creative` — Anthropic 官方 20 万+ Star 标杆技能仓库：涵盖专业级 `.docx`/`.pptx`/`.xlsx`/`.pdf` 文档工艺、去 AI 感前端设计与 MCP 构建规范
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要产出商业级排版 Word/PPT/Excel 文档、摆脱紫渐变塑料感网页或按最佳实践开发新 MCP 服务时必参考。
+  - 🚫 **禁止退化**: 不要用简陋的纯文本拼凑充当正式商务文档，也不要默认生成千篇一律的紫蓝渐变 AI 模板网页。
+  - 💻 **快速调用**: `npx skills add anthropics/skills`
+  </details>
+- 📘 **[python-docx](https://github.com/python-openxml/python-docx)** `🏛️ 官方出品 · python-openxml` · `★ 5.8k` · `library` · `🔀 跨领域: +data-docs` — Python 生成与精细修改原生 Microsoft Word（`.docx`）文档的行业标准库（样式树、页眉页脚、分节符与表格格式）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 客户或法务要求交付可编辑、带标准字号行距、页眉页脚与多级标题样式的原生 `.docx` 正式文档时必用。
+  - 🚫 **禁止退化**: 不要把 Markdown 粗暴改后缀或用简陋 HTML 转 Word 导致表格边框、字体与分页全部变形。
+  - 💻 **快速调用**: `pip install python-docx`
+  </details>
+- 📙 **[python-pptx](https://github.com/scanny/python-pptx)** `🏛️ 官方出品 · Steve Canny` · `★ 3.6k` · `library` · `🔀 跨领域: +design-creative` — Python 构建与编辑原生 PowerPoint（`.pptx`）演示文稿的底层标准库（支持母版占位符、原生可编辑图表与精准坐标排版）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要按企业母版批量生成可由业务人员在 PowerPoint 中继续编辑文字和图表的 `.pptx` 汇报材料时必用。
+  - 🚫 **禁止退化**: 不要把整页幻灯片渲染成一张死图片塞进 PPT 导致用户连一个错别字和图表数字都改不了。
+  - 💻 **快速调用**: `pip install python-pptx`
+  </details>
+- 🖥️ **[Slidev](https://github.com/slidevjs/slidev)** `🏛️ 官方出品 · Slidev` · `★ 49.9k` · `framework` · `🔀 跨领域: +web-av, design-creative` — 近 5 万 Star 开发者首选演示框架：用纯 Markdown + Vue 组件编写技术分享幻灯片，支持代码高亮演练与一键导出 PDF/PPTX
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 做技术大会演讲、架构评审、代码演练（Magic Move 动画）或在线交互式分享幻灯片时首选。
+  - 🚫 **禁止退化**: 不要在传统 PPT 里截图贴模糊的代码块导致改一行代码就要重新截十几张图。
+  - 💻 **快速调用**: `npm init slidev@latest`
+  </details>
+- ⚡ **[Marp CLI](https://github.com/marp-team/marp-cli)** `🏛️ 官方出品 · Marp Team` · `★ 4.0k` · `cli` · `🔀 跨领域: +data-docs` — 一条命令把干净的 Markdown 极速无头编译为 `.pptx`、`.pdf` 或 `.html` 幻灯片的轻量官方 CLI
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要 Agent 在 CI 或命令行中以最少 Token 成本秒级把结构化 Markdown 提纲转成干净幻灯片讲稿时首选。
+  - 🚫 **禁止退化**: 不要为了出一份简洁清晰的内部技术简报去手写几百行繁琐的坐标定位脚本。
+  - 💻 **快速调用**: `npx @marp-team/marp-cli@latest deck.md --pptx -o deck.pptx`
+  </details>
+- 👁️ **[PaddleOCR (PP-StructureV3)](https://github.com/PaddlePaddle/PaddleOCR)** `🏛️ 官方出品 · PaddlePaddle` · `★ 94.6k` · `library` · `🔀 跨领域: +data-docs` — 9.4 万 Star 工业级多语种 OCR 与文档结构化工具包：专精中英混排扫描件、发票印章、倾斜拍照票据与复杂无线表格还原
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 遇到手机歪拍的报销发票、盖红章的扫描合同、老旧模糊中文扫描 PDF 或跨页复杂表格提取时必用。
+  - 🚫 **禁止退化**: 不要拿 `pypdf` 硬读纯图片扫描件（结果为空），也不要用英文弱 OCR 硬啃盖章中文财务票据。
+  - 💻 **快速调用**: `pip install paddleocr && paddleocr --image_dir invoice.jpg`
+  </details>
 
 #### 🌱 社区创造（Community Skills / MCP / 原生引擎）
 
@@ -2638,8 +3037,36 @@ _覆盖 2026 真实职场高频 Agent 场景：Notion/Slack/Google Workspace/Jir
   - 🚫 **禁止退化**: 不要靠人工翻几百条聊天记录整理项目进度或手写 Webhook 仅支持单向推送。
   - 💻 **快速调用**: `npx -y slack-mcp-server@latest`
   </details>
+- 💎 **[Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian)** `🌱 社区创造 · @MarkusPfundstein` · `★ 4.6k` · `mcp-server` · `🔀 跨领域: +research-pkm` — 最高星 Obsidian 本地知识库 MCP：全文搜索、读取双向链接笔记并安全追加/整理个人 Markdown 卡片
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 📈 量化金融、财报投研与科学计算 (`quant-science` · 18 — 🏛️ 官方 16 / 🌱 社区 2)
+  - ✅ **何时使用**: 个人研究笔记、读书卡片或项目沉淀在本地 Obsidian 库，需要 Agent 结合历史笔记回答或归档新洞见时使用。
+  - 🚫 **禁止退化**: 不要每次问答都手动去笔记库翻找几个 `.md` 文件复制粘贴到对话框。
+  - 💻 **快速调用**: `uvx mcp-obsidian`
+  </details>
+- ✍️ **[Humanizer Skill](https://github.com/blader/humanizer)** `🌱 社区创造 · @blader` · `★ 81.6k` · `skill` · `🔀 跨领域: +growth-life` — 8 万+ Star 顶流去 AI 腔写作润色技能：系统性消除大模型高频套话、破折号泛滥、假排比与空洞总结
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 起草技术博客、公众号长文、产品发布信、对外邮件或商业文案，要求读起来自然真实没有“AI 八股味”时必配。
+  - 🚫 **禁止退化**: 不要直接发布满篇“总而言之/不仅…而且…/赋能生态/至关重要”的一眼假大模型原生腔调。
+  - 💻 **快速调用**: `npx skills add blader/humanizer`
+  </details>
+- 🟢 **[GOWA WhatsApp REST & MCP](https://github.com/aldinokemal/go-whatsapp-web-multidevice)** `🌱 社区创造 · @aldinokemal` · `★ 5.2k` · `mcp-server` · `🔀 跨领域: +growth-life` — 基于 Go 语言构建的高性能多设备 WhatsApp REST API、Webhook 与原生 MCP 服务
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 出海电商客服、私域通知或个人助理需要连接 WhatsApp 收发消息、媒体与对接工单系统时使用。
+  - 🚫 **禁止退化**: 不要用吃几百 MB 内存且极易掉线的重型 Selenium 脚本维护 WhatsApp 长连接。
+  - 💻 **快速调用**: `claude mcp add --transport http gowa http://localhost:3000/mcp`
+  </details>
+- 🎞️ **[PPTAgent](https://github.com/icip-cas/PPTAgent)** `🌱 社区创造 · ICIP-CAS` · `★ 5.3k` · `framework` · `🔀 跨领域: +design-creative, agent-ops` — 带视觉布局自检与反思修正（Reflective Generation）的两阶段演示文稿生成 Agent 框架（长文档→结构化高质量 `.pptx`）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把几十页研究报告、论文或项目方案自动提炼大纲、匹配参考母版并做视觉溢出自检生成 PPT 时使用。
+  - 🚫 **禁止退化**: 不要一页幻灯片硬塞 800 字密密麻麻的项目符号且不做任何文本框溢出视觉检查。
+  - 💻 **快速调用**: `https://github.com/icip-cas/PPTAgent`
+  </details>
+
+### 📈 量化金融、财报投研与科学计算 (`quant-science` · 20 — 🏛️ 官方 18 / 🌱 社区 2)
 
 _覆盖 SEC EDGAR 官方 10-K/XBRL 财报解析、多源行情（OpenBB/CCXT/yfinance）、无未来函数量化回测、运筹优化（OR-Tools）与科学计算。_
 
@@ -2757,6 +3184,20 @@ _覆盖 SEC EDGAR 官方 10-K/XBRL 财报解析、多源行情（OpenBB/CCXT/yfi
   - 🚫 **禁止退化**: 不要用偏视觉特效的游戏物理引擎替代需要精确接触力矩与关节约束的机器人控制仿真。
   - 💻 **快速调用**: `pip install mujoco`
   </details>
+- 🧬 **[BioMCP](https://github.com/genomoncology/biomcp)** `🏛️ 官方出品 · GenomOncology` · `★ 694` · `mcp-server` · `🔀 跨领域: +research-pkm` — 生物医学权威证据检索 MCP：直连 PubMed、ClinicalTrials.gov 临床试验与基因变异数据库
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 生信与医学科研场景需要查询真实临床试验注册号（NCT）、靶点变异证据与同行评审文献时使用。
+  - 🚫 **禁止退化**: 不要让通用大模型在没有实时权威数据库检索的情况下猜测临床试验状态或基因变异致病性。
+  - 💻 **快速调用**: `pip install biomcp-cli && biomcp run`
+  </details>
+- 🦠 **[Biopython](https://github.com/biopython/biopython)** `🏛️ 官方出品 · Biopython` · `★ 5.3k` · `library` · `🔀 跨领域: +research-pkm` — 计算生物学与生物信息学官方标准 Python 库：FASTA/GenBank 序列解析、比对、PDB 结构与 NCBI Entrez
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 处理 DNA/RNA/蛋白质序列文件、三维大分子结构计算或程序化访问 NCBI 生物数据库时必用。
+  - 🚫 **禁止退化**: 不要用粗糙的字符串切片自己写反向互补链、密码子翻译或复杂的 GenBank 格式解析器。
+  - 💻 **快速调用**: `pip install biopython`
+  </details>
 
 #### 🌱 社区创造（Community Skills / MCP / 原生引擎）
 
@@ -2862,7 +3303,7 @@ _覆盖跨端移动应用（Expo/Flutter/Capacitor）、超轻量桌面端（Tau
   - 💻 **快速调用**: `npx -y xcodebuildmcp@latest`
   </details>
 
-### ☁️ 数据库、后端与云基础设施 (`db-cloud` · 21 — 🏛️ 官方 20 / 🌱 社区 1)
+### ☁️ 数据库、后端与云基础设施 (`db-cloud` · 24 — 🏛️ 官方 23 / 🌱 社区 1)
 
 _覆盖 Postgres 慢查询调优、无服务器分支安全迁移（Neon/Supabase）、ClickHouse/Redis/Prisma/dbt 与 AWS/Cloudflare/K8s/Terraform 云基础设施。_
 
@@ -2896,7 +3337,7 @@ _覆盖 Postgres 慢查询调优、无服务器分支安全迁移（Neon/Supabas
   - 🚫 **禁止退化**: 不要每次业务要看周报趋势都让 Agent 临时手写静态 HTML 图表或手动导出 CSV。
   - 💻 **快速调用**: `docker run -d -p 3000:3000 metabase/metabase`
   </details>
-- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ 官方出品 · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 跨领域: +office-biz` — Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款
+- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ 官方出品 · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 跨领域: +office-biz, growth-life` — Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: SaaS 运营、财务对账或 AI 客服需要查订单、开具发票、管理订阅或创建收款链接时使用。
@@ -3008,6 +3449,27 @@ _覆盖 Postgres 慢查询调优、无服务器分支安全迁移（Neon/Supabas
   - 🚫 **禁止退化**: 不要等基础设施上线云端后才靠事后安全告警发现公网暴露配置错误。
   - 💻 **快速调用**: `pip install checkov && checkov -d .`
   </details>
+- 🧬 **[Mem0](https://github.com/mem0ai/mem0)** `🏛️ 官方出品 · Mem0` · `★ 70.6k` · `framework` · `🔀 跨领域: +agent-ops` — 7 万+ Star 通用 AI Agent 记忆层基础设施：自动从对话中提炼、去重、更新并检索用户级/会话级/组织级长期记忆
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 构建面向多用户的 AI 客服、私人助理或个性化产品，需要开箱即用的偏好记忆更新与冲突消解机制时首选。
+  - 🚫 **禁止退化**: 不要把用户过去一百轮原始历史聊天记录不加提炼地每次全量塞进 System Prompt。
+  - 💻 **快速调用**: `pip install mem0ai`
+  </details>
+- 🕸️ **[Graphiti (Temporal Knowledge Graph)](https://github.com/getzep/graphiti)** `🏛️ 官方出品 · Zep` · `★ 33.6k` · `framework` · `🔀 跨领域: +agent-ops, data-docs` — 面向动态业务数据的实时时序知识图谱（Temporal Knowledge Graph）Agent 记忆引擎，精准追踪“事实何时生效、何时失效”
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 企业业务状态频繁变更（如客户换岗、需求改版、价格调整），需要 Agent 区分历史旧状态与当前最新事实时必用。
+  - 🚫 **禁止退化**: 不要只用纯静态向量库存动态变更的业务事实（会导致过时旧事实与新事实同时被搜出来打架）。
+  - 💻 **快速调用**: `pip install graphiti-core`
+  </details>
+- 🔀 **[LiteLLM AI Gateway](https://github.com/BerriAI/litellm)** `🏛️ 官方出品 · BerriAI` · `★ 65.2k` · `platform` · `🔀 跨领域: +agent-ops` — 6.5 万 Star 统一 AI 模型网关与 SDK：一套接口无缝路由 100+ 大模型，内置故障自动切流（Fallback）、团队预算限额与成本审计
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 生产级 Agent 系统需要多模型混用（主力大模型 + 便宜小模型路由）、防单一厂商宕机以及严格按用户控制 Token 预算时必配。
+  - 🚫 **禁止退化**: 不要在几十个业务文件里散落硬编码三四家不同模型厂商各不兼容的 SDK 与重试逻辑。
+  - 💻 **快速调用**: `pip install 'litellm[proxy]' && litellm --port 4000`
+  </details>
 
 #### 🌱 社区创造（Community Skills / MCP / 原生引擎）
 
@@ -3019,7 +3481,7 @@ _覆盖 Postgres 慢查询调优、无服务器分支安全迁移（Neon/Supabas
   - 💻 **快速调用**: `npx -y mcp-server-kubernetes`
   </details>
 
-### 🎨 视觉设计、生图与图表创作 (`design-creative` · 11 — 🏛️ 官方 10 / 🌱 社区 1)
+### 🎨 视觉设计、生图与图表创作 (`design-creative` · 17 — 🏛️ 官方 14 / 🌱 社区 3)
 
 _覆盖 Figma 设计稿像素级还原 MCP、本地节点式生图（ComfyUI）、一键批量抠图（Rembg）、矢量瘦身（SVGO）与代码化架构图。_
 
@@ -3039,7 +3501,7 @@ _覆盖 Figma 设计稿像素级还原 MCP、本地节点式生图（ComfyUI）�
   - 🚫 **禁止退化**: 不要在 Node.js 服务端用纯 JS 像素解码库或浏览器 Canvas 模拟来处理高并发图片缩放。
   - 💻 **快速调用**: `npm install sharp`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ 官方出品 · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 跨领域: +data-docs, web-av, office-biz` — Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ 官方出品 · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 跨领域: +data-docs, web-av, office-biz, research-pkm` — Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书
   <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
   - ✅ **何时使用**: 需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。
@@ -3095,6 +3557,34 @@ _覆盖 Figma 设计稿像素级还原 MCP、本地节点式生图（ComfyUI）�
   - 🚫 **禁止退化**: 不要用几 MB 的大体积视频/GIF 或无法响应交互状态的笨重帧动画做 UI 微交互。
   - 💻 **快速调用**: `npm install @rive-app/canvas`
   </details>
+- 🏛️ **[Anthropic Official Skills Suite](https://github.com/anthropics/skills)** `🏛️ 官方出品 · Anthropic` · `★ 208.8k` · `skill` · `🔀 跨领域: +agent-ops, office-biz` — Anthropic 官方 20 万+ Star 标杆技能仓库：涵盖专业级 `.docx`/`.pptx`/`.xlsx`/`.pdf` 文档工艺、去 AI 感前端设计与 MCP 构建规范
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要产出商业级排版 Word/PPT/Excel 文档、摆脱紫渐变塑料感网页或按最佳实践开发新 MCP 服务时必参考。
+  - 🚫 **禁止退化**: 不要用简陋的纯文本拼凑充当正式商务文档，也不要默认生成千篇一律的紫蓝渐变 AI 模板网页。
+  - 💻 **快速调用**: `npx skills add anthropics/skills`
+  </details>
+- ▲ **[Vercel Official React & Design Skills](https://github.com/vercel-labs/agent-skills)** `🏛️ 官方出品 · Vercel Labs` · `★ 36.0k` · `skill` · `🔀 跨领域: +web-av` — Vercel 官方前端技能集：浓缩 70+ 条 React/Next.js 性能铁律（消除瀑布流请求/重渲染）、组件组合模式与 Web 交互无障碍规范
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 开发或重构 React / Next.js 生产应用、审查前端性能瓶颈与交互无障碍（a11y）合规性时必装。
+  - 🚫 **禁止退化**: 不要在 React 组件里写满串行 `await` 请求瀑布流或堆砌十几个布尔属性（Boolean Prop Sprawl）。
+  - 💻 **快速调用**: `npx skills add vercel-labs/agent-skills`
+  </details>
+- 📙 **[python-pptx](https://github.com/scanny/python-pptx)** `🏛️ 官方出品 · Steve Canny` · `★ 3.6k` · `library` · `🔀 跨领域: +office-biz` — Python 构建与编辑原生 PowerPoint（`.pptx`）演示文稿的底层标准库（支持母版占位符、原生可编辑图表与精准坐标排版）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要按企业母版批量生成可由业务人员在 PowerPoint 中继续编辑文字和图表的 `.pptx` 汇报材料时必用。
+  - 🚫 **禁止退化**: 不要把整页幻灯片渲染成一张死图片塞进 PPT 导致用户连一个错别字和图表数字都改不了。
+  - 💻 **快速调用**: `pip install python-pptx`
+  </details>
+- 🖥️ **[Slidev](https://github.com/slidevjs/slidev)** `🏛️ 官方出品 · Slidev` · `★ 49.9k` · `framework` · `🔀 跨领域: +office-biz, web-av` — 近 5 万 Star 开发者首选演示框架：用纯 Markdown + Vue 组件编写技术分享幻灯片，支持代码高亮演练与一键导出 PDF/PPTX
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 做技术大会演讲、架构评审、代码演练（Magic Move 动画）或在线交互式分享幻灯片时首选。
+  - 🚫 **禁止退化**: 不要在传统 PPT 里截图贴模糊的代码块导致改一行代码就要重新截十几张图。
+  - 💻 **快速调用**: `npm init slidev@latest`
+  </details>
 
 #### 🌱 社区创造（Community Skills / MCP / 原生引擎）
 
@@ -3105,8 +3595,22 @@ _覆盖 Figma 设计稿像素级还原 MCP、本地节点式生图（ComfyUI）�
   - 🚫 **禁止退化**: 不要只贴一张模糊的设计稿截图让编码 Agent 靠猜去写像素级还原页面。
   - 💻 **快速调用**: `npx -y figma-developer-mcp --figma-api-key=YOUR_KEY --stdio`
   </details>
+- ✨ **[UI/UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** `🌱 社区创造 · NextLevelBuilder` · `★ 164.7k` · `skill` · `🔀 跨领域: +web-av` — 16 万+ Star 跨平台专业 UI/UX 设计智能技能：内置行业配色体系、字体排印层级、组件状态规范与反 AI 模板感审查
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 🔒 安全审计、压测与质量门禁 (`sec-qa` · 12 — 🏛️ 官方 12 / 🌱 社区 0)
+  - ✅ **何时使用**: 从零生成 SaaS 后台、移动端界面、着陆页或数据看板，且没有现成设计师出 Figma 稿时必配。
+  - 🚫 **禁止退化**: 不要让编码 Agent 自由发挥写出配色刺眼、间距混乱、满屏发光紫框的廉价感界面。
+  - 💻 **快速调用**: `npx skills add nextlevelbuilder/ui-ux-pro-max-skill`
+  </details>
+- 🎞️ **[PPTAgent](https://github.com/icip-cas/PPTAgent)** `🌱 社区创造 · ICIP-CAS` · `★ 5.3k` · `framework` · `🔀 跨领域: +office-biz, agent-ops` — 带视觉布局自检与反思修正（Reflective Generation）的两阶段演示文稿生成 Agent 框架（长文档→结构化高质量 `.pptx`）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把几十页研究报告、论文或项目方案自动提炼大纲、匹配参考母版并做视觉溢出自检生成 PPT 时使用。
+  - 🚫 **禁止退化**: 不要一页幻灯片硬塞 800 字密密麻麻的项目符号且不做任何文本框溢出视觉检查。
+  - 💻 **快速调用**: `https://github.com/icip-cas/PPTAgent`
+  </details>
+
+### 🔒 安全审计、压测与质量门禁 (`sec-qa` · 14 — 🏛️ 官方 14 / 🌱 社区 0)
 
 _覆盖静态安全审计（Semgrep）、防密钥泄漏（Gitleaks）、容器与 IaC 漏洞扫描（Trivy/Checkov/Grype）及高并发压测门禁（k6/Locust）。_
 
@@ -3196,8 +3700,22 @@ _覆盖静态安全审计（Semgrep）、防密钥泄漏（Gitleaks）、容器�
   - 🚫 **禁止退化**: 不要在没有物理开发板连接时靠肉眼“脑内运行”中断与引脚时序代码。
   - 💻 **快速调用**: `wokwi-cli --timeout 10000 --expect-text 'READY' .`
   </details>
+- 🛡️ **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `🏛️ 官方出品 · Trail of Bits` · `★ 9.0k` · `skill` · `🔀 跨领域: +agent-ops` — 顶级安全研究机构 Trail of Bits 官方安全审计技能集：涵盖漏洞变体分析（Variant Analysis）、CodeQL/Semgrep 与模糊测试工作流
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 🤖 硬件、PCB、嵌入式与机器人仿真 (`hw-robotics` · 12 — 🏛️ 官方 9 / 🌱 社区 3)
+  - ✅ **何时使用**: 做深度代码安全审计、发现一个漏洞后全库排查同类变体、或审查加密/权限高危模块时必配。
+  - 🚫 **禁止退化**: 不要只让通用模型泛泛“看一眼有没有安全问题”而不走专业的污点追踪与变体分析方法论。
+  - 💻 **快速调用**: `npx skills add trailofbits/skills`
+  </details>
+- 🧪 **[Promptfoo](https://github.com/promptfoo/promptfoo)** `🏛️ 官方出品 · Promptfoo` · `★ 28.5k` · `cli` · `🔀 跨领域: +agent-ops` — 近 3 万 Star 命令行优先的 Agent 评测与 AI 安全红队扫描工具：支持提示词注入、越狱、数据越权泄漏自动化攻击测试与 CI 门禁
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 修改 Agent 系统提示词、升级底层模型或将对外客服/办公 Agent 上线公网前，做准确率回归与越狱注入红队压测时必用。
+  - 🚫 **禁止退化**: 不要每次改完 System Prompt 只手动聊两句觉得“看着还行”就上线，极易引发隐蔽回归或越权调用。
+  - 💻 **快速调用**: `npx promptfoo@latest init && npx promptfoo@latest eval`
+  </details>
+
+### 🤖 硬件、PCB、嵌入式与机器人仿真 (`hw-robotics` · 13 — 🏛️ 官方 10 / 🌱 社区 3)
 
 _覆盖 KiCad 原理图/PCB 自动化与 MCP、单片机无硬件 CI 仿真（PlatformIO/Wokwi）、ROS 2 机器人中间件与 MuJoCo/Isaac Lab 物理仿真。_
 
@@ -3266,6 +3784,13 @@ _覆盖 KiCad 原理图/PCB 自动化与 MCP、单片机无硬件 CI 仿真（Pl
   - 🚫 **禁止退化**: 不要在没有物理开发板连接时靠肉眼“脑内运行”中断与引脚时序代码。
   - 💻 **快速调用**: `wokwi-cli --timeout 10000 --expect-text 'READY' .`
   </details>
+- 🏠 **[Home Assistant MCP](https://github.com/homeassistant-ai/ha-mcp)** `🏛️ 官方出品 · Home Assistant AI` · `★ 8.5k` · `mcp-server` · `🔀 跨领域: +growth-life` — 最高星 Home Assistant 智能家居 MCP：让 Agent 查询全屋传感器状态、控制灯光空调并编写校验自动化脚本
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要用自然语言排查智能家居失效自动化、联动全屋物联网传感器或生成复杂 YAML 场景时首选。
+  - 🚫 **禁止退化**: 不要在不知道实体真实 `entity_id` 和状态属性前让 LLM 盲写 Home Assistant 自动化 YAML。
+  - 💻 **快速调用**: `uvx ha-mcp@latest`
+  </details>
 
 #### 🌱 社区创造（Community Skills / MCP / 原生引擎）
 
@@ -3289,6 +3814,215 @@ _覆盖 KiCad 原理图/PCB 自动化与 MCP、单片机无硬件 CI 仿真（Pl
   - ✅ **何时使用**: 需要把自然语言高层任务拆解为安全的 ROS 2 话题/服务调用并实时读取机器人传感器状态时使用。
   - 🚫 **禁止退化**: 不要让 LLM 直接拼接未做安全限速校验的原始串口电机指令控制实体机器人。
   - 💻 **快速调用**: `uvx ros-mcp-server`
+  </details>
+
+### 🎓 学术科研、文献溯源与个人知识库 (`research-pkm` · 13 — 🏛️ 官方 9 / 🌱 社区 4)
+
+_覆盖零幻觉学术文献检索（Zotero MCP/arXiv 原始 LaTeX/PubMed/Crossref/BioMCP）、保留公式双栏论文翻译（pdf2zh）、生信计算与本地 Obsidian 第二大脑。_
+
+#### 🏛️ 官方出品与核心上游（Official）
+
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ 官方出品 · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 跨领域: +data-docs, agent-ops, office-biz` — IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要解析含复杂跨页表格、公式、多栏排版的论文/财报/合同 PDF 喂给 Agent 或 RAG 管线时使用。
+  - 🚫 **禁止退化**: 不要用仅抽纯文本流的简单库（如老旧 pypdf 裸提取）把多栏排版和财务报表搅成乱序字符流。
+  - 💻 **快速调用**: `docling report.pdf --to md`
+  </details>
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ 官方出品 · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 跨领域: +data-docs, web-av, design-creative, office-biz` — Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。
+  - 🚫 **禁止退化**: 不要在无复杂宏包历史包袱的新报告里硬写动辄数千行脆弱的 LaTeX 报错样板或低质 HTML 打印截图。
+  - 💻 **快速调用**: `typst compile report.typ report.pdf`
+  </details>
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ 官方出品 · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 跨领域: +data-docs, dev-infra, office-biz` — 文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在学术论文、技术文档与出版格式之间执行带目录、脚注和 BibTeX 引文的批量转换时使用。
+  - 🚫 **禁止退化**: 不要手写正则替换脚本去把 Markdown 强行转成 DOCX 或 LaTeX 导致嵌套列表与转义符全乱。
+  - 💻 **快速调用**: `pandoc report.md -o report.docx --toc --citeproc`
+  </details>
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ 官方出品 · Exa` · `★ 5.3k` · `mcp-server` · `🔀 跨领域: +office-biz, agent-ops, data-docs, growth-life` — 面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。
+  - 🚫 **禁止退化**: 不要用普通关键词搜索拼接一堆广告页和截断摘要去做深度行业研究。
+  - 💻 **快速调用**: `npx -y exa-mcp-server`
+  </details>
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ 官方出品 · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 跨领域: +office-biz, agent-ops, data-docs, growth-life` — 面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。
+  - 🚫 **禁止退化**: 不要用脆弱的正则 HTML 解析器去硬抠现代动态网站的文字内容。
+  - 💻 **快速调用**: `npx -y tavily-mcp@latest`
+  </details>
+- 🧬 **[BioMCP](https://github.com/genomoncology/biomcp)** `🏛️ 官方出品 · GenomOncology` · `★ 694` · `mcp-server` · `🔀 跨领域: +quant-science` — 生物医学权威证据检索 MCP：直连 PubMed、ClinicalTrials.gov 临床试验与基因变异数据库
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 生信与医学科研场景需要查询真实临床试验注册号（NCT）、靶点变异证据与同行评审文献时使用。
+  - 🚫 **禁止退化**: 不要让通用大模型在没有实时权威数据库检索的情况下猜测临床试验状态或基因变异致病性。
+  - 💻 **快速调用**: `pip install biomcp-cli && biomcp run`
+  </details>
+- 🦠 **[Biopython](https://github.com/biopython/biopython)** `🏛️ 官方出品 · Biopython` · `★ 5.3k` · `library` · `🔀 跨领域: +quant-science` — 计算生物学与生物信息学官方标准 Python 库：FASTA/GenBank 序列解析、比对、PDB 结构与 NCBI Entrez
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 处理 DNA/RNA/蛋白质序列文件、三维大分子结构计算或程序化访问 NCBI 生物数据库时必用。
+  - 🚫 **禁止退化**: 不要用粗糙的字符串切片自己写反向互补链、密码子翻译或复杂的 GenBank 格式解析器。
+  - 💻 **快速调用**: `pip install biopython`
+  </details>
+- 🌐 **[PDFMathTranslate (pdf2zh)](https://github.com/PDFMathTranslate/PDFMathTranslate)** `🏛️ 官方出品 · PDFMathTranslate` · `★ 39.1k` · `cli` · `🔀 跨领域: +data-docs, office-biz` — 完整保留双栏排版、数学公式、图表与目录书签的科研论文 PDF 双语对照翻译 CLI 与 MCP
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把英文双栏学术论文或技术手册翻译为排版丝毫不乱的中英对照/纯中文 PDF 时首选。
+  - 🚫 **禁止退化**: 不要先把论文 PDF 抽成纯文本翻译再塞回新文档导致所有数学公式与配图位置彻底崩坏。
+  - 💻 **快速调用**: `pip install pdf2zh && pdf2zh paper.pdf`
+  </details>
+- 🧠 **[Basic Memory MCP](https://github.com/basicmachines-co/basic-memory)** `🏛️ 官方出品 · Basic Machines` · `★ 5.0k` · `mcp-server` · `🔀 跨领域: +agent-ops` — 以本地纯 Markdown 文件构建双向语义知识图谱（天然兼容 Obsidian）的跨会话持久记忆 MCP 与 Skill
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 希望 Agent 跨对话长期记住项目架构决策与个人偏好，且所有记忆都以透明可编辑的本地 `.md` 保存时首选。
+  - 🚫 **禁止退化**: 不要把核心个人知识锁死在不可读、不可手工修正的黑盒云端数据库里。
+  - 💻 **快速调用**: `uvx basic-memory mcp`
+  </details>
+
+#### 🌱 社区创造（Community Skills / MCP / 原生引擎）
+
+- 📚 **[Zotero MCP](https://github.com/54yyyu/zotero-mcp)** `🌱 社区创造 · @54yyyu` · `★ 6.5k` · `mcp-server` · `🔀 跨领域: +data-docs` — 最高星 Zotero 文献库 MCP：让 Agent 语义检索个人已收藏论文、批注高亮、元数据与全文段落
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 写学位论文、基金本子或文献综述，需要基于自己已收集精读的 Zotero 文献库做有据可查的引用时必用。
+  - 🚫 **禁止退化**: 不要脱离个人文献库让 LLM 凭印象编造不存在的论文标题、年份或假 DOI。
+  - 💻 **快速调用**: `pip install zotero-mcp-server && zotero-mcp`
+  </details>
+- 📄 **[arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server)** `🌱 社区创造 · @blazickjp` · `★ 3.3k` · `mcp-server` · `🔀 跨领域: +data-docs` — 支持直接按章节读取论文原始 LaTeX 源码、导出标准 BibTeX 与订阅前沿主题的本地 arXiv MCP
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要精读计算机/物理/数学前沿论文的公式推导、实验表格并提取零错位 BibTeX 引用时首选。
+  - 🚫 **禁止退化**: 不要把双栏带复杂公式的 arXiv PDF 硬转纯文本导致上下标和矩阵结构全毁。
+  - 💻 **快速调用**: `uvx arxiv-mcp-server`
+  </details>
+- 🔬 **[Paper Search MCP](https://github.com/openags/paper-search-mcp)** `🌱 社区创造 · OpenAGS` · `★ 3.3k` · `mcp-server` · `🔀 跨领域: +agent-ops` — 一站式检索与下载 arXiv、PubMed、bioRxiv、Semantic Scholar 与 Crossref 论文的开源 MCP/Skill
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 跨学科文献调研、逐条核验参考文献 DOI/作者真伪或批量拉取开放获取论文全文时使用。
+  - 🚫 **禁止退化**: 不要直接相信大模型背出来的参考文献列表而不做 Crossref/PubMed 真实元数据核验。
+  - 💻 **快速调用**: `uvx paper-search-mcp`
+  </details>
+- 💎 **[Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian)** `🌱 社区创造 · @MarkusPfundstein` · `★ 4.6k` · `mcp-server` · `🔀 跨领域: +office-biz` — 最高星 Obsidian 本地知识库 MCP：全文搜索、读取双向链接笔记并安全追加/整理个人 Markdown 卡片
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 个人研究笔记、读书卡片或项目沉淀在本地 Obsidian 库，需要 Agent 结合历史笔记回答或归档新洞见时使用。
+  - 🚫 **禁止退化**: 不要每次问答都手动去笔记库翻找几个 `.md` 文件复制粘贴到对话框。
+  - 💻 **快速调用**: `uvx mcp-obsidian`
+  </details>
+
+### 🚀 电商增长、去AI味写作与数字生活 (`growth-life` · 14 — 🏛️ 官方 12 / 🌱 社区 2)
+
+_覆盖去 AI 八股味写作（Humanizer）、GA4 官方流量诊断、电商/SERP 采集（Apify MCP）、社媒排期（Postiz）、电子签（Documenso）与智能家居（Home Assistant MCP）。_
+
+#### 🏛️ 官方出品与核心上游（Official）
+
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ 官方出品 · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 跨领域: +dev-infra, data-docs, agent-ops` — 专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要将文档站点、竞品官网或动态页面批量清洗为低噪 Markdown/Schema 数据喂给 Agent 时使用。
+  - 🚫 **禁止退化**: 不要把包含上万行导航栏、脚本和广告标签的原始 HTML 直接灌入上下文浪费 80% Token。
+  - 💻 **快速调用**: `npx -y firecrawl-mcp  # or self-host via docker compose`
+  </details>
+- ⚡ **[n8n](https://github.com/n8n-io/n8n)** `🏛️ 官方出品 · n8n` · `★ 214.4k` · `platform` · `🔀 跨领域: +office-biz, agent-ops` — 支持 400+ 办公与 SaaS 连接器及原生 AI Agent 节点的可视化自托管工作流引擎
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把邮件、Slack、Notion、CRM、数据库与 AI 摘要串成可观测的定时或事件触发自动化流程时使用。
+  - 🚫 **禁止退化**: 不要用脆弱的定时 cron 脚本手写一堆 OAuth 刷新与 Webhook 重试逻辑。
+  - 💻 **快速调用**: `npx n8n`
+  </details>
+- 🤝 **[Twenty CRM](https://github.com/twentyhq/twenty)** `🏛️ 官方出品 · Twenty` · `★ 62.3k` · `platform` · `🔀 跨领域: +office-biz` — 面向 AI 时代设计的开源现代化 CRM（Salesforce 开源替代），提供完整 GraphQL/REST API
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要自托管客户关系管理、销售漏斗跟踪，并让 Agent 通过 API 自动同步线索与跟进记录时使用。
+  - 🚫 **禁止退化**: 不要用散落的 CSV/Excel 表格凑合维护多人协作的客户跟进与商机状态。
+  - 💻 **快速调用**: `docker compose up -d # https://github.com/twentyhq/twenty`
+  </details>
+- 🔎 **[Exa Search MCP](https://github.com/exa-labs/exa-mcp-server)** `🏛️ 官方出品 · Exa` · `★ 5.3k` · `mcp-server` · `🔀 跨领域: +office-biz, agent-ops, data-docs, research-pkm` — 面向 AI Agent 的语义联网检索、竞品调研与网页正文抓取 MCP 服务
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 做市场调研、找相似公司/论文、抓取干净网页正文而非 SEO 垃圾摘要时使用。
+  - 🚫 **禁止退化**: 不要用普通关键词搜索拼接一堆广告页和截断摘要去做深度行业研究。
+  - 💻 **快速调用**: `npx -y exa-mcp-server`
+  </details>
+- 🌐 **[Tavily Research MCP](https://github.com/tavily-ai/tavily-mcp)** `🏛️ 官方出品 · Tavily` · `★ 2.5k` · `mcp-server` · `🔀 跨领域: +office-biz, agent-ops, data-docs, research-pkm` — 面向生产级 Agent 设计的实时联网检索、网页提取与站点映射 MCP 服务
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要 Agent 快速获取最新行业新闻、竞品定价页或定向抓取某官网多页结构化正文时使用。
+  - 🚫 **禁止退化**: 不要用脆弱的正则 HTML 解析器去硬抠现代动态网站的文字内容。
+  - 💻 **快速调用**: `npx -y tavily-mcp@latest`
+  </details>
+- 💳 **[Stripe Agent Toolkit & MCP](https://github.com/stripe/ai)** `🏛️ 官方出品 · Stripe` · `★ 2.1k` · `mcp-server` · `🔀 跨领域: +office-biz, db-cloud` — Stripe 官方 AI 工具包与 MCP：安全查询/创建支付链接、发票、订阅与退款
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: SaaS 运营、财务对账或 AI 客服需要查订单、开具发票、管理订阅或创建收款链接时使用。
+  - 🚫 **禁止退化**: 不要让 Agent 手拼未校验幂等键（Idempotency Key）的原始支付 HTTP 请求。
+  - 💻 **快速调用**: `npx -y @stripe/mcp --tools=all`
+  </details>
+- 🕷️ **[Apify Official MCP](https://github.com/apify/apify-mcp-server)** `🏛️ 官方出品 · Apify` · `★ 21.2k` · `mcp-server` · `🔀 跨领域: +office-biz, data-docs` — Apify 官方 MCP：一键调用数千个现成云端 Actor 抓取电商商品评论、社媒动态、Google Maps 商家与 SERP 数据
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 做选品竞品监控、社媒爆款选题分析、本地商户线索挖掘或跨平台评价采集时首选。
+  - 🚫 **禁止退化**: 不要从零手写针对强反爬电商/社媒平台的代理池、验证码与 DOM 解析脚本。
+  - 💻 **快速调用**: `npx -y @apify/actors-mcp-server`
+  </details>
+- 📊 **[Google Analytics Official MCP](https://github.com/googleanalytics/google-analytics-mcp)** `🏛️ 官方出品 · Google Analytics` · `★ 4.0k` · `mcp-server` · `🔀 跨领域: +office-biz` — Google 官方 Google Analytics 4 (GA4) MCP：让 Agent 直接查询真实站点流量、转化漏斗、留存与实时访客
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 复盘网站增长、定位掉量落地页、对比渠道获客 ROI 或生成每周真实流量分析报告时必用。
+  - 🚫 **禁止退化**: 不要手动从 GA4 后台导出一堆残缺 CSV 再喂给模型猜流量下跌原因。
+  - 💻 **快速调用**: `pipx run analytics-mcp`
+  </details>
+- 📣 **[Postiz](https://github.com/gitroomhq/postiz-app)** `🏛️ 官方出品 · Gitroom` · `★ 43.9k` · `platform` · `🔀 跨领域: +office-biz` — 原生面向 AI Agent 设计的开源全渠道社媒排期、多平台分发与互动数据追踪平台（X/LinkedIn/小红书/IG/YT）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 独立开发者或营销团队需要让 Agent 自动把更新日志/长文拆成多平台帖子并定时排期发布时使用。
+  - 🚫 **禁止退化**: 不要用高封号风险的浏览器模拟点击脚本去批量登录各家社媒发帖。
+  - 💻 **快速调用**: `docker compose up -d # https://github.com/gitroomhq/postiz-app`
+  </details>
+- ✉️ **[Resend Official Email MCP](https://github.com/resend/resend-mcp)** `🏛️ 官方出品 · Resend` · `★ 592` · `mcp-server` · `🔀 跨领域: +office-biz` — Resend 官方邮件 MCP：支持高送达率发送 HTML/纯文本邮件、管理受众列表、域名校验与退信状态追踪
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Agent 发送带精美排版的通知邮件、客户跟进信或管理产品订阅列表时使用。
+  - 🚫 **禁止退化**: 不要在代码里硬写裸 SMTP 账号密码群发邮件导致直接进垃圾箱。
+  - 💻 **快速调用**: `claude mcp add --transport http resend https://mcp.resend.com/mcp`
+  </details>
+- 🖋️ **[Documenso](https://github.com/documenso/documenso)** `🏛️ 官方出品 · Documenso` · `★ 16.1k` · `platform` · `🔀 跨领域: +office-biz` — 开源可编程电子合同签署平台（DocuSign 开源替代），提供完整 REST API 与签署完成 Webhook
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 销售成交、人事入职或供应商采购流程需要 Agent 自动填充合同模板并发起具有法律效力的电子签署时使用。
+  - 🚫 **禁止退化**: 不要只把一张手写签名透明 PNG 直接贴到 PDF 上冒充合规电子签名（无数字证书与审计链）。
+  - 💻 **快速调用**: `https://github.com/documenso/documenso`
+  </details>
+- 🏠 **[Home Assistant MCP](https://github.com/homeassistant-ai/ha-mcp)** `🏛️ 官方出品 · Home Assistant AI` · `★ 8.5k` · `mcp-server` · `🔀 跨领域: +hw-robotics` — 最高星 Home Assistant 智能家居 MCP：让 Agent 查询全屋传感器状态、控制灯光空调并编写校验自动化脚本
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要用自然语言排查智能家居失效自动化、联动全屋物联网传感器或生成复杂 YAML 场景时首选。
+  - 🚫 **禁止退化**: 不要在不知道实体真实 `entity_id` 和状态属性前让 LLM 盲写 Home Assistant 自动化 YAML。
+  - 💻 **快速调用**: `uvx ha-mcp@latest`
+  </details>
+
+#### 🌱 社区创造（Community Skills / MCP / 原生引擎）
+
+- ✍️ **[Humanizer Skill](https://github.com/blader/humanizer)** `🌱 社区创造 · @blader` · `★ 81.6k` · `skill` · `🔀 跨领域: +office-biz` — 8 万+ Star 顶流去 AI 腔写作润色技能：系统性消除大模型高频套话、破折号泛滥、假排比与空洞总结
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 起草技术博客、公众号长文、产品发布信、对外邮件或商业文案，要求读起来自然真实没有“AI 八股味”时必配。
+  - 🚫 **禁止退化**: 不要直接发布满篇“总而言之/不仅…而且…/赋能生态/至关重要”的一眼假大模型原生腔调。
+  - 💻 **快速调用**: `npx skills add blader/humanizer`
+  </details>
+- 🟢 **[GOWA WhatsApp REST & MCP](https://github.com/aldinokemal/go-whatsapp-web-multidevice)** `🌱 社区创造 · @aldinokemal` · `★ 5.2k` · `mcp-server` · `🔀 跨领域: +office-biz` — 基于 Go 语言构建的高性能多设备 WhatsApp REST API、Webhook 与原生 MCP 服务
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 出海电商客服、私域通知或个人助理需要连接 WhatsApp 收发消息、媒体与对接工单系统时使用。
+  - 🚫 **禁止退化**: 不要用吃几百 MB 内存且极易掉线的重型 Selenium 脚本维护 WhatsApp 长连接。
+  - 💻 **快速调用**: `claude mcp add --transport http gowa http://localhost:3000/mcp`
   </details>
 
 <!-- MAGICBOX_CATALOG_END -->

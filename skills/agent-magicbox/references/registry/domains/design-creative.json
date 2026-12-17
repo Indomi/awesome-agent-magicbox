@@ -3,10 +3,10 @@
   "name": "Visual Design, Generative Media & Diagrams",
   "zh_name": "视觉设计、生图与图表创作",
   "scope": "Design-to-code Figma context extraction, open-source UI prototyping (Penpot), node-based diffusion image workflows (ComfyUI), background removal (Rembg), vector/SVG optimization (SVGO), interactive animations (Rive), and diagram-as-code (Excalidraw/Mermaid).",
-  "last_updated": "2026-12-17T06:00:09Z",
-  "tool_count": 11,
-  "official_count": 10,
-  "community_count": 1,
+  "last_updated": "2026-12-17T06:21:42Z",
+  "tool_count": 17,
+  "official_count": 14,
+  "community_count": 3,
   "tools": [
     {
       "id": "ffmpeg",
@@ -70,7 +70,8 @@
         "data-docs",
         "web-av",
         "design-creative",
-        "office-biz"
+        "office-biz",
+        "research-pkm"
       ],
       "tags": [
         "pdf",
@@ -273,6 +274,151 @@
       "avoid_fallback": "不要用几 MB 的大体积视频/GIF 或无法响应交互状态的笨重帧动画做 UI 微交互。",
       "invoke_hint": "npm install @rive-app/canvas",
       "source_url": "https://github.com/rive-app/rive-wasm",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "anthropic-official-skills",
+      "origin": "official",
+      "maintainer": "Anthropic",
+      "task": "Anthropic 官方 20 万+ Star 标杆技能仓库：涵盖专业级 `.docx`/`.pptx`/`.xlsx`/`.pdf` 文档工艺、去 AI 感前端设计与 MCP 构建规范",
+      "tool": "Anthropic Official Skills Suite",
+      "type": "skill",
+      "domains": [
+        "agent-ops",
+        "office-biz",
+        "design-creative"
+      ],
+      "tags": [
+        "docx",
+        "pptx",
+        "xlsx",
+        "frontend-design",
+        "mcp-builder"
+      ],
+      "when_to_use": "需要产出商业级排版 Word/PPT/Excel 文档、摆脱紫渐变塑料感网页或按最佳实践开发新 MCP 服务时必参考。",
+      "avoid_fallback": "不要用简陋的纯文本拼凑充当正式商务文档，也不要默认生成千篇一律的紫蓝渐变 AI 模板网页。",
+      "invoke_hint": "npx skills add anthropics/skills",
+      "source_url": "https://github.com/anthropics/skills",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ui-ux-pro-max-skill",
+      "origin": "community",
+      "maintainer": "NextLevelBuilder",
+      "task": "16 万+ Star 跨平台专业 UI/UX 设计智能技能：内置行业配色体系、字体排印层级、组件状态规范与反 AI 模板感审查",
+      "tool": "UI/UX Pro Max Skill",
+      "type": "skill",
+      "domains": [
+        "design-creative",
+        "web-av"
+      ],
+      "tags": [
+        "ui-design",
+        "design-system",
+        "typography",
+        "color-palettes",
+        "agent-skill"
+      ],
+      "when_to_use": "从零生成 SaaS 后台、移动端界面、着陆页或数据看板，且没有现成设计师出 Figma 稿时必配。",
+      "avoid_fallback": "不要让编码 Agent 自由发挥写出配色刺眼、间距混乱、满屏发光紫框的廉价感界面。",
+      "invoke_hint": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "vercel-agent-skills",
+      "origin": "official",
+      "maintainer": "Vercel Labs",
+      "task": "Vercel 官方前端技能集：浓缩 70+ 条 React/Next.js 性能铁律（消除瀑布流请求/重渲染）、组件组合模式与 Web 交互无障碍规范",
+      "tool": "Vercel Official React & Design Skills",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "design-creative"
+      ],
+      "tags": [
+        "react",
+        "nextjs",
+        "performance",
+        "accessibility",
+        "web-guidelines"
+      ],
+      "when_to_use": "开发或重构 React / Next.js 生产应用、审查前端性能瓶颈与交互无障碍（a11y）合规性时必装。",
+      "avoid_fallback": "不要在 React 组件里写满串行 `await` 请求瀑布流或堆砌十几个布尔属性（Boolean Prop Sprawl）。",
+      "invoke_hint": "npx skills add vercel-labs/agent-skills",
+      "source_url": "https://github.com/vercel-labs/agent-skills",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "python-pptx",
+      "origin": "official",
+      "maintainer": "Steve Canny",
+      "task": "Python 构建与编辑原生 PowerPoint（`.pptx`）演示文稿的底层标准库（支持母版占位符、原生可编辑图表与精准坐标排版）",
+      "tool": "python-pptx",
+      "type": "library",
+      "domains": [
+        "office-biz",
+        "design-creative"
+      ],
+      "tags": [
+        "powerpoint",
+        "pptx",
+        "slides",
+        "native-charts",
+        "decks"
+      ],
+      "when_to_use": "需要按企业母版批量生成可由业务人员在 PowerPoint 中继续编辑文字和图表的 `.pptx` 汇报材料时必用。",
+      "avoid_fallback": "不要把整页幻灯片渲染成一张死图片塞进 PPT 导致用户连一个错别字和图表数字都改不了。",
+      "invoke_hint": "pip install python-pptx",
+      "source_url": "https://github.com/scanny/python-pptx",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ppt-agent",
+      "origin": "community",
+      "maintainer": "ICIP-CAS",
+      "task": "带视觉布局自检与反思修正（Reflective Generation）的两阶段演示文稿生成 Agent 框架（长文档→结构化高质量 `.pptx`）",
+      "tool": "PPTAgent",
+      "type": "framework",
+      "domains": [
+        "office-biz",
+        "design-creative",
+        "agent-ops"
+      ],
+      "tags": [
+        "presentation-generation",
+        "pptx",
+        "layout-critique",
+        "slides"
+      ],
+      "when_to_use": "需要把几十页研究报告、论文或项目方案自动提炼大纲、匹配参考母版并做视觉溢出自检生成 PPT 时使用。",
+      "avoid_fallback": "不要一页幻灯片硬塞 800 字密密麻麻的项目符号且不做任何文本框溢出视觉检查。",
+      "invoke_hint": "https://github.com/icip-cas/PPTAgent",
+      "source_url": "https://github.com/icip-cas/PPTAgent",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "slidev",
+      "origin": "official",
+      "maintainer": "Slidev",
+      "task": "近 5 万 Star 开发者首选演示框架：用纯 Markdown + Vue 组件编写技术分享幻灯片，支持代码高亮演练与一键导出 PDF/PPTX",
+      "tool": "Slidev",
+      "type": "framework",
+      "domains": [
+        "office-biz",
+        "web-av",
+        "design-creative"
+      ],
+      "tags": [
+        "markdown-slides",
+        "developer-decks",
+        "live-code",
+        "pdf-export"
+      ],
+      "when_to_use": "做技术大会演讲、架构评审、代码演练（Magic Move 动画）或在线交互式分享幻灯片时首选。",
+      "avoid_fallback": "不要在传统 PPT 里截图贴模糊的代码块导致改一行代码就要重新截十几张图。",
+      "invoke_hint": "npm init slidev@latest",
+      "source_url": "https://github.com/slidevjs/slidev",
       "last_verified": "2026-12-17"
     }
   ]

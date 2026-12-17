@@ -47,6 +47,8 @@ DOMAIN_EMOJI = {
     "design-creative": "🎨",
     "sec-qa": "🔒",
     "hw-robotics": "🤖",
+    "research-pkm": "🎓",
+    "growth-life": "🚀",
 }
 
 
@@ -152,6 +154,8 @@ def render_readme_catalog(
         "design-creative": "覆盖 Figma 设计稿像素级还原 MCP、本地节点式生图（ComfyUI）、一键批量抠图（Rembg）、矢量瘦身（SVGO）与代码化架构图。",
         "sec-qa": "覆盖静态安全审计（Semgrep）、防密钥泄漏（Gitleaks）、容器与 IaC 漏洞扫描（Trivy/Checkov/Grype）及高并发压测门禁（k6/Locust）。",
         "hw-robotics": "覆盖 KiCad 原理图/PCB 自动化与 MCP、单片机无硬件 CI 仿真（PlatformIO/Wokwi）、ROS 2 机器人中间件与 MuJoCo/Isaac Lab 物理仿真。",
+        "research-pkm": "覆盖零幻觉学术文献检索（Zotero MCP/arXiv 原始 LaTeX/PubMed/Crossref/BioMCP）、保留公式双栏论文翻译（pdf2zh）、生信计算与本地 Obsidian 第二大脑。",
+        "growth-life": "覆盖去 AI 八股味写作（Humanizer）、GA4 官方流量诊断、电商/SERP 采集（Apify MCP）、社媒排期（Postiz）、电子签（Documenso）与智能家居（Home Assistant MCP）。",
     }
     for meta in domains_meta:
         did = meta["id"]
