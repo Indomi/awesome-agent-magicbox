@@ -3,7 +3,7 @@
   "name": "3D Graphics, Spatial & Game Engines",
   "zh_name": "3D 渲染、空间计算与游戏引擎",
   "scope": "Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, headless Blender pipelines, and automated game engine builds (Unity, Godot, Bevy).",
-  "last_updated": "2026-12-17T05:22:36Z",
+  "last_updated": "2026-12-17T05:31:50Z",
   "tool_count": 28,
   "official_count": 14,
   "community_count": 14,

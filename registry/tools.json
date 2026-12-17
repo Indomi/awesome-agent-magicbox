@@ -24,7 +24,8 @@
     "when_to_use_en": "Use when building maintainable SPAs, interactive dashboards, stateful forms, or modular frontend architectures.",
     "avoid_fallback_en": "Do not stitch raw HTML strings with jQuery or dump untyped monolithic scripts for complex stateful UIs.",
     "origin": "official",
-    "maintainer": "Meta / Microsoft"
+    "maintainer": "Meta / Microsoft",
+    "stars": 251443
   },
   {
     "id": "remotion",
@@ -51,7 +52,8 @@
     "when_to_use_en": "Use when batch-rendering dynamic data videos, product demos, or word-synced captioned motion graphics.",
     "avoid_fallback_en": "Do not draw text and rectangles frame-by-frame with Python Pillow/OpenCV—it lacks typography, layout, and easing.",
     "origin": "official",
-    "maintainer": "Remotion (remotion-dev)"
+    "maintainer": "Remotion (remotion-dev)",
+    "stars": 79911
   },
   {
     "id": "gsap",
@@ -78,7 +80,8 @@
     "when_to_use_en": "Use for multi-stage timeline choreography, scroll-scrubbed parallax, micro-interactions, and complex SVG motion.",
     "avoid_fallback_en": "Do not nest fragile setTimeout chains or bloated CSS keyframes for multi-step choreographed sequences.",
     "origin": "official",
-    "maintainer": "GreenSock / Webflow"
+    "maintainer": "GreenSock / Webflow",
+    "stars": 32416
   },
   {
     "id": "three-r3f",
@@ -107,7 +110,8 @@
     "when_to_use_en": "Use when embedding interactive 3D models, spatial scenes, particle/shader effects, or browser 3D games.",
     "avoid_fallback_en": "Do not fake 3D perspective on a 2D Canvas or write raw WebGL boilerplate from scratch.",
     "origin": "official",
-    "maintainer": "Three.js & Poimandres"
+    "maintainer": "Three.js & Poimandres",
+    "stars": 34453
   },
   {
     "id": "maplibre-deckgl",
@@ -136,7 +140,8 @@
     "when_to_use_en": "Use for large-scale trajectories, heatmaps, 3D hexbin/building extrusions, logistics corridors, and key-free vector maps.",
     "avoid_fallback_en": "Do not mount thousands of unclustered DOM markers or static SVG paths that freeze the browser main thread.",
     "origin": "official",
-    "maintainer": "MapLibre & OpenJS vis.gl"
+    "maintainer": "MapLibre & OpenJS vis.gl",
+    "stars": 14894
   },
   {
     "id": "qwen3-tts",
@@ -164,7 +169,8 @@
     "when_to_use_en": "Use for human-grade voiceovers, video narration, multilingual podcasts, and low-latency voice agent output.",
     "avoid_fallback_en": "Do not fall back to robotic espeak/pyttsx3 or raw OS accessibility voices for deliverable audio.",
     "origin": "official",
-    "maintainer": "Alibaba Qwen (QwenLM)"
+    "maintainer": "Alibaba Qwen (QwenLM)",
+    "stars": 15159
   },
   {
     "id": "whisperx",
@@ -192,7 +198,8 @@
     "when_to_use_en": "Use for SRT/VTT subtitle generation, word-accurate video cutting/Remotion caption sync, and multi-speaker transcripts.",
     "avoid_fallback_en": "Do not use unaligned coarse segment timestamps from vanilla ASR for beat-synced edits or karaoke word highlighting.",
     "origin": "community",
-    "maintainer": "@m-bain"
+    "maintainer": "@m-bain",
+    "stars": 26882
   },
   {
     "id": "ffmpeg",
@@ -220,7 +227,8 @@
     "when_to_use_en": "Use for batch encoding, format conversion, audio/video muxing, subtitle burn-in, and server-side media pipelines.",
     "avoid_fallback_en": "Do not decode and rewrite video frames in pure Python loops for standard transcoding, trimming, or audio sync.",
     "origin": "official",
-    "maintainer": "FFmpeg Project"
+    "maintainer": "FFmpeg Project",
+    "stars": 69657
   },
   {
     "id": "unity-cli",
@@ -276,7 +284,8 @@
     "when_to_use_en": "Use to batch-convert/decimate 3D assets, generate procedural geometry, or render studio-grade stills and animations headless.",
     "avoid_fallback_en": "Do not fake 3D renders with 2D plotting libraries or mutate complex OBJ/glTF files with brittle regex scripts.",
     "origin": "official",
-    "maintainer": "Blender Foundation"
+    "maintainer": "Blender Foundation",
+    "stars": 23800
   },
   {
     "id": "python-numpy-scipy",
@@ -305,7 +314,8 @@
     "when_to_use_en": "Use for matrix operations, numerical integration, curve fitting, physics/geometry simulation, and DSP filtering.",
     "avoid_fallback_en": "Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization.",
     "origin": "official",
-    "maintainer": "NumPy & SciPy Core"
+    "maintainer": "NumPy & SciPy Core",
+    "stars": 15311
   },
   {
     "id": "fastapi",
@@ -334,7 +344,8 @@
     "when_to_use_en": "Use when exposing AI models, Agent tools, or media pipelines as typed Pydantic-validated endpoints.",
     "avoid_fallback_en": "Do not expose stdlib http.server or unvalidated ad-hoc scripts as production service endpoints.",
     "origin": "official",
-    "maintainer": "FastAPI (tiangolo)"
+    "maintainer": "FastAPI (tiangolo)",
+    "stars": 105477
   },
   {
     "id": "redis-celery",
@@ -362,7 +373,8 @@
     "when_to_use_en": "Use to decouple multi-minute jobs (video rendering, headless 3D renders, batch ASR/TTS) with retries and worker scaling.",
     "avoid_fallback_en": "Do not block HTTP request threads on multi-minute jobs or use in-memory dicts/threads as production job queues.",
     "origin": "official",
-    "maintainer": "Redis & Celery Project"
+    "maintainer": "Redis & Celery Project",
+    "stars": 29379
   },
   {
     "id": "codex-agent-workflow",
@@ -391,7 +403,8 @@
     "when_to_use_en": "Use when a Coding Agent needs to plan, edit across files, run test suites, invoke MCP tools, and self-verify in a loop.",
     "avoid_fallback_en": "Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback.",
     "origin": "official",
-    "maintainer": "OpenAI"
+    "maintainer": "OpenAI",
+    "stars": 138841
   },
   {
     "id": "sculta",
@@ -423,7 +436,8 @@
     "source_url": "https://github.com/wrong-nebula/sculta",
     "last_verified": "2026-12-17",
     "origin": "community",
-    "maintainer": "@wrong-nebula"
+    "maintainer": "@wrong-nebula",
+    "stars": 30275
   },
   {
     "id": "dsh-context",
@@ -451,7 +465,8 @@
     "source_url": "https://github.com/bowenliang123/dsh-context",
     "last_verified": "2026-12-17",
     "origin": "community",
-    "maintainer": "@bowenliang123"
+    "maintainer": "@bowenliang123",
+    "stars": 5647
   },
   {
     "id": "deepseek-harness",
@@ -477,7 +492,8 @@
     "source_url": "https://github.com/deepseek-ai/deepseek-harness",
     "last_verified": "2026-12-17",
     "origin": "official",
-    "maintainer": "DeepSeek AI (deepseek-ai)"
+    "maintainer": "DeepSeek AI (deepseek-ai)",
+    "stars": 296256
   },
   {
     "id": "video-shotcraft",
@@ -508,7 +524,8 @@
     "source_url": "https://github.com/Vincentwei1021/video-shotcraft",
     "last_verified": "2026-12-17",
     "origin": "community",
-    "maintainer": "@Vincentwei1021"
+    "maintainer": "@Vincentwei1021",
+    "stars": 27512
   },
   {
     "id": "ffmpeg-skill",
@@ -539,7 +556,8 @@
     "source_url": "https://github.com/kajisho5/ffmpeg-skill",
     "last_verified": "2026-12-17",
     "origin": "community",
-    "maintainer": "@kajisho5"
+    "maintainer": "@kajisho5",
+    "stars": 17298
   },
   {
     "id": "xerj",
@@ -570,7 +588,8 @@
     "source_url": "https://github.com/xerj-org/xerj",
     "last_verified": "2026-12-17",
     "origin": "community",
-    "maintainer": "@xerj-org"
+    "maintainer": "@xerj-org",
+    "stars": 27513
   },
   {
     "id": "gaussian-splat-lite",
@@ -601,7 +620,8 @@
     "source_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
     "last_verified": "2026-12-17",
     "origin": "community",
-    "maintainer": "@WilliamLiu-1997"
+    "maintainer": "@WilliamLiu-1997",
+    "stars": 892
   },
   {
     "id": "speech-cpp",
@@ -632,7 +652,8 @@
     "source_url": "https://github.com/nyosegawa/speech.cpp",
     "last_verified": "2026-12-17",
     "origin": "community",
-    "maintainer": "@nyosegawa"
+    "maintainer": "@nyosegawa",
+    "stars": 798
   },
   {
     "id": "nextjs",
@@ -661,7 +682,8 @@
     "avoid_fallback_en": "Do not ship a client-only SPA for SEO-critical sites or hand-roll custom Express+React SSR glue.",
     "invoke_hint": "npx create-next-app@latest",
     "source_url": "https://github.com/vercel/next.js",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 144061
   },
   {
     "id": "tailwindcss",
@@ -688,7 +710,8 @@
     "avoid_fallback_en": "Do not pile up sprawling global CSS sheets with !important overrides or scattered inline style objects.",
     "invoke_hint": "npm install tailwindcss @tailwindcss/vite",
     "source_url": "https://github.com/tailwindlabs/tailwindcss",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 99205
   },
   {
     "id": "shadcn-ui",
@@ -716,7 +739,8 @@
     "avoid_fallback_en": "Do not hand-code raw div modals and dropdowns lacking focus traps, keyboard navigation, and ARIA roles.",
     "invoke_hint": "npx shadcn@latest init && npx shadcn@latest add dialog table",
     "source_url": "https://github.com/shadcn-ui/ui",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 130818
   },
   {
     "id": "motion",
@@ -744,7 +768,8 @@
     "avoid_fallback_en": "Do not hack list-reordering or pointer-tracking gestures with rigid CSS transition: all rules.",
     "invoke_hint": "npm install motion",
     "source_url": "https://github.com/motiondivision/motion",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 36787
   },
   {
     "id": "pixijs",
@@ -773,7 +798,8 @@
     "avoid_fallback_en": "Do not push thousands of moving sprites through DOM/SVG nodes or unbatched Canvas 2D draw calls.",
     "invoke_hint": "npm install pixi.js",
     "source_url": "https://github.com/pixijs/pixijs",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 49149
   },
   {
     "id": "echarts",
@@ -802,7 +828,8 @@
     "avoid_fallback_en": "Do not hand-calculate SVG axes, tick labels, and tooltip collision logic for standard statistical charts.",
     "invoke_hint": "npm install echarts",
     "source_url": "https://github.com/apache/echarts",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 67968
   },
   {
     "id": "d3",
@@ -831,7 +858,8 @@
     "avoid_fallback_en": "Do not fight rigid chart templates for bespoke layouts or hand-roll unstable force-simulation loops.",
     "invoke_hint": "npm install d3",
     "source_url": "https://github.com/d3/d3",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 114147
   },
   {
     "id": "mermaid",
@@ -860,7 +888,8 @@
     "avoid_fallback_en": "Do not draw misaligned ASCII box-art diagrams or hardcode raw SVG arrow coordinates.",
     "invoke_hint": "npm install mermaid  # or npx @mermaid-js/mermaid-cli -i in.mmd -o out.svg",
     "source_url": "https://github.com/mermaid-js/mermaid",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 91547
   },
   {
     "id": "livekit-agents",
@@ -889,7 +918,8 @@
     "avoid_fallback_en": "Do not cobble together real-time voice calls over HTTP polling or raw unbuffered WebSocket PCM streams.",
     "invoke_hint": "pip install 'livekit-agents[openai,silero]'",
     "source_url": "https://github.com/livekit/agents",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 15617
   },
   {
     "id": "yt-dlp",
@@ -918,7 +948,8 @@
     "avoid_fallback_en": "Do not write brittle regex scrapers to parse HLS/DASH manifest URLs from video pages.",
     "invoke_hint": "yt-dlp -f 'bv*+ba/b' --write-auto-subs --sub-lang en,zh <URL>",
     "source_url": "https://github.com/yt-dlp/yt-dlp",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 216102
   },
   {
     "id": "imagemagick",
@@ -947,7 +978,8 @@
     "avoid_fallback_en": "Do not launch headless browsers or heavy desktop image suites just for scripted batch resizing/conversion.",
     "invoke_hint": "magick input.png -resize 1200x -strip -quality 85 output.webp",
     "source_url": "https://github.com/ImageMagick/ImageMagick",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 18103
   },
   {
     "id": "sharp",
@@ -976,7 +1008,8 @@
     "avoid_fallback_en": "Do not use pure-JS pixel decoders or browser canvas polyfills for high-throughput Node.js image pipelines.",
     "invoke_hint": "npm install sharp",
     "source_url": "https://github.com/lovell/sharp",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 32926
   },
   {
     "id": "godot",
@@ -1006,7 +1039,8 @@
     "avoid_fallback_en": "Do not pull multi-gigabyte proprietary engine toolchains for lightweight 2D/3D games or agent-authored prototypes.",
     "invoke_hint": "godot --headless --path . --export-release 'Web' build/index.html",
     "source_url": "https://github.com/godotengine/godot",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 122301
   },
   {
     "id": "bevy",
@@ -1034,7 +1068,8 @@
     "avoid_fallback_en": "Do not hand-roll unsafe entity managers and raw wgpu rendering pipelines from scratch for Rust simulations.",
     "invoke_hint": "cargo add bevy",
     "source_url": "https://github.com/bevyengine/bevy",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 50535
   },
   {
     "id": "babylonjs",
@@ -1064,7 +1099,8 @@
     "avoid_fallback_en": "Do not glue together a dozen mismatched micro-plugins when a batteries-included Web3D engine fits better.",
     "invoke_hint": "npm install @babylonjs/core @babylonjs/loaders",
     "source_url": "https://github.com/BabylonJS/Babylon.js",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 26683
   },
   {
     "id": "cesiumjs",
@@ -1094,7 +1130,8 @@
     "avoid_fallback_en": "Do not force flat Web Mercator maps to render polar satellite orbits or multi-GB 3D Tiles photogrammetry.",
     "invoke_hint": "npm install cesium",
     "source_url": "https://github.com/CesiumGS/cesium",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 16062
   },
   {
     "id": "trimesh",
@@ -1124,7 +1161,8 @@
     "avoid_fallback_en": "Do not spawn a full headless Blender process just to inspect mesh bounds, watertightness, or convert STL/GLB.",
     "invoke_hint": "pip install 'trimesh[easy]'",
     "source_url": "https://github.com/mikedh/trimesh",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 3765
   },
   {
     "id": "open3d",
@@ -1154,7 +1192,8 @@
     "avoid_fallback_en": "Do not write naive pure-Python loops for point-cloud nearest-neighbor search or normal estimation.",
     "invoke_hint": "pip install open3d",
     "source_url": "https://github.com/isl-org/Open3D",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 14346
   },
   {
     "id": "gltf-transform",
@@ -1184,7 +1223,8 @@
     "avoid_fallback_en": "Do not ship uncompressed multi-megabyte raw GLB files directly to browsers where they stall loads or crash mobile GPUs.",
     "invoke_hint": "npx @gltf-transform/cli optimize input.glb output.glb --compress meshopt --texture-compress webp",
     "source_url": "https://github.com/donmccurdy/glTF-Transform",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 2177
   },
   {
     "id": "openscad",
@@ -1213,7 +1253,8 @@
     "avoid_fallback_en": "Do not approximate millimeter-accurate threads or parametric enclosures by manually nudging polygon meshes.",
     "invoke_hint": "openscad -o part.stl -D 'width=40' model.scad",
     "source_url": "https://github.com/openscad/openscad",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 10915
   },
   {
     "id": "mcp-sdk-python",
@@ -1241,7 +1282,8 @@
     "avoid_fallback_en": "Do not hand-roll non-standard stdio JSON-RPC wrappers that break MCP capability negotiation and transport specs.",
     "invoke_hint": "uv add 'mcp[cli]' && mcp dev server.py",
     "source_url": "https://github.com/modelcontextprotocol/python-sdk",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 25185
   },
   {
     "id": "mcp-sdk-ts",
@@ -1270,7 +1312,8 @@
     "avoid_fallback_en": "Do not invent ad-hoc unvalidated JSON HTTP endpoints when standard MCP enables drop-in interoperability.",
     "invoke_hint": "npm install @modelcontextprotocol/sdk zod",
     "source_url": "https://github.com/modelcontextprotocol/typescript-sdk",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 13934
   },
   {
     "id": "claude-code",
@@ -1299,7 +1342,8 @@
     "avoid_fallback_en": "Do not copy-paste dozens of code snippets back and forth in a web chat for multi-file repository refactors.",
     "invoke_hint": "npm install -g @anthropic-ai/claude-code && claude",
     "source_url": "https://github.com/anthropics/claude-code",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 159476
   },
   {
     "id": "pydantic-ai",
@@ -1327,7 +1371,8 @@
     "avoid_fallback_en": "Do not parse LLM JSON responses with fragile regexes and hope schema fields match at runtime.",
     "invoke_hint": "uv add pydantic-ai",
     "source_url": "https://github.com/pydantic/pydantic-ai",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 21737
   },
   {
     "id": "langgraph",
@@ -1355,7 +1400,8 @@
     "avoid_fallback_en": "Do not manage stateful human-in-the-loop multi-agent workflows with brittle in-memory while-loops.",
     "invoke_hint": "pip install langgraph",
     "source_url": "https://github.com/langchain-ai/langgraph",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 46420
   },
   {
     "id": "temporal",
@@ -1383,7 +1429,8 @@
     "avoid_fallback_en": "Do not coordinate crash-sensitive multi-day workflows with ad-hoc cron jobs and manual DB status flags.",
     "invoke_hint": "temporal server start-dev",
     "source_url": "https://github.com/temporalio/temporal",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 25119
   },
   {
     "id": "vllm",
@@ -1411,7 +1458,8 @@
     "avoid_fallback_en": "Do not serve concurrent production traffic with unbatched HuggingFace transformers model.generate() loops.",
     "invoke_hint": "vllm serve Qwen/Qwen2.5-Coder-32B-Instruct --enable-prefix-caching",
     "source_url": "https://github.com/vllm-project/vllm",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 98986
   },
   {
     "id": "ollama",
@@ -1440,7 +1488,8 @@
     "avoid_fallback_en": "Do not manually compile CUDA inference stacks just to run local open models during development.",
     "invoke_hint": "ollama run qwen2.5-coder:14b",
     "source_url": "https://github.com/ollama/ollama",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 190425
   },
   {
     "id": "llama-cpp",
@@ -1470,7 +1519,8 @@
     "avoid_fallback_en": "Do not bundle full Python + PyTorch stacks onto memory-constrained edge devices or native desktop apps.",
     "invoke_hint": "llama-server -hf Qwen/Qwen2.5-Coder-7B-Instruct-GGUF --port 8080",
     "source_url": "https://github.com/ggml-org/llama.cpp",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 139465
   },
   {
     "id": "langfuse",
@@ -1498,7 +1548,8 @@
     "avoid_fallback_en": "Do not debug production multi-step agent failures and runaway token spend with scattered print() logs.",
     "invoke_hint": "docker compose up -d  # self-hosted LLM tracing & evals",
     "source_url": "https://github.com/langfuse/langfuse",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 38729
   },
   {
     "id": "dbt-charts",
@@ -1527,7 +1578,8 @@
     "avoid_fallback_en": "Do not rely on unversioned click-ops BI dashboards or disconnected ad-hoc SQL snippets.",
     "invoke_hint": "pip install dbt-charts  # declarative YAML dashboards over dbt SQL",
     "source_url": "https://github.com/dbt-labs/dbt-charts",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 616
   },
   {
     "id": "duckdb",
@@ -1557,7 +1609,8 @@
     "avoid_fallback_en": "Do not OOM by loading multi-GB CSVs into pandas in memory or spin up a full Postgres cluster for local OLAP.",
     "invoke_hint": "duckdb -c \"SELECT * FROM 'data/*.parquet' LIMIT 10;\"",
     "source_url": "https://github.com/duckdb/duckdb",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 44038
   },
   {
     "id": "polars",
@@ -1586,7 +1639,8 @@
     "avoid_fallback_en": "Do not run row-by-row Pandas .apply(lambda) loops over million-row datasets.",
     "invoke_hint": "uv add polars",
     "source_url": "https://github.com/pola-rs/polars",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 40795
   },
   {
     "id": "docling",
@@ -1616,7 +1670,8 @@
     "avoid_fallback_en": "Do not use naive raw text extractors that scramble multi-column layouts and destroy financial table structure.",
     "invoke_hint": "docling report.pdf --to md",
     "source_url": "https://github.com/docling-project/docling",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 72073
   },
   {
     "id": "markitdown",
@@ -1646,7 +1701,8 @@
     "avoid_fallback_en": "Do not dump raw Office XML or noisy unstripped HTML straight into an agent's context window.",
     "invoke_hint": "pip install 'markitdown[all]' && markitdown deck.pptx > deck.md",
     "source_url": "https://github.com/microsoft/markitdown",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 202373
   },
   {
     "id": "typst",
@@ -1675,7 +1731,8 @@
     "avoid_fallback_en": "Do not fight brittle multi-pass LaTeX package conflicts or sloppy browser print-to-PDF dumps for clean reports.",
     "invoke_hint": "typst compile report.typ report.pdf",
     "source_url": "https://github.com/typst/typst",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 57908
   },
   {
     "id": "pymupdf",
@@ -1703,7 +1760,8 @@
     "avoid_fallback_en": "Do not use slow pure-Python PDF parsers for high-DPI page rendering or bulk coordinate-level extraction.",
     "invoke_hint": "pip install pymupdf pymupdf4llm",
     "source_url": "https://github.com/pymupdf/PyMuPDF",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 11336
   },
   {
     "id": "qdrant",
@@ -1732,7 +1790,8 @@
     "avoid_fallback_en": "Do not brute-force cosine similarity in Python memory over 100k+ vectors when filtered ANN indexing is needed.",
     "invoke_hint": "docker run -p 6333:6333 qdrant/qdrant",
     "source_url": "https://github.com/qdrant/qdrant",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 36067
   },
   {
     "id": "lancedb",
@@ -1761,7 +1820,8 @@
     "avoid_fallback_en": "Do not force users of local/embedded agent apps to deploy and manage heavy external vector database clusters.",
     "invoke_hint": "pip install lancedb",
     "source_url": "https://github.com/lancedb/lancedb",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 12094
   },
   {
     "id": "pandoc",
@@ -1791,7 +1851,8 @@
     "avoid_fallback_en": "Do not write regex scripts to convert Markdown into LaTeX or DOCX—nested lists and escaping will break.",
     "invoke_hint": "pandoc report.md -o report.docx --toc --citeproc",
     "source_url": "https://github.com/jgm/pandoc",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 47308
   },
   {
     "id": "playwright",
@@ -1821,7 +1882,8 @@
     "avoid_fallback_en": "Do not write flaky sleep-riddled Selenium scripts or curl-scrape JS-hydrated SPAs.",
     "invoke_hint": "npx playwright install chromium && npx playwright test",
     "source_url": "https://github.com/microsoft/playwright",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 102703
   },
   {
     "id": "firecrawl",
@@ -1851,7 +1913,8 @@
     "avoid_fallback_en": "Do not feed raw HTML full of navbars, scripts, and boilerplate straight into an LLM context window.",
     "invoke_hint": "npx -y firecrawl-mcp  # or self-host via docker compose",
     "source_url": "https://github.com/firecrawl/firecrawl",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 221165
   },
   {
     "id": "e2b",
@@ -1880,7 +1943,8 @@
     "avoid_fallback_en": "Do not run arbitrary LLM-generated code via host exec() or unisolated subprocess calls.",
     "invoke_hint": "pip install e2b-code-interpreter",
     "source_url": "https://github.com/e2b-dev/e2b",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 15273
   },
   {
     "id": "uv",
@@ -1909,7 +1973,8 @@
     "avoid_fallback_en": "Do not pollute system Python or wait minutes on slow pip dependency backtracking inside agent loops.",
     "invoke_hint": "uv init && uv add fastapi && uv run python app.py",
     "source_url": "https://github.com/astral-sh/uv",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 93337
   },
   {
     "id": "ruff",
@@ -1937,7 +2002,8 @@
     "avoid_fallback_en": "Do not skip static checks or chain half a dozen slow legacy Python linters in agent verification loops.",
     "invoke_hint": "ruff check --fix . && ruff format .",
     "source_url": "https://github.com/astral-sh/ruff",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 51955
   },
   {
     "id": "bun",
@@ -1966,7 +2032,8 @@
     "avoid_fallback_en": "Do not configure heavyweight ts-node + webpack + jest toolchains just to run lightweight TS scripts.",
     "invoke_hint": "bun install && bun test && bun run index.ts",
     "source_url": "https://github.com/oven-sh/bun",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 97324
   },
   {
     "id": "biome",
@@ -1996,7 +2063,8 @@
     "avoid_fallback_en": "Do not waste agent iterations resolving conflicting ESLint and Prettier formatting rules.",
     "invoke_hint": "npx @biomejs/biome check --write .",
     "source_url": "https://github.com/biomejs/biome",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 26381
   },
   {
     "id": "ripgrep",
@@ -2025,7 +2093,8 @@
     "avoid_fallback_en": "Do not run unfiltered grep -rn across repos where node_modules and build artifacts flood agent output.",
     "invoke_hint": "rg -n --glob '*.ts' 'createRouter' src/",
     "source_url": "https://github.com/BurntSushi/ripgrep",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 71054
   },
   {
     "id": "ast-grep",
@@ -2054,7 +2123,8 @@
     "avoid_fallback_en": "Do not use brittle sed/regex replacements for code refactoring—they corrupt comments, strings, and multiline calls.",
     "invoke_hint": "ast-grep -p 'console.log($$$ARGS)' -r 'logger.debug($$$ARGS)' -l ts",
     "source_url": "https://github.com/ast-grep/ast-grep",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 17112
   },
   {
     "id": "fd",
@@ -2082,7 +2152,8 @@
     "avoid_fallback_en": "Do not run unfiltered legacy find . commands that traverse .git and node_modules.",
     "invoke_hint": "fd -e tsx -e ts src/",
     "source_url": "https://github.com/sharkdp/fd",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 45404
   },
   {
     "id": "jq",
@@ -2111,7 +2182,8 @@
     "avoid_fallback_en": "Do not parse nested JSON with sed/awk regexes or dump huge unfiltered JSON payloads into agent context.",
     "invoke_hint": "jq '.items[] | {name: .full_name, stars: .stargazers_count}' resp.json",
     "source_url": "https://github.com/jqlang/jq",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 36606
   },
   {
     "id": "hyperfine",
@@ -2138,7 +2210,8 @@
     "avoid_fallback_en": "Do not claim performance wins based on a single noisy wall-clock time measurement.",
     "invoke_hint": "hyperfine --warmup 3 'python old.py' 'python new.py'",
     "source_url": "https://github.com/sharkdp/hyperfine",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 29503
   },
   {
     "id": "gh-cli",
@@ -2168,7 +2241,8 @@
     "avoid_fallback_en": "Do not hand-roll raw curl scripts with hardcoded tokens for routine GitHub PR, issue, or CI operations.",
     "invoke_hint": "gh pr create --fill && gh run watch",
     "source_url": "https://github.com/cli/cli",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 47588
   },
   {
     "id": "moli",
@@ -2199,7 +2273,8 @@
     "avoid_fallback_en": "Do not spin up dozens of memory-hungry desktop Chromium instances for lightweight agent web browsing.",
     "invoke_hint": "git clone https://github.com/lexmount/moli  # Rust headless browser for AI agents",
     "source_url": "https://github.com/lexmount/moli",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 25207
   },
   {
     "id": "solidcraft",
@@ -2230,7 +2305,8 @@
     "avoid_fallback_en": "Do not model feature-tree parametric mechanical assemblies in polygon-only mesh editors.",
     "invoke_hint": "git clone https://github.com/tangency-labs/solidcraft  # Rust parametric 3D CAD",
     "source_url": "https://github.com/tangency-labs/solidcraft",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 21931
   },
   {
     "id": "rea-video",
@@ -2261,7 +2337,8 @@
     "avoid_fallback_en": "Do not ask LLMs to eyeball reference video pacing and camera transitions from a vague prose summary.",
     "invoke_hint": "npx skills add JuneYaooo/rea-video  # outputs structured VIDEO.md shot breakdowns",
     "source_url": "https://github.com/JuneYaooo/rea-video",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 19689
   },
   {
     "id": "trail-code",
@@ -2293,7 +2370,8 @@
     "avoid_fallback_en": "Do not re-explain the same architectural conventions and past debugging pitfalls in every fresh agent session.",
     "invoke_hint": "git clone https://github.com/trailhq/Trail-Code  # shared coding-agent memory MCP",
     "source_url": "https://github.com/trailhq/Trail-Code",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 11819
   },
   {
     "id": "bla",
@@ -2324,7 +2402,8 @@
     "avoid_fallback_en": "Do not ship unprotected plaintext Electron ASAR bundles or client secrets without hardening checks.",
     "invoke_hint": "git clone https://github.com/qybaihe/bla  # Blue Defense MCP & CLI",
     "source_url": "https://github.com/qybaihe/bla",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 8942
   },
   {
     "id": "blender-skills",
@@ -2355,7 +2434,8 @@
     "avoid_fallback_en": "Do not have LLMs improvise monolithic fragile bpy scripts without specialist stage-by-stage Blender skills.",
     "invoke_hint": "npx skills add arjun988/blender-skills  # 94 specialist Blender MCP skills",
     "source_url": "https://github.com/arjun988/blender-skills",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 8343
   },
   {
     "id": "fast-anything",
@@ -2386,7 +2466,8 @@
     "avoid_fallback_en": "Do not blindly optimize guessed bottlenecks without profiling data and measured before/after benchmarks.",
     "invoke_hint": "git clone https://github.com/EL4CTEO/fast-anything  # profile & prove speedups via MCP",
     "source_url": "https://github.com/EL4CTEO/fast-anything",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 7685
   },
   {
     "id": "opengame",
@@ -2417,7 +2498,8 @@
     "avoid_fallback_en": "Do not generate disconnected Unity/Unreal scripts without engine-connected scene and build feedback.",
     "invoke_hint": "git clone https://github.com/nexu-io/opengame  # Unity & Unreal MCP game agent",
     "source_url": "https://github.com/nexu-io/opengame",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 7072
   },
   {
     "id": "openchatcut",
@@ -2448,7 +2530,8 @@
     "avoid_fallback_en": "Do not iterate blindly on complex multi-track edits via opaque cloud tools or repeated full FFmpeg re-encodes.",
     "invoke_hint": "git clone https://github.com/0xsline/OpenChatCut  # local-first conversational video editor",
     "source_url": "https://github.com/0xsline/OpenChatCut",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 3653
   },
   {
     "id": "qwen-audio-agent",
@@ -2479,7 +2562,8 @@
     "avoid_fallback_en": "Do not build sluggish turn-locked voice wrappers that freeze speech while background agent tools run.",
     "invoke_hint": "git clone https://github.com/QwenAudio/qwen-audio-agent  # realtime voice runtime for agents",
     "source_url": "https://github.com/QwenAudio/qwen-audio-agent",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 3397
   },
   {
     "id": "aoci-code",
@@ -2511,7 +2595,8 @@
     "avoid_fallback_en": "Do not make agents re-scan thousands of files every session just to reconstruct module and DB boundaries.",
     "invoke_hint": "git clone https://github.com/aoci-spec/aoci-code  # Git-versioned codebase & DB map MCP",
     "source_url": "https://github.com/aoci-spec/aoci-code",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 3332
   },
   {
     "id": "motion-skills",
@@ -2543,7 +2628,8 @@
     "avoid_fallback_en": "Do not settle for robotic linear easing and generic fade-ins when crafting polished motion graphics.",
     "invoke_hint": "npx skills add iart-ai/motion-skills  # 56 motion graphics agent skills",
     "source_url": "https://github.com/iart-ai/motion-skills",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 3241
   },
   {
     "id": "zword",
@@ -2567,7 +2653,8 @@
     "avoid_fallback_en": "Do not feed raw hexdumps or truncated objdump snippets to an LLM for binary analysis.",
     "invoke_hint": "git clone https://github.com/sai2fast/zword  # Rust binary reverse-engineering engine",
     "source_url": "https://github.com/sai2fast/zword",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 3170
   },
   {
     "id": "agent-memory",
@@ -2598,7 +2685,8 @@
     "avoid_fallback_en": "Do not lock enduring agent memories inside opaque vector blobs that humans cannot inspect or correct.",
     "invoke_hint": "git clone https://github.com/tigerless-labs/agent-memory  # Markdown-first local memory MCP",
     "source_url": "https://github.com/tigerless-labs/agent-memory",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 3068
   },
   {
     "id": "explainer-video",
@@ -2630,7 +2718,8 @@
     "avoid_fallback_en": "Do not substitute static slide decks for rich visual-metaphor explainer animations.",
     "invoke_hint": "npx skills add doorlessai/explainer-video  # 100+ explainer channel styles",
     "source_url": "https://github.com/doorlessai/explainer-video",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 2841
   },
   {
     "id": "dsh-blender-plugin",
@@ -2661,7 +2750,8 @@
     "avoid_fallback_en": "Do not let agents mutate production .blend files in place without transactional rollback safety.",
     "invoke_hint": "dsh plugin add dsh-blender-plugin  # 15 Blender tools with rollback",
     "source_url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 2540
   },
   {
     "id": "fastsh",
@@ -2685,7 +2775,8 @@
     "avoid_fallback_en": "Do not chain fragile nested cmd.exe / PowerShell escaping workarounds on Windows.",
     "invoke_hint": "git clone https://github.com/QwinkleTee/fastsh  # standalone Rust Windows runner & MCP",
     "source_url": "https://github.com/QwinkleTee/fastsh",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 2531
   },
   {
     "id": "captae",
@@ -2716,7 +2807,8 @@
     "avoid_fallback_en": "Do not scatter unnamed downloaded clips across random folders with no structured metadata for agents.",
     "invoke_hint": "git clone https://github.com/sol1560/Captae  # local media library + MCP",
     "source_url": "https://github.com/sol1560/Captae",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 2501
   },
   {
     "id": "navop",
@@ -2748,7 +2840,8 @@
     "avoid_fallback_en": "Do not juggle multiple gigabyte-heavy Electron DB and terminal clients when a native workspace fits.",
     "invoke_hint": "git clone https://github.com/feigeCode/navop  # Rust + GPUI DB & server workspace",
     "source_url": "https://github.com/feigeCode/navop",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 2429
   },
   {
     "id": "gufo",
@@ -2780,7 +2873,8 @@
     "avoid_fallback_en": "Do not force CUDA-only inference scripts onto AMD Strix Halo hardware when native engines exist.",
     "invoke_hint": "git clone https://github.com/gufo-org/gufo  # AMD Strix Halo multimodal AI engine",
     "source_url": "https://github.com/gufo-org/gufo",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 1611
   },
   {
     "id": "rust-blender-mcp",
@@ -2811,7 +2905,8 @@
     "avoid_fallback_en": "Do not tolerate high per-call bridge latency during dense iterative 3D scene edits.",
     "invoke_hint": "git clone https://github.com/EL4CTEO/rust-blender-mcp  # 20x faster Rust Blender MCP",
     "source_url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 1553
   },
   {
     "id": "weavon",
@@ -2842,7 +2937,8 @@
     "avoid_fallback_en": "Do not bloat slim container images with heavyweight legacy converter stacks when a fast Rust binary works.",
     "invoke_hint": "git clone https://github.com/weavon/weavon  # safe Rust drop-in Pandoc replacement",
     "source_url": "https://github.com/weavon/weavon",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 1338
   },
   {
     "id": "safe-anything",
@@ -2873,7 +2969,8 @@
     "avoid_fallback_en": "Do not grant unvetted third-party MCP servers or generated code unrestricted host/network access.",
     "invoke_hint": "git clone https://github.com/erkamyaman/safe-anything  # security reviewer MCP",
     "source_url": "https://github.com/erkamyaman/safe-anything",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 1210
   },
   {
     "id": "crucible",
@@ -2905,7 +3002,8 @@
     "avoid_fallback_en": "Do not force agents through mouse-centric legacy 3D editors when an agent-native engine fits.",
     "invoke_hint": "git clone https://github.com/codepawl/crucible  # 3D engine driven by AI agents",
     "source_url": "https://github.com/codepawl/crucible",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 1196
   },
   {
     "id": "tiny-voca",
@@ -2931,7 +3029,8 @@
     "avoid_fallback_en": "Do not load multi-GB speech foundation models onto edge CPUs just for lightweight English TTS.",
     "invoke_hint": "git clone https://github.com/n4ze3m/tiny-voca  # 4.5M-param ONNX English TTS",
     "source_url": "https://github.com/n4ze3m/tiny-voca",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 1038
   },
   {
     "id": "baku",
@@ -2955,7 +3054,8 @@
     "avoid_fallback_en": "Do not cold-boot headless Blender on every single iterative agent edit when a warm daemon is available.",
     "invoke_hint": "git clone https://github.com/anomalyco/baku  # warm headless Blender daemon + MCP",
     "source_url": "https://github.com/anomalyco/baku",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 941
   },
   {
     "id": "lumreels",
@@ -2987,7 +3087,8 @@
     "avoid_fallback_en": "Do not center-crop 16:9 horizontal templates for 9:16 vertical short-form video.",
     "invoke_hint": "git clone https://github.com/lumtekvn/lumreels  # 9:16 vertical video MCP",
     "source_url": "https://github.com/lumtekvn/lumreels",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 883
   },
   {
     "id": "sophon-realtime",
@@ -3018,7 +3119,8 @@
     "avoid_fallback_en": "Do not rely on rigid half-duplex ASR→LLM→TTS chains when expressive full-duplex voice interaction is needed.",
     "invoke_hint": "git clone https://github.com/adventists-ai/sophon-realtime  # full-duplex voice model",
     "source_url": "https://github.com/adventists-ai/sophon-realtime",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 864
   },
   {
     "id": "strands-box",
@@ -3049,7 +3151,8 @@
     "avoid_fallback_en": "Do not run autonomous agents with unrestricted host filesystem and network access.",
     "invoke_hint": "git clone https://github.com/strands-agents/box  # policy-restricted agent sandbox",
     "source_url": "https://github.com/strands-agents/box",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 864
   },
   {
     "id": "agent-sim",
@@ -3080,7 +3183,8 @@
     "avoid_fallback_en": "Do not guess iOS/macOS UI layout and runtime behavior purely from static Swift code without simulator execution.",
     "invoke_hint": "git clone https://github.com/Developing-Gamer/agent-sim  # macOS/iOS simulators on Linux",
     "source_url": "https://github.com/Developing-Gamer/agent-sim",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 734
   },
   {
     "id": "skillcorpus",
@@ -3111,7 +3215,8 @@
     "avoid_fallback_en": "Do not stuff dozens of full SKILL.md files into the system prompt at once—retrieve and evaluate them.",
     "invoke_hint": "git clone https://github.com/EverMind-AI/SkillCorpus  # SKILL.md corpus & retrieval eval",
     "source_url": "https://github.com/EverMind-AI/SkillCorpus",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 719
   },
   {
     "id": "pdfctx",
@@ -3142,7 +3247,8 @@
     "avoid_fallback_en": "Do not paste 200-page PDF dumps directly into chat context where key tables get truncated.",
     "invoke_hint": "git clone https://github.com/StanislavV01/pdfctx  # document retrieval MCP",
     "source_url": "https://github.com/StanislavV01/pdfctx",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 687
   },
   {
     "id": "ratchet",
@@ -3173,7 +3279,8 @@
     "avoid_fallback_en": "Do not let AGENTS.md and SKILL.md guardrails drift into stale or contradictory prose without linting.",
     "invoke_hint": "git clone https://github.com/itsthecsguy/ratchet  # typecheck AGENTS.md & SKILL.md",
     "source_url": "https://github.com/itsthecsguy/ratchet",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 583
   },
   {
     "id": "kern",
@@ -3204,7 +3311,8 @@
     "avoid_fallback_en": "Do not grant privileged root Docker daemon access to untrusted agent workloads when rootless sandboxes exist.",
     "invoke_hint": "git clone https://github.com/getkern/kern  # rootless daemonless agent sandbox runtime",
     "source_url": "https://github.com/getkern/kern",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 502
   },
   {
     "id": "betterwright",
@@ -3228,7 +3336,8 @@
     "avoid_fallback_en": "Do not let agents drive authenticated browser profiles without network egress guardrails.",
     "invoke_hint": "git clone https://github.com/BetterWright/betterwright  # policy-guarded Playwright for agents",
     "source_url": "https://github.com/BetterWright/betterwright",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 360
   },
   {
     "id": "mesh-repair-mcp",
@@ -3257,7 +3366,8 @@
     "avoid_fallback_en": "Do not send unverified AI-generated meshes with holes or inverted normals straight to 3D print slicers.",
     "invoke_hint": "git clone https://github.com/alphadl/mesh-repair-mcp  # local 3D mesh repair MCP",
     "source_url": "https://github.com/alphadl/mesh-repair-mcp",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 132
   },
   {
     "id": "splat-walkthrough",
@@ -3289,6 +3399,7 @@
     "avoid_fallback_en": "Do not manually drag a mouse and screen-record shaky 3DGS walkthroughs.",
     "invoke_hint": "npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill",
     "source_url": "https://github.com/michaelrubloff/splat-walkthrough",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "stars": 169
   }
 ]

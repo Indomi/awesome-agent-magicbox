@@ -77,6 +77,14 @@ def slim_for_agent(tool: dict[str, Any]) -> dict[str, Any]:
     return {k: tool[k] for k in AGENT_SHARD_KEYS if k in tool}
 
 
+def format_stars(n: int | None) -> str:
+    if not n:
+        return ""
+    if n >= 1000:
+        return f" · `★ {n / 1000:.1f}k`"
+    return f" · `★ {n}`"
+
+
 def render_tool_bullet(t: dict[str, Any], did: str, lang: str) -> list[str]:
     lines: list[str] = []
     icon = t.get("icon", "🧰")
@@ -102,7 +110,7 @@ def render_tool_bullet(t: dict[str, Any], did: str, lang: str) -> list[str]:
 
     lines.append(
         f"- {icon} **[{t['tool']}]({t.get('source_url', '#')})** "
-        f"{origin_tag} · `{t['type']}`{bridge_label} — {task_text}"
+        f"{origin_tag}{format_stars(t.get('stars'))} · `{t['type']}`{bridge_label} — {task_text}"
     )
     summary_label = "Routing Guardrails & Quickstart" if lang == "en" else "查看路由准则与调用命令"
     when_label = "When to use" if lang == "en" else "何时使用"

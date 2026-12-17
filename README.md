@@ -114,203 +114,203 @@ _Interactive web UI, motion graphics, geospatial WebGL visualization, programmat
 
 #### 🏛️ Official & Core Upstream
 
-- ⚛️ **[React + TypeScript](https://react.dev/)** `🏛️ Official · Meta / Microsoft` · `library` — Build type-safe interactive web applications, multi-view dashboards, and componentized UIs
+- ⚛️ **[React + TypeScript](https://react.dev/)** `🏛️ Official · Meta / Microsoft` · `★ 251.4k` · `library` — Build type-safe interactive web applications, multi-view dashboards, and componentized UIs
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when building maintainable SPAs, interactive dashboards, stateful forms, or modular frontend architectures.
   - 🚫 **Avoid fallback**: Do not stitch raw HTML strings with jQuery or dump untyped monolithic scripts for complex stateful UIs.
   - 💻 **Quickstart**: `npm create vite@latest my-app -- --template react-ts`
   </details>
-- 🎬 **[Remotion](https://github.com/remotion-dev/remotion)** `🏛️ Official · Remotion (remotion-dev)` · `library` — Programmatically author and render data-driven or templated MP4/WebM videos using React components
+- 🎬 **[Remotion](https://github.com/remotion-dev/remotion)** `🏛️ Official · Remotion (remotion-dev)` · `★ 79.9k` · `library` — Programmatically author and render data-driven or templated MP4/WebM videos using React components
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when batch-rendering dynamic data videos, product demos, or word-synced captioned motion graphics.
   - 🚫 **Avoid fallback**: Do not draw text and rectangles frame-by-frame with Python Pillow/OpenCV—it lacks typography, layout, and easing.
   - 💻 **Quickstart**: `npx create-video@latest && npx remotion render src/index.ts MyComp out/video.mp4`
   </details>
-- ✨ **[GSAP (GreenSock Animation Platform)](https://github.com/greensock/GSAP)** `🏛️ Official · GreenSock / Webflow` · `library` — Orchestrate high-framerate web timelines, scroll-linked motion (ScrollTrigger), and SVG morphing
+- ✨ **[GSAP (GreenSock Animation Platform)](https://github.com/greensock/GSAP)** `🏛️ Official · GreenSock / Webflow` · `★ 32.4k` · `library` — Orchestrate high-framerate web timelines, scroll-linked motion (ScrollTrigger), and SVG morphing
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for multi-stage timeline choreography, scroll-scrubbed parallax, micro-interactions, and complex SVG motion.
   - 🚫 **Avoid fallback**: Do not nest fragile setTimeout chains or bloated CSS keyframes for multi-step choreographed sequences.
   - 💻 **Quickstart**: `npm install gsap`
   </details>
-- 🧊 **[Three.js + React Three Fiber](https://github.com/pmndrs/react-three-fiber)** `🏛️ Official · Three.js & Poimandres` · `library` · `🔀 +3d-game` — Build declarative interactive 3D scenes, product configurators, custom shaders, and WebGL/WebGPU experiences
+- 🧊 **[Three.js + React Three Fiber](https://github.com/pmndrs/react-three-fiber)** `🏛️ Official · Three.js & Poimandres` · `★ 34.5k` · `library` · `🔀 +3d-game` — Build declarative interactive 3D scenes, product configurators, custom shaders, and WebGL/WebGPU experiences
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when embedding interactive 3D models, spatial scenes, particle/shader effects, or browser 3D games.
   - 🚫 **Avoid fallback**: Do not fake 3D perspective on a 2D Canvas or write raw WebGL boilerplate from scratch.
   - 💻 **Quickstart**: `npm install three @react-three/fiber @react-three/drei`
   </details>
-- 🌍 **[MapLibre GL + deck.gl](https://github.com/visgl/deck.gl)** `🏛️ Official · MapLibre & OpenJS vis.gl` · `library` · `🔀 +3d-game` — Render open-source vector basemaps overlaid with million-point GPU-accelerated geospatial & 3D layers
+- 🌍 **[MapLibre GL + deck.gl](https://github.com/visgl/deck.gl)** `🏛️ Official · MapLibre & OpenJS vis.gl` · `★ 14.9k` · `library` · `🔀 +3d-game` — Render open-source vector basemaps overlaid with million-point GPU-accelerated geospatial & 3D layers
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for large-scale trajectories, heatmaps, 3D hexbin/building extrusions, logistics corridors, and key-free vector maps.
   - 🚫 **Avoid fallback**: Do not mount thousands of unclustered DOM markers or static SVG paths that freeze the browser main thread.
   - 💻 **Quickstart**: `npm install maplibre-gl @deck.gl/core @deck.gl/layers @deck.gl/mapbox`
   </details>
-- 🗣️ **[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** `🏛️ Official · Alibaba Qwen (QwenLM)` · `model` · `🔀 +agent-ops` — Synthesize natural multilingual neural speech (TTS) with controllable emotion, prosody, and timbre
+- 🗣️ **[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** `🏛️ Official · Alibaba Qwen (QwenLM)` · `★ 15.2k` · `model` · `🔀 +agent-ops` — Synthesize natural multilingual neural speech (TTS) with controllable emotion, prosody, and timbre
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for human-grade voiceovers, video narration, multilingual podcasts, and low-latency voice agent output.
   - 🚫 **Avoid fallback**: Do not fall back to robotic espeak/pyttsx3 or raw OS accessibility voices for deliverable audio.
   - 💻 **Quickstart**: `pip install qwen-tts  # or invoke via official Qwen3-TTS inference API`
   </details>
-- 🎞️ **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** `🏛️ Official · FFmpeg Project` · `cli` · `🔀 +agent-ops` — Automate audio/video transcoding, lossless muxing, filtergraphs, frame extraction, and multi-track mixing
+- 🎞️ **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** `🏛️ Official · FFmpeg Project` · `★ 69.7k` · `cli` · `🔀 +agent-ops` — Automate audio/video transcoding, lossless muxing, filtergraphs, frame extraction, and multi-track mixing
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for batch encoding, format conversion, audio/video muxing, subtitle burn-in, and server-side media pipelines.
   - 🚫 **Avoid fallback**: Do not decode and rewrite video frames in pure Python loops for standard transcoding, trimming, or audio sync.
   - 💻 **Quickstart**: `ffmpeg -i input.mp4 -c:v libx264 -crf 20 -c:a aac output.mp4`
   </details>
-- 🪐 **[Blender CLI](https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html)** `🏛️ Official · Blender Foundation` · `cli` · `🔀 +3d-game` — Headless Python (bpy) 3D modeling, procedural materials, GLB/FBX mesh batch processing, and Cycles/EEVEE rendering
+- 🪐 **[Blender CLI](https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html)** `🏛️ Official · Blender Foundation` · `★ 23.8k` · `cli` · `🔀 +3d-game` — Headless Python (bpy) 3D modeling, procedural materials, GLB/FBX mesh batch processing, and Cycles/EEVEE rendering
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to batch-convert/decimate 3D assets, generate procedural geometry, or render studio-grade stills and animations headless.
   - 🚫 **Avoid fallback**: Do not fake 3D renders with 2D plotting libraries or mutate complex OBJ/glTF files with brittle regex scripts.
   - 💻 **Quickstart**: `blender -b scene.blend -P scripts/render_batch.py -- --samples 64`
   </details>
-- ⚡ **[FastAPI](https://github.com/fastapi/fastapi)** `🏛️ Official · FastAPI (tiangolo)` · `library` · `🔀 +agent-ops` — Build high-throughput async Python REST/SSE/WebSocket APIs and model inference gateways with automatic OpenAPI
+- ⚡ **[FastAPI](https://github.com/fastapi/fastapi)** `🏛️ Official · FastAPI (tiangolo)` · `★ 105.5k` · `library` · `🔀 +agent-ops` — Build high-throughput async Python REST/SSE/WebSocket APIs and model inference gateways with automatic OpenAPI
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when exposing AI models, Agent tools, or media pipelines as typed Pydantic-validated endpoints.
   - 🚫 **Avoid fallback**: Do not expose stdlib http.server or unvalidated ad-hoc scripts as production service endpoints.
   - 💻 **Quickstart**: `pip install 'fastapi[standard]' && fastapi dev app/main.py`
   </details>
-- ▲ **[Next.js](https://github.com/vercel/next.js)** `🏛️ Official · Vercel` · `library` · `🔀 +dev-infra` — Build full-stack React web apps with SSR, Server Components, API routes, and edge caching
+- ▲ **[Next.js](https://github.com/vercel/next.js)** `🏛️ Official · Vercel` · `★ 144.1k` · `library` · `🔀 +dev-infra` — Build full-stack React web apps with SSR, Server Components, API routes, and edge caching
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when a web app requires SEO, server-side rendering, API endpoints, or full-stack React deployment.
   - 🚫 **Avoid fallback**: Do not ship a client-only SPA for SEO-critical sites or hand-roll custom Express+React SSR glue.
   - 💻 **Quickstart**: `npx create-next-app@latest`
   </details>
-- 🎨 **[Tailwind CSS](https://github.com/tailwindlabs/tailwindcss)** `🏛️ Official · Tailwind Labs` · `library` — Utility-first CSS framework for consistent design tokens, responsive grids, and zero-runtime styling
+- 🎨 **[Tailwind CSS](https://github.com/tailwindlabs/tailwindcss)** `🏛️ Official · Tailwind Labs` · `★ 99.2k` · `library` — Utility-first CSS framework for consistent design tokens, responsive grids, and zero-runtime styling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for rapid, consistent responsive layouts, dark/light theming, and conflict-free UI styling.
   - 🚫 **Avoid fallback**: Do not pile up sprawling global CSS sheets with !important overrides or scattered inline style objects.
   - 💻 **Quickstart**: `npm install tailwindcss @tailwindcss/vite`
   </details>
-- 🧩 **[shadcn/ui](https://github.com/shadcn-ui/ui)** `🏛️ Official · shadcn / Vercel` · `library` — Copy-paste accessible React + Tailwind UI components built on Radix primitives with full source ownership
+- 🧩 **[shadcn/ui](https://github.com/shadcn-ui/ui)** `🏛️ Official · shadcn / Vercel` · `★ 130.8k` · `library` — Copy-paste accessible React + Tailwind UI components built on Radix primitives with full source ownership
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for accessible modals, command palettes, comboboxes, and data tables with keyboard/ARIA compliance.
   - 🚫 **Avoid fallback**: Do not hand-code raw div modals and dropdowns lacking focus traps, keyboard navigation, and ARIA roles.
   - 💻 **Quickstart**: `npx shadcn@latest init && npx shadcn@latest add dialog table`
   </details>
-- 🌊 **[Motion (Framer Motion)](https://github.com/motiondivision/motion)** `🏛️ Official · Motion Division` · `library` — Declarative spring physics, shared-element layout transitions, and gesture animations for React & JS
+- 🌊 **[Motion (Framer Motion)](https://github.com/motiondivision/motion)** `🏛️ Official · Motion Division` · `★ 36.8k` · `library` — Declarative spring physics, shared-element layout transitions, and gesture animations for React & JS
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for React state transitions, list layout animations, drag gestures, and shared-element morphs.
   - 🚫 **Avoid fallback**: Do not hack list-reordering or pointer-tracking gestures with rigid CSS transition: all rules.
   - 💻 **Quickstart**: `npm install motion`
   </details>
-- ⚡ **[PixiJS](https://github.com/pixijs/pixijs)** `🏛️ Official · PixiJS` · `library` · `🔀 +3d-game` — Ultra-fast WebGL/WebGPU 2D rendering engine for tens of thousands of sprites, particles, and interactive canvases
+- ⚡ **[PixiJS](https://github.com/pixijs/pixijs)** `🏛️ Official · PixiJS` · `★ 49.1k` · `library` · `🔀 +3d-game` — Ultra-fast WebGL/WebGPU 2D rendering engine for tens of thousands of sprites, particles, and interactive canvases
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for high-density 2D node canvases, particle effects, interactive boards, or 60fps browser 2D games.
   - 🚫 **Avoid fallback**: Do not push thousands of moving sprites through DOM/SVG nodes or unbatched Canvas 2D draw calls.
   - 💻 **Quickstart**: `npm install pixi.js`
   </details>
-- 📊 **[Apache ECharts](https://github.com/apache/echarts)** `🏛️ Official · Apache Software Foundation` · `library` · `🔀 +data-docs` — Enterprise open-source charting library with rich statistical charts, dashboards, zooming, and large-data sampling
+- 📊 **[Apache ECharts](https://github.com/apache/echarts)** `🏛️ Official · Apache Software Foundation` · `★ 68.0k` · `library` · `🔀 +data-docs` — Enterprise open-source charting library with rich statistical charts, dashboards, zooming, and large-data sampling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for production business charts, financial candlesticks, sankey/graph views, and large-dataset Canvas plotting.
   - 🚫 **Avoid fallback**: Do not hand-calculate SVG axes, tick labels, and tooltip collision logic for standard statistical charts.
   - 💻 **Quickstart**: `npm install echarts`
   </details>
-- 📈 **[D3.js](https://github.com/d3/d3)** `🏛️ Official · Observable / Mike Bostock` · `library` · `🔀 +data-docs` — Low-level data-driven visualization primitives for custom SVG/Canvas layouts, scales, projections, and force graphs
+- 📈 **[D3.js](https://github.com/d3/d3)** `🏛️ Official · Observable / Mike Bostock` · `★ 114.1k` · `library` · `🔀 +data-docs` — Low-level data-driven visualization primitives for custom SVG/Canvas layouts, scales, projections, and force graphs
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for bespoke editorial graphics, custom force-directed layouts, treemaps, or custom geo projections.
   - 🚫 **Avoid fallback**: Do not fight rigid chart templates for bespoke layouts or hand-roll unstable force-simulation loops.
   - 💻 **Quickstart**: `npm install d3`
   </details>
-- 🧜 **[Mermaid](https://github.com/mermaid-js/mermaid)** `🏛️ Official · Mermaid.js` · `library` · `🔀 +data-docs` — Text-to-diagram engine for flowcharts, sequence diagrams, ERDs, Gantt charts, and state machines in Markdown
+- 🧜 **[Mermaid](https://github.com/mermaid-js/mermaid)** `🏛️ Official · Mermaid.js` · `★ 91.5k` · `library` · `🔀 +data-docs` — Text-to-diagram engine for flowcharts, sequence diagrams, ERDs, Gantt charts, and state machines in Markdown
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use whenever an agent needs version-controlled flowcharts, sequence diagrams, or ERDs rendered cleanly.
   - 🚫 **Avoid fallback**: Do not draw misaligned ASCII box-art diagrams or hardcode raw SVG arrow coordinates.
   - 💻 **Quickstart**: `npm install mermaid  # or npx @mermaid-js/mermaid-cli -i in.mmd -o out.svg`
   </details>
-- 📡 **[LiveKit Agents](https://github.com/livekit/agents)** `🏛️ Official · LiveKit` · `library` · `🔀 +agent-ops` — Production WebRTC framework for real-time multimodal voice & video AI agents with turn detection and interruption handling
+- 📡 **[LiveKit Agents](https://github.com/livekit/agents)** `🏛️ Official · LiveKit` · `★ 15.6k` · `library` · `🔀 +agent-ops` — Production WebRTC framework for real-time multimodal voice & video AI agents with turn detection and interruption handling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for real-time WebRTC voice/video agents needing barge-in interruption handling, VAD, and room orchestration.
   - 🚫 **Avoid fallback**: Do not cobble together real-time voice calls over HTTP polling or raw unbuffered WebSocket PCM streams.
   - 💻 **Quickstart**: `pip install 'livekit-agents[openai,silero]'`
   </details>
-- ⬇️ **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** `🏛️ Official · yt-dlp Maintainers` · `cli` · `🔀 +dev-infra` — Command-line audio, video, subtitle, and metadata extractor supporting 1,000+ media platforms
+- ⬇️ **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** `🏛️ Official · yt-dlp Maintainers` · `★ 216.1k` · `cli` · `🔀 +dev-infra` — Command-line audio, video, subtitle, and metadata extractor supporting 1,000+ media platforms
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to fetch public video/podcast streams, subtitles, and metadata as inputs for WhisperX or FFmpeg pipelines.
   - 🚫 **Avoid fallback**: Do not write brittle regex scrapers to parse HLS/DASH manifest URLs from video pages.
   - 💻 **Quickstart**: `yt-dlp -f 'bv*+ba/b' --write-auto-subs --sub-lang en,zh <URL>`
   </details>
-- 🪄 **[ImageMagick](https://github.com/ImageMagick/ImageMagick)** `🏛️ Official · ImageMagick Studio` · `cli` · `🔀 +dev-infra` — Comprehensive CLI image processing suite supporting 200+ formats, batch resizing, compositing, and color profiles
+- 🪄 **[ImageMagick](https://github.com/ImageMagick/ImageMagick)** `🏛️ Official · ImageMagick Studio` · `★ 18.1k` · `cli` · `🔀 +dev-infra` — Comprehensive CLI image processing suite supporting 200+ formats, batch resizing, compositing, and color profiles
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for scripted batch format conversion, sprite sheets, watermarking, or CMYK/TIFF/ICO processing.
   - 🚫 **Avoid fallback**: Do not launch headless browsers or heavy desktop image suites just for scripted batch resizing/conversion.
   - 💻 **Quickstart**: `magick input.png -resize 1200x -strip -quality 85 output.webp`
   </details>
-- 🔪 **[Sharp (libvips)](https://github.com/lovell/sharp)** `🏛️ Official · Lovell Fuller / libvips` · `library` · `🔀 +dev-infra` — High-speed Node.js image processing powered by libvips for WebP/AVIF resizing, cropping, and compositing
+- 🔪 **[Sharp (libvips)](https://github.com/lovell/sharp)** `🏛️ Official · Lovell Fuller / libvips` · `★ 32.9k` · `library` · `🔀 +dev-infra` — High-speed Node.js image processing powered by libvips for WebP/AVIF resizing, cropping, and compositing
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in Node.js/TypeScript backends or build pipelines for high-throughput thumbnailing and AVIF/WebP conversion.
   - 🚫 **Avoid fallback**: Do not use pure-JS pixel decoders or browser canvas polyfills for high-throughput Node.js image pipelines.
   - 💻 **Quickstart**: `npm install sharp`
   </details>
-- 🏛️ **[Babylon.js](https://github.com/BabylonJS/Babylon.js)** `🏛️ Official · Microsoft / Babylon.js` · `library` · `🔀 +3d-game` — Full-featured WebGL/WebGPU 3D engine with built-in physics, PBR, WebXR, collision, and visual Inspector
+- 🏛️ **[Babylon.js](https://github.com/BabylonJS/Babylon.js)** `🏛️ Official · Microsoft / Babylon.js` · `★ 26.7k` · `library` · `🔀 +3d-game` — Full-featured WebGL/WebGPU 3D engine with built-in physics, PBR, WebXR, collision, and visual Inspector
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for full-featured Web 3D games, digital twins, or WebXR apps needing built-in physics and scene inspection.
   - 🚫 **Avoid fallback**: Do not glue together a dozen mismatched micro-plugins when a batteries-included Web3D engine fits better.
   - 💻 **Quickstart**: `npm install @babylonjs/core @babylonjs/loaders`
   </details>
-- 🌐 **[CesiumJS](https://github.com/CesiumGS/cesium)** `🏛️ Official · CesiumGS` · `library` · `🔀 +3d-game` — Planetary-scale WGS84 3D globe engine supporting OGC 3D Tiles photogrammetry, terrain, and aerospace trajectories
+- 🌐 **[CesiumJS](https://github.com/CesiumGS/cesium)** `🏛️ Official · CesiumGS` · `★ 16.1k` · `library` · `🔀 +3d-game` — Planetary-scale WGS84 3D globe engine supporting OGC 3D Tiles photogrammetry, terrain, and aerospace trajectories
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for true 3D globe curvature, OGC 3D Tiles photogrammetry, terrain elevation, or satellite/aerospace tracks.
   - 🚫 **Avoid fallback**: Do not force flat Web Mercator maps to render polar satellite orbits or multi-GB 3D Tiles photogrammetry.
   - 💻 **Quickstart**: `npm install cesium`
   </details>
-- 📦 **[glTF-Transform](https://github.com/donmccurdy/glTF-Transform)** `🏛️ Official · Don McCurdy / Khronos Ecosystem` · `cli` · `🔀 +3d-game` — CLI & SDK to optimize glTF/GLB assets with Draco/Meshopt compression, KTX2/WebP textures, and pruning
+- 📦 **[glTF-Transform](https://github.com/donmccurdy/glTF-Transform)** `🏛️ Official · Don McCurdy / Khronos Ecosystem` · `★ 2.2k` · `cli` · `🔀 +3d-game` — CLI & SDK to optimize glTF/GLB assets with Draco/Meshopt compression, KTX2/WebP textures, and pruning
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to shrink bloated 50MB GLB exports down to fast-loading Web/mobile sizes with Meshopt/Draco and WebP/KTX2.
   - 🚫 **Avoid fallback**: Do not ship uncompressed multi-megabyte raw GLB files directly to browsers where they stall loads or crash mobile GPUs.
   - 💻 **Quickstart**: `npx @gltf-transform/cli optimize input.glb output.glb --compress meshopt --texture-compress webp`
   </details>
-- 🔌 **[MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)** `🏛️ Official · Model Context Protocol` · `mcp` · `🔀 +agent-ops` — Official Model Context Protocol TypeScript SDK supporting stdio and Streamable HTTP transports with Zod schemas
+- 🔌 **[MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)** `🏛️ Official · Model Context Protocol` · `★ 13.9k` · `mcp` · `🔀 +agent-ops` — Official Model Context Protocol TypeScript SDK supporting stdio and Streamable HTTP transports with Zod schemas
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to build Node.js/TypeScript MCP servers or client hosts with strict Zod schema validation and Streamable HTTP.
   - 🚫 **Avoid fallback**: Do not invent ad-hoc unvalidated JSON HTTP endpoints when standard MCP enables drop-in interoperability.
   - 💻 **Quickstart**: `npm install @modelcontextprotocol/sdk zod`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `cli` · `🔀 +data-docs` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +data-docs` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents generate publication-grade PDFs, technical specs, or math-heavy reports with millisecond compile times.
   - 🚫 **Avoid fallback**: Do not fight brittle multi-pass LaTeX package conflicts or sloppy browser print-to-PDF dumps for clean reports.
   - 💻 **Quickstart**: `typst compile report.typ report.pdf`
   </details>
-- 🎭 **[Playwright](https://github.com/microsoft/playwright)** `🏛️ Official · Microsoft` · `cli` · `🔀 +dev-infra` — Cross-browser automation and E2E testing framework with auto-waiting, network interception, and trace viewer
+- 🎭 **[Playwright](https://github.com/microsoft/playwright)** `🏛️ Official · Microsoft` · `★ 102.7k` · `cli` · `🔀 +dev-infra` — Cross-browser automation and E2E testing framework with auto-waiting, network interception, and trace viewer
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for reliable browser E2E testing, rendered UI screenshot verification, authenticated flows, and network mocking.
   - 🚫 **Avoid fallback**: Do not write flaky sleep-riddled Selenium scripts or curl-scrape JS-hydrated SPAs.
   - 💻 **Quickstart**: `npx playwright install chromium && npx playwright test`
   </details>
-- 🥟 **[Bun](https://github.com/oven-sh/bun)** `🏛️ Official · Oven` · `cli` · `🔀 +dev-infra` — All-in-one fast JS/TS runtime, package manager, bundler, and test runner executing .ts/.tsx natively
+- 🥟 **[Bun](https://github.com/oven-sh/bun)** `🏛️ Official · Oven` · `★ 97.3k` · `cli` · `🔀 +dev-infra` — All-in-one fast JS/TS runtime, package manager, bundler, and test runner executing .ts/.tsx natively
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for rapid dependency installs, zero-config TypeScript script execution, and fast built-in test runs.
   - 🚫 **Avoid fallback**: Do not configure heavyweight ts-node + webpack + jest toolchains just to run lightweight TS scripts.
   - 💻 **Quickstart**: `bun install && bun test && bun run index.ts`
   </details>
-- 🌿 **[Biome](https://github.com/biomejs/biome)** `🏛️ Official · Biome` · `cli` · `🔀 +dev-infra` — Fast Rust all-in-one formatter and linter for JS/TS/JSX/JSON/CSS replacing ESLint + Prettier without config fights
+- 🌿 **[Biome](https://github.com/biomejs/biome)** `🏛️ Official · Biome` · `★ 26.4k` · `cli` · `🔀 +dev-infra` — Fast Rust all-in-one formatter and linter for JS/TS/JSX/JSON/CSS replacing ESLint + Prettier without config fights
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in JS/TS repos for instant unified linting and formatting without ESLint/Prettier plugin conflicts.
@@ -320,119 +320,119 @@ _Interactive web UI, motion graphics, geospatial WebGL visualization, programmat
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
-- 🎙️ **[WhisperX](https://github.com/m-bain/whisperX)** `🌱 Community · @m-bain` · `model` · `🔀 +agent-ops` — High-accuracy speech recognition (ASR) with phoneme-assisted word-level timestamps and speaker diarization
+- 🎙️ **[WhisperX](https://github.com/m-bain/whisperX)** `🌱 Community · @m-bain` · `★ 26.9k` · `model` · `🔀 +agent-ops` — High-accuracy speech recognition (ASR) with phoneme-assisted word-level timestamps and speaker diarization
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for SRT/VTT subtitle generation, word-accurate video cutting/Remotion caption sync, and multi-speaker transcripts.
   - 🚫 **Avoid fallback**: Do not use unaligned coarse segment timestamps from vanilla ASR for beat-synced edits or karaoke word highlighting.
   - 💻 **Quickstart**: `whisperx audio.wav --model large-v3 --align_model WAV2VEC2_ASR_LARGE_LV60K_960H --diarize`
   </details>
-- 🎥 **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `🌱 Community · @Vincentwei1021` · `workflow` · `🔀 +agent-ops` — Cinematic Remotion video skill for coding agents with 124 shot recipe cards, motion previews, and beat sync
+- 🎥 **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `🌱 Community · @Vincentwei1021` · `★ 27.5k` · `workflow` · `🔀 +agent-ops` — Cinematic Remotion video skill for coding agents with 124 shot recipe cards, motion previews, and beat sync
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when coding agents need shot-choreographed, beat-synced product promo videos built on Remotion.
   - 🚫 **Avoid fallback**: Do not let LLMs improvise flat, unchoreographed fade-in slideshow components without shot recipes.
   - 💻 **Quickstart**: `npx skills add Vincentwei1021/video-shotcraft`
   </details>
-- ✂️ **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** `🌱 Community · @kajisho5` · `mcp` · `🔀 +agent-ops` — 41 local FFmpeg editing, captioning, mixing, and self-verifying QA tools packaged as an Agent Skill & MCP server
+- ✂️ **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** `🌱 Community · @kajisho5` · `★ 17.3k` · `mcp` · `🔀 +agent-ops` — 41 local FFmpeg editing, captioning, mixing, and self-verifying QA tools packaged as an Agent Skill & MCP server
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when coding agents edit local footage and must self-verify streams, loudness, and output integrity via MCP/Skill contracts.
   - 🚫 **Avoid fallback**: Do not emit unverified multi-input filter_complex chains without automated ffprobe output verification.
   - 💻 **Quickstart**: `npx ffmpeg-skill && npx ffmpeg-skill doctor`
   </details>
-- 🌌 **[Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** `🌱 Community · @WilliamLiu-1997` · `library` · `🔀 +3d-game` — High-performance Three.js 3D Gaussian Splatting (3DGS) renderer on WebGPU/WebGL2 with PLY/SPZ & streaming LOD
+- 🌌 **[Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** `🌱 Community · @WilliamLiu-1997` · `★ 892` · `library` · `🔀 +3d-game` — High-performance Three.js 3D Gaussian Splatting (3DGS) renderer on WebGPU/WebGL2 with PLY/SPZ & streaming LOD
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when rendering captured 3D Gaussian Splatting scenes (PLY/SPZ/RAD) in Three.js with WebGPU acceleration and LOD streaming.
   - 🚫 **Avoid fallback**: Do not naively polygonize million-splat 3DGS captures into bloated triangle meshes that ruin visual fidelity.
   - 💻 **Quickstart**: `npm install gaussian-splat-lite three`
   </details>
-- 🔊 **[speech.cpp](https://github.com/nyosegawa/speech.cpp)** `🌱 Community · @nyosegawa` · `cli` · `🔀 +agent-ops` — Zero-Python C++/ggml local speech runtime unifying Qwen3-TTS, Qwen3-ASR, and VAD in one native binary
+- 🔊 **[speech.cpp](https://github.com/nyosegawa/speech.cpp)** `🌱 Community · @nyosegawa` · `★ 798` · `cli` · `🔀 +agent-ops` — Zero-Python C++/ggml local speech runtime unifying Qwen3-TTS, Qwen3-ASR, and VAD in one native binary
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for low-latency offline TTS, ASR, and VAD on edge devices, Macs, or servers without heavy Python/PyTorch stacks.
   - 🚫 **Avoid fallback**: Do not pull multi-gigabyte PyTorch/CUDA environments onto lightweight machines just for local TTS/ASR inference.
   - 💻 **Quickstart**: `curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh`
   </details>
-- 🎞️ **[rea-video](https://github.com/JuneYaooo/rea-video)** `🌱 Community · @JuneYaooo` · `workflow` · `🔀 +agent-ops` — Reverse-engineer any filmed, AI-generated, or coded video shot-by-shot into an open VIDEO.md remake blueprint
+- 🎞️ **[rea-video](https://github.com/JuneYaooo/rea-video)** `🌱 Community · @JuneYaooo` · `★ 19.7k` · `workflow` · `🔀 +agent-ops` — Reverse-engineer any filmed, AI-generated, or coded video shot-by-shot into an open VIDEO.md remake blueprint
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to deconstruct reference videos shot-by-shot into structured VIDEO.md specs for faithful Remotion/FFmpeg remakes.
   - 🚫 **Avoid fallback**: Do not ask LLMs to eyeball reference video pacing and camera transitions from a vague prose summary.
   - 💻 **Quickstart**: `npx skills add JuneYaooo/rea-video  # outputs structured VIDEO.md shot breakdowns`
   </details>
-- 🎬 **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** `🌱 Community · @0xsline` · `mcp` · `🔀 +agent-ops` — Open-source, local-first conversational AI video editor with a professional multi-track timeline
+- 🎬 **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** `🌱 Community · @0xsline` · `★ 3.7k` · `mcp` · `🔀 +agent-ops` — Open-source, local-first conversational AI video editor with a professional multi-track timeline
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when you want conversational AI video editing paired with a real local multi-track timeline for fine-tuning.
   - 🚫 **Avoid fallback**: Do not iterate blindly on complex multi-track edits via opaque cloud tools or repeated full FFmpeg re-encodes.
   - 💻 **Quickstart**: `git clone https://github.com/0xsline/OpenChatCut  # local-first conversational video editor`
   </details>
-- 🎧 **[qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent)** `🌱 Community · @QwenAudio` · `model` · `🔀 +agent-ops` — Real-time voice runtime for AI agents keeping them talking, working, and present across coding sessions
+- 🎧 **[qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent)** `🌱 Community · @QwenAudio` · `★ 3.4k` · `model` · `🔀 +agent-ops` — Real-time voice runtime for AI agents keeping them talking, working, and present across coding sessions
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to attach a real-time conversational voice layer to terminal coding agents while they execute tasks.
   - 🚫 **Avoid fallback**: Do not build sluggish turn-locked voice wrappers that freeze speech while background agent tools run.
   - 💻 **Quickstart**: `git clone https://github.com/QwenAudio/qwen-audio-agent  # realtime voice runtime for agents`
   </details>
-- ✨ **[motion-skills (56 Skills)](https://github.com/iart-ai/motion-skills)** `🌱 Community · @iart-ai` · `mcp` · `🔀 +3d-game, agent-ops` — 56 open-source Agent Skills teaching coding agents motion graphics, choreography, and interactive animation
+- ✨ **[motion-skills (56 Skills)](https://github.com/iart-ai/motion-skills)** `🌱 Community · @iart-ai` · `★ 3.2k` · `mcp` · `🔀 +3d-game, agent-ops` — 56 open-source Agent Skills teaching coding agents motion graphics, choreography, and interactive animation
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to give coding agents curated motion-design recipes, easing curves, and choreography rules.
   - 🚫 **Avoid fallback**: Do not settle for robotic linear easing and generic fade-ins when crafting polished motion graphics.
   - 💻 **Quickstart**: `npx skills add iart-ai/motion-skills  # 56 motion graphics agent skills`
   </details>
-- 🎥 **[explainer-video](https://github.com/doorlessai/explainer-video)** `🌱 Community · @doorlessai` · `mcp` · `🔀 +3d-game, agent-ops` — Recreate visual styles of 100+ viral YouTube 3D & explainer channels (Vox, Kurzgesagt, 3Blue1Brown) in Three.js/Canvas
+- 🎥 **[explainer-video](https://github.com/doorlessai/explainer-video)** `🌱 Community · @doorlessai` · `★ 2.8k` · `mcp` · `🔀 +3d-game, agent-ops` — Recreate visual styles of 100+ viral YouTube 3D & explainer channels (Vox, Kurzgesagt, 3Blue1Brown) in Three.js/Canvas
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to generate Vox/3Blue1Brown/Kurzgesagt-style animated explainer videos directly in Three.js and Canvas.
   - 🚫 **Avoid fallback**: Do not substitute static slide decks for rich visual-metaphor explainer animations.
   - 💻 **Quickstart**: `npx skills add doorlessai/explainer-video  # 100+ explainer channel styles`
   </details>
-- 📥 **[Captae](https://github.com/sol1560/Captae)** `🌱 Community · @sol1560` · `mcp` · `🔀 +agent-ops` — Cross-platform local media downloader & library (Rust/Tauri) with browser extension and AI assistant MCP server
+- 📥 **[Captae](https://github.com/sol1560/Captae)** `🌱 Community · @sol1560` · `★ 2.5k` · `mcp` · `🔀 +agent-ops` — Cross-platform local media downloader & library (Rust/Tauri) with browser extension and AI assistant MCP server
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to archive web media locally and expose searchable media libraries to AI assistants via MCP.
   - 🚫 **Avoid fallback**: Do not scatter unnamed downloaded clips across random folders with no structured metadata for agents.
   - 💻 **Quickstart**: `git clone https://github.com/sol1560/Captae  # local media library + MCP`
   </details>
-- 🦉 **[Gufo](https://github.com/gufo-org/gufo)** `🌱 Community · @gufo-org` · `model` · `🔀 +agent-ops, dev-infra` — Open-source all-in-one AI inference engine for AMD Strix Halo unifying text, embeddings, speech, image, and video
+- 🦉 **[Gufo](https://github.com/gufo-org/gufo)** `🌱 Community · @gufo-org` · `★ 1.6k` · `model` · `🔀 +agent-ops, dev-infra` — Open-source all-in-one AI inference engine for AMD Strix Halo unifying text, embeddings, speech, image, and video
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use on AMD Strix Halo unified-memory workstations to serve text, speech, image, and video models locally.
   - 🚫 **Avoid fallback**: Do not force CUDA-only inference scripts onto AMD Strix Halo hardware when native engines exist.
   - 💻 **Quickstart**: `git clone https://github.com/gufo-org/gufo  # AMD Strix Halo multimodal AI engine`
   </details>
-- 🔥 **[Crucible](https://github.com/codepawl/crucible)** `🌱 Community · @codepawl` · `mcp` · `🔀 +3d-game, agent-ops` — Agent-driven 3D engine built from the ground up for programmatic AI scene creation and Gaussian Splatting
+- 🔥 **[Crucible](https://github.com/codepawl/crucible)** `🌱 Community · @codepawl` · `★ 1.2k` · `mcp` · `🔀 +3d-game, agent-ops` — Agent-driven 3D engine built from the ground up for programmatic AI scene creation and Gaussian Splatting
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when AI agents need a clean programmatic 3D engine designed around agentic iteration and feedback.
   - 🚫 **Avoid fallback**: Do not force agents through mouse-centric legacy 3D editors when an agent-native engine fits.
   - 💻 **Quickstart**: `git clone https://github.com/codepawl/crucible  # 3D engine driven by AI agents`
   </details>
-- 🪶 **[tiny-voca](https://github.com/n4ze3m/tiny-voca)** `🌱 Community · @n4ze3m` · `model` · `🔀 +agent-ops` — Ultra-lightweight 4.5M-parameter two-voice English TTS model trained from scratch with ONNX runtime
+- 🪶 **[tiny-voca](https://github.com/n4ze3m/tiny-voca)** `🌱 Community · @n4ze3m` · `★ 1.0k` · `model` · `🔀 +agent-ops` — Ultra-lightweight 4.5M-parameter two-voice English TTS model trained from scratch with ONNX runtime
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for ultra-low-footprint, CPU-only or edge English speech synthesis where model size must stay tiny.
   - 🚫 **Avoid fallback**: Do not load multi-GB speech foundation models onto edge CPUs just for lightweight English TTS.
   - 💻 **Quickstart**: `git clone https://github.com/n4ze3m/tiny-voca  # 4.5M-param ONNX English TTS`
   </details>
-- 📱 **[LumReels](https://github.com/lumtekvn/lumreels)** `🌱 Community · @lumtekvn` · `mcp` · `🔀 +3d-game, agent-ops` — Text-to-9:16 vertical video MCP with 160+ styles: AI codes each scene (HTML/SVG/WebGL) and renders voiced MP4s
+- 📱 **[LumReels](https://github.com/lumtekvn/lumreels)** `🌱 Community · @lumtekvn` · `★ 883` · `mcp` · `🔀 +3d-game, agent-ops` — Text-to-9:16 vertical video MCP with 160+ styles: AI codes each scene (HTML/SVG/WebGL) and renders voiced MP4s
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to batch-produce 9:16 vertical Shorts/Reels with coded HTML/SVG/WebGL scenes, music, and narration.
   - 🚫 **Avoid fallback**: Do not center-crop 16:9 horizontal templates for 9:16 vertical short-form video.
   - 💻 **Quickstart**: `git clone https://github.com/lumtekvn/lumreels  # 9:16 vertical video MCP`
   </details>
-- 🎙️ **[sophon-realtime](https://github.com/adventists-ai/sophon-realtime)** `🌱 Community · @adventists-ai` · `model` · `🔀 +agent-ops` — Open full-duplex speech models that hear tone and respond expressively on 1 GPU (vLLM-Omni) or offline Mac MLX
+- 🎙️ **[sophon-realtime](https://github.com/adventists-ai/sophon-realtime)** `🌱 Community · @adventists-ai` · `★ 864` · `model` · `🔀 +agent-ops` — Open full-duplex speech models that hear tone and respond expressively on 1 GPU (vLLM-Omni) or offline Mac MLX
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for open-source full-duplex conversational voice agents with tone awareness on 1 GPU or Apple Silicon MLX.
   - 🚫 **Avoid fallback**: Do not rely on rigid half-duplex ASR→LLM→TTS chains when expressive full-duplex voice interaction is needed.
   - 💻 **Quickstart**: `git clone https://github.com/adventists-ai/sophon-realtime  # full-duplex voice model`
   </details>
-- 🎥 **[splat-walkthrough](https://github.com/michaelrubloff/splat-walkthrough)** `🌱 Community · @michaelrubloff` · `workflow` · `🔀 +3d-game, agent-ops` — Free Coding Agent skill to direct 3D Gaussian Splatting scenes into controllable camera-path videos with Remotion
+- 🎥 **[splat-walkthrough](https://github.com/michaelrubloff/splat-walkthrough)** `🌱 Community · @michaelrubloff` · `★ 169` · `workflow` · `🔀 +3d-game, agent-ops` — Free Coding Agent skill to direct 3D Gaussian Splatting scenes into controllable camera-path videos with Remotion
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to turn captured 3D Gaussian Splatting scenes into choreographed camera-walkthrough videos via Remotion.
@@ -446,14 +446,14 @@ _Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, he
 
 #### 🏛️ Official & Core Upstream
 
-- 🧊 **[Three.js + React Three Fiber](https://github.com/pmndrs/react-three-fiber)** `🏛️ Official · Three.js & Poimandres` · `library` · `🔀 +web-av` — Build declarative interactive 3D scenes, product configurators, custom shaders, and WebGL/WebGPU experiences
+- 🧊 **[Three.js + React Three Fiber](https://github.com/pmndrs/react-three-fiber)** `🏛️ Official · Three.js & Poimandres` · `★ 34.5k` · `library` · `🔀 +web-av` — Build declarative interactive 3D scenes, product configurators, custom shaders, and WebGL/WebGPU experiences
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when embedding interactive 3D models, spatial scenes, particle/shader effects, or browser 3D games.
   - 🚫 **Avoid fallback**: Do not fake 3D perspective on a 2D Canvas or write raw WebGL boilerplate from scratch.
   - 💻 **Quickstart**: `npm install three @react-three/fiber @react-three/drei`
   </details>
-- 🌍 **[MapLibre GL + deck.gl](https://github.com/visgl/deck.gl)** `🏛️ Official · MapLibre & OpenJS vis.gl` · `library` · `🔀 +web-av` — Render open-source vector basemaps overlaid with million-point GPU-accelerated geospatial & 3D layers
+- 🌍 **[MapLibre GL + deck.gl](https://github.com/visgl/deck.gl)** `🏛️ Official · MapLibre & OpenJS vis.gl` · `★ 14.9k` · `library` · `🔀 +web-av` — Render open-source vector basemaps overlaid with million-point GPU-accelerated geospatial & 3D layers
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for large-scale trajectories, heatmaps, 3D hexbin/building extrusions, logistics corridors, and key-free vector maps.
@@ -467,77 +467,77 @@ _Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, he
   - 🚫 **Avoid fallback**: Do not rely on manual GUI clicks inside Unity Editor for repeatable builds, scene validation, or asset imports.
   - 💻 **Quickstart**: `unity-editor -batchmode -nographics -quit -projectPath . -executeMethod BuildScript.PerformBuild`
   </details>
-- 🪐 **[Blender CLI](https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html)** `🏛️ Official · Blender Foundation` · `cli` · `🔀 +web-av` — Headless Python (bpy) 3D modeling, procedural materials, GLB/FBX mesh batch processing, and Cycles/EEVEE rendering
+- 🪐 **[Blender CLI](https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html)** `🏛️ Official · Blender Foundation` · `★ 23.8k` · `cli` · `🔀 +web-av` — Headless Python (bpy) 3D modeling, procedural materials, GLB/FBX mesh batch processing, and Cycles/EEVEE rendering
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to batch-convert/decimate 3D assets, generate procedural geometry, or render studio-grade stills and animations headless.
   - 🚫 **Avoid fallback**: Do not fake 3D renders with 2D plotting libraries or mutate complex OBJ/glTF files with brittle regex scripts.
   - 💻 **Quickstart**: `blender -b scene.blend -P scripts/render_batch.py -- --samples 64`
   </details>
-- 📐 **[Python + NumPy + SciPy](https://github.com/scipy/scipy)** `🏛️ Official · NumPy & SciPy Core` · `library` · `🔀 +data-docs, agent-ops` — Vectorized numerical computing, linear algebra, signal processing, statistical modeling, and optimization solvers
+- 📐 **[Python + NumPy + SciPy](https://github.com/scipy/scipy)** `🏛️ Official · NumPy & SciPy Core` · `★ 15.3k` · `library` · `🔀 +data-docs, agent-ops` — Vectorized numerical computing, linear algebra, signal processing, statistical modeling, and optimization solvers
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for matrix operations, numerical integration, curve fitting, physics/geometry simulation, and DSP filtering.
   - 🚫 **Avoid fallback**: Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization.
   - 💻 **Quickstart**: `pip install numpy scipy`
   </details>
-- ⚡ **[PixiJS](https://github.com/pixijs/pixijs)** `🏛️ Official · PixiJS` · `library` · `🔀 +web-av` — Ultra-fast WebGL/WebGPU 2D rendering engine for tens of thousands of sprites, particles, and interactive canvases
+- ⚡ **[PixiJS](https://github.com/pixijs/pixijs)** `🏛️ Official · PixiJS` · `★ 49.1k` · `library` · `🔀 +web-av` — Ultra-fast WebGL/WebGPU 2D rendering engine for tens of thousands of sprites, particles, and interactive canvases
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for high-density 2D node canvases, particle effects, interactive boards, or 60fps browser 2D games.
   - 🚫 **Avoid fallback**: Do not push thousands of moving sprites through DOM/SVG nodes or unbatched Canvas 2D draw calls.
   - 💻 **Quickstart**: `npm install pixi.js`
   </details>
-- 🤖 **[Godot Engine CLI](https://github.com/godotengine/godot)** `🏛️ Official · Godot Foundation` · `cli` · `🔀 +dev-infra` — Open-source 2D/3D game engine with headless CLI builds and human/agent-readable text .tscn scenes
+- 🤖 **[Godot Engine CLI](https://github.com/godotengine/godot)** `🏛️ Official · Godot Foundation` · `★ 122.3k` · `cli` · `🔀 +dev-infra` — Open-source 2D/3D game engine with headless CLI builds and human/agent-readable text .tscn scenes
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for open-source 2D/3D games where agents directly edit text-based .tscn scenes and export via headless CLI.
   - 🚫 **Avoid fallback**: Do not pull multi-gigabyte proprietary engine toolchains for lightweight 2D/3D games or agent-authored prototypes.
   - 💻 **Quickstart**: `godot --headless --path . --export-release 'Web' build/index.html`
   </details>
-- 🐦 **[Bevy Engine](https://github.com/bevyengine/bevy)** `🏛️ Official · Bevy Foundation` · `library` — Data-driven pure-Rust ECS game and simulation engine targeting native desktop and WebGPU/WASM
+- 🐦 **[Bevy Engine](https://github.com/bevyengine/bevy)** `🏛️ Official · Bevy Foundation` · `★ 50.5k` · `library` — Data-driven pure-Rust ECS game and simulation engine targeting native desktop and WebGPU/WASM
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for high-entity-count simulations or code-first 2D/3D games in Rust with native + WebGPU/WASM targets.
   - 🚫 **Avoid fallback**: Do not hand-roll unsafe entity managers and raw wgpu rendering pipelines from scratch for Rust simulations.
   - 💻 **Quickstart**: `cargo add bevy`
   </details>
-- 🏛️ **[Babylon.js](https://github.com/BabylonJS/Babylon.js)** `🏛️ Official · Microsoft / Babylon.js` · `library` · `🔀 +web-av` — Full-featured WebGL/WebGPU 3D engine with built-in physics, PBR, WebXR, collision, and visual Inspector
+- 🏛️ **[Babylon.js](https://github.com/BabylonJS/Babylon.js)** `🏛️ Official · Microsoft / Babylon.js` · `★ 26.7k` · `library` · `🔀 +web-av` — Full-featured WebGL/WebGPU 3D engine with built-in physics, PBR, WebXR, collision, and visual Inspector
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for full-featured Web 3D games, digital twins, or WebXR apps needing built-in physics and scene inspection.
   - 🚫 **Avoid fallback**: Do not glue together a dozen mismatched micro-plugins when a batteries-included Web3D engine fits better.
   - 💻 **Quickstart**: `npm install @babylonjs/core @babylonjs/loaders`
   </details>
-- 🌐 **[CesiumJS](https://github.com/CesiumGS/cesium)** `🏛️ Official · CesiumGS` · `library` · `🔀 +web-av` — Planetary-scale WGS84 3D globe engine supporting OGC 3D Tiles photogrammetry, terrain, and aerospace trajectories
+- 🌐 **[CesiumJS](https://github.com/CesiumGS/cesium)** `🏛️ Official · CesiumGS` · `★ 16.1k` · `library` · `🔀 +web-av` — Planetary-scale WGS84 3D globe engine supporting OGC 3D Tiles photogrammetry, terrain, and aerospace trajectories
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for true 3D globe curvature, OGC 3D Tiles photogrammetry, terrain elevation, or satellite/aerospace tracks.
   - 🚫 **Avoid fallback**: Do not force flat Web Mercator maps to render polar satellite orbits or multi-GB 3D Tiles photogrammetry.
   - 💻 **Quickstart**: `npm install cesium`
   </details>
-- 🔺 **[Trimesh](https://github.com/mikedh/trimesh)** `🏛️ Official · Michael Dawson-Haggerty` · `library` · `🔀 +data-docs` — Python library for loading, repairing, measuring, slicing, and converting triangular 3D meshes (STL/OBJ/GLB)
+- 🔺 **[Trimesh](https://github.com/mikedh/trimesh)** `🏛️ Official · Michael Dawson-Haggerty` · `★ 3.8k` · `library` · `🔀 +data-docs` — Python library for loading, repairing, measuring, slicing, and converting triangular 3D meshes (STL/OBJ/GLB)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in Python pipelines to validate mesh watertightness, compute volume/inertia, slice, or convert STL/OBJ/GLB.
   - 🚫 **Avoid fallback**: Do not spawn a full headless Blender process just to inspect mesh bounds, watertightness, or convert STL/GLB.
   - 💻 **Quickstart**: `pip install 'trimesh[easy]'`
   </details>
-- ☁️ **[Open3D](https://github.com/isl-org/Open3D)** `🏛️ Official · Intel ISL / Open3D` · `library` · `🔀 +data-docs` — Modern library for 3D point cloud processing, ICP registration, surface reconstruction, and RGB-D perception
+- ☁️ **[Open3D](https://github.com/isl-org/Open3D)** `🏛️ Official · Intel ISL / Open3D` · `★ 14.3k` · `library` · `🔀 +data-docs` — Modern library for 3D point cloud processing, ICP registration, surface reconstruction, and RGB-D perception
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for LiDAR point cloud filtering, ICP registration, Poisson surface reconstruction, or RGB-D fusion.
   - 🚫 **Avoid fallback**: Do not write naive pure-Python loops for point-cloud nearest-neighbor search or normal estimation.
   - 💻 **Quickstart**: `pip install open3d`
   </details>
-- 📦 **[glTF-Transform](https://github.com/donmccurdy/glTF-Transform)** `🏛️ Official · Don McCurdy / Khronos Ecosystem` · `cli` · `🔀 +web-av` — CLI & SDK to optimize glTF/GLB assets with Draco/Meshopt compression, KTX2/WebP textures, and pruning
+- 📦 **[glTF-Transform](https://github.com/donmccurdy/glTF-Transform)** `🏛️ Official · Don McCurdy / Khronos Ecosystem` · `★ 2.2k` · `cli` · `🔀 +web-av` — CLI & SDK to optimize glTF/GLB assets with Draco/Meshopt compression, KTX2/WebP textures, and pruning
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to shrink bloated 50MB GLB exports down to fast-loading Web/mobile sizes with Meshopt/Draco and WebP/KTX2.
   - 🚫 **Avoid fallback**: Do not ship uncompressed multi-megabyte raw GLB files directly to browsers where they stall loads or crash mobile GPUs.
   - 💻 **Quickstart**: `npx @gltf-transform/cli optimize input.glb output.glb --compress meshopt --texture-compress webp`
   </details>
-- 📐 **[OpenSCAD](https://github.com/openscad/openscad)** `🏛️ Official · OpenSCAD Project` · `cli` · `🔀 +dev-infra` — Script-only declarative solid 3D CAD compiler for parametric STL/3MF/DXF parts via headless CLI
+- 📐 **[OpenSCAD](https://github.com/openscad/openscad)** `🏛️ Official · OpenSCAD Project` · `★ 10.9k` · `cli` · `🔀 +dev-infra` — Script-only declarative solid 3D CAD compiler for parametric STL/3MF/DXF parts via headless CLI
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when leveraging mature .scad libraries (e.g., BOSL2 threads/gears) or batch-compiling parametric STL variants.
@@ -547,98 +547,98 @@ _Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, he
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
-- 🦀 **[Sculta](https://github.com/wrong-nebula/sculta)** `🌱 Community · @wrong-nebula` · `mcp` · `🔀 +agent-ops` — ~1.7 MB pure-Rust headless 3D polyhedral & CSG modeling engine built for AI agents (CLI, WASM, and 900-token MCP server)
+- 🦀 **[Sculta](https://github.com/wrong-nebula/sculta)** `🌱 Community · @wrong-nebula` · `★ 30.3k` · `mcp` · `🔀 +agent-ops` — ~1.7 MB pure-Rust headless 3D polyhedral & CSG modeling engine built for AI agents (CLI, WASM, and 900-token MCP server)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use first when agents need fast parametric/CSG 3D parts, watertight GLB/3MF exports, dimensioned SVG blueprints, or zero-GPU 4-view studio PNG previews (~80x faster cold start and ~3.5x fewer tokens than headless Blender).
   - 🚫 **Avoid fallback**: Do not spin up a 953 MB headless Blender bpy stack with fragile integer vertex indices for parametric CSG modeling or quick studio previews (reserve Blender CLI for .blend scenes, rigging, and Cycles path-tracing).
   - 💻 **Quickstart**: `npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp`
   </details>
-- 🌌 **[Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** `🌱 Community · @WilliamLiu-1997` · `library` · `🔀 +web-av` — High-performance Three.js 3D Gaussian Splatting (3DGS) renderer on WebGPU/WebGL2 with PLY/SPZ & streaming LOD
+- 🌌 **[Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** `🌱 Community · @WilliamLiu-1997` · `★ 892` · `library` · `🔀 +web-av` — High-performance Three.js 3D Gaussian Splatting (3DGS) renderer on WebGPU/WebGL2 with PLY/SPZ & streaming LOD
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when rendering captured 3D Gaussian Splatting scenes (PLY/SPZ/RAD) in Three.js with WebGPU acceleration and LOD streaming.
   - 🚫 **Avoid fallback**: Do not naively polygonize million-splat 3DGS captures into bloated triangle meshes that ruin visual fidelity.
   - 💻 **Quickstart**: `npm install gaussian-splat-lite three`
   </details>
-- 🔩 **[SolidCraft](https://github.com/tangency-labs/solidcraft)** `🌱 Community · @tangency-labs` · `mcp` · `🔀 +agent-ops` — Open-source parametric 3D CAD application built in pure Rust for desktop, web, and agent-driven modeling
+- 🔩 **[SolidCraft](https://github.com/tangency-labs/solidcraft)** `🌱 Community · @tangency-labs` · `★ 21.9k` · `mcp` · `🔀 +agent-ops` — Open-source parametric 3D CAD application built in pure Rust for desktop, web, and agent-driven modeling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for interactive or agent-assisted parametric solid CAD modeling with native desktop/web Rust performance.
   - 🚫 **Avoid fallback**: Do not model feature-tree parametric mechanical assemblies in polygon-only mesh editors.
   - 💻 **Quickstart**: `git clone https://github.com/tangency-labs/solidcraft  # Rust parametric 3D CAD`
   </details>
-- 🎭 **[blender-skills (94 Specialists)](https://github.com/arjun988/blender-skills)** `🌱 Community · @arjun988` · `mcp` · `🔀 +agent-ops` — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex via an MCP-powered production pipeline
+- 🎭 **[blender-skills (94 Specialists)](https://github.com/arjun988/blender-skills)** `🌱 Community · @arjun988` · `★ 8.3k` · `mcp` · `🔀 +agent-ops` — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex via an MCP-powered production pipeline
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents drive Blender across multi-stage 3D production from blockout to game-engine export.
   - 🚫 **Avoid fallback**: Do not have LLMs improvise monolithic fragile bpy scripts without specialist stage-by-stage Blender skills.
   - 💻 **Quickstart**: `npx skills add arjun988/blender-skills  # 94 specialist Blender MCP skills`
   </details>
-- 🎮 **[OpenGame](https://github.com/nexu-io/opengame)** `🌱 Community · @nexu-io` · `mcp` · `🔀 +agent-ops` — AI game-dev agent & MCP toolkit driving Unity and Unreal Engine across 20+ coding agents
+- 🎮 **[OpenGame](https://github.com/nexu-io/opengame)** `🌱 Community · @nexu-io` · `★ 7.1k` · `mcp` · `🔀 +agent-ops` — AI game-dev agent & MCP toolkit driving Unity and Unreal Engine across 20+ coding agents
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when coding agents build Unity or Unreal game prototypes with engine-connected MCP tools and templates.
   - 🚫 **Avoid fallback**: Do not generate disconnected Unity/Unreal scripts without engine-connected scene and build feedback.
   - 💻 **Quickstart**: `git clone https://github.com/nexu-io/opengame  # Unity & Unreal MCP game agent`
   </details>
-- ✨ **[motion-skills (56 Skills)](https://github.com/iart-ai/motion-skills)** `🌱 Community · @iart-ai` · `mcp` · `🔀 +web-av, agent-ops` — 56 open-source Agent Skills teaching coding agents motion graphics, choreography, and interactive animation
+- ✨ **[motion-skills (56 Skills)](https://github.com/iart-ai/motion-skills)** `🌱 Community · @iart-ai` · `★ 3.2k` · `mcp` · `🔀 +web-av, agent-ops` — 56 open-source Agent Skills teaching coding agents motion graphics, choreography, and interactive animation
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to give coding agents curated motion-design recipes, easing curves, and choreography rules.
   - 🚫 **Avoid fallback**: Do not settle for robotic linear easing and generic fade-ins when crafting polished motion graphics.
   - 💻 **Quickstart**: `npx skills add iart-ai/motion-skills  # 56 motion graphics agent skills`
   </details>
-- 🎥 **[explainer-video](https://github.com/doorlessai/explainer-video)** `🌱 Community · @doorlessai` · `mcp` · `🔀 +web-av, agent-ops` — Recreate visual styles of 100+ viral YouTube 3D & explainer channels (Vox, Kurzgesagt, 3Blue1Brown) in Three.js/Canvas
+- 🎥 **[explainer-video](https://github.com/doorlessai/explainer-video)** `🌱 Community · @doorlessai` · `★ 2.8k` · `mcp` · `🔀 +web-av, agent-ops` — Recreate visual styles of 100+ viral YouTube 3D & explainer channels (Vox, Kurzgesagt, 3Blue1Brown) in Three.js/Canvas
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to generate Vox/3Blue1Brown/Kurzgesagt-style animated explainer videos directly in Three.js and Canvas.
   - 🚫 **Avoid fallback**: Do not substitute static slide decks for rich visual-metaphor explainer animations.
   - 💻 **Quickstart**: `npx skills add doorlessai/explainer-video  # 100+ explainer channel styles`
   </details>
-- 🔌 **[dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin)** `🌱 Community · @sixtysevenlf` · `mcp` · `🔀 +agent-ops` — Direct DeepSeek Harness × Blender plugin with 15 tools, viewport capture, headless worker, and transaction rollback
+- 🔌 **[dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin)** `🌱 Community · @sixtysevenlf` · `★ 2.5k` · `mcp` · `🔀 +agent-ops` — Direct DeepSeek Harness × Blender plugin with 15 tools, viewport capture, headless worker, and transaction rollback
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in DeepSeek Harness to drive Blender scenes with visual viewport feedback and transactional rollback.
   - 🚫 **Avoid fallback**: Do not let agents mutate production .blend files in place without transactional rollback safety.
   - 💻 **Quickstart**: `dsh plugin add dsh-blender-plugin  # 15 Blender tools with rollback`
   </details>
-- 🦀 **[rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** `🌱 Community · @EL4CTEO` · `mcp` · `🔀 +agent-ops` — High-performance Blender MCP bridge written in Rust delivering ~20x faster tool calls
+- 🦀 **[rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** `🌱 Community · @EL4CTEO` · `★ 1.6k` · `mcp` · `🔀 +agent-ops` — High-performance Blender MCP bridge written in Rust delivering ~20x faster tool calls
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when high-frequency agent-to-Blender tool calls bottleneck on slower Python MCP bridges.
   - 🚫 **Avoid fallback**: Do not tolerate high per-call bridge latency during dense iterative 3D scene edits.
   - 💻 **Quickstart**: `git clone https://github.com/EL4CTEO/rust-blender-mcp  # 20x faster Rust Blender MCP`
   </details>
-- 🔥 **[Crucible](https://github.com/codepawl/crucible)** `🌱 Community · @codepawl` · `mcp` · `🔀 +web-av, agent-ops` — Agent-driven 3D engine built from the ground up for programmatic AI scene creation and Gaussian Splatting
+- 🔥 **[Crucible](https://github.com/codepawl/crucible)** `🌱 Community · @codepawl` · `★ 1.2k` · `mcp` · `🔀 +web-av, agent-ops` — Agent-driven 3D engine built from the ground up for programmatic AI scene creation and Gaussian Splatting
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when AI agents need a clean programmatic 3D engine designed around agentic iteration and feedback.
   - 🚫 **Avoid fallback**: Do not force agents through mouse-centric legacy 3D editors when an agent-native engine fits.
   - 💻 **Quickstart**: `git clone https://github.com/codepawl/crucible  # 3D engine driven by AI agents`
   </details>
-- ⚡ **[Baku](https://github.com/anomalyco/baku)** `🌱 Community · @anomalyco` · `mcp` · `🔀 +agent-ops` — Agent-first headless Blender warm daemon with CLI + MCP and JavaScript bpy bindings (zero cold-start penalty)
+- ⚡ **[Baku](https://github.com/anomalyco/baku)** `🌱 Community · @anomalyco` · `★ 941` · `mcp` · `🔀 +agent-ops` — Agent-first headless Blender warm daemon with CLI + MCP and JavaScript bpy bindings (zero cold-start penalty)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to eliminate repeated headless Blender startup latency via a persistent warm daemon with CLI and MCP.
   - 🚫 **Avoid fallback**: Do not cold-boot headless Blender on every single iterative agent edit when a warm daemon is available.
   - 💻 **Quickstart**: `git clone https://github.com/anomalyco/baku  # warm headless Blender daemon + MCP`
   </details>
-- 📱 **[LumReels](https://github.com/lumtekvn/lumreels)** `🌱 Community · @lumtekvn` · `mcp` · `🔀 +web-av, agent-ops` — Text-to-9:16 vertical video MCP with 160+ styles: AI codes each scene (HTML/SVG/WebGL) and renders voiced MP4s
+- 📱 **[LumReels](https://github.com/lumtekvn/lumreels)** `🌱 Community · @lumtekvn` · `★ 883` · `mcp` · `🔀 +web-av, agent-ops` — Text-to-9:16 vertical video MCP with 160+ styles: AI codes each scene (HTML/SVG/WebGL) and renders voiced MP4s
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to batch-produce 9:16 vertical Shorts/Reels with coded HTML/SVG/WebGL scenes, music, and narration.
   - 🚫 **Avoid fallback**: Do not center-crop 16:9 horizontal templates for 9:16 vertical short-form video.
   - 💻 **Quickstart**: `git clone https://github.com/lumtekvn/lumreels  # 9:16 vertical video MCP`
   </details>
-- 🩹 **[mesh-repair-mcp](https://github.com/alphadl/mesh-repair-mcp)** `🌱 Community · @alphadl` · `mcp` · `🔀 +agent-ops` — Local MCP server for 3D mesh repair: inspect Blender, STL, and OBJ meshes, preview fixes, and export watertight models
+- 🩹 **[mesh-repair-mcp](https://github.com/alphadl/mesh-repair-mcp)** `🌱 Community · @alphadl` · `★ 132` · `mcp` · `🔀 +agent-ops` — Local MCP server for 3D mesh repair: inspect Blender, STL, and OBJ meshes, preview fixes, and export watertight models
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when AI-generated or scanned STL/OBJ meshes have holes or non-manifold edges blocking 3D printing.
   - 🚫 **Avoid fallback**: Do not send unverified AI-generated meshes with holes or inverted normals straight to 3D print slicers.
   - 💻 **Quickstart**: `git clone https://github.com/alphadl/mesh-repair-mcp  # local 3D mesh repair MCP`
   </details>
-- 🎥 **[splat-walkthrough](https://github.com/michaelrubloff/splat-walkthrough)** `🌱 Community · @michaelrubloff` · `workflow` · `🔀 +web-av, agent-ops` — Free Coding Agent skill to direct 3D Gaussian Splatting scenes into controllable camera-path videos with Remotion
+- 🎥 **[splat-walkthrough](https://github.com/michaelrubloff/splat-walkthrough)** `🌱 Community · @michaelrubloff` · `★ 169` · `workflow` · `🔀 +web-av, agent-ops` — Free Coding Agent skill to direct 3D Gaussian Splatting scenes into controllable camera-path videos with Remotion
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to turn captured 3D Gaussian Splatting scenes into choreographed camera-walkthrough videos via Remotion.
@@ -652,14 +652,14 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
 
 #### 🏛️ Official & Core Upstream
 
-- 🗣️ **[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** `🏛️ Official · Alibaba Qwen (QwenLM)` · `model` · `🔀 +web-av` — Synthesize natural multilingual neural speech (TTS) with controllable emotion, prosody, and timbre
+- 🗣️ **[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** `🏛️ Official · Alibaba Qwen (QwenLM)` · `★ 15.2k` · `model` · `🔀 +web-av` — Synthesize natural multilingual neural speech (TTS) with controllable emotion, prosody, and timbre
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for human-grade voiceovers, video narration, multilingual podcasts, and low-latency voice agent output.
   - 🚫 **Avoid fallback**: Do not fall back to robotic espeak/pyttsx3 or raw OS accessibility voices for deliverable audio.
   - 💻 **Quickstart**: `pip install qwen-tts  # or invoke via official Qwen3-TTS inference API`
   </details>
-- 🎞️ **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** `🏛️ Official · FFmpeg Project` · `cli` · `🔀 +web-av` — Automate audio/video transcoding, lossless muxing, filtergraphs, frame extraction, and multi-track mixing
+- 🎞️ **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** `🏛️ Official · FFmpeg Project` · `★ 69.7k` · `cli` · `🔀 +web-av` — Automate audio/video transcoding, lossless muxing, filtergraphs, frame extraction, and multi-track mixing
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for batch encoding, format conversion, audio/video muxing, subtitle burn-in, and server-side media pipelines.
@@ -673,196 +673,196 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
   - 🚫 **Avoid fallback**: Do not rely on manual GUI clicks inside Unity Editor for repeatable builds, scene validation, or asset imports.
   - 💻 **Quickstart**: `unity-editor -batchmode -nographics -quit -projectPath . -executeMethod BuildScript.PerformBuild`
   </details>
-- 📐 **[Python + NumPy + SciPy](https://github.com/scipy/scipy)** `🏛️ Official · NumPy & SciPy Core` · `library` · `🔀 +data-docs, 3d-game` — Vectorized numerical computing, linear algebra, signal processing, statistical modeling, and optimization solvers
+- 📐 **[Python + NumPy + SciPy](https://github.com/scipy/scipy)** `🏛️ Official · NumPy & SciPy Core` · `★ 15.3k` · `library` · `🔀 +data-docs, 3d-game` — Vectorized numerical computing, linear algebra, signal processing, statistical modeling, and optimization solvers
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for matrix operations, numerical integration, curve fitting, physics/geometry simulation, and DSP filtering.
   - 🚫 **Avoid fallback**: Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization.
   - 💻 **Quickstart**: `pip install numpy scipy`
   </details>
-- ⚡ **[FastAPI](https://github.com/fastapi/fastapi)** `🏛️ Official · FastAPI (tiangolo)` · `library` · `🔀 +web-av` — Build high-throughput async Python REST/SSE/WebSocket APIs and model inference gateways with automatic OpenAPI
+- ⚡ **[FastAPI](https://github.com/fastapi/fastapi)** `🏛️ Official · FastAPI (tiangolo)` · `★ 105.5k` · `library` · `🔀 +web-av` — Build high-throughput async Python REST/SSE/WebSocket APIs and model inference gateways with automatic OpenAPI
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when exposing AI models, Agent tools, or media pipelines as typed Pydantic-validated endpoints.
   - 🚫 **Avoid fallback**: Do not expose stdlib http.server or unvalidated ad-hoc scripts as production service endpoints.
   - 💻 **Quickstart**: `pip install 'fastapi[standard]' && fastapi dev app/main.py`
   </details>
-- 📬 **[Redis + Celery](https://github.com/celery/celery)** `🏛️ Official · Redis & Celery Project` · `infra` — Distributed async task queues, long-running render/inference job scheduling, retries, and state caching
+- 📬 **[Redis + Celery](https://github.com/celery/celery)** `🏛️ Official · Redis & Celery Project` · `★ 29.4k` · `infra` — Distributed async task queues, long-running render/inference job scheduling, retries, and state caching
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to decouple multi-minute jobs (video rendering, headless 3D renders, batch ASR/TTS) with retries and worker scaling.
   - 🚫 **Avoid fallback**: Do not block HTTP request threads on multi-minute jobs or use in-memory dicts/threads as production job queues.
   - 💻 **Quickstart**: `celery -A tasks worker --loglevel=info --concurrency=4`
   </details>
-- 🤖 **[Codex + Agent Workflow](https://github.com/openai/codex)** `🏛️ Official · OpenAI` · `workflow` · `🔀 +dev-infra` — Multi-step repository-scale code generation, automated refactoring, sandboxed test verification, and MCP orchestration
+- 🤖 **[Codex + Agent Workflow](https://github.com/openai/codex)** `🏛️ Official · OpenAI` · `★ 138.8k` · `workflow` · `🔀 +dev-infra` — Multi-step repository-scale code generation, automated refactoring, sandboxed test verification, and MCP orchestration
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when a Coding Agent needs to plan, edit across files, run test suites, invoke MCP tools, and self-verify in a loop.
   - 🚫 **Avoid fallback**: Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback.
   - 💻 **Quickstart**: `codex exec --full-auto 'Run tests and fix failing modules'`
   </details>
-- 🔌 **[DeepSeek Harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)** `🏛️ Official · DeepSeek AI (deepseek-ai)` · `workflow` — Open-source 'everything-is-a-plugin' multi-agent harness and spatiotemporal orchestration runtime
+- 🔌 **[DeepSeek Harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)** `🏛️ Official · DeepSeek AI (deepseek-ai)` · `★ 296.3k` · `workflow` — Open-source 'everything-is-a-plugin' multi-agent harness and spatiotemporal orchestration runtime
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when assembling plugin-extensible multi-agent fleets, web consoles, scheduled tasks, and context plugins like dsh-context.
   - 🚫 **Avoid fallback**: Do not hand-roll fragile bespoke multi-process agent state machines and UI shells from scratch.
   - 💻 **Quickstart**: `npx @deepseek-ai/dsh web`
   </details>
-- 📡 **[LiveKit Agents](https://github.com/livekit/agents)** `🏛️ Official · LiveKit` · `library` · `🔀 +web-av` — Production WebRTC framework for real-time multimodal voice & video AI agents with turn detection and interruption handling
+- 📡 **[LiveKit Agents](https://github.com/livekit/agents)** `🏛️ Official · LiveKit` · `★ 15.6k` · `library` · `🔀 +web-av` — Production WebRTC framework for real-time multimodal voice & video AI agents with turn detection and interruption handling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for real-time WebRTC voice/video agents needing barge-in interruption handling, VAD, and room orchestration.
   - 🚫 **Avoid fallback**: Do not cobble together real-time voice calls over HTTP polling or raw unbuffered WebSocket PCM streams.
   - 💻 **Quickstart**: `pip install 'livekit-agents[openai,silero]'`
   </details>
-- 🔌 **[MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)** `🏛️ Official · Model Context Protocol` · `mcp` — Official Model Context Protocol Python SDK (with FastMCP) for building compliant MCP servers and clients
+- 🔌 **[MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)** `🏛️ Official · Model Context Protocol` · `★ 25.2k` · `mcp` — Official Model Context Protocol Python SDK (with FastMCP) for building compliant MCP servers and clients
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to expose Python pipelines, local tools, or internal APIs as standard MCP servers for any coding agent.
   - 🚫 **Avoid fallback**: Do not hand-roll non-standard stdio JSON-RPC wrappers that break MCP capability negotiation and transport specs.
   - 💻 **Quickstart**: `uv add 'mcp[cli]' && mcp dev server.py`
   </details>
-- 🔌 **[MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)** `🏛️ Official · Model Context Protocol` · `mcp` · `🔀 +web-av` — Official Model Context Protocol TypeScript SDK supporting stdio and Streamable HTTP transports with Zod schemas
+- 🔌 **[MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)** `🏛️ Official · Model Context Protocol` · `★ 13.9k` · `mcp` · `🔀 +web-av` — Official Model Context Protocol TypeScript SDK supporting stdio and Streamable HTTP transports with Zod schemas
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to build Node.js/TypeScript MCP servers or client hosts with strict Zod schema validation and Streamable HTTP.
   - 🚫 **Avoid fallback**: Do not invent ad-hoc unvalidated JSON HTTP endpoints when standard MCP enables drop-in interoperability.
   - 💻 **Quickstart**: `npm install @modelcontextprotocol/sdk zod`
   </details>
-- 🧠 **[Claude Code](https://github.com/anthropics/claude-code)** `🏛️ Official · Anthropic` · `workflow` · `🔀 +dev-infra` — Anthropic's official terminal coding agent with native SKILL.md, MCP, sub-agent delegation, and test-loop verification
+- 🧠 **[Claude Code](https://github.com/anthropics/claude-code)** `🏛️ Official · Anthropic` · `★ 159.5k` · `workflow` · `🔀 +dev-infra` — Anthropic's official terminal coding agent with native SKILL.md, MCP, sub-agent delegation, and test-loop verification
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for terminal-native repo refactoring, hook-governed workflows, MCP integration, and skill-driven delivery.
   - 🚫 **Avoid fallback**: Do not copy-paste dozens of code snippets back and forth in a web chat for multi-file repository refactors.
   - 💻 **Quickstart**: `npm install -g @anthropic-ai/claude-code && claude`
   </details>
-- 🛡️ **[PydanticAI](https://github.com/pydantic/pydantic-ai)** `🏛️ Official · Pydantic` · `library` — Type-safe Python agent framework with Pydantic structured outputs, dependency injection, and model-agnostic routing
+- 🛡️ **[PydanticAI](https://github.com/pydantic/pydantic-ai)** `🏛️ Official · Pydantic` · `★ 21.7k` · `library` — Type-safe Python agent framework with Pydantic structured outputs, dependency injection, and model-agnostic routing
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in production Python services requiring strongly typed structured outputs, DI, and validated tool calls.
   - 🚫 **Avoid fallback**: Do not parse LLM JSON responses with fragile regexes and hope schema fields match at runtime.
   - 💻 **Quickstart**: `uv add pydantic-ai`
   </details>
-- 🕸️ **[LangGraph](https://github.com/langchain-ai/langgraph)** `🏛️ Official · LangChain AI` · `workflow` — Stateful cyclic graph orchestration engine for multi-agent workflows with durable checkpoints and human-in-the-loop
+- 🕸️ **[LangGraph](https://github.com/langchain-ai/langgraph)** `🏛️ Official · LangChain AI` · `★ 46.4k` · `workflow` — Stateful cyclic graph orchestration engine for multi-agent workflows with durable checkpoints and human-in-the-loop
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for long-running multi-agent state machines requiring durable checkpoints, cycles, and human approval interrupts.
   - 🚫 **Avoid fallback**: Do not manage stateful human-in-the-loop multi-agent workflows with brittle in-memory while-loops.
   - 💻 **Quickstart**: `pip install langgraph`
   </details>
-- ⏳ **[Temporal](https://github.com/temporalio/temporal)** `🏛️ Official · Temporal Technologies` · `infra` · `🔀 +dev-infra` — Durable execution platform ensuring multi-hour/multi-day agent and microservice workflows survive crashes and retries
+- ⏳ **[Temporal](https://github.com/temporalio/temporal)** `🏛️ Official · Temporal Technologies` · `★ 25.1k` · `infra` · `🔀 +dev-infra` — Durable execution platform ensuring multi-hour/multi-day agent and microservice workflows survive crashes and retries
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agent workflows span hours/days or touch critical external side effects requiring crash-proof replay.
   - 🚫 **Avoid fallback**: Do not coordinate crash-sensitive multi-day workflows with ad-hoc cron jobs and manual DB status flags.
   - 💻 **Quickstart**: `temporal server start-dev`
   </details>
-- 🚀 **[vLLM](https://github.com/vllm-project/vllm)** `🏛️ Official · vLLM Project` · `infra` — High-throughput open-source LLM serving engine with PagedAttention, prefix caching, and OpenAI-compatible APIs
+- 🚀 **[vLLM](https://github.com/vllm-project/vllm)** `🏛️ Official · vLLM Project` · `★ 99.0k` · `infra` — High-throughput open-source LLM serving engine with PagedAttention, prefix caching, and OpenAI-compatible APIs
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to serve open-weight LLMs on GPUs with continuous batching and prefix caching for multi-turn agent workloads.
   - 🚫 **Avoid fallback**: Do not serve concurrent production traffic with unbatched HuggingFace transformers model.generate() loops.
   - 💻 **Quickstart**: `vllm serve Qwen/Qwen2.5-Coder-32B-Instruct --enable-prefix-caching`
   </details>
-- 🦙 **[Ollama](https://github.com/ollama/ollama)** `🏛️ Official · Ollama` · `cli` · `🔀 +dev-infra` — One-command local runner for open-weight LLMs and embeddings with tool calling and OpenAI-compatible APIs
+- 🦙 **[Ollama](https://github.com/ollama/ollama)** `🏛️ Official · Ollama` · `★ 190.4k` · `cli` · `🔀 +dev-infra` — One-command local runner for open-weight LLMs and embeddings with tool calling and OpenAI-compatible APIs
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for zero-config local LLM/embedding development, offline agent testing, and private workstation inference.
   - 🚫 **Avoid fallback**: Do not manually compile CUDA inference stacks just to run local open models during development.
   - 💻 **Quickstart**: `ollama run qwen2.5-coder:14b`
   </details>
-- ⚙️ **[llama.cpp](https://github.com/ggml-org/llama.cpp)** `🏛️ Official · ggml-org` · `cli` · `🔀 +dev-infra` — Zero-dependency C/C++ LLM inference engine supporting GGUF quantization across Metal, CUDA, Vulkan, and CPU
+- ⚙️ **[llama.cpp](https://github.com/ggml-org/llama.cpp)** `🏛️ Official · ggml-org` · `★ 139.5k` · `cli` · `🔀 +dev-infra` — Zero-dependency C/C++ LLM inference engine supporting GGUF quantization across Metal, CUDA, Vulkan, and CPU
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for maximum quantization efficiency and zero-Python native LLM deployment on Metal, Vulkan, CUDA, or CPU.
   - 🚫 **Avoid fallback**: Do not bundle full Python + PyTorch stacks onto memory-constrained edge devices or native desktop apps.
   - 💻 **Quickstart**: `llama-server -hf Qwen/Qwen2.5-Coder-7B-Instruct-GGUF --port 8080`
   </details>
-- 🔍 **[Langfuse](https://github.com/langfuse/langfuse)** `🏛️ Official · Langfuse` · `infra` — Open-source LLM engineering platform for nested agent traces, token cost analytics, prompt versioning, and evals
+- 🔍 **[Langfuse](https://github.com/langfuse/langfuse)** `🏛️ Official · Langfuse` · `★ 38.7k` · `infra` — Open-source LLM engineering platform for nested agent traces, token cost analytics, prompt versioning, and evals
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to trace multi-step agent runs, track token costs, version prompts, and run production LLM evaluations.
   - 🚫 **Avoid fallback**: Do not debug production multi-step agent failures and runaway token spend with scattered print() logs.
   - 💻 **Quickstart**: `docker compose up -d  # self-hosted LLM tracing & evals`
   </details>
-- 📉 **[dbt-charts](https://github.com/dbt-labs/dbt-charts)** `🏛️ Official · dbt Labs` · `workflow` · `🔀 +data-docs` — Official dbt Labs declarative YAML dashboard layer over SQL — easy for AI agents to author and humans to review
+- 📉 **[dbt-charts](https://github.com/dbt-labs/dbt-charts)** `🏛️ Official · dbt Labs` · `★ 616` · `workflow` · `🔀 +data-docs` — Official dbt Labs declarative YAML dashboard layer over SQL — easy for AI agents to author and humans to review
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents generate Git-reviewable dashboards directly on top of dbt SQL models.
   - 🚫 **Avoid fallback**: Do not rely on unversioned click-ops BI dashboards or disconnected ad-hoc SQL snippets.
   - 💻 **Quickstart**: `pip install dbt-charts  # declarative YAML dashboards over dbt SQL`
   </details>
-- 🦆 **[DuckDB](https://github.com/duckdb/duckdb)** `🏛️ Official · DuckDB Foundation` · `cli` · `🔀 +data-docs` — In-process analytical SQL database querying multi-GB Parquet, CSV, JSON, and S3 files directly in milliseconds
+- 🦆 **[DuckDB](https://github.com/duckdb/duckdb)** `🏛️ Official · DuckDB Foundation` · `★ 44.0k` · `cli` · `🔀 +data-docs` — In-process analytical SQL database querying multi-GB Parquet, CSV, JSON, and S3 files directly in milliseconds
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use whenever agents need fast SQL aggregations, joins, or window functions over large CSV/Parquet/JSONL files.
   - 🚫 **Avoid fallback**: Do not OOM by loading multi-GB CSVs into pandas in memory or spin up a full Postgres cluster for local OLAP.
   - 💻 **Quickstart**: `duckdb -c "SELECT * FROM 'data/*.parquet' LIMIT 10;"`
   </details>
-- 🐻‍❄️ **[Polars](https://github.com/pola-rs/polars)** `🏛️ Official · Polars` · `library` · `🔀 +data-docs` — Multi-threaded Rust DataFrame engine for Python/Rust with lazy query optimization and out-of-core streaming
+- 🐻‍❄️ **[Polars](https://github.com/pola-rs/polars)** `🏛️ Official · Polars` · `★ 40.8k` · `library` · `🔀 +data-docs` — Multi-threaded Rust DataFrame engine for Python/Rust with lazy query optimization and out-of-core streaming
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for high-speed Python ETL, feature engineering, and million-row transforms (5–50x faster than Pandas).
   - 🚫 **Avoid fallback**: Do not run row-by-row Pandas .apply(lambda) loops over million-row datasets.
   - 💻 **Quickstart**: `uv add polars`
   </details>
-- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `cli` · `🔀 +data-docs` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 +data-docs` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to parse complex multi-column PDFs, scanned reports, and intricate tables into clean LLM-ready Markdown/JSON.
   - 🚫 **Avoid fallback**: Do not use naive raw text extractors that scramble multi-column layouts and destroy financial table structure.
   - 💻 **Quickstart**: `docling report.pdf --to md`
   </details>
-- 📝 **[MarkItDown](https://github.com/microsoft/markitdown)** `🏛️ Official · Microsoft` · `cli` · `🔀 +data-docs` — Microsoft's lightweight utility converting Office docs (DOCX/XLSX/PPTX), PDFs, HTML, and zips into clean Markdown
+- 📝 **[MarkItDown](https://github.com/microsoft/markitdown)** `🏛️ Official · Microsoft` · `★ 202.4k` · `cli` · `🔀 +data-docs` — Microsoft's lightweight utility converting Office docs (DOCX/XLSX/PPTX), PDFs, HTML, and zips into clean Markdown
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for fast, lightweight conversion of everyday Office attachments and HTML into token-efficient Markdown.
   - 🚫 **Avoid fallback**: Do not dump raw Office XML or noisy unstripped HTML straight into an agent's context window.
   - 💻 **Quickstart**: `pip install 'markitdown[all]' && markitdown deck.pptx > deck.md`
   </details>
-- 🧲 **[Qdrant](https://github.com/qdrant/qdrant)** `🏛️ Official · Qdrant` · `infra` · `🔀 +data-docs` — Production Rust vector database with native dense+sparse hybrid search, rich payload filtering, and quantization
+- 🧲 **[Qdrant](https://github.com/qdrant/qdrant)** `🏛️ Official · Qdrant` · `★ 36.1k` · `infra` · `🔀 +data-docs` — Production Rust vector database with native dense+sparse hybrid search, rich payload filtering, and quantization
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for production multi-tenant RAG or million-scale agent memory requiring hybrid dense+sparse search and payload filters.
   - 🚫 **Avoid fallback**: Do not brute-force cosine similarity in Python memory over 100k+ vectors when filtered ANN indexing is needed.
   - 💻 **Quickstart**: `docker run -p 6333:6333 qdrant/qdrant`
   </details>
-- ⚡ **[LanceDB](https://github.com/lancedb/lancedb)** `🏛️ Official · LanceDB` · `library` · `🔀 +data-docs` — Serverless embedded multimodal vector database built on Lance/Arrow with zero-ops disk persistence and hybrid search
+- ⚡ **[LanceDB](https://github.com/lancedb/lancedb)** `🏛️ Official · LanceDB` · `★ 12.1k` · `library` · `🔀 +data-docs` — Serverless embedded multimodal vector database built on Lance/Arrow with zero-ops disk persistence and hybrid search
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when local apps, desktop agents, or serverless functions need persistent hybrid vector+FTS search with zero DB ops.
   - 🚫 **Avoid fallback**: Do not force users of local/embedded agent apps to deploy and manage heavy external vector database clusters.
   - 💻 **Quickstart**: `pip install lancedb`
   </details>
-- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `mcp` · `🔀 +dev-infra, data-docs` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +dev-infra, data-docs` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to crawl docs sites or dynamic web pages into clean, low-noise Markdown or structured JSON for agents.
   - 🚫 **Avoid fallback**: Do not feed raw HTML full of navbars, scripts, and boilerplate straight into an LLM context window.
   - 💻 **Quickstart**: `npx -y firecrawl-mcp  # or self-host via docker compose`
   </details>
-- 📦 **[E2B Code Interpreter Sandbox](https://github.com/e2b-dev/e2b)** `🏛️ Official · E2B` · `infra` · `🔀 +dev-infra` — Firecracker MicroVM cloud sandboxes for fast, isolated execution of untrusted AI-generated code and shell commands
+- 📦 **[E2B Code Interpreter Sandbox](https://github.com/e2b-dev/e2b)** `🏛️ Official · E2B` · `★ 15.3k` · `infra` · `🔀 +dev-infra` — Firecracker MicroVM cloud sandboxes for fast, isolated execution of untrusted AI-generated code and shell commands
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in multi-tenant apps or autonomous agents to safely execute untrusted LLM-generated code and packages.
   - 🚫 **Avoid fallback**: Do not run arbitrary LLM-generated code via host exec() or unisolated subprocess calls.
   - 💻 **Quickstart**: `pip install e2b-code-interpreter`
   </details>
-- ⚡ **[uv](https://github.com/astral-sh/uv)** `🏛️ Official · Astral` · `cli` · `🔀 +dev-infra` — Ultra-fast Rust Python package, virtualenv, and interpreter manager (10–100x faster than pip/poetry)
+- ⚡ **[uv](https://github.com/astral-sh/uv)** `🏛️ Official · Astral` · `★ 93.3k` · `cli` · `🔀 +dev-infra` — Ultra-fast Rust Python package, virtualenv, and interpreter manager (10–100x faster than pip/poetry)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for instant virtualenvs, deterministic lockfiles, and one-shot script execution (uv run --with).
   - 🚫 **Avoid fallback**: Do not pollute system Python or wait minutes on slow pip dependency backtracking inside agent loops.
   - 💻 **Quickstart**: `uv init && uv add fastapi && uv run python app.py`
   </details>
-- 🌳 **[ast-grep (sg)](https://github.com/ast-grep/ast-grep)** `🏛️ Official · ast-grep` · `cli` · `🔀 +dev-infra` — Tree-sitter AST-based structural code search and codemod CLI for safe multi-file refactoring across languages
+- 🌳 **[ast-grep (sg)](https://github.com/ast-grep/ast-grep)** `🏛️ Official · ast-grep` · `★ 17.1k` · `cli` · `🔀 +dev-infra` — Tree-sitter AST-based structural code search and codemod CLI for safe multi-file refactoring across languages
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for safe multi-file API migrations, structural linting, and syntax-aware codemods across repositories.
   - 🚫 **Avoid fallback**: Do not use brittle sed/regex replacements for code refactoring—they corrupt comments, strings, and multiline calls.
   - 💻 **Quickstart**: `ast-grep -p 'console.log($$$ARGS)' -r 'logger.debug($$$ARGS)' -l ts`
   </details>
-- 🐙 **[GitHub CLI (gh)](https://github.com/cli/cli)** `🏛️ Official · GitHub` · `cli` · `🔀 +dev-infra` — Official GitHub CLI for managing repos, PRs, issues, Actions runs, Releases, and authenticated API calls
+- 🐙 **[GitHub CLI (gh)](https://github.com/cli/cli)** `🏛️ Official · GitHub` · `★ 47.6k` · `cli` · `🔀 +dev-infra` — Official GitHub CLI for managing repos, PRs, issues, Actions runs, Releases, and authenticated API calls
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents create PRs, inspect failing Actions logs, cut releases, or query the GitHub API cleanly.
@@ -872,301 +872,301 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
-- 🎙️ **[WhisperX](https://github.com/m-bain/whisperX)** `🌱 Community · @m-bain` · `model` · `🔀 +web-av` — High-accuracy speech recognition (ASR) with phoneme-assisted word-level timestamps and speaker diarization
+- 🎙️ **[WhisperX](https://github.com/m-bain/whisperX)** `🌱 Community · @m-bain` · `★ 26.9k` · `model` · `🔀 +web-av` — High-accuracy speech recognition (ASR) with phoneme-assisted word-level timestamps and speaker diarization
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for SRT/VTT subtitle generation, word-accurate video cutting/Remotion caption sync, and multi-speaker transcripts.
   - 🚫 **Avoid fallback**: Do not use unaligned coarse segment timestamps from vanilla ASR for beat-synced edits or karaoke word highlighting.
   - 💻 **Quickstart**: `whisperx audio.wav --model large-v3 --align_model WAV2VEC2_ASR_LARGE_LV60K_960H --diarize`
   </details>
-- 🦀 **[Sculta](https://github.com/wrong-nebula/sculta)** `🌱 Community · @wrong-nebula` · `mcp` · `🔀 +3d-game` — ~1.7 MB pure-Rust headless 3D polyhedral & CSG modeling engine built for AI agents (CLI, WASM, and 900-token MCP server)
+- 🦀 **[Sculta](https://github.com/wrong-nebula/sculta)** `🌱 Community · @wrong-nebula` · `★ 30.3k` · `mcp` · `🔀 +3d-game` — ~1.7 MB pure-Rust headless 3D polyhedral & CSG modeling engine built for AI agents (CLI, WASM, and 900-token MCP server)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use first when agents need fast parametric/CSG 3D parts, watertight GLB/3MF exports, dimensioned SVG blueprints, or zero-GPU 4-view studio PNG previews (~80x faster cold start and ~3.5x fewer tokens than headless Blender).
   - 🚫 **Avoid fallback**: Do not spin up a 953 MB headless Blender bpy stack with fragile integer vertex indices for parametric CSG modeling or quick studio previews (reserve Blender CLI for .blend scenes, rigging, and Cycles path-tracing).
   - 💻 **Quickstart**: `npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp`
   </details>
-- 🔭 **[dsh-context](https://github.com/bowenliang123/dsh-context)** `🌱 Community · @bowenliang123` · `workflow` — Agent context lifecycle observability and multi-agent fleet topology insight (context composition, cache hit rates, token attribution, and sub-agent graph)
+- 🔭 **[dsh-context](https://github.com/bowenliang123/dsh-context)** `🌱 Community · @bowenliang123` · `★ 5.6k` · `workflow` — Agent context lifecycle observability and multi-agent fleet topology insight (context composition, cache hit rates, token attribution, and sub-agent graph)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in DeepSeek Harness and multi-agent workflows to inspect per-turn context window composition, diagnose prompt-cache misses, audit skill/tool loads, and monitor parent/sub-agent fleet topology.
   - 🚫 **Avoid fallback**: Do not grep raw JSONL logs blind or guess why multi-agent context windows bloat and miss prompt caches.
   - 💻 **Quickstart**: `dsh plugin --profile web add dsh-context && dsh web`
   </details>
-- 🎥 **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `🌱 Community · @Vincentwei1021` · `workflow` · `🔀 +web-av` — Cinematic Remotion video skill for coding agents with 124 shot recipe cards, motion previews, and beat sync
+- 🎥 **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `🌱 Community · @Vincentwei1021` · `★ 27.5k` · `workflow` · `🔀 +web-av` — Cinematic Remotion video skill for coding agents with 124 shot recipe cards, motion previews, and beat sync
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when coding agents need shot-choreographed, beat-synced product promo videos built on Remotion.
   - 🚫 **Avoid fallback**: Do not let LLMs improvise flat, unchoreographed fade-in slideshow components without shot recipes.
   - 💻 **Quickstart**: `npx skills add Vincentwei1021/video-shotcraft`
   </details>
-- ✂️ **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** `🌱 Community · @kajisho5` · `mcp` · `🔀 +web-av` — 41 local FFmpeg editing, captioning, mixing, and self-verifying QA tools packaged as an Agent Skill & MCP server
+- ✂️ **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** `🌱 Community · @kajisho5` · `★ 17.3k` · `mcp` · `🔀 +web-av` — 41 local FFmpeg editing, captioning, mixing, and self-verifying QA tools packaged as an Agent Skill & MCP server
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when coding agents edit local footage and must self-verify streams, loudness, and output integrity via MCP/Skill contracts.
   - 🚫 **Avoid fallback**: Do not emit unverified multi-input filter_complex chains without automated ffprobe output verification.
   - 💻 **Quickstart**: `npx ffmpeg-skill && npx ffmpeg-skill doctor`
   </details>
-- 🔎 **[XERJ](https://github.com/xerj-org/xerj)** `🌱 Community · @xerj-org` · `mcp` · `🔀 +data-docs` — Single-binary Rust hybrid BM25 + vector search engine and MCP server for code, docs, logs, JSONL/CSV, and PDFs
+- 🔎 **[XERJ](https://github.com/xerj-org/xerj)** `🌱 Community · @xerj-org` · `★ 27.5k` · `mcp` · `🔀 +data-docs` — Single-binary Rust hybrid BM25 + vector search engine and MCP server for code, docs, logs, JSONL/CSV, and PDFs
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents need fast local hybrid BM25 + vector retrieval across repos, logs, CSVs, and PDFs without heavy infra.
   - 🚫 **Avoid fallback**: Do not brute-force grep giant log/PDF trees into context or spin up heavy distributed clusters for local agent search.
   - 💻 **Quickstart**: `curl -fsSL https://xerj.org/get | sh -s -- --with-model`
   </details>
-- 🔊 **[speech.cpp](https://github.com/nyosegawa/speech.cpp)** `🌱 Community · @nyosegawa` · `cli` · `🔀 +web-av` — Zero-Python C++/ggml local speech runtime unifying Qwen3-TTS, Qwen3-ASR, and VAD in one native binary
+- 🔊 **[speech.cpp](https://github.com/nyosegawa/speech.cpp)** `🌱 Community · @nyosegawa` · `★ 798` · `cli` · `🔀 +web-av` — Zero-Python C++/ggml local speech runtime unifying Qwen3-TTS, Qwen3-ASR, and VAD in one native binary
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for low-latency offline TTS, ASR, and VAD on edge devices, Macs, or servers without heavy Python/PyTorch stacks.
   - 🚫 **Avoid fallback**: Do not pull multi-gigabyte PyTorch/CUDA environments onto lightweight machines just for local TTS/ASR inference.
   - 💻 **Quickstart**: `curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh`
   </details>
-- 🌐 **[Moli](https://github.com/lexmount/moli)** `🌱 Community · @lexmount` · `cli` · `🔀 +dev-infra` — Lightweight, high-speed, high-compatibility headless browser built in Rust specifically for AI agents
+- 🌐 **[Moli](https://github.com/lexmount/moli)** `🌱 Community · @lexmount` · `★ 25.2k` · `cli` · `🔀 +dev-infra` — Lightweight, high-speed, high-compatibility headless browser built in Rust specifically for AI agents
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when AI agents need fast, low-memory headless web browsing without heavyweight Chromium overhead.
   - 🚫 **Avoid fallback**: Do not spin up dozens of memory-hungry desktop Chromium instances for lightweight agent web browsing.
   - 💻 **Quickstart**: `git clone https://github.com/lexmount/moli  # Rust headless browser for AI agents`
   </details>
-- 🔩 **[SolidCraft](https://github.com/tangency-labs/solidcraft)** `🌱 Community · @tangency-labs` · `mcp` · `🔀 +3d-game` — Open-source parametric 3D CAD application built in pure Rust for desktop, web, and agent-driven modeling
+- 🔩 **[SolidCraft](https://github.com/tangency-labs/solidcraft)** `🌱 Community · @tangency-labs` · `★ 21.9k` · `mcp` · `🔀 +3d-game` — Open-source parametric 3D CAD application built in pure Rust for desktop, web, and agent-driven modeling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for interactive or agent-assisted parametric solid CAD modeling with native desktop/web Rust performance.
   - 🚫 **Avoid fallback**: Do not model feature-tree parametric mechanical assemblies in polygon-only mesh editors.
   - 💻 **Quickstart**: `git clone https://github.com/tangency-labs/solidcraft  # Rust parametric 3D CAD`
   </details>
-- 🎞️ **[rea-video](https://github.com/JuneYaooo/rea-video)** `🌱 Community · @JuneYaooo` · `workflow` · `🔀 +web-av` — Reverse-engineer any filmed, AI-generated, or coded video shot-by-shot into an open VIDEO.md remake blueprint
+- 🎞️ **[rea-video](https://github.com/JuneYaooo/rea-video)** `🌱 Community · @JuneYaooo` · `★ 19.7k` · `workflow` · `🔀 +web-av` — Reverse-engineer any filmed, AI-generated, or coded video shot-by-shot into an open VIDEO.md remake blueprint
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to deconstruct reference videos shot-by-shot into structured VIDEO.md specs for faithful Remotion/FFmpeg remakes.
   - 🚫 **Avoid fallback**: Do not ask LLMs to eyeball reference video pacing and camera transitions from a vague prose summary.
   - 💻 **Quickstart**: `npx skills add JuneYaooo/rea-video  # outputs structured VIDEO.md shot breakdowns`
   </details>
-- 🧭 **[Trail-Code](https://github.com/trailhq/Trail-Code)** `🌱 Community · @trailhq` · `mcp` · `🔀 +data-docs, dev-infra` — Shared persistent engineering memory MCP for every coding agent on a team (Claude Code, Cursor, Codex)
+- 🧭 **[Trail-Code](https://github.com/trailhq/Trail-Code)** `🌱 Community · @trailhq` · `★ 11.8k` · `mcp` · `🔀 +data-docs, dev-infra` — Shared persistent engineering memory MCP for every coding agent on a team (Claude Code, Cursor, Codex)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when multiple developers and coding agents need a shared persistent memory of repo decisions and gotchas.
   - 🚫 **Avoid fallback**: Do not re-explain the same architectural conventions and past debugging pitfalls in every fresh agent session.
   - 💻 **Quickstart**: `git clone https://github.com/trailhq/Trail-Code  # shared coding-agent memory MCP`
   </details>
-- 🛡️ **[BLA (Blue Defense MCP)](https://github.com/qybaihe/bla)** `🌱 Community · @qybaihe` · `mcp` · `🔀 +dev-infra` — Open-source Blue Defense MCP server & CLI hardening JS/TS, Electron ASAR, WASM, Python, and native binaries
+- 🛡️ **[BLA (Blue Defense MCP)](https://github.com/qybaihe/bla)** `🌱 Community · @qybaihe` · `★ 8.9k` · `mcp` · `🔀 +dev-infra` — Open-source Blue Defense MCP server & CLI hardening JS/TS, Electron ASAR, WASM, Python, and native binaries
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to harden JS/TS, Electron, WASM, or native release artifacts against reverse engineering and adversarial LLMs.
   - 🚫 **Avoid fallback**: Do not ship unprotected plaintext Electron ASAR bundles or client secrets without hardening checks.
   - 💻 **Quickstart**: `git clone https://github.com/qybaihe/bla  # Blue Defense MCP & CLI`
   </details>
-- 🎭 **[blender-skills (94 Specialists)](https://github.com/arjun988/blender-skills)** `🌱 Community · @arjun988` · `mcp` · `🔀 +3d-game` — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex via an MCP-powered production pipeline
+- 🎭 **[blender-skills (94 Specialists)](https://github.com/arjun988/blender-skills)** `🌱 Community · @arjun988` · `★ 8.3k` · `mcp` · `🔀 +3d-game` — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex via an MCP-powered production pipeline
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents drive Blender across multi-stage 3D production from blockout to game-engine export.
   - 🚫 **Avoid fallback**: Do not have LLMs improvise monolithic fragile bpy scripts without specialist stage-by-stage Blender skills.
   - 💻 **Quickstart**: `npx skills add arjun988/blender-skills  # 94 specialist Blender MCP skills`
   </details>
-- 🏎️ **[fast-anything](https://github.com/EL4CTEO/fast-anything)** `🌱 Community · @EL4CTEO` · `mcp` · `🔀 +dev-infra` — Automated profiler & optimizer MCP: profiles any slow command, tests fixes in a private copy, and proves time saved
+- 🏎️ **[fast-anything](https://github.com/EL4CTEO/fast-anything)** `🌱 Community · @EL4CTEO` · `★ 7.7k` · `mcp` · `🔀 +dev-infra` — Automated profiler & optimizer MCP: profiles any slow command, tests fixes in a private copy, and proves time saved
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when a build, test, or script feels slow and you want an agent to profile hotspots and prove measured speedups.
   - 🚫 **Avoid fallback**: Do not blindly optimize guessed bottlenecks without profiling data and measured before/after benchmarks.
   - 💻 **Quickstart**: `git clone https://github.com/EL4CTEO/fast-anything  # profile & prove speedups via MCP`
   </details>
-- 🎮 **[OpenGame](https://github.com/nexu-io/opengame)** `🌱 Community · @nexu-io` · `mcp` · `🔀 +3d-game` — AI game-dev agent & MCP toolkit driving Unity and Unreal Engine across 20+ coding agents
+- 🎮 **[OpenGame](https://github.com/nexu-io/opengame)** `🌱 Community · @nexu-io` · `★ 7.1k` · `mcp` · `🔀 +3d-game` — AI game-dev agent & MCP toolkit driving Unity and Unreal Engine across 20+ coding agents
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when coding agents build Unity or Unreal game prototypes with engine-connected MCP tools and templates.
   - 🚫 **Avoid fallback**: Do not generate disconnected Unity/Unreal scripts without engine-connected scene and build feedback.
   - 💻 **Quickstart**: `git clone https://github.com/nexu-io/opengame  # Unity & Unreal MCP game agent`
   </details>
-- 🎬 **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** `🌱 Community · @0xsline` · `mcp` · `🔀 +web-av` — Open-source, local-first conversational AI video editor with a professional multi-track timeline
+- 🎬 **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** `🌱 Community · @0xsline` · `★ 3.7k` · `mcp` · `🔀 +web-av` — Open-source, local-first conversational AI video editor with a professional multi-track timeline
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when you want conversational AI video editing paired with a real local multi-track timeline for fine-tuning.
   - 🚫 **Avoid fallback**: Do not iterate blindly on complex multi-track edits via opaque cloud tools or repeated full FFmpeg re-encodes.
   - 💻 **Quickstart**: `git clone https://github.com/0xsline/OpenChatCut  # local-first conversational video editor`
   </details>
-- 🎧 **[qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent)** `🌱 Community · @QwenAudio` · `model` · `🔀 +web-av` — Real-time voice runtime for AI agents keeping them talking, working, and present across coding sessions
+- 🎧 **[qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent)** `🌱 Community · @QwenAudio` · `★ 3.4k` · `model` · `🔀 +web-av` — Real-time voice runtime for AI agents keeping them talking, working, and present across coding sessions
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to attach a real-time conversational voice layer to terminal coding agents while they execute tasks.
   - 🚫 **Avoid fallback**: Do not build sluggish turn-locked voice wrappers that freeze speech while background agent tools run.
   - 💻 **Quickstart**: `git clone https://github.com/QwenAudio/qwen-audio-agent  # realtime voice runtime for agents`
   </details>
-- 🗺️ **[aoci-code](https://github.com/aoci-spec/aoci-code)** `🌱 Community · @aoci-spec` · `mcp` · `🔀 +data-docs, dev-infra` — Persistent, Git-versioned map of your entire codebase and database schema for coding agents via MCP
+- 🗺️ **[aoci-code](https://github.com/aoci-spec/aoci-code)** `🌱 Community · @aoci-spec` · `★ 3.3k` · `mcp` · `🔀 +data-docs, dev-infra` — Persistent, Git-versioned map of your entire codebase and database schema for coding agents via MCP
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in large repos so coding agents read a compact Git-versioned architecture & DB schema map instead of brute-scanning.
   - 🚫 **Avoid fallback**: Do not make agents re-scan thousands of files every session just to reconstruct module and DB boundaries.
   - 💻 **Quickstart**: `git clone https://github.com/aoci-spec/aoci-code  # Git-versioned codebase & DB map MCP`
   </details>
-- ✨ **[motion-skills (56 Skills)](https://github.com/iart-ai/motion-skills)** `🌱 Community · @iart-ai` · `mcp` · `🔀 +web-av, 3d-game` — 56 open-source Agent Skills teaching coding agents motion graphics, choreography, and interactive animation
+- ✨ **[motion-skills (56 Skills)](https://github.com/iart-ai/motion-skills)** `🌱 Community · @iart-ai` · `★ 3.2k` · `mcp` · `🔀 +web-av, 3d-game` — 56 open-source Agent Skills teaching coding agents motion graphics, choreography, and interactive animation
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to give coding agents curated motion-design recipes, easing curves, and choreography rules.
   - 🚫 **Avoid fallback**: Do not settle for robotic linear easing and generic fade-ins when crafting polished motion graphics.
   - 💻 **Quickstart**: `npx skills add iart-ai/motion-skills  # 56 motion graphics agent skills`
   </details>
-- 🔬 **[zword](https://github.com/sai2fast/zword)** `🌱 Community · @sai2fast` · `cli` · `🔀 +dev-infra` — Rust reverse-engineering engine built for AI agents — decompiles binaries in seconds grounded in raw bytes
+- 🔬 **[zword](https://github.com/sai2fast/zword)** `🌱 Community · @sai2fast` · `★ 3.2k` · `cli` · `🔀 +dev-infra` — Rust reverse-engineering engine built for AI agents — decompiles binaries in seconds grounded in raw bytes
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for agent-assisted binary reverse engineering where every finding is grounded in original bytes.
   - 🚫 **Avoid fallback**: Do not feed raw hexdumps or truncated objdump snippets to an LLM for binary analysis.
   - 💻 **Quickstart**: `git clone https://github.com/sai2fast/zword  # Rust binary reverse-engineering engine`
   </details>
-- 🧠 **[agent-memory](https://github.com/tigerless-labs/agent-memory)** `🌱 Community · @tigerless-labs` · `mcp` · `🔀 +data-docs` — Local long-term memory runtime & MCP for AI agents using plain Markdown as the auditable source of truth
+- 🧠 **[agent-memory](https://github.com/tigerless-labs/agent-memory)** `🌱 Community · @tigerless-labs` · `★ 3.1k` · `mcp` · `🔀 +data-docs` — Local long-term memory runtime & MCP for AI agents using plain Markdown as the auditable source of truth
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when you want human-readable, Git-auditable Markdown memory files backed by local ranked retrieval.
   - 🚫 **Avoid fallback**: Do not lock enduring agent memories inside opaque vector blobs that humans cannot inspect or correct.
   - 💻 **Quickstart**: `git clone https://github.com/tigerless-labs/agent-memory  # Markdown-first local memory MCP`
   </details>
-- 🎥 **[explainer-video](https://github.com/doorlessai/explainer-video)** `🌱 Community · @doorlessai` · `mcp` · `🔀 +web-av, 3d-game` — Recreate visual styles of 100+ viral YouTube 3D & explainer channels (Vox, Kurzgesagt, 3Blue1Brown) in Three.js/Canvas
+- 🎥 **[explainer-video](https://github.com/doorlessai/explainer-video)** `🌱 Community · @doorlessai` · `★ 2.8k` · `mcp` · `🔀 +web-av, 3d-game` — Recreate visual styles of 100+ viral YouTube 3D & explainer channels (Vox, Kurzgesagt, 3Blue1Brown) in Three.js/Canvas
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to generate Vox/3Blue1Brown/Kurzgesagt-style animated explainer videos directly in Three.js and Canvas.
   - 🚫 **Avoid fallback**: Do not substitute static slide decks for rich visual-metaphor explainer animations.
   - 💻 **Quickstart**: `npx skills add doorlessai/explainer-video  # 100+ explainer channel styles`
   </details>
-- 🔌 **[dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin)** `🌱 Community · @sixtysevenlf` · `mcp` · `🔀 +3d-game` — Direct DeepSeek Harness × Blender plugin with 15 tools, viewport capture, headless worker, and transaction rollback
+- 🔌 **[dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin)** `🌱 Community · @sixtysevenlf` · `★ 2.5k` · `mcp` · `🔀 +3d-game` — Direct DeepSeek Harness × Blender plugin with 15 tools, viewport capture, headless worker, and transaction rollback
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in DeepSeek Harness to drive Blender scenes with visual viewport feedback and transactional rollback.
   - 🚫 **Avoid fallback**: Do not let agents mutate production .blend files in place without transactional rollback safety.
   - 💻 **Quickstart**: `dsh plugin add dsh-blender-plugin  # 15 Blender tools with rollback`
   </details>
-- 🪟 **[fastsh](https://github.com/QwinkleTee/fastsh)** `🌱 Community · @QwinkleTee` · `mcp` · `🔀 +dev-infra` — Standalone Rust .exe providing fast native Windows 10/11 command execution, web distillation, and MCP server
+- 🪟 **[fastsh](https://github.com/QwinkleTee/fastsh)** `🌱 Community · @QwinkleTee` · `★ 2.5k` · `mcp` · `🔀 +dev-infra` — Standalone Rust .exe providing fast native Windows 10/11 command execution, web distillation, and MCP server
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use on Windows 10/11 to avoid PowerShell encoding/hang quirks and expose fast native shell + web distillation via MCP.
   - 🚫 **Avoid fallback**: Do not chain fragile nested cmd.exe / PowerShell escaping workarounds on Windows.
   - 💻 **Quickstart**: `git clone https://github.com/QwinkleTee/fastsh  # standalone Rust Windows runner & MCP`
   </details>
-- 📥 **[Captae](https://github.com/sol1560/Captae)** `🌱 Community · @sol1560` · `mcp` · `🔀 +web-av` — Cross-platform local media downloader & library (Rust/Tauri) with browser extension and AI assistant MCP server
+- 📥 **[Captae](https://github.com/sol1560/Captae)** `🌱 Community · @sol1560` · `★ 2.5k` · `mcp` · `🔀 +web-av` — Cross-platform local media downloader & library (Rust/Tauri) with browser extension and AI assistant MCP server
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to archive web media locally and expose searchable media libraries to AI assistants via MCP.
   - 🚫 **Avoid fallback**: Do not scatter unnamed downloaded clips across random folders with no structured metadata for agents.
   - 💻 **Quickstart**: `git clone https://github.com/sol1560/Captae  # local media library + MCP`
   </details>
-- 🖥️ **[Navop](https://github.com/feigeCode/navop)** `🌱 Community · @feigeCode` · `cli` · `🔀 +data-docs, dev-infra` — Native Rust + GPUI desktop workspace uniting databases, servers, and AI assistants without Electron overhead
+- 🖥️ **[Navop](https://github.com/feigeCode/navop)** `🌱 Community · @feigeCode` · `★ 2.4k` · `cli` · `🔀 +data-docs, dev-infra` — Native Rust + GPUI desktop workspace uniting databases, servers, and AI assistants without Electron overhead
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for a fast native Rust database & server workspace with integrated AI workflows and zero Electron bloat.
   - 🚫 **Avoid fallback**: Do not juggle multiple gigabyte-heavy Electron DB and terminal clients when a native workspace fits.
   - 💻 **Quickstart**: `git clone https://github.com/feigeCode/navop  # Rust + GPUI DB & server workspace`
   </details>
-- 🦉 **[Gufo](https://github.com/gufo-org/gufo)** `🌱 Community · @gufo-org` · `model` · `🔀 +web-av, dev-infra` — Open-source all-in-one AI inference engine for AMD Strix Halo unifying text, embeddings, speech, image, and video
+- 🦉 **[Gufo](https://github.com/gufo-org/gufo)** `🌱 Community · @gufo-org` · `★ 1.6k` · `model` · `🔀 +web-av, dev-infra` — Open-source all-in-one AI inference engine for AMD Strix Halo unifying text, embeddings, speech, image, and video
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use on AMD Strix Halo unified-memory workstations to serve text, speech, image, and video models locally.
   - 🚫 **Avoid fallback**: Do not force CUDA-only inference scripts onto AMD Strix Halo hardware when native engines exist.
   - 💻 **Quickstart**: `git clone https://github.com/gufo-org/gufo  # AMD Strix Halo multimodal AI engine`
   </details>
-- 🦀 **[rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** `🌱 Community · @EL4CTEO` · `mcp` · `🔀 +3d-game` — High-performance Blender MCP bridge written in Rust delivering ~20x faster tool calls
+- 🦀 **[rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** `🌱 Community · @EL4CTEO` · `★ 1.6k` · `mcp` · `🔀 +3d-game` — High-performance Blender MCP bridge written in Rust delivering ~20x faster tool calls
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when high-frequency agent-to-Blender tool calls bottleneck on slower Python MCP bridges.
   - 🚫 **Avoid fallback**: Do not tolerate high per-call bridge latency during dense iterative 3D scene edits.
   - 💻 **Quickstart**: `git clone https://github.com/EL4CTEO/rust-blender-mcp  # 20x faster Rust Blender MCP`
   </details>
-- 🔒 **[safe-anything](https://github.com/erkamyaman/safe-anything)** `🌱 Community · @erkamyaman` · `mcp` · `🔀 +dev-infra` — Security reviewer MCP for both application code and AI agent configs/skills to catch vulnerabilities before shipping
+- 🔒 **[safe-anything](https://github.com/erkamyaman/safe-anything)** `🌱 Community · @erkamyaman` · `★ 1.2k` · `mcp` · `🔀 +dev-infra` — Security reviewer MCP for both application code and AI agent configs/skills to catch vulnerabilities before shipping
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use before merging agent-authored code or installing third-party community skills/MCPs to audit security holes.
   - 🚫 **Avoid fallback**: Do not grant unvetted third-party MCP servers or generated code unrestricted host/network access.
   - 💻 **Quickstart**: `git clone https://github.com/erkamyaman/safe-anything  # security reviewer MCP`
   </details>
-- 🔥 **[Crucible](https://github.com/codepawl/crucible)** `🌱 Community · @codepawl` · `mcp` · `🔀 +3d-game, web-av` — Agent-driven 3D engine built from the ground up for programmatic AI scene creation and Gaussian Splatting
+- 🔥 **[Crucible](https://github.com/codepawl/crucible)** `🌱 Community · @codepawl` · `★ 1.2k` · `mcp` · `🔀 +3d-game, web-av` — Agent-driven 3D engine built from the ground up for programmatic AI scene creation and Gaussian Splatting
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when AI agents need a clean programmatic 3D engine designed around agentic iteration and feedback.
   - 🚫 **Avoid fallback**: Do not force agents through mouse-centric legacy 3D editors when an agent-native engine fits.
   - 💻 **Quickstart**: `git clone https://github.com/codepawl/crucible  # 3D engine driven by AI agents`
   </details>
-- 🪶 **[tiny-voca](https://github.com/n4ze3m/tiny-voca)** `🌱 Community · @n4ze3m` · `model` · `🔀 +web-av` — Ultra-lightweight 4.5M-parameter two-voice English TTS model trained from scratch with ONNX runtime
+- 🪶 **[tiny-voca](https://github.com/n4ze3m/tiny-voca)** `🌱 Community · @n4ze3m` · `★ 1.0k` · `model` · `🔀 +web-av` — Ultra-lightweight 4.5M-parameter two-voice English TTS model trained from scratch with ONNX runtime
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for ultra-low-footprint, CPU-only or edge English speech synthesis where model size must stay tiny.
   - 🚫 **Avoid fallback**: Do not load multi-GB speech foundation models onto edge CPUs just for lightweight English TTS.
   - 💻 **Quickstart**: `git clone https://github.com/n4ze3m/tiny-voca  # 4.5M-param ONNX English TTS`
   </details>
-- ⚡ **[Baku](https://github.com/anomalyco/baku)** `🌱 Community · @anomalyco` · `mcp` · `🔀 +3d-game` — Agent-first headless Blender warm daemon with CLI + MCP and JavaScript bpy bindings (zero cold-start penalty)
+- ⚡ **[Baku](https://github.com/anomalyco/baku)** `🌱 Community · @anomalyco` · `★ 941` · `mcp` · `🔀 +3d-game` — Agent-first headless Blender warm daemon with CLI + MCP and JavaScript bpy bindings (zero cold-start penalty)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to eliminate repeated headless Blender startup latency via a persistent warm daemon with CLI and MCP.
   - 🚫 **Avoid fallback**: Do not cold-boot headless Blender on every single iterative agent edit when a warm daemon is available.
   - 💻 **Quickstart**: `git clone https://github.com/anomalyco/baku  # warm headless Blender daemon + MCP`
   </details>
-- 📱 **[LumReels](https://github.com/lumtekvn/lumreels)** `🌱 Community · @lumtekvn` · `mcp` · `🔀 +web-av, 3d-game` — Text-to-9:16 vertical video MCP with 160+ styles: AI codes each scene (HTML/SVG/WebGL) and renders voiced MP4s
+- 📱 **[LumReels](https://github.com/lumtekvn/lumreels)** `🌱 Community · @lumtekvn` · `★ 883` · `mcp` · `🔀 +web-av, 3d-game` — Text-to-9:16 vertical video MCP with 160+ styles: AI codes each scene (HTML/SVG/WebGL) and renders voiced MP4s
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to batch-produce 9:16 vertical Shorts/Reels with coded HTML/SVG/WebGL scenes, music, and narration.
   - 🚫 **Avoid fallback**: Do not center-crop 16:9 horizontal templates for 9:16 vertical short-form video.
   - 💻 **Quickstart**: `git clone https://github.com/lumtekvn/lumreels  # 9:16 vertical video MCP`
   </details>
-- 🎙️ **[sophon-realtime](https://github.com/adventists-ai/sophon-realtime)** `🌱 Community · @adventists-ai` · `model` · `🔀 +web-av` — Open full-duplex speech models that hear tone and respond expressively on 1 GPU (vLLM-Omni) or offline Mac MLX
+- 🎙️ **[sophon-realtime](https://github.com/adventists-ai/sophon-realtime)** `🌱 Community · @adventists-ai` · `★ 864` · `model` · `🔀 +web-av` — Open full-duplex speech models that hear tone and respond expressively on 1 GPU (vLLM-Omni) or offline Mac MLX
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for open-source full-duplex conversational voice agents with tone awareness on 1 GPU or Apple Silicon MLX.
   - 🚫 **Avoid fallback**: Do not rely on rigid half-duplex ASR→LLM→TTS chains when expressive full-duplex voice interaction is needed.
   - 💻 **Quickstart**: `git clone https://github.com/adventists-ai/sophon-realtime  # full-duplex voice model`
   </details>
-- 🛡️ **[Strands Box](https://github.com/strands-agents/box)** `🌱 Community · @strands-agents` · `mcp` · `🔀 +dev-infra` — Lightweight AI agent sandbox restricting command execution, filesystem read/write scopes, and outbound network access
+- 🛡️ **[Strands Box](https://github.com/strands-agents/box)** `🌱 Community · @strands-agents` · `★ 864` · `mcp` · `🔀 +dev-infra` — Lightweight AI agent sandbox restricting command execution, filesystem read/write scopes, and outbound network access
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to confine local or CI agents to explicit filesystem paths, allowed binaries, and network allowlists.
   - 🚫 **Avoid fallback**: Do not run autonomous agents with unrestricted host filesystem and network access.
   - 💻 **Quickstart**: `git clone https://github.com/strands-agents/box  # policy-restricted agent sandbox`
   </details>
-- 📱 **[agent-sim](https://github.com/Developing-Gamer/agent-sim)** `🌱 Community · @Developing-Gamer` · `mcp` · `🔀 +dev-infra` — Run macOS & iOS simulators for AI agents directly on headless Linux VMs without requiring GPU hardware
+- 📱 **[agent-sim](https://github.com/Developing-Gamer/agent-sim)** `🌱 Community · @Developing-Gamer` · `★ 734` · `mcp` · `🔀 +dev-infra` — Run macOS & iOS simulators for AI agents directly on headless Linux VMs without requiring GPU hardware
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when cloud Linux agents need to drive and test iOS/macOS app UIs without dedicated Mac hardware.
   - 🚫 **Avoid fallback**: Do not guess iOS/macOS UI layout and runtime behavior purely from static Swift code without simulator execution.
   - 💻 **Quickstart**: `git clone https://github.com/Developing-Gamer/agent-sim  # macOS/iOS simulators on Linux`
   </details>
-- 📚 **[SkillCorpus](https://github.com/EverMind-AI/SkillCorpus)** `🌱 Community · @EverMind-AI` · `workflow` · `🔀 +data-docs` — Open-source infrastructure turning scattered SKILL.md files into curated, retrieval-ready corpora with evaluation tooling
+- 📚 **[SkillCorpus](https://github.com/EverMind-AI/SkillCorpus)** `🌱 Community · @EverMind-AI` · `★ 719` · `workflow` · `🔀 +data-docs` — Open-source infrastructure turning scattered SKILL.md files into curated, retrieval-ready corpora with evaluation tooling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to index, retrieve, and benchmark large collections of SKILL.md files systematically.
   - 🚫 **Avoid fallback**: Do not stuff dozens of full SKILL.md files into the system prompt at once—retrieve and evaluate them.
   - 💻 **Quickstart**: `git clone https://github.com/EverMind-AI/SkillCorpus  # SKILL.md corpus & retrieval eval`
   </details>
-- 📑 **[pdfctx](https://github.com/StanislavV01/pdfctx)** `🌱 Community · @StanislavV01` · `mcp` · `🔀 +data-docs` — Agent-native document retrieval MCP for PDF, Word, PowerPoint, and HTML with high FinanceBench accuracy
+- 📑 **[pdfctx](https://github.com/StanislavV01/pdfctx)** `🌱 Community · @StanislavV01` · `★ 687` · `mcp` · `🔀 +data-docs` — Agent-native document retrieval MCP for PDF, Word, PowerPoint, and HTML with high FinanceBench accuracy
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents must query long financial PDFs, Word docs, or slide decks with high recall and low token cost.
   - 🚫 **Avoid fallback**: Do not paste 200-page PDF dumps directly into chat context where key tables get truncated.
   - 💻 **Quickstart**: `git clone https://github.com/StanislavV01/pdfctx  # document retrieval MCP`
   </details>
-- 🔧 **[Ratchet](https://github.com/itsthecsguy/ratchet)** `🌱 Community · @itsthecsguy` · `cli` · `🔀 +dev-infra` — Rust typechecker/linter turning CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic checks
+- 🔧 **[Ratchet](https://github.com/itsthecsguy/ratchet)** `🌱 Community · @itsthecsguy` · `★ 583` · `cli` · `🔀 +dev-infra` — Rust typechecker/linter turning CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic checks
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in CI to deterministically lint and enforce CLAUDE.md, AGENTS.md, and SKILL.md guardrails.
   - 🚫 **Avoid fallback**: Do not let AGENTS.md and SKILL.md guardrails drift into stale or contradictory prose without linting.
   - 💻 **Quickstart**: `git clone https://github.com/itsthecsguy/ratchet  # typecheck AGENTS.md & SKILL.md`
   </details>
-- 🧊 **[Kern](https://github.com/getkern/kern)** `🌱 Community · @getkern` · `infra` · `🔀 +dev-infra` — Rootless, daemonless runtime for containers, AI agent sandboxes, and isolated browsers
+- 🧊 **[Kern](https://github.com/getkern/kern)** `🌱 Community · @getkern` · `★ 502` · `infra` · `🔀 +dev-infra` — Rootless, daemonless runtime for containers, AI agent sandboxes, and isolated browsers
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to launch isolated agent sandboxes and browsers cleanly in rootless, daemonless Linux environments.
   - 🚫 **Avoid fallback**: Do not grant privileged root Docker daemon access to untrusted agent workloads when rootless sandboxes exist.
   - 💻 **Quickstart**: `git clone https://github.com/getkern/kern  # rootless daemonless agent sandbox runtime`
   </details>
-- 🛡️ **[BetterWright](https://github.com/BetterWright/betterwright)** `🌱 Community · @BetterWright` · `workflow` · `🔀 +dev-infra` — Persistent, policy-guarded Playwright browser for AI agents with network allowlists and encrypted state
+- 🛡️ **[BetterWright](https://github.com/BetterWright/betterwright)** `🌱 Community · @BetterWright` · `★ 360` · `workflow` · `🔀 +dev-infra` — Persistent, policy-guarded Playwright browser for AI agents with network allowlists and encrypted state
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents need persistent Playwright browser sessions guarded by strict network egress policies.
   - 🚫 **Avoid fallback**: Do not let agents drive authenticated browser profiles without network egress guardrails.
   - 💻 **Quickstart**: `git clone https://github.com/BetterWright/betterwright  # policy-guarded Playwright for agents`
   </details>
-- 🩹 **[mesh-repair-mcp](https://github.com/alphadl/mesh-repair-mcp)** `🌱 Community · @alphadl` · `mcp` · `🔀 +3d-game` — Local MCP server for 3D mesh repair: inspect Blender, STL, and OBJ meshes, preview fixes, and export watertight models
+- 🩹 **[mesh-repair-mcp](https://github.com/alphadl/mesh-repair-mcp)** `🌱 Community · @alphadl` · `★ 132` · `mcp` · `🔀 +3d-game` — Local MCP server for 3D mesh repair: inspect Blender, STL, and OBJ meshes, preview fixes, and export watertight models
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when AI-generated or scanned STL/OBJ meshes have holes or non-manifold edges blocking 3D printing.
   - 🚫 **Avoid fallback**: Do not send unverified AI-generated meshes with holes or inverted normals straight to 3D print slicers.
   - 💻 **Quickstart**: `git clone https://github.com/alphadl/mesh-repair-mcp  # local 3D mesh repair MCP`
   </details>
-- 🎥 **[splat-walkthrough](https://github.com/michaelrubloff/splat-walkthrough)** `🌱 Community · @michaelrubloff` · `workflow` · `🔀 +3d-game, web-av` — Free Coding Agent skill to direct 3D Gaussian Splatting scenes into controllable camera-path videos with Remotion
+- 🎥 **[splat-walkthrough](https://github.com/michaelrubloff/splat-walkthrough)** `🌱 Community · @michaelrubloff` · `★ 169` · `workflow` · `🔀 +3d-game, web-av` — Free Coding Agent skill to direct 3D Gaussian Splatting scenes into controllable camera-path videos with Remotion
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to turn captured 3D Gaussian Splatting scenes into choreographed camera-walkthrough videos via Remotion.
@@ -1180,133 +1180,133 @@ _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs
 
 #### 🏛️ Official & Core Upstream
 
-- 📐 **[Python + NumPy + SciPy](https://github.com/scipy/scipy)** `🏛️ Official · NumPy & SciPy Core` · `library` · `🔀 +agent-ops, 3d-game` — Vectorized numerical computing, linear algebra, signal processing, statistical modeling, and optimization solvers
+- 📐 **[Python + NumPy + SciPy](https://github.com/scipy/scipy)** `🏛️ Official · NumPy & SciPy Core` · `★ 15.3k` · `library` · `🔀 +agent-ops, 3d-game` — Vectorized numerical computing, linear algebra, signal processing, statistical modeling, and optimization solvers
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for matrix operations, numerical integration, curve fitting, physics/geometry simulation, and DSP filtering.
   - 🚫 **Avoid fallback**: Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization.
   - 💻 **Quickstart**: `pip install numpy scipy`
   </details>
-- 📊 **[Apache ECharts](https://github.com/apache/echarts)** `🏛️ Official · Apache Software Foundation` · `library` · `🔀 +web-av` — Enterprise open-source charting library with rich statistical charts, dashboards, zooming, and large-data sampling
+- 📊 **[Apache ECharts](https://github.com/apache/echarts)** `🏛️ Official · Apache Software Foundation` · `★ 68.0k` · `library` · `🔀 +web-av` — Enterprise open-source charting library with rich statistical charts, dashboards, zooming, and large-data sampling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for production business charts, financial candlesticks, sankey/graph views, and large-dataset Canvas plotting.
   - 🚫 **Avoid fallback**: Do not hand-calculate SVG axes, tick labels, and tooltip collision logic for standard statistical charts.
   - 💻 **Quickstart**: `npm install echarts`
   </details>
-- 📈 **[D3.js](https://github.com/d3/d3)** `🏛️ Official · Observable / Mike Bostock` · `library` · `🔀 +web-av` — Low-level data-driven visualization primitives for custom SVG/Canvas layouts, scales, projections, and force graphs
+- 📈 **[D3.js](https://github.com/d3/d3)** `🏛️ Official · Observable / Mike Bostock` · `★ 114.1k` · `library` · `🔀 +web-av` — Low-level data-driven visualization primitives for custom SVG/Canvas layouts, scales, projections, and force graphs
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for bespoke editorial graphics, custom force-directed layouts, treemaps, or custom geo projections.
   - 🚫 **Avoid fallback**: Do not fight rigid chart templates for bespoke layouts or hand-roll unstable force-simulation loops.
   - 💻 **Quickstart**: `npm install d3`
   </details>
-- 🧜 **[Mermaid](https://github.com/mermaid-js/mermaid)** `🏛️ Official · Mermaid.js` · `library` · `🔀 +web-av` — Text-to-diagram engine for flowcharts, sequence diagrams, ERDs, Gantt charts, and state machines in Markdown
+- 🧜 **[Mermaid](https://github.com/mermaid-js/mermaid)** `🏛️ Official · Mermaid.js` · `★ 91.5k` · `library` · `🔀 +web-av` — Text-to-diagram engine for flowcharts, sequence diagrams, ERDs, Gantt charts, and state machines in Markdown
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use whenever an agent needs version-controlled flowcharts, sequence diagrams, or ERDs rendered cleanly.
   - 🚫 **Avoid fallback**: Do not draw misaligned ASCII box-art diagrams or hardcode raw SVG arrow coordinates.
   - 💻 **Quickstart**: `npm install mermaid  # or npx @mermaid-js/mermaid-cli -i in.mmd -o out.svg`
   </details>
-- 🔺 **[Trimesh](https://github.com/mikedh/trimesh)** `🏛️ Official · Michael Dawson-Haggerty` · `library` · `🔀 +3d-game` — Python library for loading, repairing, measuring, slicing, and converting triangular 3D meshes (STL/OBJ/GLB)
+- 🔺 **[Trimesh](https://github.com/mikedh/trimesh)** `🏛️ Official · Michael Dawson-Haggerty` · `★ 3.8k` · `library` · `🔀 +3d-game` — Python library for loading, repairing, measuring, slicing, and converting triangular 3D meshes (STL/OBJ/GLB)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in Python pipelines to validate mesh watertightness, compute volume/inertia, slice, or convert STL/OBJ/GLB.
   - 🚫 **Avoid fallback**: Do not spawn a full headless Blender process just to inspect mesh bounds, watertightness, or convert STL/GLB.
   - 💻 **Quickstart**: `pip install 'trimesh[easy]'`
   </details>
-- ☁️ **[Open3D](https://github.com/isl-org/Open3D)** `🏛️ Official · Intel ISL / Open3D` · `library` · `🔀 +3d-game` — Modern library for 3D point cloud processing, ICP registration, surface reconstruction, and RGB-D perception
+- ☁️ **[Open3D](https://github.com/isl-org/Open3D)** `🏛️ Official · Intel ISL / Open3D` · `★ 14.3k` · `library` · `🔀 +3d-game` — Modern library for 3D point cloud processing, ICP registration, surface reconstruction, and RGB-D perception
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for LiDAR point cloud filtering, ICP registration, Poisson surface reconstruction, or RGB-D fusion.
   - 🚫 **Avoid fallback**: Do not write naive pure-Python loops for point-cloud nearest-neighbor search or normal estimation.
   - 💻 **Quickstart**: `pip install open3d`
   </details>
-- 📉 **[dbt-charts](https://github.com/dbt-labs/dbt-charts)** `🏛️ Official · dbt Labs` · `workflow` · `🔀 +agent-ops` — Official dbt Labs declarative YAML dashboard layer over SQL — easy for AI agents to author and humans to review
+- 📉 **[dbt-charts](https://github.com/dbt-labs/dbt-charts)** `🏛️ Official · dbt Labs` · `★ 616` · `workflow` · `🔀 +agent-ops` — Official dbt Labs declarative YAML dashboard layer over SQL — easy for AI agents to author and humans to review
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents generate Git-reviewable dashboards directly on top of dbt SQL models.
   - 🚫 **Avoid fallback**: Do not rely on unversioned click-ops BI dashboards or disconnected ad-hoc SQL snippets.
   - 💻 **Quickstart**: `pip install dbt-charts  # declarative YAML dashboards over dbt SQL`
   </details>
-- 🦆 **[DuckDB](https://github.com/duckdb/duckdb)** `🏛️ Official · DuckDB Foundation` · `cli` · `🔀 +agent-ops` — In-process analytical SQL database querying multi-GB Parquet, CSV, JSON, and S3 files directly in milliseconds
+- 🦆 **[DuckDB](https://github.com/duckdb/duckdb)** `🏛️ Official · DuckDB Foundation` · `★ 44.0k` · `cli` · `🔀 +agent-ops` — In-process analytical SQL database querying multi-GB Parquet, CSV, JSON, and S3 files directly in milliseconds
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use whenever agents need fast SQL aggregations, joins, or window functions over large CSV/Parquet/JSONL files.
   - 🚫 **Avoid fallback**: Do not OOM by loading multi-GB CSVs into pandas in memory or spin up a full Postgres cluster for local OLAP.
   - 💻 **Quickstart**: `duckdb -c "SELECT * FROM 'data/*.parquet' LIMIT 10;"`
   </details>
-- 🐻‍❄️ **[Polars](https://github.com/pola-rs/polars)** `🏛️ Official · Polars` · `library` · `🔀 +agent-ops` — Multi-threaded Rust DataFrame engine for Python/Rust with lazy query optimization and out-of-core streaming
+- 🐻‍❄️ **[Polars](https://github.com/pola-rs/polars)** `🏛️ Official · Polars` · `★ 40.8k` · `library` · `🔀 +agent-ops` — Multi-threaded Rust DataFrame engine for Python/Rust with lazy query optimization and out-of-core streaming
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for high-speed Python ETL, feature engineering, and million-row transforms (5–50x faster than Pandas).
   - 🚫 **Avoid fallback**: Do not run row-by-row Pandas .apply(lambda) loops over million-row datasets.
   - 💻 **Quickstart**: `uv add polars`
   </details>
-- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `cli` · `🔀 +agent-ops` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
+- 📑 **[Docling](https://github.com/docling-project/docling)** `🏛️ Official · IBM / LF AI (docling-project)` · `★ 72.1k` · `cli` · `🔀 +agent-ops` — High-accuracy document parser converting complex multi-column PDFs, scans, DOCX, and PPTX into structured Markdown/JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to parse complex multi-column PDFs, scanned reports, and intricate tables into clean LLM-ready Markdown/JSON.
   - 🚫 **Avoid fallback**: Do not use naive raw text extractors that scramble multi-column layouts and destroy financial table structure.
   - 💻 **Quickstart**: `docling report.pdf --to md`
   </details>
-- 📝 **[MarkItDown](https://github.com/microsoft/markitdown)** `🏛️ Official · Microsoft` · `cli` · `🔀 +agent-ops` — Microsoft's lightweight utility converting Office docs (DOCX/XLSX/PPTX), PDFs, HTML, and zips into clean Markdown
+- 📝 **[MarkItDown](https://github.com/microsoft/markitdown)** `🏛️ Official · Microsoft` · `★ 202.4k` · `cli` · `🔀 +agent-ops` — Microsoft's lightweight utility converting Office docs (DOCX/XLSX/PPTX), PDFs, HTML, and zips into clean Markdown
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for fast, lightweight conversion of everyday Office attachments and HTML into token-efficient Markdown.
   - 🚫 **Avoid fallback**: Do not dump raw Office XML or noisy unstripped HTML straight into an agent's context window.
   - 💻 **Quickstart**: `pip install 'markitdown[all]' && markitdown deck.pptx > deck.md`
   </details>
-- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `cli` · `🔀 +web-av` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
+- 📄 **[Typst](https://github.com/typst/typst)** `🏛️ Official · Typst GmbH` · `★ 57.9k` · `cli` · `🔀 +web-av` — Modern Rust programmable typesetting system compiling publication-grade PDFs, math, and reports in milliseconds
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents generate publication-grade PDFs, technical specs, or math-heavy reports with millisecond compile times.
   - 🚫 **Avoid fallback**: Do not fight brittle multi-pass LaTeX package conflicts or sloppy browser print-to-PDF dumps for clean reports.
   - 💻 **Quickstart**: `typst compile report.typ report.pdf`
   </details>
-- 📚 **[PyMuPDF (fitz)](https://github.com/pymupdf/PyMuPDF)** `🏛️ Official · Artifex Software` · `library` — Ultra-fast C-backed Python library for PDF text/bbox extraction, high-DPI page rendering, redaction, and form editing
+- 📚 **[PyMuPDF (fitz)](https://github.com/pymupdf/PyMuPDF)** `🏛️ Official · Artifex Software` · `★ 11.3k` · `library` — Ultra-fast C-backed Python library for PDF text/bbox extraction, high-DPI page rendering, redaction, and form editing
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for high-speed bbox text extraction, rendering PDF pages to PNG for vision models, or programmatic PDF manipulation.
   - 🚫 **Avoid fallback**: Do not use slow pure-Python PDF parsers for high-DPI page rendering or bulk coordinate-level extraction.
   - 💻 **Quickstart**: `pip install pymupdf pymupdf4llm`
   </details>
-- 🧲 **[Qdrant](https://github.com/qdrant/qdrant)** `🏛️ Official · Qdrant` · `infra` · `🔀 +agent-ops` — Production Rust vector database with native dense+sparse hybrid search, rich payload filtering, and quantization
+- 🧲 **[Qdrant](https://github.com/qdrant/qdrant)** `🏛️ Official · Qdrant` · `★ 36.1k` · `infra` · `🔀 +agent-ops` — Production Rust vector database with native dense+sparse hybrid search, rich payload filtering, and quantization
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for production multi-tenant RAG or million-scale agent memory requiring hybrid dense+sparse search and payload filters.
   - 🚫 **Avoid fallback**: Do not brute-force cosine similarity in Python memory over 100k+ vectors when filtered ANN indexing is needed.
   - 💻 **Quickstart**: `docker run -p 6333:6333 qdrant/qdrant`
   </details>
-- ⚡ **[LanceDB](https://github.com/lancedb/lancedb)** `🏛️ Official · LanceDB` · `library` · `🔀 +agent-ops` — Serverless embedded multimodal vector database built on Lance/Arrow with zero-ops disk persistence and hybrid search
+- ⚡ **[LanceDB](https://github.com/lancedb/lancedb)** `🏛️ Official · LanceDB` · `★ 12.1k` · `library` · `🔀 +agent-ops` — Serverless embedded multimodal vector database built on Lance/Arrow with zero-ops disk persistence and hybrid search
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when local apps, desktop agents, or serverless functions need persistent hybrid vector+FTS search with zero DB ops.
   - 🚫 **Avoid fallback**: Do not force users of local/embedded agent apps to deploy and manage heavy external vector database clusters.
   - 💻 **Quickstart**: `pip install lancedb`
   </details>
-- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `cli` · `🔀 +dev-infra` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 +dev-infra` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for multi-format document pipelines requiring TOC, footnotes, and BibTeX/CSL citation processing.
   - 🚫 **Avoid fallback**: Do not write regex scripts to convert Markdown into LaTeX or DOCX—nested lists and escaping will break.
   - 💻 **Quickstart**: `pandoc report.md -o report.docx --toc --citeproc`
   </details>
-- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `mcp` · `🔀 +dev-infra, agent-ops` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +dev-infra, agent-ops` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to crawl docs sites or dynamic web pages into clean, low-noise Markdown or structured JSON for agents.
   - 🚫 **Avoid fallback**: Do not feed raw HTML full of navbars, scripts, and boilerplate straight into an LLM context window.
   - 💻 **Quickstart**: `npx -y firecrawl-mcp  # or self-host via docker compose`
   </details>
-- ⚡ **[ripgrep (rg)](https://github.com/BurntSushi/ripgrep)** `🏛️ Official · Andrew Gallant (BurntSushi)` · `cli` · `🔀 +dev-infra` — Ultra-fast recursive regex code search CLI respecting .gitignore and skipping binaries automatically
+- ⚡ **[ripgrep (rg)](https://github.com/BurntSushi/ripgrep)** `🏛️ Official · Andrew Gallant (BurntSushi)` · `★ 71.1k` · `cli` · `🔀 +dev-infra` — Ultra-fast recursive regex code search CLI respecting .gitignore and skipping binaries automatically
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use as the default fast code-search CLI in large repos while automatically ignoring node_modules and .git.
   - 🚫 **Avoid fallback**: Do not run unfiltered grep -rn across repos where node_modules and build artifacts flood agent output.
   - 💻 **Quickstart**: `rg -n --glob '*.ts' 'createRouter' src/`
   </details>
-- 🔧 **[jq](https://github.com/jqlang/jq)** `🏛️ Official · jqlang` · `cli` · `🔀 +dev-infra` — Lightweight CLI JSON processor for slicing, filtering, and reshaping API payloads in shell pipelines
+- 🔧 **[jq](https://github.com/jqlang/jq)** `🏛️ Official · jqlang` · `★ 36.6k` · `cli` · `🔀 +dev-infra` — Lightweight CLI JSON processor for slicing, filtering, and reshaping API payloads in shell pipelines
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to extract exact fields from bulky API JSON responses or logs before reading them into agent context.
@@ -1316,56 +1316,56 @@ _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
-- 🔎 **[XERJ](https://github.com/xerj-org/xerj)** `🌱 Community · @xerj-org` · `mcp` · `🔀 +agent-ops` — Single-binary Rust hybrid BM25 + vector search engine and MCP server for code, docs, logs, JSONL/CSV, and PDFs
+- 🔎 **[XERJ](https://github.com/xerj-org/xerj)** `🌱 Community · @xerj-org` · `★ 27.5k` · `mcp` · `🔀 +agent-ops` — Single-binary Rust hybrid BM25 + vector search engine and MCP server for code, docs, logs, JSONL/CSV, and PDFs
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents need fast local hybrid BM25 + vector retrieval across repos, logs, CSVs, and PDFs without heavy infra.
   - 🚫 **Avoid fallback**: Do not brute-force grep giant log/PDF trees into context or spin up heavy distributed clusters for local agent search.
   - 💻 **Quickstart**: `curl -fsSL https://xerj.org/get | sh -s -- --with-model`
   </details>
-- 🧭 **[Trail-Code](https://github.com/trailhq/Trail-Code)** `🌱 Community · @trailhq` · `mcp` · `🔀 +agent-ops, dev-infra` — Shared persistent engineering memory MCP for every coding agent on a team (Claude Code, Cursor, Codex)
+- 🧭 **[Trail-Code](https://github.com/trailhq/Trail-Code)** `🌱 Community · @trailhq` · `★ 11.8k` · `mcp` · `🔀 +agent-ops, dev-infra` — Shared persistent engineering memory MCP for every coding agent on a team (Claude Code, Cursor, Codex)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when multiple developers and coding agents need a shared persistent memory of repo decisions and gotchas.
   - 🚫 **Avoid fallback**: Do not re-explain the same architectural conventions and past debugging pitfalls in every fresh agent session.
   - 💻 **Quickstart**: `git clone https://github.com/trailhq/Trail-Code  # shared coding-agent memory MCP`
   </details>
-- 🗺️ **[aoci-code](https://github.com/aoci-spec/aoci-code)** `🌱 Community · @aoci-spec` · `mcp` · `🔀 +agent-ops, dev-infra` — Persistent, Git-versioned map of your entire codebase and database schema for coding agents via MCP
+- 🗺️ **[aoci-code](https://github.com/aoci-spec/aoci-code)** `🌱 Community · @aoci-spec` · `★ 3.3k` · `mcp` · `🔀 +agent-ops, dev-infra` — Persistent, Git-versioned map of your entire codebase and database schema for coding agents via MCP
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in large repos so coding agents read a compact Git-versioned architecture & DB schema map instead of brute-scanning.
   - 🚫 **Avoid fallback**: Do not make agents re-scan thousands of files every session just to reconstruct module and DB boundaries.
   - 💻 **Quickstart**: `git clone https://github.com/aoci-spec/aoci-code  # Git-versioned codebase & DB map MCP`
   </details>
-- 🧠 **[agent-memory](https://github.com/tigerless-labs/agent-memory)** `🌱 Community · @tigerless-labs` · `mcp` · `🔀 +agent-ops` — Local long-term memory runtime & MCP for AI agents using plain Markdown as the auditable source of truth
+- 🧠 **[agent-memory](https://github.com/tigerless-labs/agent-memory)** `🌱 Community · @tigerless-labs` · `★ 3.1k` · `mcp` · `🔀 +agent-ops` — Local long-term memory runtime & MCP for AI agents using plain Markdown as the auditable source of truth
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when you want human-readable, Git-auditable Markdown memory files backed by local ranked retrieval.
   - 🚫 **Avoid fallback**: Do not lock enduring agent memories inside opaque vector blobs that humans cannot inspect or correct.
   - 💻 **Quickstart**: `git clone https://github.com/tigerless-labs/agent-memory  # Markdown-first local memory MCP`
   </details>
-- 🖥️ **[Navop](https://github.com/feigeCode/navop)** `🌱 Community · @feigeCode` · `cli` · `🔀 +dev-infra, agent-ops` — Native Rust + GPUI desktop workspace uniting databases, servers, and AI assistants without Electron overhead
+- 🖥️ **[Navop](https://github.com/feigeCode/navop)** `🌱 Community · @feigeCode` · `★ 2.4k` · `cli` · `🔀 +dev-infra, agent-ops` — Native Rust + GPUI desktop workspace uniting databases, servers, and AI assistants without Electron overhead
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for a fast native Rust database & server workspace with integrated AI workflows and zero Electron bloat.
   - 🚫 **Avoid fallback**: Do not juggle multiple gigabyte-heavy Electron DB and terminal clients when a native workspace fits.
   - 💻 **Quickstart**: `git clone https://github.com/feigeCode/navop  # Rust + GPUI DB & server workspace`
   </details>
-- 🧵 **[Weavon](https://github.com/weavon/weavon)** `🌱 Community · @weavon` · `cli` · `🔀 +dev-infra` — Drop-in Pandoc 3.14 replacement in safe Rust supporting 56 input and 83 output formats with Lua 5.4 and citations
+- 🧵 **[Weavon](https://github.com/weavon/weavon)** `🌱 Community · @weavon` · `★ 1.3k` · `cli` · `🔀 +dev-infra` — Drop-in Pandoc 3.14 replacement in safe Rust supporting 56 input and 83 output formats with Lua 5.4 and citations
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use as a faster, smaller safe-Rust drop-in replacement for Pandoc in high-throughput document pipelines.
   - 🚫 **Avoid fallback**: Do not bloat slim container images with heavyweight legacy converter stacks when a fast Rust binary works.
   - 💻 **Quickstart**: `git clone https://github.com/weavon/weavon  # safe Rust drop-in Pandoc replacement`
   </details>
-- 📚 **[SkillCorpus](https://github.com/EverMind-AI/SkillCorpus)** `🌱 Community · @EverMind-AI` · `workflow` · `🔀 +agent-ops` — Open-source infrastructure turning scattered SKILL.md files into curated, retrieval-ready corpora with evaluation tooling
+- 📚 **[SkillCorpus](https://github.com/EverMind-AI/SkillCorpus)** `🌱 Community · @EverMind-AI` · `★ 719` · `workflow` · `🔀 +agent-ops` — Open-source infrastructure turning scattered SKILL.md files into curated, retrieval-ready corpora with evaluation tooling
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to index, retrieve, and benchmark large collections of SKILL.md files systematically.
   - 🚫 **Avoid fallback**: Do not stuff dozens of full SKILL.md files into the system prompt at once—retrieve and evaluate them.
   - 💻 **Quickstart**: `git clone https://github.com/EverMind-AI/SkillCorpus  # SKILL.md corpus & retrieval eval`
   </details>
-- 📑 **[pdfctx](https://github.com/StanislavV01/pdfctx)** `🌱 Community · @StanislavV01` · `mcp` · `🔀 +agent-ops` — Agent-native document retrieval MCP for PDF, Word, PowerPoint, and HTML with high FinanceBench accuracy
+- 📑 **[pdfctx](https://github.com/StanislavV01/pdfctx)** `🌱 Community · @StanislavV01` · `★ 687` · `mcp` · `🔀 +agent-ops` — Agent-native document retrieval MCP for PDF, Word, PowerPoint, and HTML with high FinanceBench accuracy
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents must query long financial PDFs, Word docs, or slide decks with high recall and low token cost.
@@ -1379,175 +1379,175 @@ _Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Ru
 
 #### 🏛️ Official & Core Upstream
 
-- 🤖 **[Codex + Agent Workflow](https://github.com/openai/codex)** `🏛️ Official · OpenAI` · `workflow` · `🔀 +agent-ops` — Multi-step repository-scale code generation, automated refactoring, sandboxed test verification, and MCP orchestration
+- 🤖 **[Codex + Agent Workflow](https://github.com/openai/codex)** `🏛️ Official · OpenAI` · `★ 138.8k` · `workflow` · `🔀 +agent-ops` — Multi-step repository-scale code generation, automated refactoring, sandboxed test verification, and MCP orchestration
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when a Coding Agent needs to plan, edit across files, run test suites, invoke MCP tools, and self-verify in a loop.
   - 🚫 **Avoid fallback**: Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback.
   - 💻 **Quickstart**: `codex exec --full-auto 'Run tests and fix failing modules'`
   </details>
-- ▲ **[Next.js](https://github.com/vercel/next.js)** `🏛️ Official · Vercel` · `library` · `🔀 +web-av` — Build full-stack React web apps with SSR, Server Components, API routes, and edge caching
+- ▲ **[Next.js](https://github.com/vercel/next.js)** `🏛️ Official · Vercel` · `★ 144.1k` · `library` · `🔀 +web-av` — Build full-stack React web apps with SSR, Server Components, API routes, and edge caching
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when a web app requires SEO, server-side rendering, API endpoints, or full-stack React deployment.
   - 🚫 **Avoid fallback**: Do not ship a client-only SPA for SEO-critical sites or hand-roll custom Express+React SSR glue.
   - 💻 **Quickstart**: `npx create-next-app@latest`
   </details>
-- ⬇️ **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** `🏛️ Official · yt-dlp Maintainers` · `cli` · `🔀 +web-av` — Command-line audio, video, subtitle, and metadata extractor supporting 1,000+ media platforms
+- ⬇️ **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** `🏛️ Official · yt-dlp Maintainers` · `★ 216.1k` · `cli` · `🔀 +web-av` — Command-line audio, video, subtitle, and metadata extractor supporting 1,000+ media platforms
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to fetch public video/podcast streams, subtitles, and metadata as inputs for WhisperX or FFmpeg pipelines.
   - 🚫 **Avoid fallback**: Do not write brittle regex scrapers to parse HLS/DASH manifest URLs from video pages.
   - 💻 **Quickstart**: `yt-dlp -f 'bv*+ba/b' --write-auto-subs --sub-lang en,zh <URL>`
   </details>
-- 🪄 **[ImageMagick](https://github.com/ImageMagick/ImageMagick)** `🏛️ Official · ImageMagick Studio` · `cli` · `🔀 +web-av` — Comprehensive CLI image processing suite supporting 200+ formats, batch resizing, compositing, and color profiles
+- 🪄 **[ImageMagick](https://github.com/ImageMagick/ImageMagick)** `🏛️ Official · ImageMagick Studio` · `★ 18.1k` · `cli` · `🔀 +web-av` — Comprehensive CLI image processing suite supporting 200+ formats, batch resizing, compositing, and color profiles
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for scripted batch format conversion, sprite sheets, watermarking, or CMYK/TIFF/ICO processing.
   - 🚫 **Avoid fallback**: Do not launch headless browsers or heavy desktop image suites just for scripted batch resizing/conversion.
   - 💻 **Quickstart**: `magick input.png -resize 1200x -strip -quality 85 output.webp`
   </details>
-- 🔪 **[Sharp (libvips)](https://github.com/lovell/sharp)** `🏛️ Official · Lovell Fuller / libvips` · `library` · `🔀 +web-av` — High-speed Node.js image processing powered by libvips for WebP/AVIF resizing, cropping, and compositing
+- 🔪 **[Sharp (libvips)](https://github.com/lovell/sharp)** `🏛️ Official · Lovell Fuller / libvips` · `★ 32.9k` · `library` · `🔀 +web-av` — High-speed Node.js image processing powered by libvips for WebP/AVIF resizing, cropping, and compositing
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in Node.js/TypeScript backends or build pipelines for high-throughput thumbnailing and AVIF/WebP conversion.
   - 🚫 **Avoid fallback**: Do not use pure-JS pixel decoders or browser canvas polyfills for high-throughput Node.js image pipelines.
   - 💻 **Quickstart**: `npm install sharp`
   </details>
-- 🤖 **[Godot Engine CLI](https://github.com/godotengine/godot)** `🏛️ Official · Godot Foundation` · `cli` · `🔀 +3d-game` — Open-source 2D/3D game engine with headless CLI builds and human/agent-readable text .tscn scenes
+- 🤖 **[Godot Engine CLI](https://github.com/godotengine/godot)** `🏛️ Official · Godot Foundation` · `★ 122.3k` · `cli` · `🔀 +3d-game` — Open-source 2D/3D game engine with headless CLI builds and human/agent-readable text .tscn scenes
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for open-source 2D/3D games where agents directly edit text-based .tscn scenes and export via headless CLI.
   - 🚫 **Avoid fallback**: Do not pull multi-gigabyte proprietary engine toolchains for lightweight 2D/3D games or agent-authored prototypes.
   - 💻 **Quickstart**: `godot --headless --path . --export-release 'Web' build/index.html`
   </details>
-- 📐 **[OpenSCAD](https://github.com/openscad/openscad)** `🏛️ Official · OpenSCAD Project` · `cli` · `🔀 +3d-game` — Script-only declarative solid 3D CAD compiler for parametric STL/3MF/DXF parts via headless CLI
+- 📐 **[OpenSCAD](https://github.com/openscad/openscad)** `🏛️ Official · OpenSCAD Project` · `★ 10.9k` · `cli` · `🔀 +3d-game` — Script-only declarative solid 3D CAD compiler for parametric STL/3MF/DXF parts via headless CLI
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when leveraging mature .scad libraries (e.g., BOSL2 threads/gears) or batch-compiling parametric STL variants.
   - 🚫 **Avoid fallback**: Do not approximate millimeter-accurate threads or parametric enclosures by manually nudging polygon meshes.
   - 💻 **Quickstart**: `openscad -o part.stl -D 'width=40' model.scad`
   </details>
-- 🧠 **[Claude Code](https://github.com/anthropics/claude-code)** `🏛️ Official · Anthropic` · `workflow` · `🔀 +agent-ops` — Anthropic's official terminal coding agent with native SKILL.md, MCP, sub-agent delegation, and test-loop verification
+- 🧠 **[Claude Code](https://github.com/anthropics/claude-code)** `🏛️ Official · Anthropic` · `★ 159.5k` · `workflow` · `🔀 +agent-ops` — Anthropic's official terminal coding agent with native SKILL.md, MCP, sub-agent delegation, and test-loop verification
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for terminal-native repo refactoring, hook-governed workflows, MCP integration, and skill-driven delivery.
   - 🚫 **Avoid fallback**: Do not copy-paste dozens of code snippets back and forth in a web chat for multi-file repository refactors.
   - 💻 **Quickstart**: `npm install -g @anthropic-ai/claude-code && claude`
   </details>
-- ⏳ **[Temporal](https://github.com/temporalio/temporal)** `🏛️ Official · Temporal Technologies` · `infra` · `🔀 +agent-ops` — Durable execution platform ensuring multi-hour/multi-day agent and microservice workflows survive crashes and retries
+- ⏳ **[Temporal](https://github.com/temporalio/temporal)** `🏛️ Official · Temporal Technologies` · `★ 25.1k` · `infra` · `🔀 +agent-ops` — Durable execution platform ensuring multi-hour/multi-day agent and microservice workflows survive crashes and retries
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agent workflows span hours/days or touch critical external side effects requiring crash-proof replay.
   - 🚫 **Avoid fallback**: Do not coordinate crash-sensitive multi-day workflows with ad-hoc cron jobs and manual DB status flags.
   - 💻 **Quickstart**: `temporal server start-dev`
   </details>
-- 🦙 **[Ollama](https://github.com/ollama/ollama)** `🏛️ Official · Ollama` · `cli` · `🔀 +agent-ops` — One-command local runner for open-weight LLMs and embeddings with tool calling and OpenAI-compatible APIs
+- 🦙 **[Ollama](https://github.com/ollama/ollama)** `🏛️ Official · Ollama` · `★ 190.4k` · `cli` · `🔀 +agent-ops` — One-command local runner for open-weight LLMs and embeddings with tool calling and OpenAI-compatible APIs
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for zero-config local LLM/embedding development, offline agent testing, and private workstation inference.
   - 🚫 **Avoid fallback**: Do not manually compile CUDA inference stacks just to run local open models during development.
   - 💻 **Quickstart**: `ollama run qwen2.5-coder:14b`
   </details>
-- ⚙️ **[llama.cpp](https://github.com/ggml-org/llama.cpp)** `🏛️ Official · ggml-org` · `cli` · `🔀 +agent-ops` — Zero-dependency C/C++ LLM inference engine supporting GGUF quantization across Metal, CUDA, Vulkan, and CPU
+- ⚙️ **[llama.cpp](https://github.com/ggml-org/llama.cpp)** `🏛️ Official · ggml-org` · `★ 139.5k` · `cli` · `🔀 +agent-ops` — Zero-dependency C/C++ LLM inference engine supporting GGUF quantization across Metal, CUDA, Vulkan, and CPU
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for maximum quantization efficiency and zero-Python native LLM deployment on Metal, Vulkan, CUDA, or CPU.
   - 🚫 **Avoid fallback**: Do not bundle full Python + PyTorch stacks onto memory-constrained edge devices or native desktop apps.
   - 💻 **Quickstart**: `llama-server -hf Qwen/Qwen2.5-Coder-7B-Instruct-GGUF --port 8080`
   </details>
-- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `cli` · `🔀 +data-docs` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
+- 🔄 **[Pandoc](https://github.com/jgm/pandoc)** `🏛️ Official · John MacFarlane` · `★ 47.3k` · `cli` · `🔀 +data-docs` — Universal document converter translating seamlessly across Markdown, DOCX, LaTeX, EPUB, HTML, and CSL citations
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for multi-format document pipelines requiring TOC, footnotes, and BibTeX/CSL citation processing.
   - 🚫 **Avoid fallback**: Do not write regex scripts to convert Markdown into LaTeX or DOCX—nested lists and escaping will break.
   - 💻 **Quickstart**: `pandoc report.md -o report.docx --toc --citeproc`
   </details>
-- 🎭 **[Playwright](https://github.com/microsoft/playwright)** `🏛️ Official · Microsoft` · `cli` · `🔀 +web-av` — Cross-browser automation and E2E testing framework with auto-waiting, network interception, and trace viewer
+- 🎭 **[Playwright](https://github.com/microsoft/playwright)** `🏛️ Official · Microsoft` · `★ 102.7k` · `cli` · `🔀 +web-av` — Cross-browser automation and E2E testing framework with auto-waiting, network interception, and trace viewer
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for reliable browser E2E testing, rendered UI screenshot verification, authenticated flows, and network mocking.
   - 🚫 **Avoid fallback**: Do not write flaky sleep-riddled Selenium scripts or curl-scrape JS-hydrated SPAs.
   - 💻 **Quickstart**: `npx playwright install chromium && npx playwright test`
   </details>
-- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `mcp` · `🔀 +data-docs, agent-ops` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
+- 🔥 **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🏛️ Official · Firecrawl (Mendable)` · `★ 221.2k` · `mcp` · `🔀 +data-docs, agent-ops` — Web crawling and scraping engine turning JS-rendered sites into clean LLM-ready Markdown and structured JSON
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to crawl docs sites or dynamic web pages into clean, low-noise Markdown or structured JSON for agents.
   - 🚫 **Avoid fallback**: Do not feed raw HTML full of navbars, scripts, and boilerplate straight into an LLM context window.
   - 💻 **Quickstart**: `npx -y firecrawl-mcp  # or self-host via docker compose`
   </details>
-- 📦 **[E2B Code Interpreter Sandbox](https://github.com/e2b-dev/e2b)** `🏛️ Official · E2B` · `infra` · `🔀 +agent-ops` — Firecracker MicroVM cloud sandboxes for fast, isolated execution of untrusted AI-generated code and shell commands
+- 📦 **[E2B Code Interpreter Sandbox](https://github.com/e2b-dev/e2b)** `🏛️ Official · E2B` · `★ 15.3k` · `infra` · `🔀 +agent-ops` — Firecracker MicroVM cloud sandboxes for fast, isolated execution of untrusted AI-generated code and shell commands
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in multi-tenant apps or autonomous agents to safely execute untrusted LLM-generated code and packages.
   - 🚫 **Avoid fallback**: Do not run arbitrary LLM-generated code via host exec() or unisolated subprocess calls.
   - 💻 **Quickstart**: `pip install e2b-code-interpreter`
   </details>
-- ⚡ **[uv](https://github.com/astral-sh/uv)** `🏛️ Official · Astral` · `cli` · `🔀 +agent-ops` — Ultra-fast Rust Python package, virtualenv, and interpreter manager (10–100x faster than pip/poetry)
+- ⚡ **[uv](https://github.com/astral-sh/uv)** `🏛️ Official · Astral` · `★ 93.3k` · `cli` · `🔀 +agent-ops` — Ultra-fast Rust Python package, virtualenv, and interpreter manager (10–100x faster than pip/poetry)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for instant virtualenvs, deterministic lockfiles, and one-shot script execution (uv run --with).
   - 🚫 **Avoid fallback**: Do not pollute system Python or wait minutes on slow pip dependency backtracking inside agent loops.
   - 💻 **Quickstart**: `uv init && uv add fastapi && uv run python app.py`
   </details>
-- 🧹 **[Ruff](https://github.com/astral-sh/ruff)** `🏛️ Official · Astral` · `cli` — Blazing-fast Rust Python linter and formatter replacing Flake8, Black, isort, and pyupgrade in one binary
+- 🧹 **[Ruff](https://github.com/astral-sh/ruff)** `🏛️ Official · Astral` · `★ 52.0k` · `cli` — Blazing-fast Rust Python linter and formatter replacing Flake8, Black, isort, and pyupgrade in one binary
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use after every Python edit for millisecond lint checks, auto-fixes, import sorting, and formatting.
   - 🚫 **Avoid fallback**: Do not skip static checks or chain half a dozen slow legacy Python linters in agent verification loops.
   - 💻 **Quickstart**: `ruff check --fix . && ruff format .`
   </details>
-- 🥟 **[Bun](https://github.com/oven-sh/bun)** `🏛️ Official · Oven` · `cli` · `🔀 +web-av` — All-in-one fast JS/TS runtime, package manager, bundler, and test runner executing .ts/.tsx natively
+- 🥟 **[Bun](https://github.com/oven-sh/bun)** `🏛️ Official · Oven` · `★ 97.3k` · `cli` · `🔀 +web-av` — All-in-one fast JS/TS runtime, package manager, bundler, and test runner executing .ts/.tsx natively
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for rapid dependency installs, zero-config TypeScript script execution, and fast built-in test runs.
   - 🚫 **Avoid fallback**: Do not configure heavyweight ts-node + webpack + jest toolchains just to run lightweight TS scripts.
   - 💻 **Quickstart**: `bun install && bun test && bun run index.ts`
   </details>
-- 🌿 **[Biome](https://github.com/biomejs/biome)** `🏛️ Official · Biome` · `cli` · `🔀 +web-av` — Fast Rust all-in-one formatter and linter for JS/TS/JSX/JSON/CSS replacing ESLint + Prettier without config fights
+- 🌿 **[Biome](https://github.com/biomejs/biome)** `🏛️ Official · Biome` · `★ 26.4k` · `cli` · `🔀 +web-av` — Fast Rust all-in-one formatter and linter for JS/TS/JSX/JSON/CSS replacing ESLint + Prettier without config fights
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in JS/TS repos for instant unified linting and formatting without ESLint/Prettier plugin conflicts.
   - 🚫 **Avoid fallback**: Do not waste agent iterations resolving conflicting ESLint and Prettier formatting rules.
   - 💻 **Quickstart**: `npx @biomejs/biome check --write .`
   </details>
-- ⚡ **[ripgrep (rg)](https://github.com/BurntSushi/ripgrep)** `🏛️ Official · Andrew Gallant (BurntSushi)` · `cli` · `🔀 +data-docs` — Ultra-fast recursive regex code search CLI respecting .gitignore and skipping binaries automatically
+- ⚡ **[ripgrep (rg)](https://github.com/BurntSushi/ripgrep)** `🏛️ Official · Andrew Gallant (BurntSushi)` · `★ 71.1k` · `cli` · `🔀 +data-docs` — Ultra-fast recursive regex code search CLI respecting .gitignore and skipping binaries automatically
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use as the default fast code-search CLI in large repos while automatically ignoring node_modules and .git.
   - 🚫 **Avoid fallback**: Do not run unfiltered grep -rn across repos where node_modules and build artifacts flood agent output.
   - 💻 **Quickstart**: `rg -n --glob '*.ts' 'createRouter' src/`
   </details>
-- 🌳 **[ast-grep (sg)](https://github.com/ast-grep/ast-grep)** `🏛️ Official · ast-grep` · `cli` · `🔀 +agent-ops` — Tree-sitter AST-based structural code search and codemod CLI for safe multi-file refactoring across languages
+- 🌳 **[ast-grep (sg)](https://github.com/ast-grep/ast-grep)** `🏛️ Official · ast-grep` · `★ 17.1k` · `cli` · `🔀 +agent-ops` — Tree-sitter AST-based structural code search and codemod CLI for safe multi-file refactoring across languages
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for safe multi-file API migrations, structural linting, and syntax-aware codemods across repositories.
   - 🚫 **Avoid fallback**: Do not use brittle sed/regex replacements for code refactoring—they corrupt comments, strings, and multiline calls.
   - 💻 **Quickstart**: `ast-grep -p 'console.log($$$ARGS)' -r 'logger.debug($$$ARGS)' -l ts`
   </details>
-- 📂 **[fd](https://github.com/sharkdp/fd)** `🏛️ Official · David Peter (sharkdp)` · `cli` — Fast, user-friendly Rust alternative to find that respects .gitignore and skips hidden directories by default
+- 📂 **[fd](https://github.com/sharkdp/fd)** `🏛️ Official · David Peter (sharkdp)` · `★ 45.4k` · `cli` — Fast, user-friendly Rust alternative to find that respects .gitignore and skips hidden directories by default
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to rapidly discover project files by extension or pattern without traversing ignored build directories.
   - 🚫 **Avoid fallback**: Do not run unfiltered legacy find . commands that traverse .git and node_modules.
   - 💻 **Quickstart**: `fd -e tsx -e ts src/`
   </details>
-- 🔧 **[jq](https://github.com/jqlang/jq)** `🏛️ Official · jqlang` · `cli` · `🔀 +data-docs` — Lightweight CLI JSON processor for slicing, filtering, and reshaping API payloads in shell pipelines
+- 🔧 **[jq](https://github.com/jqlang/jq)** `🏛️ Official · jqlang` · `★ 36.6k` · `cli` · `🔀 +data-docs` — Lightweight CLI JSON processor for slicing, filtering, and reshaping API payloads in shell pipelines
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to extract exact fields from bulky API JSON responses or logs before reading them into agent context.
   - 🚫 **Avoid fallback**: Do not parse nested JSON with sed/awk regexes or dump huge unfiltered JSON payloads into agent context.
   - 💻 **Quickstart**: `jq '.items[] | {name: .full_name, stars: .stargazers_count}' resp.json`
   </details>
-- ⏱️ **[hyperfine](https://github.com/sharkdp/hyperfine)** `🏛️ Official · David Peter (sharkdp)` · `cli` — Statistical CLI benchmarking tool with automatic warmup, outlier detection, and A/B speedup comparisons
+- ⏱️ **[hyperfine](https://github.com/sharkdp/hyperfine)** `🏛️ Official · David Peter (sharkdp)` · `★ 29.5k` · `cli` — Statistical CLI benchmarking tool with automatic warmup, outlier detection, and A/B speedup comparisons
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to objectively measure before/after speedups with warmup runs and statistical confidence intervals.
   - 🚫 **Avoid fallback**: Do not claim performance wins based on a single noisy wall-clock time measurement.
   - 💻 **Quickstart**: `hyperfine --warmup 3 'python old.py' 'python new.py'`
   </details>
-- 🐙 **[GitHub CLI (gh)](https://github.com/cli/cli)** `🏛️ Official · GitHub` · `cli` · `🔀 +agent-ops` — Official GitHub CLI for managing repos, PRs, issues, Actions runs, Releases, and authenticated API calls
+- 🐙 **[GitHub CLI (gh)](https://github.com/cli/cli)** `🏛️ Official · GitHub` · `★ 47.6k` · `cli` · `🔀 +agent-ops` — Official GitHub CLI for managing repos, PRs, issues, Actions runs, Releases, and authenticated API calls
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents create PRs, inspect failing Actions logs, cut releases, or query the GitHub API cleanly.
@@ -1557,112 +1557,112 @@ _Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Ru
 
 #### 🌱 Community-Created Skills, Plugins & Engines
 
-- 🌐 **[Moli](https://github.com/lexmount/moli)** `🌱 Community · @lexmount` · `cli` · `🔀 +agent-ops` — Lightweight, high-speed, high-compatibility headless browser built in Rust specifically for AI agents
+- 🌐 **[Moli](https://github.com/lexmount/moli)** `🌱 Community · @lexmount` · `★ 25.2k` · `cli` · `🔀 +agent-ops` — Lightweight, high-speed, high-compatibility headless browser built in Rust specifically for AI agents
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when AI agents need fast, low-memory headless web browsing without heavyweight Chromium overhead.
   - 🚫 **Avoid fallback**: Do not spin up dozens of memory-hungry desktop Chromium instances for lightweight agent web browsing.
   - 💻 **Quickstart**: `git clone https://github.com/lexmount/moli  # Rust headless browser for AI agents`
   </details>
-- 🧭 **[Trail-Code](https://github.com/trailhq/Trail-Code)** `🌱 Community · @trailhq` · `mcp` · `🔀 +agent-ops, data-docs` — Shared persistent engineering memory MCP for every coding agent on a team (Claude Code, Cursor, Codex)
+- 🧭 **[Trail-Code](https://github.com/trailhq/Trail-Code)** `🌱 Community · @trailhq` · `★ 11.8k` · `mcp` · `🔀 +agent-ops, data-docs` — Shared persistent engineering memory MCP for every coding agent on a team (Claude Code, Cursor, Codex)
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when multiple developers and coding agents need a shared persistent memory of repo decisions and gotchas.
   - 🚫 **Avoid fallback**: Do not re-explain the same architectural conventions and past debugging pitfalls in every fresh agent session.
   - 💻 **Quickstart**: `git clone https://github.com/trailhq/Trail-Code  # shared coding-agent memory MCP`
   </details>
-- 🛡️ **[BLA (Blue Defense MCP)](https://github.com/qybaihe/bla)** `🌱 Community · @qybaihe` · `mcp` · `🔀 +agent-ops` — Open-source Blue Defense MCP server & CLI hardening JS/TS, Electron ASAR, WASM, Python, and native binaries
+- 🛡️ **[BLA (Blue Defense MCP)](https://github.com/qybaihe/bla)** `🌱 Community · @qybaihe` · `★ 8.9k` · `mcp` · `🔀 +agent-ops` — Open-source Blue Defense MCP server & CLI hardening JS/TS, Electron ASAR, WASM, Python, and native binaries
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to harden JS/TS, Electron, WASM, or native release artifacts against reverse engineering and adversarial LLMs.
   - 🚫 **Avoid fallback**: Do not ship unprotected plaintext Electron ASAR bundles or client secrets without hardening checks.
   - 💻 **Quickstart**: `git clone https://github.com/qybaihe/bla  # Blue Defense MCP & CLI`
   </details>
-- 🏎️ **[fast-anything](https://github.com/EL4CTEO/fast-anything)** `🌱 Community · @EL4CTEO` · `mcp` · `🔀 +agent-ops` — Automated profiler & optimizer MCP: profiles any slow command, tests fixes in a private copy, and proves time saved
+- 🏎️ **[fast-anything](https://github.com/EL4CTEO/fast-anything)** `🌱 Community · @EL4CTEO` · `★ 7.7k` · `mcp` · `🔀 +agent-ops` — Automated profiler & optimizer MCP: profiles any slow command, tests fixes in a private copy, and proves time saved
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when a build, test, or script feels slow and you want an agent to profile hotspots and prove measured speedups.
   - 🚫 **Avoid fallback**: Do not blindly optimize guessed bottlenecks without profiling data and measured before/after benchmarks.
   - 💻 **Quickstart**: `git clone https://github.com/EL4CTEO/fast-anything  # profile & prove speedups via MCP`
   </details>
-- 🗺️ **[aoci-code](https://github.com/aoci-spec/aoci-code)** `🌱 Community · @aoci-spec` · `mcp` · `🔀 +agent-ops, data-docs` — Persistent, Git-versioned map of your entire codebase and database schema for coding agents via MCP
+- 🗺️ **[aoci-code](https://github.com/aoci-spec/aoci-code)** `🌱 Community · @aoci-spec` · `★ 3.3k` · `mcp` · `🔀 +agent-ops, data-docs` — Persistent, Git-versioned map of your entire codebase and database schema for coding agents via MCP
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in large repos so coding agents read a compact Git-versioned architecture & DB schema map instead of brute-scanning.
   - 🚫 **Avoid fallback**: Do not make agents re-scan thousands of files every session just to reconstruct module and DB boundaries.
   - 💻 **Quickstart**: `git clone https://github.com/aoci-spec/aoci-code  # Git-versioned codebase & DB map MCP`
   </details>
-- 🔬 **[zword](https://github.com/sai2fast/zword)** `🌱 Community · @sai2fast` · `cli` · `🔀 +agent-ops` — Rust reverse-engineering engine built for AI agents — decompiles binaries in seconds grounded in raw bytes
+- 🔬 **[zword](https://github.com/sai2fast/zword)** `🌱 Community · @sai2fast` · `★ 3.2k` · `cli` · `🔀 +agent-ops` — Rust reverse-engineering engine built for AI agents — decompiles binaries in seconds grounded in raw bytes
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for agent-assisted binary reverse engineering where every finding is grounded in original bytes.
   - 🚫 **Avoid fallback**: Do not feed raw hexdumps or truncated objdump snippets to an LLM for binary analysis.
   - 💻 **Quickstart**: `git clone https://github.com/sai2fast/zword  # Rust binary reverse-engineering engine`
   </details>
-- 🪟 **[fastsh](https://github.com/QwinkleTee/fastsh)** `🌱 Community · @QwinkleTee` · `mcp` · `🔀 +agent-ops` — Standalone Rust .exe providing fast native Windows 10/11 command execution, web distillation, and MCP server
+- 🪟 **[fastsh](https://github.com/QwinkleTee/fastsh)** `🌱 Community · @QwinkleTee` · `★ 2.5k` · `mcp` · `🔀 +agent-ops` — Standalone Rust .exe providing fast native Windows 10/11 command execution, web distillation, and MCP server
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use on Windows 10/11 to avoid PowerShell encoding/hang quirks and expose fast native shell + web distillation via MCP.
   - 🚫 **Avoid fallback**: Do not chain fragile nested cmd.exe / PowerShell escaping workarounds on Windows.
   - 💻 **Quickstart**: `git clone https://github.com/QwinkleTee/fastsh  # standalone Rust Windows runner & MCP`
   </details>
-- 🖥️ **[Navop](https://github.com/feigeCode/navop)** `🌱 Community · @feigeCode` · `cli` · `🔀 +data-docs, agent-ops` — Native Rust + GPUI desktop workspace uniting databases, servers, and AI assistants without Electron overhead
+- 🖥️ **[Navop](https://github.com/feigeCode/navop)** `🌱 Community · @feigeCode` · `★ 2.4k` · `cli` · `🔀 +data-docs, agent-ops` — Native Rust + GPUI desktop workspace uniting databases, servers, and AI assistants without Electron overhead
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use for a fast native Rust database & server workspace with integrated AI workflows and zero Electron bloat.
   - 🚫 **Avoid fallback**: Do not juggle multiple gigabyte-heavy Electron DB and terminal clients when a native workspace fits.
   - 💻 **Quickstart**: `git clone https://github.com/feigeCode/navop  # Rust + GPUI DB & server workspace`
   </details>
-- 🦉 **[Gufo](https://github.com/gufo-org/gufo)** `🌱 Community · @gufo-org` · `model` · `🔀 +web-av, agent-ops` — Open-source all-in-one AI inference engine for AMD Strix Halo unifying text, embeddings, speech, image, and video
+- 🦉 **[Gufo](https://github.com/gufo-org/gufo)** `🌱 Community · @gufo-org` · `★ 1.6k` · `model` · `🔀 +web-av, agent-ops` — Open-source all-in-one AI inference engine for AMD Strix Halo unifying text, embeddings, speech, image, and video
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use on AMD Strix Halo unified-memory workstations to serve text, speech, image, and video models locally.
   - 🚫 **Avoid fallback**: Do not force CUDA-only inference scripts onto AMD Strix Halo hardware when native engines exist.
   - 💻 **Quickstart**: `git clone https://github.com/gufo-org/gufo  # AMD Strix Halo multimodal AI engine`
   </details>
-- 🧵 **[Weavon](https://github.com/weavon/weavon)** `🌱 Community · @weavon` · `cli` · `🔀 +data-docs` — Drop-in Pandoc 3.14 replacement in safe Rust supporting 56 input and 83 output formats with Lua 5.4 and citations
+- 🧵 **[Weavon](https://github.com/weavon/weavon)** `🌱 Community · @weavon` · `★ 1.3k` · `cli` · `🔀 +data-docs` — Drop-in Pandoc 3.14 replacement in safe Rust supporting 56 input and 83 output formats with Lua 5.4 and citations
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use as a faster, smaller safe-Rust drop-in replacement for Pandoc in high-throughput document pipelines.
   - 🚫 **Avoid fallback**: Do not bloat slim container images with heavyweight legacy converter stacks when a fast Rust binary works.
   - 💻 **Quickstart**: `git clone https://github.com/weavon/weavon  # safe Rust drop-in Pandoc replacement`
   </details>
-- 🔒 **[safe-anything](https://github.com/erkamyaman/safe-anything)** `🌱 Community · @erkamyaman` · `mcp` · `🔀 +agent-ops` — Security reviewer MCP for both application code and AI agent configs/skills to catch vulnerabilities before shipping
+- 🔒 **[safe-anything](https://github.com/erkamyaman/safe-anything)** `🌱 Community · @erkamyaman` · `★ 1.2k` · `mcp` · `🔀 +agent-ops` — Security reviewer MCP for both application code and AI agent configs/skills to catch vulnerabilities before shipping
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use before merging agent-authored code or installing third-party community skills/MCPs to audit security holes.
   - 🚫 **Avoid fallback**: Do not grant unvetted third-party MCP servers or generated code unrestricted host/network access.
   - 💻 **Quickstart**: `git clone https://github.com/erkamyaman/safe-anything  # security reviewer MCP`
   </details>
-- 🛡️ **[Strands Box](https://github.com/strands-agents/box)** `🌱 Community · @strands-agents` · `mcp` · `🔀 +agent-ops` — Lightweight AI agent sandbox restricting command execution, filesystem read/write scopes, and outbound network access
+- 🛡️ **[Strands Box](https://github.com/strands-agents/box)** `🌱 Community · @strands-agents` · `★ 864` · `mcp` · `🔀 +agent-ops` — Lightweight AI agent sandbox restricting command execution, filesystem read/write scopes, and outbound network access
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to confine local or CI agents to explicit filesystem paths, allowed binaries, and network allowlists.
   - 🚫 **Avoid fallback**: Do not run autonomous agents with unrestricted host filesystem and network access.
   - 💻 **Quickstart**: `git clone https://github.com/strands-agents/box  # policy-restricted agent sandbox`
   </details>
-- 📱 **[agent-sim](https://github.com/Developing-Gamer/agent-sim)** `🌱 Community · @Developing-Gamer` · `mcp` · `🔀 +agent-ops` — Run macOS & iOS simulators for AI agents directly on headless Linux VMs without requiring GPU hardware
+- 📱 **[agent-sim](https://github.com/Developing-Gamer/agent-sim)** `🌱 Community · @Developing-Gamer` · `★ 734` · `mcp` · `🔀 +agent-ops` — Run macOS & iOS simulators for AI agents directly on headless Linux VMs without requiring GPU hardware
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when cloud Linux agents need to drive and test iOS/macOS app UIs without dedicated Mac hardware.
   - 🚫 **Avoid fallback**: Do not guess iOS/macOS UI layout and runtime behavior purely from static Swift code without simulator execution.
   - 💻 **Quickstart**: `git clone https://github.com/Developing-Gamer/agent-sim  # macOS/iOS simulators on Linux`
   </details>
-- 🔧 **[Ratchet](https://github.com/itsthecsguy/ratchet)** `🌱 Community · @itsthecsguy` · `cli` · `🔀 +agent-ops` — Rust typechecker/linter turning CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic checks
+- 🔧 **[Ratchet](https://github.com/itsthecsguy/ratchet)** `🌱 Community · @itsthecsguy` · `★ 583` · `cli` · `🔀 +agent-ops` — Rust typechecker/linter turning CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic checks
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use in CI to deterministically lint and enforce CLAUDE.md, AGENTS.md, and SKILL.md guardrails.
   - 🚫 **Avoid fallback**: Do not let AGENTS.md and SKILL.md guardrails drift into stale or contradictory prose without linting.
   - 💻 **Quickstart**: `git clone https://github.com/itsthecsguy/ratchet  # typecheck AGENTS.md & SKILL.md`
   </details>
-- 🧊 **[Kern](https://github.com/getkern/kern)** `🌱 Community · @getkern` · `infra` · `🔀 +agent-ops` — Rootless, daemonless runtime for containers, AI agent sandboxes, and isolated browsers
+- 🧊 **[Kern](https://github.com/getkern/kern)** `🌱 Community · @getkern` · `★ 502` · `infra` · `🔀 +agent-ops` — Rootless, daemonless runtime for containers, AI agent sandboxes, and isolated browsers
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use to launch isolated agent sandboxes and browsers cleanly in rootless, daemonless Linux environments.
   - 🚫 **Avoid fallback**: Do not grant privileged root Docker daemon access to untrusted agent workloads when rootless sandboxes exist.
   - 💻 **Quickstart**: `git clone https://github.com/getkern/kern  # rootless daemonless agent sandbox runtime`
   </details>
-- 🛡️ **[BetterWright](https://github.com/BetterWright/betterwright)** `🌱 Community · @BetterWright` · `workflow` · `🔀 +agent-ops` — Persistent, policy-guarded Playwright browser for AI agents with network allowlists and encrypted state
+- 🛡️ **[BetterWright](https://github.com/BetterWright/betterwright)** `🌱 Community · @BetterWright` · `★ 360` · `workflow` · `🔀 +agent-ops` — Persistent, policy-guarded Playwright browser for AI agents with network allowlists and encrypted state
   <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
   - ✅ **When to use**: Use when agents need persistent Playwright browser sessions guarded by strict network egress policies.
