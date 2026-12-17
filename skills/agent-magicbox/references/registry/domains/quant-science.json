@@ -3,7 +3,7 @@
   "name": "Quant Finance, Equity Research & Scientific Computing",
   "zh_name": "量化金融、财报投研与科学计算",
   "scope": "SEC EDGAR 10-K/XBRL financial filings, market data APIs (OpenBB/yfinance/CCXT/Alpaca), event-driven and vectorized backtesting engines (NautilusTrader/Lean/VectorBT), multi-agent research, operations research (OR-Tools), and cheminformatics/astrophysics.",
-  "last_updated": "2026-12-17T06:21:42Z",
+  "last_updated": "2026-12-17T07:58:00Z",
   "tool_count": 20,
   "official_count": 18,
   "community_count": 2,

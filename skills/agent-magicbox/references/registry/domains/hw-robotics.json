@@ -3,7 +3,7 @@
   "name": "Hardware, PCB, Embedded & Robotics Sim",
   "zh_name": "硬件、PCB、嵌入式与机器人仿真",
   "scope": "Electronic schematic & PCB layout automation (KiCad + KiCAD MCP), MCU firmware toolchains (PlatformIO, ESP-IDF, Wokwi CI), robotics middleware (ROS 2 + ROS MCP), physics simulation (MuJoCo, Isaac Lab), and embodied AI datasets/policies (LeRobot).",
-  "last_updated": "2026-12-17T06:21:42Z",
+  "last_updated": "2026-12-17T07:58:00Z",
   "tool_count": 13,
   "official_count": 10,
   "community_count": 3,

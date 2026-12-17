@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:21:42Z",
+  "generated_at": "2026-12-17T07:58:00Z",
   "install_cmd": "npx skills add Indomi/awesome-agent-magicbox",
   "repo_url": "https://github.com/Indomi/awesome-agent-magicbox",
   "pages_url": "https://indomi.github.io/awesome-agent-magicbox/",
@@ -8,7 +8,7 @@
     "name": "agent-magicbox",
     "repo": "Indomi/awesome-agent-magicbox",
     "schema_version": "1.5.0",
-    "last_updated": "2026-12-17T06:21:42Z",
+    "last_updated": "2026-12-17T07:58:00Z",
     "total_tools": 250,
     "official_tools": 161,
     "community_tools": 89,
@@ -13464,9 +13464,9 @@
     }
   ],
   "eval_summary": {
-    "passed": 31,
+    "passed": 32,
     "total": 32,
-    "pass_rate": 96.9
+    "pass_rate": 100.0
   },
   "skill_md": "---\nname: agent-magicbox\ndescription: Domain-aware vertical tool routing skill for AI Agents across 100+ verified tools in 5 domains (Web/AV, 3D/Game, Agent Ops, Data/Docs, Dev Infra). Use whenever planning architecture or choosing libraries, CLIs, MCP servers, speech/3D models, sandboxes, or data engines so the agent routes by symptoms rather than naive keywords, pairs hidden companion infrastructure, distinguishes official vs. community packages, and blocks low-quality LLM fallbacks.\n---\n\n# Agent Magicbox\n\nRoute technical tasks across **100+ verified official & community tools** in **5 orthogonal domains** (`web-av`, `3d-game`, `agent-ops`, `data-docs`, `dev-infra`) without wasting context tokens or falling prey to naive keyword mismatches.\n\n## Why Not Keyword Matching Alone?\n\nUser prompts describe **symptoms or goals** (\"200k map points freeze the browser\", \"5GB CSV causes OOM\", \"2-minute video API returns 504\", \"untrusted AI script might delete host files\") rather than tool names (`deck.gl`, `DuckDB`, `Celery`, `E2B`). Route by **intent playbooks, companion dependencies, and constraint decision trees** instead of literal keyword grep.\n\n## Routing Protocol (Choose Fast Path A or Path B)\n\n### Path A — Shell-Capable Agents (Lowest Context Cost: ~400 Tokens)\nRun the bundled zero-dependency hybrid router (combines symptom-to-concept expansion, intent playbooks, companion co-retrieval, and disambiguation trees):\n\n```bash\npython3 scripts/route.py \"<user task or symptom>\" --top 5\n```\n\nAdd `--official-only` when strict enterprise policy forbids third-party community packages, or `--json` for structured output.\n\n### Path B — Read-Only Agents (Progressive Semantic Read)\n1. **Read `references/registry/index.json` first**:\n   - Match the user's goal against **`intent_playbooks`** (to catch multi-stage pipelines and hidden `companion_ops` like async queues or security audits).\n   - Consult **`decision_trees`** whenever multiple tools share a bucket (e.g., `sculta` vs. `blender-cli` vs. `three-r3f` vs. `gaussian-splat-lite` vs. `mesh-repair-mcp`; `docling` vs. `markitdown` vs. `pdfctx` vs. `typst`; `duckdb` vs. `polars` vs. `xerj` vs. `qdrant`).\n   - Scan **`micro_catalog`** (1-line semantic digest of every tool) so no tool is missed due to vocabulary mismatch.\n2. **Load only the selected domain shard(s)** (`references/registry/domains/<domain>.json`) to inspect full `when_to_use`, `avoid_fallback`, and `invoke_hint`.\n\n## Provenance & Guardrail Rules\n\n1. **Official (`origin: \"official\"`) vs. Community (`origin: \"community\"`)**:\n   - Anchor core architecture on `official` upstream tools (`React+TS`, `Remotion`, `FFmpeg`, `Blender CLI`, `FastAPI`, `Redis+Celery`, `DuckDB`, `Polars`, `Docling`, `Playwright`, `E2B`, `uv`, `ast-grep`).\n   - Layer `community` tools (`Sculta`, `dsh-context`, `WhisperX`, `Moli`, `BetterWright`, `XERJ`, `fast-anything`, `safe-anything`, `Ratchet`, `speech.cpp`) when their agent-native contract offers decisive speed, token, or safety wins, respecting user supply-chain policy.\n2. **Enforce `avoid_fallback`**: Never degrade to the anti-patterns explicitly banned in the matched entries.\n"
 }

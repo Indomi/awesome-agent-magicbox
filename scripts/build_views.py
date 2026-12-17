@@ -135,60 +135,52 @@ def render_tool_bullet(t: dict[str, Any], did: str, lang: str) -> list[str]:
     return lines
 
 
+def format_star_short(n: Any) -> str:
+    if not isinstance(n, int) or n <= 0:
+        return ""
+    return f" ★{n / 1000:.1f}k" if n >= 1000 else f" ★{n}"
+
+
 def render_readme_catalog(
     domains_meta: list[dict[str, Any]],
     tools: list[dict[str, Any]],
     lang: str = "en",
 ) -> str:
-    blocks: list[str] = []
-    zh_scopes = {
-        "web-av": "覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视化、代码驱动视频渲染、语音合成/对齐转写与音视频流水线。",
-        "3d-game": "覆盖浏览器实时 3D 场景、参数化 CAD/CSG、3D 高斯泼溅、无头 Blender 管线与游戏引擎自动化构建打包。",
-        "agent-ops": "覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观测性、高性能异步 API 网关、分布式任务队列与本地/GPU 模型推理。",
-        "data-docs": "覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析、BM25+向量混合检索、科学计算与可编程出版级排版。",
-        "dev-infra": "覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码搜索与 AST 语法树重构、现代运行时与性能安全审计。",
-        "office-biz": "覆盖 2026 真实职场高频 Agent 场景：Notion/Slack/Google Workspace/Jira/Excel 办公自动化、Stripe 账单、CRM、BI 看板与 n8n 工作流。",
-        "quant-science": "覆盖 SEC EDGAR 官方 10-K/XBRL 财报解析、多源行情（OpenBB/CCXT/yfinance）、无未来函数量化回测、运筹优化（OR-Tools）与科学计算。",
-        "mobile-desktop": "覆盖跨端移动应用（Expo/Flutter/Capacitor）、超轻量桌面端（Tauri/Wails/Electron）与移动端真机/模拟器自动化 MCP。",
-        "db-cloud": "覆盖 Postgres 慢查询调优、无服务器分支安全迁移（Neon/Supabase）、ClickHouse/Redis/Prisma/dbt 与 AWS/Cloudflare/K8s/Terraform 云基础设施。",
-        "design-creative": "覆盖 Figma 设计稿像素级还原 MCP、本地节点式生图（ComfyUI）、一键批量抠图（Rembg）、矢量瘦身（SVGO）与代码化架构图。",
-        "sec-qa": "覆盖静态安全审计（Semgrep）、防密钥泄漏（Gitleaks）、容器与 IaC 漏洞扫描（Trivy/Checkov/Grype）及高并发压测门禁（k6/Locust）。",
-        "hw-robotics": "覆盖 KiCad 原理图/PCB 自动化与 MCP、单片机无硬件 CI 仿真（PlatformIO/Wokwi）、ROS 2 机器人中间件与 MuJoCo/Isaac Lab 物理仿真。",
-        "research-pkm": "覆盖零幻觉学术文献检索（Zotero MCP/arXiv 原始 LaTeX/PubMed/Crossref/BioMCP）、保留公式双栏论文翻译（pdf2zh）、生信计算与本地 Obsidian 第二大脑。",
-        "growth-life": "覆盖去 AI 八股味写作（Humanizer）、GA4 官方流量诊断、电商/SERP 采集（Apify MCP）、社媒排期（Postiz）、电子签（Documenso）与智能家居（Home Assistant MCP）。",
-    }
+    lines: list[str] = []
+    if lang == "en":
+        lines.append(
+            "👉 **[Browse, filter by 19 real-world scenarios, sort by GitHub Stars, and test live symptom routing in the Interactive Visual Studio →](https://indomi.github.io/awesome-agent-magicbox/)** "
+            "*(Full machine-readable registry: [`registry/tools.json`](./registry/tools.json))*"
+        )
+        lines.append("")
+        lines.append("| Domain | Verified (`🏛️ Off / 🌱 Com`) | Top Category-King Representatives | Agent Shard |")
+        lines.append("| :--- | :---: | :--- | :---: |")
+    else:
+        lines.append(
+            "👉 **[全部 250 个工具详情、19 个实际场景筛选、Star 排序与零关键词症状实测，请直接访问在线可视化路由工坊 →](https://indomi.github.io/awesome-agent-magicbox/)** "
+            "*（完整结构化数据源：[`registry/tools.json`](./registry/tools.json)）*"
+        )
+        lines.append("")
+        lines.append("| 垂直领域 | 收录数 (`🏛️官方 / 🌱社区`) | 赛道冠军代表（按 Star 精选） | 按需分片 |")
+        lines.append("| :--- | :---: | :--- | :---: |")
+
     for meta in domains_meta:
         did = meta["id"]
         emoji = DOMAIN_EMOJI.get(did, "📦")
         title = meta["name"] if lang == "en" else meta.get("zh_name", meta["name"])
-        scope = meta["scope"]
         d_tools = [t for t in tools if did in t["domains"]]
-        official_tools = [t for t in d_tools if t.get("origin") == "official"]
-        community_tools = [t for t in d_tools if t.get("origin") != "official"]
+        off_c = sum(1 for t in d_tools if t.get("origin") == "official")
+        com_c = len(d_tools) - off_c
 
-        blocks.append(
-            f"### {emoji} {title} (`{did}` · {len(d_tools)} — "
-            f"{'🏛️ Official ' + str(len(official_tools)) + ' / 🌱 Community ' + str(len(community_tools)) if lang == 'en' else '🏛️ 官方 ' + str(len(official_tools)) + ' / 🌱 社区 ' + str(len(community_tools))})"
+        top_reps = sorted(d_tools, key=lambda x: -(x.get("stars") or 0))[:3]
+        rep_str = " · ".join(
+            f"[{t['tool']}]({t['source_url']}){format_star_short(t.get('stars'))}"
+            for t in top_reps
         )
-        blocks.append("")
-        blocks.append(f"_{scope}_" if lang == "en" else f"_{zh_scopes.get(did, scope)}_")
-        blocks.append("")
+        shard_link = f"[`{did}.json`](./skills/agent-magicbox/references/registry/domains/{did}.json)"
+        lines.append(f"| {emoji} **{title}** | **{len(d_tools)}** (`{off_c}` / `{com_c}`) | {rep_str} | {shard_link} |")
 
-        if official_tools:
-            blocks.append("#### 🏛️ Official & Core Upstream" if lang == "en" else "#### 🏛️ 官方出品与核心上游（Official）")
-            blocks.append("")
-            for t in official_tools:
-                blocks.extend(render_tool_bullet(t, did, lang))
-            blocks.append("")
-
-        if community_tools:
-            blocks.append("#### 🌱 Community-Created Skills, Plugins & Engines" if lang == "en" else "#### 🌱 社区创造（Community Skills / MCP / 原生引擎）")
-            blocks.append("")
-            for t in community_tools:
-                blocks.extend(render_tool_bullet(t, did, lang))
-            blocks.append("")
-
-    return "\n".join(blocks).strip()
+    return "\n".join(lines).strip()
 
 
 def inject_catalog_marker(path: Path, rendered: str, total_count: int = 0) -> None:
