@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
 Hybrid Semantic-Symptom + Decision-Tree + Companion Co-Retrieval CLI for AI Agents.
-Solves the 'keyword mismatch under tight context window' problem:
+Solves the 'keyword mismatch under tight context window' problem across 100+ verified tools:
   - Expands natural-language user symptoms/goals into technical capability concepts
   - Matches Intent Playbooks & auto-attaches required companion tools (e.g. async queues for slow renders)
   - Surfaces relevant Disambiguation Decision Trees when competing tools share a bucket
-  - Emits a compact (~300-500 token) top-K routing packet instead of loading full shards
+  - Emits a compact (~350-550 token) top-K routing packet instead of loading full shards
 
 Usage:
   python3 scripts/route.py "做个几十万航线不卡顿的大屏并支持后台导出短视频" --top 5
@@ -16,7 +16,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
 import re
 from pathlib import Path
 from typing import Any
@@ -28,23 +27,43 @@ REG_DIR = SKILL_ROOT / "references" / "registry"
 CONCEPT_EXPANSIONS: list[tuple[tuple[str, ...], list[str]]] = [
     (
         ("卡死", "卡顿", "掉帧", "几十万", "百万", "海量点", "大屏", "态势", "航线", "轨迹", "物流", "热力", "freeze", "lag", "100k", "million", "fleet", "trajectory", "heatmap"),
-        ["maplibre", "deck.gl", "webgl", "geospatial", "gpu", "3d-layers", "react-ts"],
+        ["maplibre-deckgl", "maplibre", "deck.gl", "webgl", "geospatial", "react-ts"],
+    ),
+    (
+        ("地球", "椭球", "倾斜摄影", "卫星轨道", "3d tiles", "globe", "satellite", "terrain", "photogrammetry"),
+        ["cesiumjs", "3d-tiles", "geospatial"],
     ),
     (
         ("超时", "504", "阻塞", "后台跑", "排队", "慢任务", "好几分钟", "高并发", "重试", "timeout", "blocking", "background", "long-running", "retry", "async-worker"),
-        ["redis", "celery", "queue", "async-worker", "fastapi", "distributed"],
+        ["redis-celery", "fastapi", "queue", "async-worker", "distributed"],
+    ),
+    (
+        ("崩溃续跑", "跨天", "跨小时", "不丢状态", "持久化工作流", "durable", "survive crash", "multi-day", "human approval"),
+        ["temporal", "langgraph", "durable-execution"],
     ),
     (
         ("法兰", "打孔", "开孔", "倒角", "零件", "机械", "3d打印", "水密", "布尔", "三视图", "工程图", "flange", "hole", "bevel", "chamfer", "cad", "csg", "3d-print", "watertight", "blueprint", "mechanical"),
-        ["sculta", "cad", "csg", "3mf", "gltf", "headless-3d"],
+        ["sculta", "solidcraft", "cad", "csg", "3mf", "headless-3d"],
+    ),
+    (
+        ("破面", "非流形", "法线翻转", "无法切片", "网格修复", "non-manifold", "mesh repair", "holes in stl", "inverted normals"),
+        ["mesh-repair-mcp", "trimesh", "3d-printing"],
+    ),
+    (
+        ("glb太大", "模型太大", "压缩模型", "减面", "贴图太大", "draco", "meshopt", "ktx2", "shrink glb", "bloated glb"),
+        ["gltf-transform", "blender-cli", "three-r3f"],
     ),
     (
         ("账单", "太贵", "token暴涨", "上下文满", "窗口爆", "缓存未命中", "子agent", "透视", "观测", "cost", "expensive", "bloat", "cache-miss", "context-engineering", "observability", "fleet", "sub-agent"),
-        ["dsh-context", "deepseek-harness", "context-engineering", "token-profiler", "observability"],
+        ["dsh-context", "deepseek-harness", "langfuse", "context-engineering", "observability"],
     ),
     (
         ("短视频", "短片", "宣传片", "讲解视频", "代码生成视频", "产品演示", "卡点", "promo", "explainer", "shorts", "reels", "kinetic", "programmatic-video"),
         ["remotion", "video-shotcraft", "ffmpeg", "whisperx", "qwen3-tts"],
+    ),
+    (
+        ("逆向视频", "拆解分镜", "拉片", "复刻视频", "reverse-engineer video", "shot by shot", "remake video"),
+        ["rea-video", "remotion", "ffmpeg"],
     ),
     (
         ("字幕", "逐词", "卡拉ok", "对齐", "谁说的", "会议纪要", "转写", "karaoke", "subtitle", "caption", "word-level", "timestamps", "diarization", "transcript"),
@@ -52,37 +71,111 @@ CONCEPT_EXPANSIONS: list[tuple[tuple[str, ...], list[str]]] = [
     ),
     (
         ("配音", "旁白", "人声", "朗读", "机械音", "播客", "语音对话", "离线语音", "voiceover", "narration", "podcast", "tts", "offline-voice", "edge"),
-        ["qwen3-tts", "speech.cpp", "tts", "speech-synthesis"],
+        ["qwen3-tts", "speech-cpp", "tts", "speech-synthesis"],
     ),
     (
-        ("实景扫描", "高斯", "点云", "无人机建模", "ply", "spz", "radiance", "splat", "photogrammetry", "3dgs"),
-        ["gaussian-splat-lite", "webgpu", "three.js", "3d"],
+        ("实时通话", "随时打断", "全双工", "语音通话", "语气", "webrtc", "barge-in", "full-duplex", "voice call", "interruption"),
+        ["livekit-agents", "sophon-realtime", "qwen-audio-agent"],
+    ),
+    (
+        ("实景扫描", "高斯", "点云", "无人机建模", "ply", "spz", "radiance", "splat", "3dgs", "lidar"),
+        ["gaussian-splat-lite", "splat-walkthrough", "open3d", "webgpu"],
     ),
     (
         ("搜文档", "搜日志", "本地知识库", "几百兆", "pdf检索", "代码检索", "rag", "hybrid-search", "bm25", "logs", "jsonl"),
-        ["xerj", "mcp", "search"],
+        ["xerj", "pdfctx", "lancedb", "qdrant"],
+    ),
+    (
+        ("内存溢出", "oom", "csv太大", "几gb", "5gb", "大表", "parquet", "聚合慢", "pandas慢", "out of memory", "multi-gb csv", "large parquet", "slow pandas"),
+        ["duckdb", "polars", "sql", "olap", "dataframe"],
+    ),
+    (
+        ("财报pdf", "多栏pdf", "表格乱码", "扫描pdf", "ocr", "解析pdf", "complex pdf", "scrambled tables", "multi-column pdf", "financial pdf"),
+        ["docling", "pdfctx", "pymupdf", "markitdown"],
+    ),
+    (
+        ("排版pdf", "生成pdf", "数学公式", "学术报告", "白皮书", "latex太慢", "typesetting", "publication-grade pdf", "math report"),
+        ["typst", "pandoc", "weavon"],
+    ),
+    (
+        ("不可信代码", "删文件", "隔离运行", "代码沙箱", "防越权", "untrusted code", "sandbox", "microvm", "restrict agent", "delete host files"),
+        ["e2b", "strands-box", "kern", "safe-anything"],
+    ),
+    (
+        ("动态网页", "空div", "洗干净", "抓网页", "爬网站", "广告标签", "js-rendered", "scrape", "crawl", "raw html", "clean markdown"),
+        ["firecrawl", "playwright", "moli"],
+    ),
+    (
+        ("cookie泄漏", "防泄漏", "无头浏览器", "内存占满", "chromium太重", "policy-guarded browser", "network allowlist", "lightweight browser", "headless browser"),
+        ["betterwright", "moli", "playwright"],
+    ),
+    (
+        ("误改注释", "正则替换", "批量重构", "迁移api", "语法树", "sed broke", "regex refactor", "ast", "codemod", "rename api"),
+        ["ast-grep", "ripgrep", "fd"],
+    ),
+    (
+        ("脚本太慢", "构建太慢", "找瓶颈", "性能分析", "基准测试", "profile slow", "bottleneck", "benchmark", "speedup"),
+        ["fast-anything", "hyperfine"],
+    ),
+    (
+        ("安全审计", "漏洞", "第三方skill", "注入", "security audit", "prompt injection", "third-party mcp", "vulnerability"),
+        ["safe-anything", "bla", "ratchet"],
+    ),
+    (
+        ("校验skill", "agents.md", "skill.md", "护栏失效", "typecheck skills", "lint skill", "skill corpus"),
+        ["ratchet", "skillcorpus"],
+    ),
+    (
+        ("流程图", "时序图", "架构图", "er图", "flowchart", "sequence diagram", "architecture diagram", "erd"),
+        ["mermaid", "echarts", "d3"],
+    ),
+    (
+        ("私有化部署", "高并发推理", "前缀缓存", "本地大模型", "离线模型", "prefix caching", "local llm", "gpu serving", "gguf"),
+        ["vllm", "ollama", "llama-cpp"],
+    ),
+    (
+        ("结构化输出", "json报错", "正则抠json", "structured output", "pydantic", "schema validation"),
+        ["pydantic-ai", "fastapi"],
     ),
 ]
 
-# Companion dependency graph: if primary tool X is selected AND workload implies service/batch/media, co-suggest Y
+# Companion dependency graph: if primary tool X is selected AND workload implies service/batch/media/safety, co-suggest Y
 COMPANION_RULES: list[tuple[set[str], tuple[str, ...], str, str]] = [
     (
         {"remotion", "blender-cli", "whisperx", "qwen3-tts", "ffmpeg"},
-        ("接口", "后端", "服务", "并发", "批量", "api", "server", "endpoint", "webhook", "batch", "production"),
+        ("接口", "后端", "服务", "并发", "批量", "超时", "504", "api", "server", "endpoint", "webhook", "batch", "production", "timeout"),
         "redis-celery",
         "耗时媒体/3D/模型任务在服务端必须走异步队列解耦，防止阻塞 HTTP 线程导致 504 超时",
     ),
     (
         {"redis-celery"},
-        ("接口", "前端", "api", "http", "gateway", "webhook", "rest"),
+        ("接口", "前端", "api", "http", "gateway", "webhook", "rest", "504", "超时", "timeout"),
         "fastapi",
         "配合 Celery 提供带类型校验与状态查询的异步 API 网关",
     ),
     (
-        {"remotion", "video-shotcraft"},
+        {"remotion", "video-shotcraft", "explainer-video"},
         ("音频", "配音", "播客", "字幕", "录音", "audio", "voice", "podcast", "caption", "subtitle"),
         "whisperx",
         "为 Remotion 动态字幕组件提供精准的音素级逐词时间戳输入",
+    ),
+    (
+        {"three-r3f", "blender-cli", "babylonjs"},
+        ("网页", "加载慢", "移动端", "上线", "发布", "web", "slow", "production", "size", "mb"),
+        "gltf-transform",
+        "在 Web3D 发布前通过 Meshopt/Draco 与 WebP/KTX2 压缩 GLB 体积，防止首屏白屏",
+    ),
+    (
+        {"e2b", "strands-box", "kern", "betterwright"},
+        ("第三方", "合并", "审计", "上线", "third-party", "merge", "audit", "security"),
+        "safe-anything",
+        "配合运行沙箱做静态安全与 Skill/MCP 越权审计，形成双重纵深防御",
+    ),
+    (
+        {"docling", "pdfctx"},
+        ("页数", "截图", "视觉", "坐标", "render", "png", "bbox", "vision", "split"),
+        "pymupdf",
+        "快速将 PDF 页面渲染为高清图像或提取精确坐标供视觉模型校验",
     ),
 ]
 
@@ -138,24 +231,31 @@ def route(query: str, top_k: int = 5, prefer_official: bool = False) -> dict[str
                 "intent": pb["intent_zh"],
                 "overlap": overlap,
             })
+            weight = min(1.5, 0.7 + overlap * 0.12)
             for tid in pb.get("primary_tools", []):
-                playbook_boost[tid] = playbook_boost.get(tid, 0.0) + 14.0
+                playbook_boost[tid] = playbook_boost.get(tid, 0.0) + 12.0 * weight
             for tid in pb.get("community_accelerators", []):
-                playbook_boost[tid] = playbook_boost.get(tid, 0.0) + 9.0
+                playbook_boost[tid] = playbook_boost.get(tid, 0.0) + 8.0 * weight
             for tid in pb.get("companion_ops", []):
-                playbook_boost[tid] = playbook_boost.get(tid, 0.0) + 7.0
+                playbook_boost[tid] = playbook_boost.get(tid, 0.0) + 6.0 * weight
+
+    matched_playbooks.sort(key=lambda x: x["overlap"], reverse=True)
 
     # 3. Weighted multi-field scoring across all tools
     scored: list[tuple[float, dict[str, Any]]] = []
     for tid, item in tools_by_id.items():
+        if prefer_official and item.get("origin") != "official":
+            continue
         score = playbook_boost.get(tid, 0.0)
 
         # Direct ID / name / tag match against query + expanded concepts
         if tid in q_low or item["tool"].lower() in q_low:
-            score += 25.0
+            score += 28.0
         for concept in expanded_concepts:
-            if concept == tid or concept in (item.get("tags") or []) or concept in item["tool"].lower():
-                score += 12.0
+            if concept == tid:
+                score += 22.0
+            elif concept in (item.get("tags") or []) or concept in item["tool"].lower():
+                score += 11.0
 
         high_field = " ".join([item["tool"], tid, " ".join(item.get("tags") or [])])
         mid_field = " ".join([item.get("task", ""), item.get("when_to_use", "")])
@@ -180,10 +280,12 @@ def route(query: str, top_k: int = 5, prefer_official: bool = False) -> dict[str
     companion_notes: list[dict[str, str]] = []
     for trigger_tools, context_words, companion_id, reason in COMPANION_RULES:
         if (selected_ids & trigger_tools) and any(w in q_low for w in context_words):
-            if companion_id in tools_by_id and companion_id not in selected_ids:
-                selected.append(tools_by_id[companion_id])
-                selected_ids.add(companion_id)
-            companion_notes.append({"companion": companion_id, "reason": reason})
+            comp_item = tools_by_id.get(companion_id)
+            if comp_item and (not prefer_official or comp_item.get("origin") == "official"):
+                if companion_id not in selected_ids:
+                    selected.append(comp_item)
+                    selected_ids.add(companion_id)
+                companion_notes.append({"companion": companion_id, "reason": reason})
 
     # 5. Attach relevant Disambiguation Decision Trees if multiple competing tools share a bucket
     relevant_trees = []
@@ -211,8 +313,6 @@ def main() -> int:
     args = parser.parse_args()
 
     result = route(args.query, top_k=args.top, prefer_official=args.official_only)
-    if args.official_only:
-        result["recommended_tools"] = [t for t in result["recommended_tools"] if t.get("origin") == "official"]
 
     if args.json:
         print(json.dumps(result, ensure_ascii=False, indent=2))

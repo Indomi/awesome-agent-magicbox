@@ -1,0 +1,26 @@
+name: Routing Eval & Registry CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify-routing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate registry & regenerate skill shards
+        run: python3 scripts/build_views.py
+
+      - name: Run Zero-Keyword Symptom Routing Eval Suite
+        run: python3 evals/run_evals.py

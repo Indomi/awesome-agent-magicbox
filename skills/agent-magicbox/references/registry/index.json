@@ -1,12 +1,12 @@
 {
   "name": "agent-magicbox",
   "repo": "Indomi/awesome-agent-magicbox",
-  "schema_version": "1.4.0",
-  "last_updated": "2026-12-17T05:05:59Z",
-  "total_tools": 22,
-  "official_tools": 14,
-  "community_tools": 8,
-  "multi_domain_tools": 14,
+  "schema_version": "1.5.0",
+  "last_updated": "2026-12-17T05:22:36Z",
+  "total_tools": 112,
+  "official_tools": 67,
+  "community_tools": 45,
+  "multi_domain_tools": 93,
   "domains": [
     {
       "id": "web-av",
@@ -21,6 +21,7 @@
         "frontend",
         "animation",
         "gsap",
+        "motion",
         "video",
         "remotion",
         "ffmpeg",
@@ -34,11 +35,13 @@
         "deck.gl",
         "maplibre",
         "chart",
-        "visualization"
+        "visualization",
+        "svg",
+        "canvas"
       ],
-      "tool_count": 14,
-      "official_count": 9,
-      "community_count": 5,
+      "tool_count": 46,
+      "official_count": 29,
+      "community_count": 17,
       "tool_ids": [
         "react-ts",
         "remotion",
@@ -53,15 +56,47 @@
         "video-shotcraft",
         "ffmpeg-skill",
         "gaussian-splat-lite",
-        "speech-cpp"
+        "speech-cpp",
+        "nextjs",
+        "tailwindcss",
+        "shadcn-ui",
+        "motion",
+        "pixijs",
+        "echarts",
+        "d3",
+        "mermaid",
+        "livekit-agents",
+        "yt-dlp",
+        "imagemagick",
+        "sharp",
+        "babylonjs",
+        "cesiumjs",
+        "gltf-transform",
+        "mcp-sdk-ts",
+        "typst",
+        "playwright",
+        "bun",
+        "biome",
+        "rea-video",
+        "openchatcut",
+        "qwen-audio-agent",
+        "motion-skills",
+        "explainer-video",
+        "captae",
+        "gufo",
+        "crucible",
+        "tiny-voca",
+        "lumreels",
+        "sophon-realtime",
+        "splat-walkthrough"
       ]
     },
     {
       "id": "3d-game",
       "name": "3D Graphics, Spatial & Game Engines",
-      "zh_name": "3D 渲染、建模与游戏引擎",
+      "zh_name": "3D 渲染、空间计算与游戏引擎",
       "file": "references/registry/domains/3d-game.json",
-      "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.",
+      "scope": "Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, headless Blender pipelines, and automated game engine builds (Unity, Godot, Bevy).",
       "trigger_keywords": [
         "3d",
         "three.js",
@@ -71,17 +106,25 @@
         "shader",
         "blender",
         "unity",
+        "godot",
+        "unreal",
+        "bevy",
         "game",
         "mesh",
         "glb",
         "gltf",
+        "cad",
+        "csg",
+        "3mf",
+        "splat",
+        "gaussian",
         "render",
         "spatial",
         "simulation"
       ],
-      "tool_count": 7,
-      "official_count": 5,
-      "community_count": 2,
+      "tool_count": 28,
+      "official_count": 14,
+      "community_count": 14,
       "tool_ids": [
         "three-r3f",
         "maplibre-deckgl",
@@ -89,20 +132,46 @@
         "blender-cli",
         "python-numpy-scipy",
         "sculta",
-        "gaussian-splat-lite"
+        "gaussian-splat-lite",
+        "pixijs",
+        "godot",
+        "bevy",
+        "babylonjs",
+        "cesiumjs",
+        "trimesh",
+        "open3d",
+        "gltf-transform",
+        "openscad",
+        "solidcraft",
+        "blender-skills",
+        "opengame",
+        "motion-skills",
+        "explainer-video",
+        "dsh-blender-plugin",
+        "rust-blender-mcp",
+        "crucible",
+        "baku",
+        "lumreels",
+        "mesh-repair-mcp",
+        "splat-walkthrough"
       ]
     },
     {
       "id": "agent-ops",
-      "name": "Agent Workflows, Backend & Compute Ops",
-      "zh_name": "Agent 编排、后端服务与计算底座",
+      "name": "Agent Workflows, MCP & Backend Ops",
+      "zh_name": "Agent 编排、MCP 与后端服务",
       "file": "references/registry/domains/agent-ops.json",
-      "scope": "Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation.",
+      "scope": "Autonomous coding and multi-agent harnesses, context observability, MCP servers/SDKs, skill ecosystems, high-performance APIs, and distributed task queues.",
       "trigger_keywords": [
         "agent",
         "codex",
+        "claude",
         "mcp",
+        "skill",
+        "harness",
+        "context",
         "workflow",
+        "orchestration",
         "fastapi",
         "api",
         "backend",
@@ -111,16 +180,14 @@
         "queue",
         "async",
         "worker",
-        "numpy",
-        "scipy",
-        "math",
-        "optimization",
-        "pipeline",
-        "cli"
+        "observability",
+        "eval",
+        "memory",
+        "pipeline"
       ],
-      "tool_count": 15,
-      "official_count": 8,
-      "community_count": 7,
+      "tool_count": 74,
+      "official_count": 31,
+      "community_count": 43,
       "tool_ids": [
         "qwen3-tts",
         "whisperx",
@@ -136,7 +203,209 @@
         "video-shotcraft",
         "ffmpeg-skill",
         "xerj",
-        "speech-cpp"
+        "speech-cpp",
+        "livekit-agents",
+        "mcp-sdk-python",
+        "mcp-sdk-ts",
+        "claude-code",
+        "pydantic-ai",
+        "langgraph",
+        "temporal",
+        "vllm",
+        "ollama",
+        "llama-cpp",
+        "langfuse",
+        "dbt-charts",
+        "duckdb",
+        "polars",
+        "docling",
+        "markitdown",
+        "qdrant",
+        "lancedb",
+        "firecrawl",
+        "e2b",
+        "uv",
+        "ast-grep",
+        "gh-cli",
+        "moli",
+        "solidcraft",
+        "rea-video",
+        "trail-code",
+        "bla",
+        "blender-skills",
+        "fast-anything",
+        "opengame",
+        "openchatcut",
+        "qwen-audio-agent",
+        "aoci-code",
+        "motion-skills",
+        "zword",
+        "agent-memory",
+        "explainer-video",
+        "dsh-blender-plugin",
+        "fastsh",
+        "captae",
+        "navop",
+        "gufo",
+        "rust-blender-mcp",
+        "safe-anything",
+        "crucible",
+        "tiny-voca",
+        "baku",
+        "lumreels",
+        "sophon-realtime",
+        "strands-box",
+        "agent-sim",
+        "skillcorpus",
+        "pdfctx",
+        "ratchet",
+        "kern",
+        "betterwright",
+        "mesh-repair-mcp",
+        "splat-walkthrough"
+      ]
+    },
+    {
+      "id": "data-docs",
+      "name": "Data, Search, Scientific Compute & Docs",
+      "zh_name": "数据工程、检索、科学计算与文档解析",
+      "file": "references/registry/domains/data-docs.json",
+      "scope": "High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs, hybrid BM25+vector search, scientific numerical solvers, and programmable typesetting.",
+      "trigger_keywords": [
+        "data",
+        "sql",
+        "duckdb",
+        "polars",
+        "parquet",
+        "csv",
+        "excel",
+        "pdf",
+        "ocr",
+        "markdown",
+        "docling",
+        "typst",
+        "latex",
+        "search",
+        "rag",
+        "bm25",
+        "vector",
+        "embedding",
+        "numpy",
+        "scipy",
+        "math",
+        "optimization",
+        "plot",
+        "echarts"
+      ],
+      "tool_count": 27,
+      "official_count": 19,
+      "community_count": 8,
+      "tool_ids": [
+        "python-numpy-scipy",
+        "xerj",
+        "echarts",
+        "d3",
+        "mermaid",
+        "trimesh",
+        "open3d",
+        "dbt-charts",
+        "duckdb",
+        "polars",
+        "docling",
+        "markitdown",
+        "typst",
+        "pymupdf",
+        "qdrant",
+        "lancedb",
+        "pandoc",
+        "firecrawl",
+        "ripgrep",
+        "jq",
+        "trail-code",
+        "aoci-code",
+        "agent-memory",
+        "navop",
+        "weavon",
+        "skillcorpus",
+        "pdfctx"
+      ]
+    },
+    {
+      "id": "dev-infra",
+      "name": "Browser Automation, Sandboxes & Dev Infra",
+      "zh_name": "浏览器自动化、沙箱安全与工程效能",
+      "file": "references/registry/domains/dev-infra.json",
+      "scope": "Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling.",
+      "trigger_keywords": [
+        "browser",
+        "playwright",
+        "headless",
+        "scrape",
+        "crawl",
+        "sandbox",
+        "docker",
+        "container",
+        "vm",
+        "cli",
+        "rust",
+        "ripgrep",
+        "ast",
+        "lint",
+        "profiler",
+        "benchmark",
+        "uv",
+        "bun",
+        "ruff",
+        "security",
+        "binary",
+        "windows",
+        "shell"
+      ],
+      "tool_count": 41,
+      "official_count": 25,
+      "community_count": 16,
+      "tool_ids": [
+        "codex-agent-workflow",
+        "nextjs",
+        "yt-dlp",
+        "imagemagick",
+        "sharp",
+        "godot",
+        "openscad",
+        "claude-code",
+        "temporal",
+        "ollama",
+        "llama-cpp",
+        "pandoc",
+        "playwright",
+        "firecrawl",
+        "e2b",
+        "uv",
+        "ruff",
+        "bun",
+        "biome",
+        "ripgrep",
+        "ast-grep",
+        "fd",
+        "jq",
+        "hyperfine",
+        "gh-cli",
+        "moli",
+        "trail-code",
+        "bla",
+        "fast-anything",
+        "aoci-code",
+        "zword",
+        "fastsh",
+        "navop",
+        "gufo",
+        "weavon",
+        "safe-anything",
+        "strands-box",
+        "agent-sim",
+        "ratchet",
+        "kern",
+        "betterwright"
       ]
     }
   ],
@@ -158,7 +427,9 @@
       ],
       "community_accelerators": [
         "video-shotcraft",
-        "ffmpeg-skill"
+        "ffmpeg-skill",
+        "rea-video",
+        "explainer-video"
       ],
       "companion_ops": [
         "redis-celery"
@@ -176,7 +447,8 @@
       ],
       "primary_tools": [
         "maplibre-deckgl",
-        "react-ts"
+        "react-ts",
+        "cesiumjs"
       ],
       "community_accelerators": [],
       "companion_ops": [
@@ -186,26 +458,30 @@
     },
     {
       "id": "parametric-cad-vs-organic-3d",
-      "intent_zh": "机械零件/3D 打印参数化开孔建模 vs 复杂有机场景渲染与游戏打包",
-      "intent_en": "Parametric mechanical CAD / 3D-printable parts vs. organic 3D assets, real-world scans, and game CI",
+      "intent_zh": "机械零件/3D 打印参数化开孔建模 vs 复杂有机场景渲染、破面修复与模型压缩",
+      "intent_en": "Parametric mechanical CAD / 3D-printable parts vs. organic 3D assets, mesh repair, and WebGL optimization",
       "user_symptom_examples": [
         "画一个带沉头孔和倒角的法兰支架导出可 3D 打印模型与工程三视图",
         "批量给 200 个模型减面烘焙并打进 Unity 安装包",
-        "在网页里展示无人机实景扫描的三维场景"
+        "导出的 GLB 模型有 60MB 网页加载太慢且有破面无法切片打印"
       ],
       "primary_tools": [
         "blender-cli",
         "three-r3f",
-        "unity-cli"
+        "unity-cli",
+        "gltf-transform"
       ],
       "community_accelerators": [
         "sculta",
+        "solidcraft",
+        "mesh-repair-mcp",
         "gaussian-splat-lite"
       ],
       "companion_ops": [
+        "trimesh",
         "python-numpy-scipy"
       ],
-      "why_not_keywords": "搜“3D”会把 CAD、光追、Web3D、实景扫描混为一谈，必须靠消歧决策树按几何形态分流。"
+      "why_not_keywords": "搜“3D”会把 CAD、光追、Web3D、实景扫描与网格修复混为一谈，必须靠消歧决策树按几何形态分流。"
     },
     {
       "id": "multi-agent-context-cost-debugging",
@@ -218,11 +494,14 @@
       ],
       "primary_tools": [
         "deepseek-harness",
+        "langfuse",
         "codex-agent-workflow"
       ],
       "community_accelerators": [
         "dsh-context",
-        "xerj"
+        "xerj",
+        "aoci-code",
+        "ratchet"
       ],
       "companion_ops": [],
       "why_not_keywords": "用户提问聚焦在“账单贵/窗口爆了/变慢”等症状，几乎不会主动说出 harness、cache hit 或 BM25 MCP。"
@@ -233,11 +512,13 @@
       "intent_en": "Wrap slow AI inference, media transcoding, or 3D rendering behind non-blocking production APIs",
       "user_symptom_examples": [
         "模型生成视频要两分钟，前端请求老是 504 Gateway Timeout 怎么办",
-        "在没有 Python 和显卡驱动的轻量机器上跑离线语音对话"
+        "在没有 Python 和显卡驱动的轻量机器上跑离线语音对话",
+        "Multi-step agent workflow spans hours and must survive server crashes"
       ],
       "primary_tools": [
         "fastapi",
-        "redis-celery"
+        "redis-celery",
+        "temporal"
       ],
       "community_accelerators": [
         "speech-cpp"
@@ -245,15 +526,119 @@
       "companion_ops": [
         "ffmpeg"
       ],
-      "why_not_keywords": "解决“504 超时”需要架构级主从配对（FastAPI 网关 + Celery 异步队列），单靠关键词搜不到任务队列。"
+      "why_not_keywords": "解决“504 超时”需要架构级主从配对（FastAPI 网关 + Celery/Temporal 异步编排），单靠关键词搜不到任务队列。"
+    },
+    {
+      "id": "large-pdf-and-tabular-analytics",
+      "intent_zh": "解析复杂多栏财报 PDF 与 GB 级 CSV/Parquet 大表分析（防止表格乱序与内存 OOM）",
+      "intent_en": "Parse multi-column financial PDFs and analyze multi-GB CSV/Parquet datasets without OOM or scrambled tables",
+      "user_symptom_examples": [
+        "用 Python 读 5GB 的 CSV 文件直接内存溢出 OOM 了怎么快速汇总",
+        "200 页多栏财报 PDF 提取出来表格全乱码了怎么喂给大模型问答",
+        "Generate a clean publication-grade PDF report with math equations fast"
+      ],
+      "primary_tools": [
+        "duckdb",
+        "polars",
+        "docling",
+        "typst",
+        "markitdown"
+      ],
+      "community_accelerators": [
+        "pdfctx",
+        "weavon"
+      ],
+      "companion_ops": [
+        "pymupdf"
+      ],
+      "why_not_keywords": "用户只会说“CSV 内存爆了”或“PDF 表格乱码”，不会直接提 DuckDB、Polars 或 Docling。"
+    },
+    {
+      "id": "safe-agent-browser-and-code-sandbox",
+      "intent_zh": "安全隔离执行大模型生成的不可信代码、抓取动态网页与防 Cookie 泄漏浏览器自动化",
+      "intent_en": "Safely execute untrusted LLM-generated code, crawl JS-rendered sites, and run policy-guarded agent browsers",
+      "user_symptom_examples": [
+        "怎么安全运行 AI 生成的 Python 脚本防止它删掉宿主机文件",
+        "抓取 React 动态渲染的文档站全是空 div 和广告标签怎么洗干净给 Agent",
+        "Run headless browser for AI agents with low RAM and network allowlist"
+      ],
+      "primary_tools": [
+        "e2b",
+        "playwright",
+        "firecrawl"
+      ],
+      "community_accelerators": [
+        "moli",
+        "betterwright",
+        "strands-box",
+        "kern"
+      ],
+      "companion_ops": [
+        "safe-anything"
+      ],
+      "why_not_keywords": "用户问的是“怕 AI 删文件 / 抓网页全是空壳”，关键词检索很难同时召回 MicroVM 沙箱与无头浏览器清洗管线。"
+    },
+    {
+      "id": "codebase-refactoring-and-perf-audit",
+      "intent_zh": "跨仓库安全批量重构、慢命令热点剖析与工程质量/安全门禁自动化",
+      "intent_en": "Safe repo-wide AST refactoring, slow command profiling, and automated engineering/security checks",
+      "user_symptom_examples": [
+        "全仓库批量替换旧 API 调用用正则老是误改注释和字符串怎么办",
+        "测试和构建脚本跑得特别慢怎么自动找出瓶颈并验证提速",
+        "Audit third-party skills and codebase security holes before merging"
+      ],
+      "primary_tools": [
+        "ast-grep",
+        "ripgrep",
+        "hyperfine",
+        "ruff",
+        "uv"
+      ],
+      "community_accelerators": [
+        "fast-anything",
+        "safe-anything",
+        "ratchet",
+        "trail-code"
+      ],
+      "companion_ops": [
+        "gh-cli"
+      ],
+      "why_not_keywords": "用户描述的是“正则误伤注释/脚本太慢”，需要映射到 Tree-sitter AST 重构（ast-grep）与统计学基准剖析。"
+    },
+    {
+      "id": "local-multimodal-edge-and-rag",
+      "intent_zh": "本地离线私有化大模型推理、嵌入式向量检索与全双工低延迟语音交互",
+      "intent_en": "Local offline LLM serving, embedded serverless vector search, and real-time full-duplex voice agents",
+      "user_symptom_examples": [
+        "不想买云端 API 也不想装重型向量数据库，在本地电脑跑离线知识库和模型",
+        "做一个能随时打断说话、听懂语气的实时语音通话 AI 助手",
+        "High-throughput local GPU serving with prefix caching for multi-turn agents"
+      ],
+      "primary_tools": [
+        "ollama",
+        "vllm",
+        "lancedb",
+        "livekit-agents",
+        "llama-cpp"
+      ],
+      "community_accelerators": [
+        "xerj",
+        "sophon-realtime",
+        "speech-cpp",
+        "agent-memory"
+      ],
+      "companion_ops": [
+        "qdrant"
+      ],
+      "why_not_keywords": "本地部署需按硬件与并发量在 Ollama/llama.cpp/vLLM 与 LanceDB/XERJ/Qdrant 间精准选型。"
     }
   ],
   "decision_trees": [
     {
-      "category_zh": "3D 与空间计算四选一消歧",
+      "category_zh": "3D 与空间计算六选一消歧",
       "category_en": "3D & Spatial Stack Disambiguation",
-      "question_zh": "任务的目标几何形态与运行环境是什么？",
-      "question_en": "What is the target geometry representation and runtime?",
+      "question_zh": "任务的目标几何形态、交付格式与运行环境是什么？",
+      "question_en": "What is the target geometry representation, export format, and runtime?",
       "branches": [
         {
           "condition_zh": "参数化机械零件 / 布尔开孔 / 水密 3D 打印件 / 工程尺寸图 / 零 GPU 极速四视图",
@@ -267,29 +652,43 @@
           "condition_en": "Existing .blend scenes / skeletal rigging / PBR UV baking / photorealistic Cycles raytracing",
           "pick": "blender-cli",
           "origin": "official",
-          "reason_zh": "官方全功能三维管线，适合有机网格与物理级离线渲染"
+          "reason_zh": "官方全功能三维管线；若需消除冷启动可叠加社区 `baku` 或 `rust-blender-mcp`"
         },
         {
           "condition_zh": "浏览器端交互式 3D 产品展示 / 自定义 Shader / React 状态联动",
           "condition_en": "Interactive browser 3D scenes / custom shaders / declarative React state sync",
           "pick": "three-r3f",
           "origin": "official",
-          "reason_zh": "Web3D 事实标准，组件化管理相机、光照与交互事件"
+          "reason_zh": "Web3D 事实标准；发布前配合官方 `gltf-transform` 压缩模型体积"
         },
         {
-          "condition_zh": "实景拍摄重建的 3D Gaussian Splatting（.ply / .spz）在网页端流式浏览",
-          "condition_en": "Real-world captured 3D Gaussian Splatting (.ply / .spz) with browser WebGPU LOD streaming",
+          "condition_zh": "实景拍摄重建的 3D Gaussian Splatting（.ply / .spz）网页流式浏览或运镜视频",
+          "condition_en": "Real-world captured 3D Gaussian Splatting (.ply / .spz) web streaming or walkthrough video",
           "pick": "gaussian-splat-lite",
           "origin": "community",
-          "reason_zh": "原生渲染高斯点云与流式 LOD，避免强转三角网格导致画质崩塌"
+          "reason_zh": "原生渲染高斯点云与流式 LOD；需要运镜成片可叠加 `splat-walkthrough`"
+        },
+        {
+          "condition_zh": "AI 生成或扫描的 STL/OBJ 存在破面、非流形边无法切片打印",
+          "condition_en": "AI-generated or scanned STL/OBJ meshes with holes or non-manifold edges",
+          "pick": "mesh-repair-mcp",
+          "origin": "community",
+          "reason_zh": "专用 3D 网格修复 MCP，可自动检测修复并预览水密结果"
+        },
+        {
+          "condition_zh": "真实行星级椭球地球 / 倾斜摄影 3D Tiles / 卫星与航空三维轨迹",
+          "condition_en": "Planetary WGS84 3D globe / OGC 3D Tiles photogrammetry / satellite tracks",
+          "pick": "cesiumjs",
+          "origin": "official",
+          "reason_zh": "真实三维地球曲率与 3D Tiles 行业标准引擎"
         }
       ]
     },
     {
-      "category_zh": "语音合成与转写（TTS / ASR）环境消歧",
-      "category_en": "Speech Synthesis & Recognition Disambiguation",
-      "question_zh": "部署环境是否有 Python/GPU，对时间戳精度有何要求？",
-      "question_en": "Is Python/GPU available, and do you need word-level alignment?",
+      "category_zh": "语音合成、转写与实时通话（TTS / ASR / Full-Duplex）消歧",
+      "category_en": "Speech Synthesis, ASR & Realtime Voice Disambiguation",
+      "question_zh": "部署环境是否有 Python/GPU，需要离线配音、逐词字幕还是实时全双工通话？",
+      "question_en": "Do you need studio TTS, word-level ASR, edge C++ inference, or real-time full-duplex voice?",
       "branches": [
         {
           "condition_zh": "高自然度多语种/情绪可控成片配音（Python / GPU 或官方推理网关）",
@@ -311,28 +710,150 @@
           "pick": "speech-cpp",
           "origin": "community",
           "reason_zh": "单文件 C++ 原生二进制直接跑量化语音模型，免装数 GB PyTorch"
+        },
+        {
+          "condition_zh": "生产级 WebRTC 实时语音/视频通话 Agent（低延迟打断与房间调度）",
+          "condition_en": "Production WebRTC real-time voice/video agent with interruption handling",
+          "pick": "livekit-agents",
+          "origin": "official",
+          "reason_zh": "工业级 WebRTC 媒体通道与打断状态机；纯本地全双工开源模型可选 `sophon-realtime`"
         }
       ]
     },
     {
-      "category_zh": "视频生成与剪辑编排分工",
-      "category_en": "Video Generation vs. Footage Editing Disambiguation",
-      "question_zh": "是从零用代码渲染动态视觉，还是对已有音视频素材做剪辑压制？",
-      "question_en": "Are you rendering motion graphics from code or editing existing media streams?",
+      "category_zh": "视频生成、逆向分析与剪辑编排分工",
+      "category_en": "Video Generation, Analysis & Editing Disambiguation",
+      "question_zh": "是从零用代码渲染动态视觉、逆向分析参考视频，还是剪辑压制已有素材？",
+      "question_en": "Are you rendering from code, reverse-engineering a reference clip, or editing footage?",
       "branches": [
         {
           "condition_zh": "数据驱动动效、UI 演示、动态排版字幕从零渲染为视频",
           "condition_en": "Render data-driven UI animations, charts, and styled kinetic captions from code",
           "pick": "remotion",
           "origin": "official",
-          "reason_zh": "官方 React 编程视频底座；若需现成商业宣传片运镜模板可叠加社区 `video-shotcraft`"
+          "reason_zh": "官方 React 编程视频底座；商业宣传片运镜可叠加 `video-shotcraft`，科普风可叠加 `explainer-video`"
         },
         {
           "condition_zh": "已有视频/音轨的转码、拼接、抽帧、响度标准化与音画混流",
           "condition_en": "Transcode, trim, mux, normalize loudness, or extract frames on existing media files",
           "pick": "ffmpeg",
           "origin": "official",
-          "reason_zh": "官方底层媒体瑞士军刀；若需让 Coding Agent 自动带 ffprobe 成片自检契约可叠加社区 `ffmpeg-skill`"
+          "reason_zh": "官方底层媒体瑞士军刀；Coding Agent 自动质检可叠加 `ffmpeg-skill`"
+        },
+        {
+          "condition_zh": "把爆款参考视频逐镜头拆解成结构化分镜脚本以便 AI 复刻",
+          "condition_en": "Reverse-engineer a reference video shot-by-shot into a remake blueprint",
+          "pick": "rea-video",
+          "origin": "community",
+          "reason_zh": "输出标准 VIDEO.md 逐镜拆解文档，消除大模型盲猜剪辑节奏的问题"
+        }
+      ]
+    },
+    {
+      "category_zh": "文档解析、检索与排版生成（PDF / Office / Typesetting）消歧",
+      "category_en": "Document Parsing, Retrieval & PDF Generation Disambiguation",
+      "question_zh": "是解析复杂版式 PDF、快速转办公附件、长文档问答检索，还是生成出版级 PDF？",
+      "question_en": "Are you parsing complex PDFs, converting Office docs, querying long reports, or generating PDFs?",
+      "branches": [
+        {
+          "condition_zh": "多栏论文、扫描件或复杂跨页财务表格高保真还原为 Markdown/JSON",
+          "condition_en": "High-fidelity parsing of multi-column PDFs, scans, and complex tables",
+          "pick": "docling",
+          "origin": "official",
+          "reason_zh": "IBM 官方版面分析与表格识别引擎，避免纯文本抽取把多栏表格搅乱"
+        },
+        {
+          "condition_zh": "日常 Word/Excel/PPT/HTML 极速转为轻量 Markdown 给 Agent 阅读",
+          "condition_en": "Fast lightweight conversion of Office files and HTML to Markdown",
+          "pick": "markitdown",
+          "origin": "official",
+          "reason_zh": "微软开源极简转换工具，零重型视觉模型开销"
+        },
+        {
+          "condition_zh": "几百页财报/合同 PDF/PPTX 需要低 Token 精准页级检索问答",
+          "condition_en": "Page-level precision retrieval across 200-page financial PDFs/decks",
+          "pick": "pdfctx",
+          "origin": "community",
+          "reason_zh": "专为 Agent 设计的文档检索 MCP，避免把整篇 PDF 硬塞进上下文"
+        },
+        {
+          "condition_zh": "从代码/模板毫秒级编译出版级 PDF 报告、数学公式与简历",
+          "condition_en": "Compile publication-grade PDFs, math specs, and reports in milliseconds",
+          "pick": "typst",
+          "origin": "official",
+          "reason_zh": "Rust 现代可编程排版引擎，比 LaTeX 更简洁且编译快百倍"
+        }
+      ]
+    },
+    {
+      "category_zh": "数据大表分析与本地/生产检索选型",
+      "category_en": "Tabular Analytics & Hybrid Search Stack Disambiguation",
+      "question_zh": "是处理 GB 级结构化表格，还是本地/生产级全文+语义检索？",
+      "question_en": "Are you analyzing GB-scale tabular files or building local/production hybrid search?",
+      "branches": [
+        {
+          "condition_zh": "直接用 SQL 秒级查询本地或 S3 上的 GB 级 Parquet/CSV/JSON",
+          "condition_en": "Query multi-GB Parquet/CSV/JSON directly with SQL in-process",
+          "pick": "duckdb",
+          "origin": "official",
+          "reason_zh": "进程内列式分析引擎，零建库运维且彻底告别 Pandas OOM"
+        },
+        {
+          "condition_zh": "Python 复杂多步数据清洗、特征工程与超内存流式 DataFrame 流水线",
+          "condition_en": "Complex multi-step Python ETL and out-of-core DataFrame transforms",
+          "pick": "polars",
+          "origin": "official",
+          "reason_zh": "多线程 Rust DataFrame，比 Pandas 快 5–50 倍"
+        },
+        {
+          "condition_zh": "单文件零运维对本地代码库、日志、CSV、PDF 做 BM25+向量混合检索 MCP",
+          "condition_en": "Single-binary local BM25 + vector hybrid search MCP over code, logs, and PDFs",
+          "pick": "xerj",
+          "origin": "community",
+          "reason_zh": "纯 Rust 单文件二进制即开即用，免去重型数据库部署"
+        },
+        {
+          "condition_zh": "生产级多租户百万向量混合检索与复杂载荷过滤",
+          "condition_en": "Production multi-tenant million-scale vector + sparse search with payload filters",
+          "pick": "qdrant",
+          "origin": "official",
+          "reason_zh": "Rust 生产级向量库；若需嵌入式无服务器本地持久化则选官方 `lancedb`"
+        }
+      ]
+    },
+    {
+      "category_zh": "浏览器自动化与 Agent 代码沙箱安全选型",
+      "category_en": "Browser Automation & Agent Sandbox Disambiguation",
+      "question_zh": "需要跑 E2E 测试、全站抓 Markdown、受控防泄漏浏览，还是隔离执行不可信代码？",
+      "question_en": "Do you need E2E testing, web-to-Markdown crawling, guarded browsing, or untrusted code sandboxing?",
+      "branches": [
+        {
+          "condition_zh": "完整跨浏览器 E2E 测试、渲染验收截图与网络拦截",
+          "condition_en": "Full cross-browser E2E testing, visual screenshots, and network interception",
+          "pick": "playwright",
+          "origin": "official",
+          "reason_zh": "微软官方自动化标准；若需网络白名单防 Cookie 泄漏可叠加社区 `betterwright`"
+        },
+        {
+          "condition_zh": "高并发低内存纯 Rust 无头浏览器专供 AI Agent 浏览网页",
+          "condition_en": "Ultra-lightweight Rust headless browser built specifically for AI agents",
+          "pick": "moli",
+          "origin": "community",
+          "reason_zh": "大幅降低 Chromium 内存与冷启动开销，适合高并发 Agent 浏览"
+        },
+        {
+          "condition_zh": "把动态文档站/官网自动清洗为低噪 Markdown 或结构化 JSON",
+          "condition_en": "Crawl JS-rendered websites into clean LLM-ready Markdown/JSON",
+          "pick": "firecrawl",
+          "origin": "official",
+          "reason_zh": "自带动态渲染与正文去噪，省去 80% HTML 垃圾 Token"
+        },
+        {
+          "condition_zh": "云端 Firecracker MicroVM 毫秒级隔离执行不可信 AI 生成代码",
+          "condition_en": "Cloud Firecracker MicroVM sandbox for untrusted LLM-generated code",
+          "pick": "e2b",
+          "origin": "official",
+          "reason_zh": "强硬件虚拟化隔离；本地无守护进程/路径受限沙箱可选社区 `strands-box` 或 `kern`"
         }
       ]
     }
@@ -451,6 +972,7 @@
       "origin": "official",
       "type": "library",
       "domains": [
+        "data-docs",
         "agent-ops",
         "3d-game"
       ],
@@ -483,7 +1005,8 @@
       "origin": "official",
       "type": "workflow",
       "domains": [
-        "agent-ops"
+        "agent-ops",
+        "dev-infra"
       ],
       "summary": "多步骤代码工程生成、仓库级重构、自动化测试验证与可编排 Agent 工作流"
     },
@@ -546,6 +1069,7 @@
       "origin": "community",
       "type": "mcp",
       "domains": [
+        "data-docs",
         "agent-ops"
       ],
       "summary": "单文件纯 Rust 混合检索引擎与 MCP Server（对代码、文档、JSONL/CSV 与 PDF 提供 BM25 + 向量检索）"
@@ -571,6 +1095,993 @@
         "agent-ops"
       ],
       "summary": "基于 C++/ggml 的零 Python 依赖本地语音运行时，单二进制集成 Qwen3-TTS、Qwen3-ASR 与 VAD"
+    },
+    {
+      "id": "nextjs",
+      "tool": "Next.js",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "summary": "构建支持服务端渲染（SSR）、静态生成、API 路由与 SEO 优化的全栈 React Web 应用"
+    },
+    {
+      "id": "tailwindcss",
+      "tool": "Tailwind CSS",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "summary": "原子化实用优先 CSS 框架，支持零运行时构建、响应式断点与一致的设计令牌系统"
+    },
+    {
+      "id": "shadcn-ui",
+      "tool": "shadcn/ui",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "summary": "可源码拷贝的无障碍 React + Tailwind 组件体系（基于 Radix UI 原语，完全可控无黑盒锁定）"
+    },
+    {
+      "id": "motion",
+      "tool": "Motion (Framer Motion)",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "summary": "声明式弹簧物理动画、布局重排过渡（Layout Animation）与手势交互库（React & Vanilla JS）"
+    },
+    {
+      "id": "pixijs",
+      "tool": "PixiJS",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "summary": "基于 WebGL/WebGPU 的超高速 2D 渲染引擎，支持数万级精灵、粒子、滤镜与交互画布"
+    },
+    {
+      "id": "echarts",
+      "tool": "Apache ECharts",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs"
+      ],
+      "summary": "企业级开源数据可视化图表库，内置数十种统计图表、大屏地图、大数据采样与交互联动"
+    },
+    {
+      "id": "d3",
+      "tool": "D3.js",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs"
+      ],
+      "summary": "数据驱动文档与底层可视化原语库（比例尺、力导向图、地理投影、树图与定制信息图）"
+    },
+    {
+      "id": "mermaid",
+      "tool": "Mermaid",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs"
+      ],
+      "summary": "基于文本声明的流程图、时序图、ER 图、状态机与架构图渲染引擎（原生兼容 Markdown）"
+    },
+    {
+      "id": "livekit-agents",
+      "tool": "LiveKit Agents",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "基于 WebRTC 的生产级实时音视频多模态 AI Agent 框架（低延迟打断、VAD、房间调度）"
+    },
+    {
+      "id": "yt-dlp",
+      "tool": "yt-dlp",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "summary": "支持上千个音视频站点的命令行媒体、字幕与元数据提取工具（FFmpeg 流水线前置标配）"
+    },
+    {
+      "id": "imagemagick",
+      "tool": "ImageMagick",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "summary": "命令行全能图像批处理引擎，支持 200+ 格式互转、拼图、水印、色彩空间转换与 GIF/WebP 优化"
+    },
+    {
+      "id": "sharp",
+      "tool": "Sharp (libvips)",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "summary": "基于 libvips 的 Node.js 高性能流式图像处理库，比传统方案快 4-5 倍且内存占用极低"
+    },
+    {
+      "id": "godot",
+      "tool": "Godot Engine CLI",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra"
+      ],
+      "summary": "完全开源轻量的 2D/3D 游戏引擎，原生支持无头 CLI 构建、文本化 .tscn 场景（极度友好 Agent 读写）"
+    },
+    {
+      "id": "bevy",
+      "tool": "Bevy Engine",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "3d-game"
+      ],
+      "summary": "纯 Rust 数据驱动 ECS 架构游戏与仿真引擎，支持原生桌面与 WebGPU/WASM 统一编译"
+    },
+    {
+      "id": "babylonjs",
+      "tool": "Babylon.js",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "summary": "微软主导的企业级 WebGL/WebGPU 3D 引擎，开箱集成物理引擎、WebXR、碰撞检测与场景检查器"
+    },
+    {
+      "id": "cesiumjs",
+      "tool": "CesiumJS",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "summary": "行星级真实椭球体 3D 地球引擎，原生支持 3D Tiles 倾斜摄影、地形高程、卫星轨道与航空时空可视化"
+    },
+    {
+      "id": "trimesh",
+      "tool": "Trimesh",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "data-docs"
+      ],
+      "summary": "纯 Python 三角网格加载、水密性检查、体积/碰撞体计算、布尔运算与 STL/OBJ/GLB 转换库"
+    },
+    {
+      "id": "open3d",
+      "tool": "Open3D",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "data-docs"
+      ],
+      "summary": "现代三维点云处理、配准（ICP）、表面重建（Poisson/TSDF）与 RGB-D 传感器数据处理库"
+    },
+    {
+      "id": "gltf-transform",
+      "tool": "glTF-Transform",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "summary": "glTF/GLB 资产压缩、Draco/Meshopt 几何瘦身、KTX2/WebP 贴图压制与节点校验工具链"
+    },
+    {
+      "id": "openscad",
+      "tool": "OpenSCAD",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra"
+      ],
+      "summary": "老牌声明式脚本参数化实体 CAD 编译器，支持命令行批量传参编译 STL/3MF/DXF 工程件"
+    },
+    {
+      "id": "mcp-sdk-python",
+      "tool": "MCP Python SDK",
+      "origin": "official",
+      "type": "mcp",
+      "domains": [
+        "agent-ops"
+      ],
+      "summary": "官方 Model Context Protocol Python SDK（含 FastMCP），快速将 Python 能力封装为标准 MCP S"
+    },
+    {
+      "id": "mcp-sdk-ts",
+      "tool": "MCP TypeScript SDK",
+      "origin": "official",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "web-av"
+      ],
+      "summary": "官方 Model Context Protocol TypeScript SDK，支持 stdio 与 Streamable HTTP 传输构建"
+    },
+    {
+      "id": "claude-code",
+      "tool": "Claude Code",
+      "origin": "official",
+      "type": "workflow",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "Anthropic 官方终端自主编码 Agent，原生支持 SKILL.md、MCP、子 Agent 编排与仓库级测试闭环"
+    },
+    {
+      "id": "pydantic-ai",
+      "tool": "PydanticAI",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "agent-ops"
+      ],
+      "summary": "类型安全的 Python Agent 框架，依托 Pydantic 严格校验结构化输出、依赖注入与多模型路由"
+    },
+    {
+      "id": "langgraph",
+      "tool": "LangGraph",
+      "origin": "official",
+      "type": "workflow",
+      "domains": [
+        "agent-ops"
+      ],
+      "summary": "支持有状态循环图、持久化 Checkpoint、时间旅行调试与人工审批中断的多 Agent 编排引擎"
+    },
+    {
+      "id": "temporal",
+      "tool": "Temporal",
+      "origin": "official",
+      "type": "infra",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "持久化执行（Durable Execution）工作流引擎，保障跨数小时/数天的 Agent 与微服务流程崩溃可自动续跑"
+    },
+    {
+      "id": "vllm",
+      "tool": "vLLM",
+      "origin": "official",
+      "type": "infra",
+      "domains": [
+        "agent-ops"
+      ],
+      "summary": "基于 PagedAttention 与前缀缓存的高吞吐开源 LLM 推理引擎，提供 OpenAI 兼容生产级服务"
+    },
+    {
+      "id": "ollama",
+      "tool": "Ollama",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "一键拉取并本地运行开源大模型与 Embedding 模型的跨平台运行时（支持工具调用与结构化输出）"
+    },
+    {
+      "id": "llama-cpp",
+      "tool": "llama.cpp",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "纯 C/C++ 无依赖大模型量化推理引擎，支持 Apple Metal、CUDA、Vulkan 与纯 CPU 边缘部署"
+    },
+    {
+      "id": "langfuse",
+      "tool": "Langfuse",
+      "origin": "official",
+      "type": "infra",
+      "domains": [
+        "agent-ops"
+      ],
+      "summary": "开源 LLM 工程可观测性平台，提供嵌套 Trace 追踪、Token 成本统计、Prompt 版本管理与在线评估"
+    },
+    {
+      "id": "dbt-charts",
+      "tool": "dbt-charts",
+      "origin": "official",
+      "type": "workflow",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "dbt 官方推出的声明式 YAML 数据看板规范，让 AI Agent 可直接用版本化 YAML + SQL 构建可审查图表"
+    },
+    {
+      "id": "duckdb",
+      "tool": "DuckDB",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "进程内高性能列式分析型数据库，无需建库即可直接用 SQL 秒级查询 GB 级 Parquet/CSV/JSON/远程 S3"
+    },
+    {
+      "id": "polars",
+      "tool": "Polars",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "Rust 编写的多线程列式 DataFrame 引擎，支持惰性查询优化（LazyFrame）与流式处理超内存大表"
+    },
+    {
+      "id": "docling",
+      "tool": "Docling",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON"
+    },
+    {
+      "id": "markitdown",
+      "tool": "MarkItDown",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "微软开源的轻量文档转 Markdown 工具，一键将 Office（Word/Excel/PPT）、PDF、HTML、音频转为 LLM 友好文本"
+    },
+    {
+      "id": "typst",
+      "tool": "Typst",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "web-av"
+      ],
+      "summary": "Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书"
+    },
+    {
+      "id": "pymupdf",
+      "tool": "PyMuPDF (fitz)",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "data-docs"
+      ],
+      "summary": "基于 C 库 MuPDF 的极速 Python PDF 读写、页面渲染转图、表单操作与区域文字坐标提取工具"
+    },
+    {
+      "id": "qdrant",
+      "tool": "Qdrant",
+      "origin": "official",
+      "type": "infra",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "纯 Rust 编写的生产级向量数据库，原生支持稠密+稀疏混合检索（BM25+Vector）、载荷过滤与量化加速"
+    },
+    {
+      "id": "lancedb",
+      "tool": "LanceDB",
+      "origin": "official",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "基于 Lance 列式格式的嵌入式/无服务器多模态向量数据库，无需独立运维服务即可持久化存储向量与原始媒体"
+    },
+    {
+      "id": "pandoc",
+      "tool": "Pandoc",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra"
+      ],
+      "summary": "文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转"
+    },
+    {
+      "id": "playwright",
+      "tool": "Playwright",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av"
+      ],
+      "summary": "微软官方跨浏览器自动化与 E2E 测试框架（Chromium/Firefox/WebKit），支持自动等待、网络拦截与追踪录像"
+    },
+    {
+      "id": "firecrawl",
+      "tool": "Firecrawl",
+      "origin": "official",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON"
+    },
+    {
+      "id": "e2b",
+      "tool": "E2B Code Interpreter Sandbox",
+      "origin": "official",
+      "type": "infra",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "基于 Firecracker MicroVM 的毫秒级隔离云沙箱，安全执行 AI Agent 生成的不可信代码与终端命令"
+    },
+    {
+      "id": "uv",
+      "tool": "uv",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "Rust 编写的极速 Python 包管理、虚拟环境与多版本解释器管理器（比 pip/poetry 快 10–100 倍）"
+    },
+    {
+      "id": "ruff",
+      "tool": "Ruff",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra"
+      ],
+      "summary": "Rust 编写的超高速 Python Linter 与代码格式化工具，单一二进制替代 Flake8、isort、Black 与 pyupgrad"
+    },
+    {
+      "id": "bun",
+      "tool": "Bun",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av"
+      ],
+      "summary": "一体化高速 JavaScript/TypeScript 运行时、包管理器、打包器与测试框架，原生直跑 .ts/.tsx"
+    },
+    {
+      "id": "biome",
+      "tool": "Biome",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av"
+      ],
+      "summary": "Rust 编写的前端一体化 Linter 与格式化器（JS/TS/JSX/JSON/CSS），零配置冲突替代 ESLint + Prettier"
+    },
+    {
+      "id": "ripgrep",
+      "tool": "ripgrep (rg)",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "data-docs"
+      ],
+      "summary": "Rust 编写的超高速递归代码搜索工具，自动尊重 .gitignore 并跳过二进制文件（Coding Agent 搜索标配）"
+    },
+    {
+      "id": "ast-grep",
+      "tool": "ast-grep (sg)",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "基于 Tree-sitter 语法树的结构化代码搜索与安全批量重构工具，按 AST 节点精准匹配而非脆弱文本正则"
+    },
+    {
+      "id": "fd",
+      "tool": "fd",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra"
+      ],
+      "summary": "Rust 编写的现代快速文件查找工具，默认忽略 .gitignore 与隐藏目录，语法直观简洁"
+    },
+    {
+      "id": "jq",
+      "tool": "jq",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "data-docs"
+      ],
+      "summary": "轻量级命令行 JSON 查询、切片、过滤与结构重组处理器（Shell 与 API 调试必备）"
+    },
+    {
+      "id": "hyperfine",
+      "tool": "hyperfine",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra"
+      ],
+      "summary": "命令行统计学基准测试工具，自动热身、消除异常值并对比多个命令或优化前后的真实耗时差异"
+    },
+    {
+      "id": "gh-cli",
+      "tool": "GitHub CLI (gh)",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "GitHub 官方命令行工具，支持免手拼认证头直接操作仓库、PR、Issue、Actions 工作流与 REST/GraphQL API"
+    },
+    {
+      "id": "moli",
+      "tool": "Moli",
+      "origin": "community",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "专为 AI Agent 打造的纯 Rust 轻量高速高兼容性无头浏览器引擎"
+    },
+    {
+      "id": "solidcraft",
+      "tool": "SolidCraft",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "纯 Rust 编写的开源参数化 3D CAD 应用与内核（支持桌面、Web 与 Agent 驱动实体建模）"
+    },
+    {
+      "id": "rea-video",
+      "tool": "rea-video",
+      "origin": "community",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "逐镜头逆向拆解任意实拍/AI/代码视频并输出开放 VIDEO.md 复刻蓝图的 Agent 技能"
+    },
+    {
+      "id": "trail-code",
+      "tool": "Trail-Code",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "summary": "面向团队所有 Coding Agent（Claude Code/Cursor/Codex）的共享持久化工程记忆 MCP"
+    },
+    {
+      "id": "bla",
+      "tool": "BLA (Blue Defense MCP)",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "面向 JS/TS、Electron、WASM、Python 与原生二进制的开源蓝队防护 MCP Server 与 CLI"
+    },
+    {
+      "id": "blender-skills",
+      "tool": "blender-skills (94 Specialists)",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "覆盖从白模搭建到引擎导出的 94 个 Blender 专家级 Agent Skill 与 MCP 生产管线"
+    },
+    {
+      "id": "fast-anything",
+      "tool": "fast-anything",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "自动定位并优化慢命令/热点代码的 Rust 性能分析与隔离验证 MCP（“修掉最慢的那 5%”）"
+    },
+    {
+      "id": "opengame",
+      "tool": "OpenGame",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "面向 Unity 与 Unreal 的 AI 游戏开发编排 Agent 与 MCP 套件（兼容 20+ Coding Agent）"
+    },
+    {
+      "id": "openchatcut",
+      "tool": "OpenChatCut",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "开源本地优先的对话式多轨 AI 视频剪辑器（专业时间轴 + Agent 驱动剪辑工作流）"
+    },
+    {
+      "id": "qwen-audio-agent",
+      "tool": "qwen-audio-agent",
+      "origin": "community",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "面向 Coding/AI Agent 的实时语音运行时，让 Agent 在后台干活的同时保持自然语音在线交互"
+    },
+    {
+      "id": "aoci-code",
+      "tool": "aoci-code",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "summary": "可随 Git 版本演进的代码库与数据库 Schema 持久地图 MCP，降低大型仓库上下文检索成本"
+    },
+    {
+      "id": "motion-skills",
+      "tool": "motion-skills (56 Skills)",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "56 个开源动态图形、交互动效与视觉编排 Agent Skills 集合"
+    },
+    {
+      "id": "zword",
+      "tool": "zword",
+      "origin": "community",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "专为 AI Agent 打造的纯 Rust 二进制逆向反编译引擎，秒级反编译且所有结论锚定原始字节"
+    },
+    {
+      "id": "agent-memory",
+      "tool": "agent-memory",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs"
+      ],
+      "summary": "以纯 Markdown 为单一事实来源的本地持久化 Agent 长期记忆运行时与 MCP Server"
+    },
+    {
+      "id": "explainer-video",
+      "tool": "explainer-video",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "用纯 Three.js 与 Canvas 代码复现 100+ 爆款科普频道（Vox/Kurzgesagt/3Blue1Brown）视觉风格"
+    },
+    {
+      "id": "dsh-blender-plugin",
+      "tool": "dsh-blender-plugin",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "DeepSeek Harness × Blender 直连插件（15 个工具，支持视口捕获、无头 Worker 与事务回滚）"
+    },
+    {
+      "id": "fastsh",
+      "tool": "fastsh",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "单文件纯 Rust Windows 10/11 原生命令执行器、智能网页提纯器与 MCP Server"
+    },
+    {
+      "id": "captae",
+      "tool": "Captae",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "跨平台本地媒体下载与素材库管理桌面端（Rust/Tauri），内置浏览器扩展与 AI 助手 MCP Server"
+    },
+    {
+      "id": "navop",
+      "tool": "Navop",
+      "origin": "community",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "基于 Rust + GPUI 构建的原生极速数据库、服务器与 AI 一体化桌面工作台（零 Electron 负担）"
+    },
+    {
+      "id": "gufo",
+      "tool": "Gufo",
+      "origin": "community",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "面向 AMD Strix Halo 统一内存平台的开源单二进制全模态引擎（文本/向量/语音/图像/视频）"
+    },
+    {
+      "id": "rust-blender-mcp",
+      "tool": "rust-blender-mcp",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "纯 Rust 重写的高性能 Blender MCP 桥接服务器，工具调用延迟降低 ~20 倍"
+    },
+    {
+      "id": "weavon",
+      "tool": "Weavon",
+      "origin": "community",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra"
+      ],
+      "summary": "安全 Rust 编写的 Pandoc 3.14 无缝替代品（支持 56 种输入、83 种输出格式、Lua 5.4 与引文）"
+    },
+    {
+      "id": "safe-anything",
+      "tool": "safe-anything",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "面向代码仓库与 AI Agent 技能/配置的安全审计 MCP（在上线前主动揪出注入与越权漏洞）"
+    },
+    {
+      "id": "crucible",
+      "tool": "Crucible",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "专为 AI Agent 编程驱动而设计的现代 3D 引擎（支持高斯泼溅与脚本化实时场景构建）"
+    },
+    {
+      "id": "tiny-voca",
+      "tool": "tiny-voca",
+      "origin": "community",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "仅 4.5M 参数、从零训练的超轻量 ONNX 双音色英语神经语音合成模型"
+    },
+    {
+      "id": "baku",
+      "tool": "Baku",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "Agent 优先的无头 Blender 常驻守护进程（CLI + MCP + JS 版 bpy API，消除每次冷启动开销）"
+    },
+    {
+      "id": "lumreels",
+      "tool": "LumReels",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "160+ 风格文本转 9:16 竖屏短视频 MCP（AI 为每镜编写 HTML/SVG/WebGL 并配乐配音渲染 MP4）"
+    },
+    {
+      "id": "sophon-realtime",
+      "tool": "sophon-realtime",
+      "origin": "community",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "开源全双工语音大模型（听懂语气并以对应语气回应），支持单卡 vLLM-Omni 或 Mac MLX 离线零样本克隆"
+    },
+    {
+      "id": "strands-box",
+      "tool": "Strands Box",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "轻量级 AI Agent 执行沙箱，细粒度限制 Agent 可执行的命令、文件读写路径与外网访问白名单"
+    },
+    {
+      "id": "agent-sim",
+      "tool": "agent-sim",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "在无 GPU 的 Linux VM 上为 AI Agent 提供 macOS 与 iOS 模拟器环境的 MCP 工具链"
+    },
+    {
+      "id": "skillcorpus",
+      "tool": "SkillCorpus",
+      "origin": "community",
+      "type": "workflow",
+      "domains": [
+        "agent-ops",
+        "data-docs"
+      ],
+      "summary": "将分散的 SKILL.md 文件整理为可检索、可评测语料库的开源 Agent Skill 检索与评测基础设施"
+    },
+    {
+      "id": "pdfctx",
+      "tool": "pdfctx",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "面向 AI Agent 的高精度文档检索 MCP（支持 PDF/Word/PPT/HTML，低成本复现高分财报问答精度）"
+    },
+    {
+      "id": "ratchet",
+      "tool": "Ratchet",
+      "origin": "community",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "纯 Rust 编写的 Skill 与 Agent 规则类型检查器，把 CLAUDE.md / AGENTS.md / SKILL.md 护栏转为"
+    },
+    {
+      "id": "kern",
+      "tool": "Kern",
+      "origin": "community",
+      "type": "infra",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "无 Root 权限、无常驻守护进程的容器、AI Agent 沙箱与隔离浏览器运行时"
+    },
+    {
+      "id": "betterwright",
+      "tool": "BetterWright",
+      "origin": "community",
+      "type": "workflow",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "带网络策略白名单与加密状态持久化的 AI Agent 专用受控 Playwright 浏览器"
+    },
+    {
+      "id": "mesh-repair-mcp",
+      "tool": "mesh-repair-mcp",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "本地 3D 网格修复 MCP Server，支持检测并修复 Blender/STL/OBJ 非流形边、孔洞与法线翻转并预览"
+    },
+    {
+      "id": "splat-walkthrough",
+      "tool": "splat-walkthrough",
+      "origin": "community",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "将 3D Gaussian Splatting 场景编导为完全可控运镜视频的 Coding Agent Skill（对接 Remotion）"
     }
   ]
 }

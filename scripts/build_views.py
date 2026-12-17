@@ -22,6 +22,7 @@ SKILL_REGISTRY_DIR = SKILL_DIR / "references" / "registry"
 SKILL_DOMAINS_DIR = SKILL_REGISTRY_DIR / "domains"
 DOCS_DIR = ROOT / "docs"
 PENDING_DIR = ROOT / "pending"
+EVALS_DIR = ROOT / "evals"
 
 REQUIRED_TOOL_FIELDS = [
     "id", "origin", "task", "tool", "type", "domains",
@@ -37,6 +38,8 @@ DOMAIN_EMOJI = {
     "web-av": "🎬",
     "3d-game": "🧊",
     "agent-ops": "⚙️",
+    "data-docs": "📊",
+    "dev-infra": "🛠️",
 }
 
 
@@ -121,6 +124,13 @@ def render_readme_catalog(
     lang: str = "en",
 ) -> str:
     blocks: list[str] = []
+    zh_scopes = {
+        "web-av": "覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视化、代码驱动视频渲染、语音合成/对齐转写与音视频流水线。",
+        "3d-game": "覆盖浏览器实时 3D 场景、参数化 CAD/CSG、3D 高斯泼溅、无头 Blender 管线与游戏引擎自动化构建打包。",
+        "agent-ops": "覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观测性、高性能异步 API 网关、分布式任务队列与本地/GPU 模型推理。",
+        "data-docs": "覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析、BM25+向量混合检索、科学计算与可编程出版级排版。",
+        "dev-infra": "覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码搜索与 AST 语法树重构、现代运行时与性能安全审计。",
+    }
     for meta in domains_meta:
         did = meta["id"]
         emoji = DOMAIN_EMOJI.get(did, "📦")
@@ -135,15 +145,7 @@ def render_readme_catalog(
             f"{'🏛️ Official ' + str(len(official_tools)) + ' / 🌱 Community ' + str(len(community_tools)) if lang == 'en' else '🏛️ 官方 ' + str(len(official_tools)) + ' / 🌱 社区 ' + str(len(community_tools))})"
         )
         blocks.append("")
-        if lang == "en":
-            blocks.append(f"_{scope}_")
-        else:
-            zh_scopes = {
-                "web-av": "覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视化、代码驱动视频渲染、语音合成/对齐转写与音视频流水线。",
-                "3d-game": "覆盖浏览器实时 3D 场景、空间三维图层、无头 3D 建模离线渲染与游戏引擎自动化构建打包。",
-                "agent-ops": "覆盖自主编码与多步 Agent 编排、上下文可观测性、高性能异步 API 网关、分布式任务队列与向量化科学计算底座。",
-            }
-            blocks.append(f"_{zh_scopes.get(did, scope)}_")
+        blocks.append(f"_{scope}_" if lang == "en" else f"_{zh_scopes.get(did, scope)}_")
         blocks.append("")
 
         if official_tools:
@@ -186,6 +188,7 @@ def build_all() -> dict[str, Any]:
     playbooks_doc = load_json(MAINTAINER_REGISTRY_DIR / "routing_playbooks.json", default={"intent_playbooks": [], "decision_trees": []})
     pending_raw = load_json(PENDING_DIR / "candidates.json", default={"candidates": []})
     pending_candidates = pending_raw.get("candidates", []) if isinstance(pending_raw, dict) else []
+    eval_report = load_json(EVALS_DIR / "latest_report.json", default=None)
 
     valid_domains = {d["id"] for d in domains_meta}
     validate_tools(tools, valid_domains)
@@ -242,7 +245,7 @@ def build_all() -> dict[str, Any]:
     index_payload = {
         "name": "agent-magicbox",
         "repo": "Indomi/awesome-agent-magicbox",
-        "schema_version": "1.4.0",
+        "schema_version": "1.5.0",
         "last_updated": now_iso,
         "total_tools": len(tools),
         "official_tools": official_total,
@@ -266,7 +269,11 @@ def build_all() -> dict[str, Any]:
         "index": index_payload,
         "tools": tools,
         "pending_count": len(pending_candidates),
-        "pending_candidates": pending_candidates[:50],
+        "pending_candidates": pending_candidates[:60],
+        "eval_summary": (
+            {"passed": eval_report["passed"], "total": eval_report["total"], "pass_rate": eval_report["pass_rate"]}
+            if eval_report else None
+        ),
         "skill_md": skill_md_text,
     }
     save_json(DOCS_DIR / "data.json", web_payload)
@@ -294,5 +301,5 @@ if __name__ == "__main__":
     print(
         f"[build_views] OK: {summary['total_tools']} tools "
         f"(official={summary['official_tools']}, community={summary['community_tools']}, "
-        f"multi-domain={summary['multi_domain_tools']}) synced at {summary['last_updated']}"
+        f"multi-domain={summary['multi_domain_tools']}) across {len(summary['domains'])} domains synced at {summary['last_updated']}"
     )

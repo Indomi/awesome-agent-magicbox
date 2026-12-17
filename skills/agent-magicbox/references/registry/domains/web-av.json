@@ -3,10 +3,10 @@
   "name": "Web, Motion & Audio/Video",
   "zh_name": "Web 交互、动效与音视频",
   "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
-  "last_updated": "2026-12-17T05:05:59Z",
-  "tool_count": 14,
-  "official_count": 9,
-  "community_count": 5,
+  "last_updated": "2026-12-17T05:22:36Z",
+  "tool_count": 46,
+  "official_count": 29,
+  "community_count": 17,
   "tools": [
     {
       "id": "react-ts",
@@ -354,6 +354,832 @@
       "avoid_fallback": "不要在仅需轻量本地语音推理的客户端环境强装数 GB 的 PyTorch + CUDA 工具链。",
       "invoke_hint": "curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh",
       "source_url": "https://github.com/nyosegawa/speech.cpp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "nextjs",
+      "origin": "official",
+      "maintainer": "Vercel",
+      "task": "构建支持服务端渲染（SSR）、静态生成、API 路由与 SEO 优化的全栈 React Web 应用",
+      "tool": "Next.js",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "react",
+        "ssr",
+        "rsc",
+        "fullstack",
+        "web",
+        "seo"
+      ],
+      "when_to_use": "需要首屏 SEO、服务端数据预取、全栈路由或生产级 React Web 交付时使用。",
+      "avoid_fallback": "不要用纯客户端 SPA 硬做强 SEO 内容站，也不要手写脆弱的自定义 Express+React SSR 胶水。",
+      "invoke_hint": "npx create-next-app@latest",
+      "source_url": "https://github.com/vercel/next.js",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tailwindcss",
+      "origin": "official",
+      "maintainer": "Tailwind Labs",
+      "task": "原子化实用优先 CSS 框架，支持零运行时构建、响应式断点与一致的设计令牌系统",
+      "tool": "Tailwind CSS",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "tags": [
+        "css",
+        "styling",
+        "design-system",
+        "responsive",
+        "ui"
+      ],
+      "when_to_use": "需要快速构建高颜值、深浅色切换、响应式布局且避免样式命名冲突的前端界面时使用。",
+      "avoid_fallback": "不要在大项目中堆砌数千行全局覆盖的 !important 样式表或分散的内联 style 对象。",
+      "invoke_hint": "npm install tailwindcss @tailwindcss/vite",
+      "source_url": "https://github.com/tailwindlabs/tailwindcss",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "shadcn-ui",
+      "origin": "official",
+      "maintainer": "shadcn / Vercel",
+      "task": "可源码拷贝的无障碍 React + Tailwind 组件体系（基于 Radix UI 原语，完全可控无黑盒锁定）",
+      "tool": "shadcn/ui",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "tags": [
+        "ui",
+        "components",
+        "radix",
+        "accessibility",
+        "react",
+        "tailwind"
+      ],
+      "when_to_use": "需要下拉菜单、模态框、命令面板、数据表格等高无障碍标准（ARIA/键盘导航）的企业级 UI 组件时使用。",
+      "avoid_fallback": "不要手写裸 div 弹窗与下拉框导致焦点陷阱缺失、键盘不可操作与 z-index 错乱。",
+      "invoke_hint": "npx shadcn@latest init && npx shadcn@latest add dialog table",
+      "source_url": "https://github.com/shadcn-ui/ui",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "motion",
+      "origin": "official",
+      "maintainer": "Motion Division",
+      "task": "声明式弹簧物理动画、布局重排过渡（Layout Animation）与手势交互库（React & Vanilla JS）",
+      "tool": "Motion (Framer Motion)",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "tags": [
+        "animation",
+        "react",
+        "spring",
+        "layout",
+        "gestures",
+        "ui"
+      ],
+      "when_to_use": "需要在 React 状态切换、列表增删重排、抽屉拖拽或共享元素过渡中呈现自然物理阻尼动效时使用。",
+      "avoid_fallback": "不要用生硬的 CSS transition: all 硬凑列表重排与手势跟手动画。",
+      "invoke_hint": "npm install motion",
+      "source_url": "https://github.com/motiondivision/motion",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pixijs",
+      "origin": "official",
+      "maintainer": "PixiJS",
+      "task": "基于 WebGL/WebGPU 的超高速 2D 渲染引擎，支持数万级精灵、粒子、滤镜与交互画布",
+      "tool": "PixiJS",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "tags": [
+        "2d",
+        "webgl",
+        "webgpu",
+        "canvas",
+        "sprites",
+        "game"
+      ],
+      "when_to_use": "需要渲染海量 2D 节点、互动白板、粒子特效或 60fps 浏览器 2D 游戏画布时使用。",
+      "avoid_fallback": "不要在高频重绘数千个动态图形时硬扛普通 DOM/SVG 或未批处理的 Canvas 2D API。",
+      "invoke_hint": "npm install pixi.js",
+      "source_url": "https://github.com/pixijs/pixijs",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "echarts",
+      "origin": "official",
+      "maintainer": "Apache Software Foundation",
+      "task": "企业级开源数据可视化图表库，内置数十种统计图表、大屏地图、大数据采样与交互联动",
+      "tool": "Apache ECharts",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs"
+      ],
+      "tags": [
+        "charts",
+        "data-viz",
+        "dashboard",
+        "canvas",
+        "svg",
+        "bi"
+      ],
+      "when_to_use": "需要快速交付折线/柱状/K线/桑基/关系图、大屏联动刷选或十万点级 Canvas 统计图表时使用。",
+      "avoid_fallback": "不要为了常见统计图表从零手算 SVG 坐标轴、刻度格式化与 Tooltip 碰撞避让。",
+      "invoke_hint": "npm install echarts",
+      "source_url": "https://github.com/apache/echarts",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "d3",
+      "origin": "official",
+      "maintainer": "Observable / Mike Bostock",
+      "task": "数据驱动文档与底层可视化原语库（比例尺、力导向图、地理投影、树图与定制信息图）",
+      "tool": "D3.js",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs"
+      ],
+      "tags": [
+        "data-viz",
+        "svg",
+        "scales",
+        "force-graph",
+        "geo",
+        "custom-viz"
+      ],
+      "when_to_use": "需要构建非标定制信息图、复杂力导向网络、层次打包图或精确地理投影算法时使用。",
+      "avoid_fallback": "不要在非标拓扑/信息图上硬改现成图表库配置项，也不要手写不稳定的弹簧斥力物理循环。",
+      "invoke_hint": "npm install d3",
+      "source_url": "https://github.com/d3/d3",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mermaid",
+      "origin": "official",
+      "maintainer": "Mermaid.js",
+      "task": "基于文本声明的流程图、时序图、ER 图、状态机与架构图渲染引擎（原生兼容 Markdown）",
+      "tool": "Mermaid",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs"
+      ],
+      "tags": [
+        "diagram",
+        "flowchart",
+        "sequence",
+        "erd",
+        "architecture",
+        "markdown"
+      ],
+      "when_to_use": "需要让 Agent 用版本可控的纯文本声明自动生成清晰架构图、时序图或数据库 ER 图时使用。",
+      "avoid_fallback": "不要手画易错位的 ASCII 字符框线图，也不要手动硬算绝对坐标拼装连线 SVG。",
+      "invoke_hint": "npm install mermaid  # or npx @mermaid-js/mermaid-cli -i in.mmd -o out.svg",
+      "source_url": "https://github.com/mermaid-js/mermaid",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "livekit-agents",
+      "origin": "official",
+      "maintainer": "LiveKit",
+      "task": "基于 WebRTC 的生产级实时音视频多模态 AI Agent 框架（低延迟打断、VAD、房间调度）",
+      "tool": "LiveKit Agents",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "webrtc",
+        "voice-agent",
+        "realtime",
+        "multimodal",
+        "streaming",
+        "audio"
+      ],
+      "when_to_use": "需要构建电话级低延迟实时语音/视频通话 Agent、支持说话人打断与回声消除时使用。",
+      "avoid_fallback": "不要用普通 HTTP 轮询或无抖动缓冲的裸 WebSocket 传原始 PCM 硬凑实时双向语音通话。",
+      "invoke_hint": "pip install 'livekit-agents[openai,silero]'",
+      "source_url": "https://github.com/livekit/agents",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "yt-dlp",
+      "origin": "official",
+      "maintainer": "yt-dlp Maintainers",
+      "task": "支持上千个音视频站点的命令行媒体、字幕与元数据提取工具（FFmpeg 流水线前置标配）",
+      "tool": "yt-dlp",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "video",
+        "audio",
+        "download",
+        "subtitles",
+        "media",
+        "cli"
+      ],
+      "when_to_use": "需要拉取公开视频/播客音轨、字幕文件或流媒体元信息供后续 WhisperX/FFmpeg 分析处理时使用。",
+      "avoid_fallback": "不要手写脆弱的页面 HTML 正则去扒 HLS/DASH 视频分片直链。",
+      "invoke_hint": "yt-dlp -f 'bv*+ba/b' --write-auto-subs --sub-lang en,zh <URL>",
+      "source_url": "https://github.com/yt-dlp/yt-dlp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "imagemagick",
+      "origin": "official",
+      "maintainer": "ImageMagick Studio",
+      "task": "命令行全能图像批处理引擎，支持 200+ 格式互转、拼图、水印、色彩空间转换与 GIF/WebP 优化",
+      "tool": "ImageMagick",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "image",
+        "cli",
+        "convert",
+        "resize",
+        "compositing",
+        "spritesheet"
+      ],
+      "when_to_use": "需要在脚本或 CI 中批量转格式、裁切拼图、生成雪碧图或处理 CMYK/TIFF/ICO 等专业图像格式时使用。",
+      "avoid_fallback": "不要在 Shell 流水线里仅为缩放/转格式就启动整套浏览器截图或重型 GUI 图像软件。",
+      "invoke_hint": "magick input.png -resize 1200x -strip -quality 85 output.webp",
+      "source_url": "https://github.com/ImageMagick/ImageMagick",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sharp",
+      "origin": "official",
+      "maintainer": "Lovell Fuller / libvips",
+      "task": "基于 libvips 的 Node.js 高性能流式图像处理库，比传统方案快 4-5 倍且内存占用极低",
+      "tool": "Sharp (libvips)",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "image",
+        "nodejs",
+        "libvips",
+        "webp",
+        "avif",
+        "performance"
+      ],
+      "when_to_use": "需要在 Node.js/TypeScript 后端或构建管线中高速批量压缩、生成多分辨率缩略图与 AVIF/WebP 时使用。",
+      "avoid_fallback": "不要在 Node.js 服务端用纯 JS 像素解码库或浏览器 Canvas 模拟来处理高并发图片缩放。",
+      "invoke_hint": "npm install sharp",
+      "source_url": "https://github.com/lovell/sharp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "babylonjs",
+      "origin": "official",
+      "maintainer": "Microsoft / Babylon.js",
+      "task": "微软主导的企业级 WebGL/WebGPU 3D 引擎，开箱集成物理引擎、WebXR、碰撞检测与场景检查器",
+      "tool": "Babylon.js",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "webgl",
+        "webgpu",
+        "3d",
+        "pbr",
+        "physics",
+        "xr",
+        "game"
+      ],
+      "when_to_use": "需要开箱即用的 Web 3D 游戏框架、数字孪生工厂、WebXR 体验或完备内置物理/碰撞系统时使用。",
+      "avoid_fallback": "不要在需要完整碰撞/物理/XR 管线的 Web 3D 工程里从零拼接十几个互不兼容的小插件。",
+      "invoke_hint": "npm install @babylonjs/core @babylonjs/loaders",
+      "source_url": "https://github.com/BabylonJS/Babylon.js",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "cesiumjs",
+      "origin": "official",
+      "maintainer": "CesiumGS",
+      "task": "行星级真实椭球体 3D 地球引擎，原生支持 3D Tiles 倾斜摄影、地形高程、卫星轨道与航空时空可视化",
+      "tool": "CesiumJS",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "gis",
+        "3d-tiles",
+        "globe",
+        "geospatial",
+        "satellite",
+        "terrain",
+        "webgl"
+      ],
+      "when_to_use": "需要真实三维地球曲率、倾斜摄影白模（3D Tiles）、卫星/无人机三维航迹或全球地形高程分析时使用。",
+      "avoid_fallback": "不要用平面墨卡托 2D 地图强行模拟跨极地卫星轨道或加载百 GB 级三维倾斜摄影模型。",
+      "invoke_hint": "npm install cesium",
+      "source_url": "https://github.com/CesiumGS/cesium",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gltf-transform",
+      "origin": "official",
+      "maintainer": "Don McCurdy / Khronos Ecosystem",
+      "task": "glTF/GLB 资产压缩、Draco/Meshopt 几何瘦身、KTX2/WebP 贴图压制与节点校验工具链",
+      "tool": "glTF-Transform",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "gltf",
+        "glb",
+        "draco",
+        "ktx2",
+        "meshopt",
+        "optimization",
+        "cli"
+      ],
+      "when_to_use": "需要将几十 MB 的原始 3D 模型压缩至 Web/移动端秒开体积（<2 MB）或批量清理冗余贴图与节点时使用。",
+      "avoid_fallback": "不要把未经几何压缩与贴图降采样的原始导出 GLB 直接塞进网页导致首屏白屏和移动端显存崩溃。",
+      "invoke_hint": "npx @gltf-transform/cli optimize input.glb output.glb --compress meshopt --texture-compress webp",
+      "source_url": "https://github.com/donmccurdy/glTF-Transform",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mcp-sdk-ts",
+      "origin": "official",
+      "maintainer": "Model Context Protocol",
+      "task": "官方 Model Context Protocol TypeScript SDK，支持 stdio 与 Streamable HTTP 传输构建标准 MCP 服务",
+      "tool": "MCP TypeScript SDK",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "web-av"
+      ],
+      "tags": [
+        "mcp",
+        "typescript",
+        "nodejs",
+        "tools",
+        "protocol",
+        "sdk"
+      ],
+      "when_to_use": "需要在 Node.js/TypeScript 生态构建跨 IDE/Agent 复用的标准 MCP 工具服务器或客户端宿主时使用。",
+      "avoid_fallback": "不要用裸 Express 路由拼装未经 Schema 校验的自定义工具调用端点替代标准 MCP 协议。",
+      "invoke_hint": "npm install @modelcontextprotocol/sdk zod",
+      "source_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "typst",
+      "origin": "official",
+      "maintainer": "Typst GmbH",
+      "task": "Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书",
+      "tool": "Typst",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "web-av"
+      ],
+      "tags": [
+        "pdf",
+        "typesetting",
+        "latex-alternative",
+        "rust",
+        "academic",
+        "reports"
+      ],
+      "when_to_use": "需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。",
+      "avoid_fallback": "不要在无复杂宏包历史包袱的新报告里硬写动辄数千行脆弱的 LaTeX 报错样板或低质 HTML 打印截图。",
+      "invoke_hint": "typst compile report.typ report.pdf",
+      "source_url": "https://github.com/typst/typst",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "playwright",
+      "origin": "official",
+      "maintainer": "Microsoft",
+      "task": "微软官方跨浏览器自动化与 E2E 测试框架（Chromium/Firefox/WebKit），支持自动等待、网络拦截与追踪录像",
+      "tool": "Playwright",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av"
+      ],
+      "tags": [
+        "browser",
+        "automation",
+        "testing",
+        "e2e",
+        "headless",
+        "mcp",
+        "scraping"
+      ],
+      "when_to_use": "需要驱动真实渲染引擎执行复杂前端交互测试、动态页面截图验收、登录态自动化或网络 Mock 时使用。",
+      "avoid_fallback": "不要用脆弱的 sleep(5) 硬编码 Selenium 旧脚本，也不要用 curl 尝试抓取重度 JS 渲染的单页应用。",
+      "invoke_hint": "npx playwright install chromium && npx playwright test",
+      "source_url": "https://github.com/microsoft/playwright",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "bun",
+      "origin": "official",
+      "maintainer": "Oven",
+      "task": "一体化高速 JavaScript/TypeScript 运行时、包管理器、打包器与测试框架，原生直跑 .ts/.tsx",
+      "tool": "Bun",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av"
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "runtime",
+        "bundler",
+        "test-runner",
+        "fast"
+      ],
+      "when_to_use": "需要极速安装前端依赖、零配置直接运行 TypeScript 工具脚本或毫秒级执行单测时使用。",
+      "avoid_fallback": "不要为了运行一个轻量 TypeScript 脚本专门配置繁琐的 ts-node + webpack + jest 复杂编译链。",
+      "invoke_hint": "bun install && bun test && bun run index.ts",
+      "source_url": "https://github.com/oven-sh/bun",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "biome",
+      "origin": "official",
+      "maintainer": "Biome",
+      "task": "Rust 编写的前端一体化 Linter 与格式化器（JS/TS/JSX/JSON/CSS），零配置冲突替代 ESLint + Prettier",
+      "tool": "Biome",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av"
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "linter",
+        "formatter",
+        "rust",
+        "json",
+        "css"
+      ],
+      "when_to_use": "需要在前端或全栈 TS 仓库中让 Agent 快速通过统一格式与静态规则校验时使用。",
+      "avoid_fallback": "不要在 Agent 自动修复阶段陷入 ESLint 与 Prettier 互相打架的死循环。",
+      "invoke_hint": "npx @biomejs/biome check --write .",
+      "source_url": "https://github.com/biomejs/biome",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rea-video",
+      "origin": "community",
+      "maintainer": "@JuneYaooo",
+      "task": "逐镜头逆向拆解任意实拍/AI/代码视频并输出开放 VIDEO.md 复刻蓝图的 Agent 技能",
+      "tool": "rea-video",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-video",
+        "aigc-detection",
+        "claude-code",
+        "codex",
+        "ffmpeg",
+        "prompt-engineering",
+        "remotion"
+      ],
+      "when_to_use": "需要分析爆款视频分镜节奏、转场技法并让 Coding Agent 按 VIDEO.md 复刻同款风格视频时使用。",
+      "avoid_fallback": "不要仅凭一段笼统文字描述让大模型盲猜参考视频的镜头时长、景别与剪辑节奏。",
+      "invoke_hint": "npx skills add JuneYaooo/rea-video  # outputs structured VIDEO.md shot breakdowns",
+      "source_url": "https://github.com/JuneYaooo/rea-video",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openchatcut",
+      "origin": "community",
+      "maintainer": "@0xsline",
+      "task": "开源本地优先的对话式多轨 AI 视频剪辑器（专业时间轴 + Agent 驱动剪辑工作流）",
+      "tool": "OpenChatCut",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "agentic-ai",
+        "ai-agent",
+        "ai-video-editor",
+        "capcut",
+        "chatcut",
+        "claude-code",
+        "codex"
+      ],
+      "when_to_use": "需要结合自然语言指令与可视化多轨时间轴在本地精细微调剪辑、音轨与字幕时使用。",
+      "avoid_fallback": "不要用纯黑盒云端剪辑或反复重跑全量 FFmpeg 命令来做需要人机协同微调的多轨剪辑。",
+      "invoke_hint": "git clone https://github.com/0xsline/OpenChatCut  # local-first conversational video editor",
+      "source_url": "https://github.com/0xsline/OpenChatCut",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "qwen-audio-agent",
+      "origin": "community",
+      "maintainer": "@QwenAudio",
+      "task": "面向 Coding/AI Agent 的实时语音运行时，让 Agent 在后台干活的同时保持自然语音在线交互",
+      "tool": "qwen-audio-agent",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "acp",
+        "agent",
+        "agentic-ai",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "opencode"
+      ],
+      "when_to_use": "需要给 Claude Code/Codex/OpenCode 等终端 Agent 装上低延迟实时语音对话伴侣层时使用。",
+      "avoid_fallback": "不要用串行“说完→等整段转写→等任务跑完→再整段朗读”的卡顿模式做实时语音协作。",
+      "invoke_hint": "git clone https://github.com/QwenAudio/qwen-audio-agent  # realtime voice runtime for agents",
+      "source_url": "https://github.com/QwenAudio/qwen-audio-agent",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "motion-skills",
+      "origin": "community",
+      "maintainer": "@iart-ai",
+      "task": "56 个开源动态图形、交互动效与视觉编排 Agent Skills 集合",
+      "tool": "motion-skills (56 Skills)",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-animation",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "data-visualization"
+      ],
+      "when_to_use": "需要让 Agent 产出具设计感的缓动曲线、品牌动效、交互过渡与动态图形而非生硬默认动画时使用。",
+      "avoid_fallback": "不要让大模型仅用线性 linear 缓动和千篇一律的 fadeIn 硬凑产品级动态视觉。",
+      "invoke_hint": "npx skills add iart-ai/motion-skills  # 56 motion graphics agent skills",
+      "source_url": "https://github.com/iart-ai/motion-skills",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "explainer-video",
+      "origin": "community",
+      "maintainer": "@doorlessai",
+      "task": "用纯 Three.js 与 Canvas 代码复现 100+ 爆款科普频道（Vox/Kurzgesagt/3Blue1Brown）视觉风格",
+      "tool": "explainer-video",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization"
+      ],
+      "when_to_use": "需要制作高信息密度科普讲解动画、数学可视化或杂志级信息图视频时使用。",
+      "avoid_fallback": "不要用呆板的 PPT 翻页录屏来制作需要空间隐喻与流畅镜头推拉的科普讲解视频。",
+      "invoke_hint": "npx skills add doorlessai/explainer-video  # 100+ explainer channel styles",
+      "source_url": "https://github.com/doorlessai/explainer-video",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "captae",
+      "origin": "community",
+      "maintainer": "@sol1560",
+      "task": "跨平台本地媒体下载与素材库管理桌面端（Rust/Tauri），内置浏览器扩展与 AI 助手 MCP Server",
+      "tool": "Captae",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "yt-dlp"
+      ],
+      "when_to_use": "需要把网页音视频素材自动归档到本地媒体库并让 AI Agent 直接按 MCP 检索调用素材时使用。",
+      "avoid_fallback": "不要把散落在下载文件夹里的几十个无命名临时视频文件靠人工逐个找给 Agent 处理。",
+      "invoke_hint": "git clone https://github.com/sol1560/Captae  # local media library + MCP",
+      "source_url": "https://github.com/sol1560/Captae",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gufo",
+      "origin": "community",
+      "maintainer": "@gufo-org",
+      "task": "面向 AMD Strix Halo 统一内存平台的开源单二进制全模态引擎（文本/向量/语音/图像/视频）",
+      "tool": "Gufo",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "amd",
+        "asr",
+        "gfx1151",
+        "image-generation",
+        "llm",
+        "ryzen-ai",
+        "strix-halo",
+        "tts"
+      ],
+      "when_to_use": "在 AMD Ryzen AI / Strix Halo（gfx1151）大统一内存工作站上本地部署全模态模型与 OpenAI 兼容服务时使用。",
+      "avoid_fallback": "不要在 AMD 统一内存主机上徒劳强行适配仅支持 NVIDIA CUDA 的推理脚本。",
+      "invoke_hint": "git clone https://github.com/gufo-org/gufo  # AMD Strix Halo multimodal AI engine",
+      "source_url": "https://github.com/gufo-org/gufo",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "crucible",
+      "origin": "community",
+      "maintainer": "@codepawl",
+      "task": "专为 AI Agent 编程驱动而设计的现代 3D 引擎（支持高斯泼溅与脚本化实时场景构建）",
+      "tool": "Crucible",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-engine",
+        "agentic-ai",
+        "ai-agents",
+        "blender",
+        "claude-code",
+        "game-engine",
+        "gaussian-splatting"
+      ],
+      "when_to_use": "需要让 AI Agent 直接以代码和 MCP 工具实时搭建、检视并迭代交互式 3D 场景时使用。",
+      "avoid_fallback": "不要强迫 Agent 去操作为人类鼠标点击设计的复杂传统 3D 编辑器菜单。",
+      "invoke_hint": "git clone https://github.com/codepawl/crucible  # 3D engine driven by AI agents",
+      "source_url": "https://github.com/codepawl/crucible",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tiny-voca",
+      "origin": "community",
+      "maintainer": "@n4ze3m",
+      "task": "仅 4.5M 参数、从零训练的超轻量 ONNX 双音色英语神经语音合成模型",
+      "tool": "tiny-voca",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "onnx",
+        "text-to-speech",
+        "tts"
+      ],
+      "when_to_use": "需要在纯 CPU、浏览器边缘端或极低内存容器里以毫秒延迟合成清晰英文语音时使用。",
+      "avoid_fallback": "不要为了简单的英文状态播报或边缘设备提示音去加载数 GB 的重型多模态语音大模型。",
+      "invoke_hint": "git clone https://github.com/n4ze3m/tiny-voca  # 4.5M-param ONNX English TTS",
+      "source_url": "https://github.com/n4ze3m/tiny-voca",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "lumreels",
+      "origin": "community",
+      "maintainer": "@lumtekvn",
+      "task": "160+ 风格文本转 9:16 竖屏短视频 MCP（AI 为每镜编写 HTML/SVG/WebGL 并配乐配音渲染 MP4）",
+      "tool": "LumReels",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "ai-video",
+        "claude",
+        "claude-code",
+        "faceless-video",
+        "hyperframes",
+        "mcp",
+        "mcp-server"
+      ],
+      "when_to_use": "需要批量生成抖音/Reels/Shorts 竖屏视觉短片、支持自定义视觉风格与配乐合成时使用。",
+      "avoid_fallback": "不要用横屏 16:9 模板硬裁左右黑边去凑竖屏短视频。",
+      "invoke_hint": "git clone https://github.com/lumtekvn/lumreels  # 9:16 vertical video MCP",
+      "source_url": "https://github.com/lumtekvn/lumreels",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sophon-realtime",
+      "origin": "community",
+      "maintainer": "@adventists-ai",
+      "task": "开源全双工语音大模型（听懂语气并以对应语气回应），支持单卡 vLLM-Omni 或 Mac MLX 离线零样本克隆",
+      "tool": "sophon-realtime",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "apple-silicon",
+        "full-duplex",
+        "livekit",
+        "macos",
+        "mlx",
+        "offline",
+        "open-source",
+        "openai-realtime"
+      ],
+      "when_to_use": "需要构建具备真实语气感知、随时可打断且支持本地 Mac/单卡部署的开源全双工语音对话系统时使用。",
+      "avoid_fallback": "不要用无情感感知的串联 ASR→文本LLM→TTS 管线去勉强模拟自然全双工情感通话。",
+      "invoke_hint": "git clone https://github.com/adventists-ai/sophon-realtime  # full-duplex voice model",
+      "source_url": "https://github.com/adventists-ai/sophon-realtime",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "splat-walkthrough",
+      "origin": "community",
+      "maintainer": "@michaelrubloff",
+      "task": "将 3D Gaussian Splatting 场景编导为完全可控运镜视频的 Coding Agent Skill（对接 Remotion）",
+      "tool": "splat-walkthrough",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-reconstruction",
+        "3dgs",
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills",
+        "gaussian-splats",
+        "gaussian-splatting"
+      ],
+      "when_to_use": "需要把实景扫描的 3DGS 点云资产做成丝滑电影级运镜漫游宣传片而非静态网页截图时使用。",
+      "avoid_fallback": "不要靠人工在网页里手拖鼠标录屏来制作晃动卡顿的 3DGS 场景展示视频。",
+      "invoke_hint": "npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill",
+      "source_url": "https://github.com/michaelrubloff/splat-walkthrough",
       "last_verified": "2026-12-17"
     }
   ]

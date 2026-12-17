@@ -1,0 +1,289 @@
+{
+  "generated_at": "2026-12-17T05:22:36Z",
+  "passed": 18,
+  "total": 18,
+  "pass_rate": 100.0,
+  "results": [
+    {
+      "id": "symptom-geospatial-freeze-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "maplibre-deckgl",
+        "cesiumjs",
+        "react-ts",
+        "pixijs",
+        "three-r3f"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-video-504-companion-zh",
+      "category": "blind-spot-2-companion-ops",
+      "passed": true,
+      "recommended": [
+        "redis-celery",
+        "whisperx",
+        "qwen3-tts",
+        "ffmpeg",
+        "speech-cpp",
+        "fastapi"
+      ],
+      "companions": [
+        "redis-celery",
+        "fastapi"
+      ],
+      "decision_trees": 2,
+      "errors": []
+    },
+    {
+      "id": "symptom-parametric-cad-3d-print-zh",
+      "category": "blind-spot-3-disambiguation",
+      "passed": true,
+      "recommended": [
+        "sculta",
+        "solidcraft",
+        "openscad",
+        "blender-cli",
+        "three-r3f"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-context-bill-spike-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "dsh-context",
+        "langfuse",
+        "deepseek-harness",
+        "codex-agent-workflow",
+        "trail-code"
+      ],
+      "companions": [],
+      "decision_trees": 0,
+      "errors": []
+    },
+    {
+      "id": "symptom-gb-csv-oom-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "duckdb",
+        "polars",
+        "e2b",
+        "typst",
+        "markitdown"
+      ],
+      "companions": [],
+      "decision_trees": 3,
+      "errors": []
+    },
+    {
+      "id": "symptom-financial-pdf-tables-zh",
+      "category": "blind-spot-3-disambiguation",
+      "passed": true,
+      "recommended": [
+        "docling",
+        "markitdown",
+        "typst",
+        "polars",
+        "pymupdf"
+      ],
+      "companions": [],
+      "decision_trees": 2,
+      "errors": []
+    },
+    {
+      "id": "symptom-untrusted-code-sandbox-zh",
+      "category": "blind-spot-2-companion-ops",
+      "passed": true,
+      "recommended": [
+        "e2b",
+        "safe-anything",
+        "strands-box",
+        "kern",
+        "ratchet"
+      ],
+      "companions": [
+        "safe-anything"
+      ],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-regex-refactor-comments-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "ast-grep",
+        "ripgrep",
+        "fd",
+        "uv",
+        "ruff"
+      ],
+      "companions": [],
+      "decision_trees": 0,
+      "errors": []
+    },
+    {
+      "id": "symptom-slow-build-profiling-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "hyperfine",
+        "fast-anything",
+        "uv",
+        "ripgrep",
+        "ruff"
+      ],
+      "companions": [],
+      "decision_trees": 0,
+      "errors": []
+    },
+    {
+      "id": "symptom-bloated-glb-web-zh",
+      "category": "blind-spot-2-companion-ops",
+      "passed": true,
+      "recommended": [
+        "gltf-transform",
+        "blender-cli",
+        "three-r3f",
+        "unity-cli",
+        "gaussian-splat-lite"
+      ],
+      "companions": [
+        "gltf-transform"
+      ],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-stl-non-manifold-zh",
+      "category": "blind-spot-3-disambiguation",
+      "passed": true,
+      "recommended": [
+        "mesh-repair-mcp",
+        "trimesh",
+        "blender-cli",
+        "three-r3f",
+        "e2b"
+      ],
+      "companions": [],
+      "decision_trees": 2,
+      "errors": []
+    },
+    {
+      "id": "symptom-js-spa-scraping-zh",
+      "category": "blind-spot-3-disambiguation",
+      "passed": true,
+      "recommended": [
+        "firecrawl",
+        "playwright",
+        "moli",
+        "e2b",
+        "codex-agent-workflow"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-realtime-barge-in-voice-zh",
+      "category": "blind-spot-3-disambiguation",
+      "passed": true,
+      "recommended": [
+        "livekit-agents",
+        "sophon-realtime",
+        "qwen-audio-agent",
+        "ollama",
+        "llama-cpp"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-publication-pdf-math-en",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "typst",
+        "weavon",
+        "pandoc",
+        "ripgrep",
+        "fd"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-durable-multi-day-workflow-en",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "redis-celery",
+        "temporal",
+        "fastapi",
+        "langgraph",
+        "pdfctx"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-guard-browser-cookies-en",
+      "category": "blind-spot-3-disambiguation",
+      "passed": true,
+      "recommended": [
+        "playwright",
+        "moli",
+        "betterwright",
+        "firecrawl",
+        "e2b"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "provenance-official-only-cad",
+      "category": "blind-spot-3-provenance-policy",
+      "passed": true,
+      "recommended": [
+        "openscad",
+        "blender-cli",
+        "three-r3f",
+        "gltf-transform",
+        "unity-cli"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "provenance-official-only-speech",
+      "category": "blind-spot-3-provenance-policy",
+      "passed": true,
+      "recommended": [
+        "qwen3-tts",
+        "livekit-agents",
+        "vllm",
+        "lancedb",
+        "ollama",
+        "redis-celery"
+      ],
+      "companions": [
+        "redis-celery"
+      ],
+      "decision_trees": 1,
+      "errors": []
+    }
+  ]
+}

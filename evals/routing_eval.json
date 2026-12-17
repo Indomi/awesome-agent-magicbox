@@ -1,0 +1,150 @@
+{
+  "suite_name": "agent-magicbox-zero-keyword-routing-eval",
+  "version": "1.0.0",
+  "description": "Evaluates symptom-to-stack recall, companion co-retrieval, disambiguation tree surfacing, and official-only provenance enforcement on prompts containing ZERO tool names.",
+  "cases": [
+    {
+      "id": "symptom-geospatial-freeze-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "地图上画二十万个物流点位和航线，浏览器直接卡死掉帧怎么办",
+      "top": 5,
+      "must_include_any": ["maplibre-deckgl"],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-video-504-companion-zh",
+      "category": "blind-spot-2-companion-ops",
+      "query": "做一个后端接口把播客音频转成带逐词卡点字幕的短视频，但生成要两分钟前端老是 504 超时",
+      "top": 5,
+      "must_include_all": ["redis-celery", "whisperx"],
+      "must_include_any": ["remotion", "ffmpeg"],
+      "expect_companion": "redis-celery"
+    },
+    {
+      "id": "symptom-parametric-cad-3d-print-zh",
+      "category": "blind-spot-3-disambiguation",
+      "query": "画一个带 4 个沉头孔和倒角的机械法兰零件，导出水密 3D 打印模型和工程三视图，不要装笨重的桌面软件",
+      "top": 5,
+      "must_include_any": ["sculta", "solidcraft"],
+      "expect_decision_tree": true
+    },
+    {
+      "id": "symptom-context-bill-spike-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "为什么多 Agent 跑几轮之后 Token 账单暴涨、缓存未命中、上下文窗口一下就满了",
+      "top": 5,
+      "must_include_any": ["dsh-context", "langfuse"],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-gb-csv-oom-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "用 Python 读 5GB 的 CSV 文件直接内存溢出 OOM 了，怎么秒级聚合统计",
+      "top": 5,
+      "must_include_any": ["duckdb", "polars"],
+      "expect_decision_tree": true
+    },
+    {
+      "id": "symptom-financial-pdf-tables-zh",
+      "category": "blind-spot-3-disambiguation",
+      "query": "200 页多栏财报 PDF 提取出来表格全乱码了，怎么高保真解析后给大模型问答",
+      "top": 5,
+      "must_include_any": ["docling", "pdfctx"],
+      "expect_decision_tree": true
+    },
+    {
+      "id": "symptom-untrusted-code-sandbox-zh",
+      "category": "blind-spot-2-companion-ops",
+      "query": "怎么隔离运行 AI 生成的不可信 Python 脚本，防止它删文件，还要顺便审计第三方 Skill 安全漏洞",
+      "top": 5,
+      "must_include_any": ["e2b", "strands-box", "kern"],
+      "expect_companion": "safe-anything"
+    },
+    {
+      "id": "symptom-regex-refactor-comments-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "全仓库批量替换旧 API 调用，用正则替换老是误改注释和字符串怎么办",
+      "top": 5,
+      "must_include_all": ["ast-grep"],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-slow-build-profiling-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "构建和测试脚本太慢了，怎么自动找瓶颈并用基准测试验证提速效果",
+      "top": 5,
+      "must_include_any": ["fast-anything", "hyperfine"]
+    },
+    {
+      "id": "symptom-bloated-glb-web-zh",
+      "category": "blind-spot-2-companion-ops",
+      "query": "网页 3D 场景导出的 GLB 模型太大了，移动端加载慢还白屏怎么压缩",
+      "top": 5,
+      "must_include_all": ["gltf-transform"]
+    },
+    {
+      "id": "symptom-stl-non-manifold-zh",
+      "category": "blind-spot-3-disambiguation",
+      "query": "AI 生成的 3D 打印模型有破面和非流形边导致无法切片怎么办",
+      "top": 5,
+      "must_include_any": ["mesh-repair-mcp", "trimesh"],
+      "expect_decision_tree": true
+    },
+    {
+      "id": "symptom-js-spa-scraping-zh",
+      "category": "blind-spot-3-disambiguation",
+      "query": "抓动态网页全是空 div 和广告标签，怎么洗干净成 Markdown 喂给 Agent",
+      "top": 5,
+      "must_include_any": ["firecrawl", "playwright", "moli"],
+      "expect_decision_tree": true
+    },
+    {
+      "id": "symptom-realtime-barge-in-voice-zh",
+      "category": "blind-spot-3-disambiguation",
+      "query": "做一个支持随时打断说话、能听懂语气的实时语音通话助手",
+      "top": 5,
+      "must_include_any": ["livekit-agents", "sophon-realtime"],
+      "expect_decision_tree": true
+    },
+    {
+      "id": "symptom-publication-pdf-math-en",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "Generate a clean publication-grade PDF technical spec with math equations fast without slow LaTeX compiles",
+      "top": 5,
+      "must_include_all": ["typst"]
+    },
+    {
+      "id": "symptom-durable-multi-day-workflow-en",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "Long-running multi-day agent workflow with human approval that must survive server crashes without losing state",
+      "top": 5,
+      "must_include_any": ["temporal", "langgraph"]
+    },
+    {
+      "id": "symptom-guard-browser-cookies-en",
+      "category": "blind-spot-3-disambiguation",
+      "query": "Run a policy-guarded headless browser for AI agents with network allowlist so cookies cannot leak",
+      "top": 5,
+      "must_include_any": ["betterwright", "moli", "playwright"],
+      "expect_decision_tree": true
+    },
+    {
+      "id": "provenance-official-only-cad",
+      "category": "blind-spot-3-provenance-policy",
+      "query": "Parametric 3D mechanical part modeling and offline rendering pipeline",
+      "top": 5,
+      "official_only": true,
+      "must_include_any": ["blender-cli", "openscad", "trimesh"],
+      "forbid_community": true
+    },
+    {
+      "id": "provenance-official-only-speech",
+      "category": "blind-spot-3-provenance-policy",
+      "query": "做播客配音和实时语音通话服务",
+      "top": 5,
+      "official_only": true,
+      "must_include_any": ["qwen3-tts", "livekit-agents"],
+      "forbid_community": true
+    }
+  ]
+}

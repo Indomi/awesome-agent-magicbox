@@ -1,12 +1,12 @@
 {
   "domain": "3d-game",
   "name": "3D Graphics, Spatial & Game Engines",
-  "zh_name": "3D 渲染、建模与游戏引擎",
-  "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.",
-  "last_updated": "2026-12-17T05:05:59Z",
-  "tool_count": 7,
-  "official_count": 5,
-  "community_count": 2,
+  "zh_name": "3D 渲染、空间计算与游戏引擎",
+  "scope": "Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, headless Blender pipelines, and automated game engine builds (Unity, Godot, Bevy).",
+  "last_updated": "2026-12-17T05:22:36Z",
+  "tool_count": 28,
+  "official_count": 14,
+  "community_count": 14,
   "tools": [
     {
       "id": "three-r3f",
@@ -114,6 +114,7 @@
       "tool": "Python + NumPy + SciPy",
       "type": "library",
       "domains": [
+        "data-docs",
         "agent-ops",
         "3d-game"
       ],
@@ -183,6 +184,556 @@
       "avoid_fallback": "不要把数百万高斯点强行转成普通三角网格（OBJ/GLTF）导致画质崩塌和显存溢出。",
       "invoke_hint": "npm install gaussian-splat-lite three",
       "source_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pixijs",
+      "origin": "official",
+      "maintainer": "PixiJS",
+      "task": "基于 WebGL/WebGPU 的超高速 2D 渲染引擎，支持数万级精灵、粒子、滤镜与交互画布",
+      "tool": "PixiJS",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "tags": [
+        "2d",
+        "webgl",
+        "webgpu",
+        "canvas",
+        "sprites",
+        "game"
+      ],
+      "when_to_use": "需要渲染海量 2D 节点、互动白板、粒子特效或 60fps 浏览器 2D 游戏画布时使用。",
+      "avoid_fallback": "不要在高频重绘数千个动态图形时硬扛普通 DOM/SVG 或未批处理的 Canvas 2D API。",
+      "invoke_hint": "npm install pixi.js",
+      "source_url": "https://github.com/pixijs/pixijs",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "godot",
+      "origin": "official",
+      "maintainer": "Godot Foundation",
+      "task": "完全开源轻量的 2D/3D 游戏引擎，原生支持无头 CLI 构建、文本化 .tscn 场景（极度友好 Agent 读写）",
+      "tool": "Godot Engine CLI",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra"
+      ],
+      "tags": [
+        "godot",
+        "game-engine",
+        "2d",
+        "3d",
+        "headless",
+        "gdscript",
+        "open-source"
+      ],
+      "when_to_use": "需要轻量开源、无版权税、且让 Coding Agent 直接读写文本化场景与 GDScript/C# 自动化打包的游戏项目时使用。",
+      "avoid_fallback": "不要为了中小型 2D/3D 独立游戏或原型验证强行引入数十 GB 的重型专有引擎栈。",
+      "invoke_hint": "godot --headless --path . --export-release 'Web' build/index.html",
+      "source_url": "https://github.com/godotengine/godot",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "bevy",
+      "origin": "official",
+      "maintainer": "Bevy Foundation",
+      "task": "纯 Rust 数据驱动 ECS 架构游戏与仿真引擎，支持原生桌面与 WebGPU/WASM 统一编译",
+      "tool": "Bevy Engine",
+      "type": "library",
+      "domains": [
+        "3d-game"
+      ],
+      "tags": [
+        "rust",
+        "ecs",
+        "game-engine",
+        "3d",
+        "webgpu",
+        "simulation"
+      ],
+      "when_to_use": "需要构建高并发实体仿真、内存安全、完全代码驱动（无必须 GUI）的 Rust 2D/3D 游戏或可视化应用时使用。",
+      "avoid_fallback": "不要在 Rust 仿真/游戏中手写不安全的裸指针实体管理器与自研渲染管线。",
+      "invoke_hint": "cargo add bevy",
+      "source_url": "https://github.com/bevyengine/bevy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "babylonjs",
+      "origin": "official",
+      "maintainer": "Microsoft / Babylon.js",
+      "task": "微软主导的企业级 WebGL/WebGPU 3D 引擎，开箱集成物理引擎、WebXR、碰撞检测与场景检查器",
+      "tool": "Babylon.js",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "webgl",
+        "webgpu",
+        "3d",
+        "pbr",
+        "physics",
+        "xr",
+        "game"
+      ],
+      "when_to_use": "需要开箱即用的 Web 3D 游戏框架、数字孪生工厂、WebXR 体验或完备内置物理/碰撞系统时使用。",
+      "avoid_fallback": "不要在需要完整碰撞/物理/XR 管线的 Web 3D 工程里从零拼接十几个互不兼容的小插件。",
+      "invoke_hint": "npm install @babylonjs/core @babylonjs/loaders",
+      "source_url": "https://github.com/BabylonJS/Babylon.js",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "cesiumjs",
+      "origin": "official",
+      "maintainer": "CesiumGS",
+      "task": "行星级真实椭球体 3D 地球引擎，原生支持 3D Tiles 倾斜摄影、地形高程、卫星轨道与航空时空可视化",
+      "tool": "CesiumJS",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "gis",
+        "3d-tiles",
+        "globe",
+        "geospatial",
+        "satellite",
+        "terrain",
+        "webgl"
+      ],
+      "when_to_use": "需要真实三维地球曲率、倾斜摄影白模（3D Tiles）、卫星/无人机三维航迹或全球地形高程分析时使用。",
+      "avoid_fallback": "不要用平面墨卡托 2D 地图强行模拟跨极地卫星轨道或加载百 GB 级三维倾斜摄影模型。",
+      "invoke_hint": "npm install cesium",
+      "source_url": "https://github.com/CesiumGS/cesium",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trimesh",
+      "origin": "official",
+      "maintainer": "Michael Dawson-Haggerty",
+      "task": "纯 Python 三角网格加载、水密性检查、体积/碰撞体计算、布尔运算与 STL/OBJ/GLB 转换库",
+      "tool": "Trimesh",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "data-docs"
+      ],
+      "tags": [
+        "mesh",
+        "stl",
+        "glb",
+        "3d-printing",
+        "geometry",
+        "python",
+        "watertight"
+      ],
+      "when_to_use": "需要在 Python 后端或数据脚本中快速检测 3D 模型水密性、计算包围盒/体积、切片或格式转换时使用。",
+      "avoid_fallback": "不要仅为读取网格顶点数、算体积或检查法线方向就启动整套 Blender 进程。",
+      "invoke_hint": "pip install 'trimesh[easy]'",
+      "source_url": "https://github.com/mikedh/trimesh",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "open3d",
+      "origin": "official",
+      "maintainer": "Intel ISL / Open3D",
+      "task": "现代三维点云处理、配准（ICP）、表面重建（Poisson/TSDF）与 RGB-D 传感器数据处理库",
+      "tool": "Open3D",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "data-docs"
+      ],
+      "tags": [
+        "point-cloud",
+        "lidar",
+        "rgbd",
+        "reconstruction",
+        "3d",
+        "cpp",
+        "python"
+      ],
+      "when_to_use": "需要处理激光雷达（LiDAR）点云滤波、多视角点云配准、泊松表面重建或深度图转网格时使用。",
+      "avoid_fallback": "不要用纯 Python 列表循环手写 K-D 树近邻搜索与点云法向量估计。",
+      "invoke_hint": "pip install open3d",
+      "source_url": "https://github.com/isl-org/Open3D",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gltf-transform",
+      "origin": "official",
+      "maintainer": "Don McCurdy / Khronos Ecosystem",
+      "task": "glTF/GLB 资产压缩、Draco/Meshopt 几何瘦身、KTX2/WebP 贴图压制与节点校验工具链",
+      "tool": "glTF-Transform",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "gltf",
+        "glb",
+        "draco",
+        "ktx2",
+        "meshopt",
+        "optimization",
+        "cli"
+      ],
+      "when_to_use": "需要将几十 MB 的原始 3D 模型压缩至 Web/移动端秒开体积（<2 MB）或批量清理冗余贴图与节点时使用。",
+      "avoid_fallback": "不要把未经几何压缩与贴图降采样的原始导出 GLB 直接塞进网页导致首屏白屏和移动端显存崩溃。",
+      "invoke_hint": "npx @gltf-transform/cli optimize input.glb output.glb --compress meshopt --texture-compress webp",
+      "source_url": "https://github.com/donmccurdy/glTF-Transform",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openscad",
+      "origin": "official",
+      "maintainer": "OpenSCAD Project",
+      "task": "老牌声明式脚本参数化实体 CAD 编译器，支持命令行批量传参编译 STL/3MF/DXF 工程件",
+      "tool": "OpenSCAD",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra"
+      ],
+      "tags": [
+        "cad",
+        "csg",
+        "parametric",
+        "3d-printing",
+        "stl",
+        "cli"
+      ],
+      "when_to_use": "需要维护已有 .scad 参数化库（如 BOSL2 齿轮/螺纹生态）并通过命令行批量生成变体 STL 时使用。",
+      "avoid_fallback": "不要在需要严格毫米级螺纹/齿轮公差的参数化零件上靠手工拖拽多边形网格去凑尺寸。",
+      "invoke_hint": "openscad -o part.stl -D 'width=40' model.scad",
+      "source_url": "https://github.com/openscad/openscad",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "solidcraft",
+      "origin": "community",
+      "maintainer": "@tangency-labs",
+      "task": "纯 Rust 编写的开源参数化 3D CAD 应用与内核（支持桌面、Web 与 Agent 驱动实体建模）",
+      "tool": "SolidCraft",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "brep",
+        "cad",
+        "egui",
+        "mcp",
+        "parametric-cad",
+        "rust",
+        "step"
+      ],
+      "when_to_use": "需要带交互草图/约束预览的开源现代 Rust 参数化 CAD 工程或跨端实体建模工作流时使用。",
+      "avoid_fallback": "不要用纯三角网格建模器硬做需要参数约束与特征树回溯的工业 CAD 结构件。",
+      "invoke_hint": "git clone https://github.com/tangency-labs/solidcraft  # Rust parametric 3D CAD",
+      "source_url": "https://github.com/tangency-labs/solidcraft",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "blender-skills",
+      "origin": "community",
+      "maintainer": "@arjun988",
+      "task": "覆盖从白模搭建到引擎导出的 94 个 Blender 专家级 Agent Skill 与 MCP 生产管线",
+      "tool": "blender-skills (94 Specialists)",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-models",
+        "agent",
+        "agent-skills",
+        "blender",
+        "blender-addon",
+        "blender-mcp",
+        "claude-code",
+        "claude-skills"
+      ],
+      "when_to_use": "需要让 Coding Agent 按专业 3D 美术流程在 Blender 中完成白模、材质、灯光到游戏引擎导出时使用。",
+      "avoid_fallback": "不要让大模型在缺乏领域分步规范的情况下一次性盲写几百行报错频发的裸 bpy 脚本。",
+      "invoke_hint": "npx skills add arjun988/blender-skills  # 94 specialist Blender MCP skills",
+      "source_url": "https://github.com/arjun988/blender-skills",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "opengame",
+      "origin": "community",
+      "maintainer": "@nexu-io",
+      "task": "面向 Unity 与 Unreal 的 AI 游戏开发编排 Agent 与 MCP 套件（兼容 20+ Coding Agent）",
+      "tool": "OpenGame",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh"
+      ],
+      "when_to_use": "需要让 Coding Agent 结合现成玩法模板与引擎工具链端到端构建 Unity/Unreal 游戏原型时使用。",
+      "avoid_fallback": "不要在没有引擎实时场景反馈的情况下让 Agent 盲写脱离 Inspector 绑定的孤立 C#/C++ 脚本。",
+      "invoke_hint": "git clone https://github.com/nexu-io/opengame  # Unity & Unreal MCP game agent",
+      "source_url": "https://github.com/nexu-io/opengame",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "motion-skills",
+      "origin": "community",
+      "maintainer": "@iart-ai",
+      "task": "56 个开源动态图形、交互动效与视觉编排 Agent Skills 集合",
+      "tool": "motion-skills (56 Skills)",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-animation",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "data-visualization"
+      ],
+      "when_to_use": "需要让 Agent 产出具设计感的缓动曲线、品牌动效、交互过渡与动态图形而非生硬默认动画时使用。",
+      "avoid_fallback": "不要让大模型仅用线性 linear 缓动和千篇一律的 fadeIn 硬凑产品级动态视觉。",
+      "invoke_hint": "npx skills add iart-ai/motion-skills  # 56 motion graphics agent skills",
+      "source_url": "https://github.com/iart-ai/motion-skills",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "explainer-video",
+      "origin": "community",
+      "maintainer": "@doorlessai",
+      "task": "用纯 Three.js 与 Canvas 代码复现 100+ 爆款科普频道（Vox/Kurzgesagt/3Blue1Brown）视觉风格",
+      "tool": "explainer-video",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization"
+      ],
+      "when_to_use": "需要制作高信息密度科普讲解动画、数学可视化或杂志级信息图视频时使用。",
+      "avoid_fallback": "不要用呆板的 PPT 翻页录屏来制作需要空间隐喻与流畅镜头推拉的科普讲解视频。",
+      "invoke_hint": "npx skills add doorlessai/explainer-video  # 100+ explainer channel styles",
+      "source_url": "https://github.com/doorlessai/explainer-video",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dsh-blender-plugin",
+      "origin": "community",
+      "maintainer": "@sixtysevenlf",
+      "task": "DeepSeek Harness × Blender 直连插件（15 个工具，支持视口捕获、无头 Worker 与事务回滚）",
+      "tool": "dsh-blender-plugin",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "ai-agent",
+        "automation",
+        "blender",
+        "bpy",
+        "cycles",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "when_to_use": "在 DeepSeek Harness 中需要让 AI 安全驱动 GUI/无头 Blender 建模并支持出错一键回滚时使用。",
+      "avoid_fallback": "不要在无事务回滚机制下让 Agent 直接覆盖修改珍贵的原始 .blend 生产工程文件。",
+      "invoke_hint": "dsh plugin add dsh-blender-plugin  # 15 Blender tools with rollback",
+      "source_url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rust-blender-mcp",
+      "origin": "community",
+      "maintainer": "@EL4CTEO",
+      "task": "纯 Rust 重写的高性能 Blender MCP 桥接服务器，工具调用延迟降低 ~20 倍",
+      "tool": "rust-blender-mcp",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev"
+      ],
+      "when_to_use": "当 Agent 高频与 Blender 实例交互（数百次细粒度材质/变换调用）遇到 Python MCP 桥接瓶颈时使用。",
+      "avoid_fallback": "不要在高频细粒度 3D 场景编辑循环中忍受每次工具调用数百毫秒的序列化开销。",
+      "invoke_hint": "git clone https://github.com/EL4CTEO/rust-blender-mcp  # 20x faster Rust Blender MCP",
+      "source_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "crucible",
+      "origin": "community",
+      "maintainer": "@codepawl",
+      "task": "专为 AI Agent 编程驱动而设计的现代 3D 引擎（支持高斯泼溅与脚本化实时场景构建）",
+      "tool": "Crucible",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-engine",
+        "agentic-ai",
+        "ai-agents",
+        "blender",
+        "claude-code",
+        "game-engine",
+        "gaussian-splatting"
+      ],
+      "when_to_use": "需要让 AI Agent 直接以代码和 MCP 工具实时搭建、检视并迭代交互式 3D 场景时使用。",
+      "avoid_fallback": "不要强迫 Agent 去操作为人类鼠标点击设计的复杂传统 3D 编辑器菜单。",
+      "invoke_hint": "git clone https://github.com/codepawl/crucible  # 3D engine driven by AI agents",
+      "source_url": "https://github.com/codepawl/crucible",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "baku",
+      "origin": "community",
+      "maintainer": "@anomalyco",
+      "task": "Agent 优先的无头 Blender 常驻守护进程（CLI + MCP + JS 版 bpy API，消除每次冷启动开销）",
+      "tool": "Baku",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-gltf-blender-spatial"
+      ],
+      "when_to_use": "需要频繁调用无头 Blender 做增量 3D 修改、避免每次重新启动进程耗时数秒时使用。",
+      "avoid_fallback": "不要在 Agent 多轮微调场景时每改一个参数就冷重启一次 Blender 进程。",
+      "invoke_hint": "git clone https://github.com/anomalyco/baku  # warm headless Blender daemon + MCP",
+      "source_url": "https://github.com/anomalyco/baku",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "lumreels",
+      "origin": "community",
+      "maintainer": "@lumtekvn",
+      "task": "160+ 风格文本转 9:16 竖屏短视频 MCP（AI 为每镜编写 HTML/SVG/WebGL 并配乐配音渲染 MP4）",
+      "tool": "LumReels",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "ai-video",
+        "claude",
+        "claude-code",
+        "faceless-video",
+        "hyperframes",
+        "mcp",
+        "mcp-server"
+      ],
+      "when_to_use": "需要批量生成抖音/Reels/Shorts 竖屏视觉短片、支持自定义视觉风格与配乐合成时使用。",
+      "avoid_fallback": "不要用横屏 16:9 模板硬裁左右黑边去凑竖屏短视频。",
+      "invoke_hint": "git clone https://github.com/lumtekvn/lumreels  # 9:16 vertical video MCP",
+      "source_url": "https://github.com/lumtekvn/lumreels",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mesh-repair-mcp",
+      "origin": "community",
+      "maintainer": "@alphadl",
+      "task": "本地 3D 网格修复 MCP Server，支持检测并修复 Blender/STL/OBJ 非流形边、孔洞与法线翻转并预览",
+      "tool": "mesh-repair-mcp",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "blender",
+        "geometry-processing",
+        "mcp-server",
+        "mesh-repair",
+        "python",
+        "triangle-mesh"
+      ],
+      "when_to_use": "当 AI 生成或扫描得到的 STL/OBJ 存在破面、非流形边无法切片 3D 打印时，让 Agent 自动诊断修复。",
+      "avoid_fallback": "不要把未经流形检查与法线修复的 AI 生成网格直接发给 3D 打印切片软件导致悬空错层。",
+      "invoke_hint": "git clone https://github.com/alphadl/mesh-repair-mcp  # local 3D mesh repair MCP",
+      "source_url": "https://github.com/alphadl/mesh-repair-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "splat-walkthrough",
+      "origin": "community",
+      "maintainer": "@michaelrubloff",
+      "task": "将 3D Gaussian Splatting 场景编导为完全可控运镜视频的 Coding Agent Skill（对接 Remotion）",
+      "tool": "splat-walkthrough",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-reconstruction",
+        "3dgs",
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills",
+        "gaussian-splats",
+        "gaussian-splatting"
+      ],
+      "when_to_use": "需要把实景扫描的 3DGS 点云资产做成丝滑电影级运镜漫游宣传片而非静态网页截图时使用。",
+      "avoid_fallback": "不要靠人工在网页里手拖鼠标录屏来制作晃动卡顿的 3DGS 场景展示视频。",
+      "invoke_hint": "npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill",
+      "source_url": "https://github.com/michaelrubloff/splat-walkthrough",
       "last_verified": "2026-12-17"
     }
   ]

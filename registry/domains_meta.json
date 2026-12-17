@@ -6,77 +6,57 @@
     "file": "references/registry/domains/web-av.json",
     "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
     "trigger_keywords": [
-      "react",
-      "typescript",
-      "ui",
-      "frontend",
-      "animation",
-      "gsap",
-      "video",
-      "remotion",
-      "ffmpeg",
-      "audio",
-      "tts",
-      "asr",
-      "speech",
-      "subtitle",
-      "map",
-      "gis",
-      "deck.gl",
-      "maplibre",
-      "chart",
-      "visualization"
+      "react", "typescript", "ui", "frontend", "animation", "gsap", "motion",
+      "video", "remotion", "ffmpeg", "audio", "tts", "asr", "speech", "subtitle",
+      "map", "gis", "deck.gl", "maplibre", "chart", "visualization", "svg", "canvas"
     ]
   },
   {
     "id": "3d-game",
     "name": "3D Graphics, Spatial & Game Engines",
-    "zh_name": "3D 渲染、建模与游戏引擎",
+    "zh_name": "3D 渲染、空间计算与游戏引擎",
     "file": "references/registry/domains/3d-game.json",
-    "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.",
+    "scope": "Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, headless Blender pipelines, and automated game engine builds (Unity, Godot, Bevy).",
     "trigger_keywords": [
-      "3d",
-      "three.js",
-      "r3f",
-      "webgl",
-      "webgpu",
-      "shader",
-      "blender",
-      "unity",
-      "game",
-      "mesh",
-      "glb",
-      "gltf",
-      "render",
-      "spatial",
-      "simulation"
+      "3d", "three.js", "r3f", "webgl", "webgpu", "shader", "blender", "unity",
+      "godot", "unreal", "bevy", "game", "mesh", "glb", "gltf", "cad", "csg",
+      "3mf", "splat", "gaussian", "render", "spatial", "simulation"
     ]
   },
   {
     "id": "agent-ops",
-    "name": "Agent Workflows, Backend & Compute Ops",
-    "zh_name": "Agent 编排、后端服务与计算底座",
+    "name": "Agent Workflows, MCP & Backend Ops",
+    "zh_name": "Agent 编排、MCP 与后端服务",
     "file": "references/registry/domains/agent-ops.json",
-    "scope": "Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation.",
+    "scope": "Autonomous coding and multi-agent harnesses, context observability, MCP servers/SDKs, skill ecosystems, high-performance APIs, and distributed task queues.",
     "trigger_keywords": [
-      "agent",
-      "codex",
-      "mcp",
-      "workflow",
-      "fastapi",
-      "api",
-      "backend",
-      "redis",
-      "celery",
-      "queue",
-      "async",
-      "worker",
-      "numpy",
-      "scipy",
-      "math",
-      "optimization",
-      "pipeline",
-      "cli"
+      "agent", "codex", "claude", "mcp", "skill", "harness", "context", "workflow",
+      "orchestration", "fastapi", "api", "backend", "redis", "celery", "queue",
+      "async", "worker", "observability", "eval", "memory", "pipeline"
+    ]
+  },
+  {
+    "id": "data-docs",
+    "name": "Data, Search, Scientific Compute & Docs",
+    "zh_name": "数据工程、检索、科学计算与文档解析",
+    "file": "references/registry/domains/data-docs.json",
+    "scope": "High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs, hybrid BM25+vector search, scientific numerical solvers, and programmable typesetting.",
+    "trigger_keywords": [
+      "data", "sql", "duckdb", "polars", "parquet", "csv", "excel", "pdf", "ocr",
+      "markdown", "docling", "typst", "latex", "search", "rag", "bm25", "vector",
+      "embedding", "numpy", "scipy", "math", "optimization", "plot", "echarts"
+    ]
+  },
+  {
+    "id": "dev-infra",
+    "name": "Browser Automation, Sandboxes & Dev Infra",
+    "zh_name": "浏览器自动化、沙箱安全与工程效能",
+    "file": "references/registry/domains/dev-infra.json",
+    "scope": "Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling.",
+    "trigger_keywords": [
+      "browser", "playwright", "headless", "scrape", "crawl", "sandbox", "docker",
+      "container", "vm", "cli", "rust", "ripgrep", "ast", "lint", "profiler",
+      "benchmark", "uv", "bun", "ruff", "security", "binary", "windows", "shell"
     ]
   }
 ]

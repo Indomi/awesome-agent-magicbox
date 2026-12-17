@@ -9,19 +9,9 @@
         "批量做产品演示动画短片，不要幻灯片感",
         "Turn data or audio into a 60fps captioned promo video"
       ],
-      "primary_tools": [
-        "remotion",
-        "whisperx",
-        "qwen3-tts",
-        "ffmpeg"
-      ],
-      "community_accelerators": [
-        "video-shotcraft",
-        "ffmpeg-skill"
-      ],
-      "companion_ops": [
-        "redis-celery"
-      ],
+      "primary_tools": ["remotion", "whisperx", "qwen3-tts", "ffmpeg"],
+      "community_accelerators": ["video-shotcraft", "ffmpeg-skill", "rea-video", "explainer-video"],
+      "companion_ops": ["redis-celery"],
       "why_not_keywords": "用户常只提“短视频/宣传片”，纯关键词检索会漏掉音素级字幕对齐（WhisperX）以及防止 HTTP 超时的后台异步队列（Redis+Celery）。"
     },
     {
@@ -33,38 +23,24 @@
         "做个智慧城市三维热力柱和实时车流态势大屏",
         "Frontend freezes when plotting 200k GPS points on a map"
       ],
-      "primary_tools": [
-        "maplibre-deckgl",
-        "react-ts"
-      ],
+      "primary_tools": ["maplibre-deckgl", "react-ts", "cesiumjs"],
       "community_accelerators": [],
-      "companion_ops": [
-        "fastapi"
-      ],
+      "companion_ops": ["fastapi"],
       "why_not_keywords": "用户描述的是“大屏卡死/海量航线”，字面往往不含 MapLibre、deck.gl 或 WebGL。"
     },
     {
       "id": "parametric-cad-vs-organic-3d",
-      "intent_zh": "机械零件/3D 打印参数化开孔建模 vs 复杂有机场景渲染与游戏打包",
-      "intent_en": "Parametric mechanical CAD / 3D-printable parts vs. organic 3D assets, real-world scans, and game CI",
+      "intent_zh": "机械零件/3D 打印参数化开孔建模 vs 复杂有机场景渲染、破面修复与模型压缩",
+      "intent_en": "Parametric mechanical CAD / 3D-printable parts vs. organic 3D assets, mesh repair, and WebGL optimization",
       "user_symptom_examples": [
         "画一个带沉头孔和倒角的法兰支架导出可 3D 打印模型与工程三视图",
         "批量给 200 个模型减面烘焙并打进 Unity 安装包",
-        "在网页里展示无人机实景扫描的三维场景"
+        "导出的 GLB 模型有 60MB 网页加载太慢且有破面无法切片打印"
       ],
-      "primary_tools": [
-        "blender-cli",
-        "three-r3f",
-        "unity-cli"
-      ],
-      "community_accelerators": [
-        "sculta",
-        "gaussian-splat-lite"
-      ],
-      "companion_ops": [
-        "python-numpy-scipy"
-      ],
-      "why_not_keywords": "搜“3D”会把 CAD、光追、Web3D、实景扫描混为一谈，必须靠消歧决策树按几何形态分流。"
+      "primary_tools": ["blender-cli", "three-r3f", "unity-cli", "gltf-transform"],
+      "community_accelerators": ["sculta", "solidcraft", "mesh-repair-mcp", "gaussian-splat-lite"],
+      "companion_ops": ["trimesh", "python-numpy-scipy"],
+      "why_not_keywords": "搜“3D”会把 CAD、光追、Web3D、实景扫描与网格修复混为一谈，必须靠消歧决策树按几何形态分流。"
     },
     {
       "id": "multi-agent-context-cost-debugging",
@@ -75,14 +51,8 @@
         "怎么看父子 Agent 之间到底传了什么上下文、哪些 Skill 占了大头",
         "检索本地几百兆日志和 PDF 喂给 Agent 总是塞爆窗口"
       ],
-      "primary_tools": [
-        "deepseek-harness",
-        "codex-agent-workflow"
-      ],
-      "community_accelerators": [
-        "dsh-context",
-        "xerj"
-      ],
+      "primary_tools": ["deepseek-harness", "langfuse", "codex-agent-workflow"],
+      "community_accelerators": ["dsh-context", "xerj", "aoci-code", "ratchet"],
       "companion_ops": [],
       "why_not_keywords": "用户提问聚焦在“账单贵/窗口爆了/变慢”等症状，几乎不会主动说出 harness、cache hit 或 BM25 MCP。"
     },
@@ -92,27 +62,77 @@
       "intent_en": "Wrap slow AI inference, media transcoding, or 3D rendering behind non-blocking production APIs",
       "user_symptom_examples": [
         "模型生成视频要两分钟，前端请求老是 504 Gateway Timeout 怎么办",
-        "在没有 Python 和显卡驱动的轻量机器上跑离线语音对话"
+        "在没有 Python 和显卡驱动的轻量机器上跑离线语音对话",
+        "Multi-step agent workflow spans hours and must survive server crashes"
       ],
-      "primary_tools": [
-        "fastapi",
-        "redis-celery"
+      "primary_tools": ["fastapi", "redis-celery", "temporal"],
+      "community_accelerators": ["speech-cpp"],
+      "companion_ops": ["ffmpeg"],
+      "why_not_keywords": "解决“504 超时”需要架构级主从配对（FastAPI 网关 + Celery/Temporal 异步编排），单靠关键词搜不到任务队列。"
+    },
+    {
+      "id": "large-pdf-and-tabular-analytics",
+      "intent_zh": "解析复杂多栏财报 PDF 与 GB 级 CSV/Parquet 大表分析（防止表格乱序与内存 OOM）",
+      "intent_en": "Parse multi-column financial PDFs and analyze multi-GB CSV/Parquet datasets without OOM or scrambled tables",
+      "user_symptom_examples": [
+        "用 Python 读 5GB 的 CSV 文件直接内存溢出 OOM 了怎么快速汇总",
+        "200 页多栏财报 PDF 提取出来表格全乱码了怎么喂给大模型问答",
+        "Generate a clean publication-grade PDF report with math equations fast"
       ],
-      "community_accelerators": [
-        "speech-cpp"
+      "primary_tools": ["duckdb", "polars", "docling", "typst", "markitdown"],
+      "community_accelerators": ["pdfctx", "weavon"],
+      "companion_ops": ["pymupdf"],
+      "why_not_keywords": "用户只会说“CSV 内存爆了”或“PDF 表格乱码”，不会直接提 DuckDB、Polars 或 Docling。"
+    },
+    {
+      "id": "safe-agent-browser-and-code-sandbox",
+      "intent_zh": "安全隔离执行大模型生成的不可信代码、抓取动态网页与防 Cookie 泄漏浏览器自动化",
+      "intent_en": "Safely execute untrusted LLM-generated code, crawl JS-rendered sites, and run policy-guarded agent browsers",
+      "user_symptom_examples": [
+        "怎么安全运行 AI 生成的 Python 脚本防止它删掉宿主机文件",
+        "抓取 React 动态渲染的文档站全是空 div 和广告标签怎么洗干净给 Agent",
+        "Run headless browser for AI agents with low RAM and network allowlist"
       ],
-      "companion_ops": [
-        "ffmpeg"
+      "primary_tools": ["e2b", "playwright", "firecrawl"],
+      "community_accelerators": ["moli", "betterwright", "strands-box", "kern"],
+      "companion_ops": ["safe-anything"],
+      "why_not_keywords": "用户问的是“怕 AI 删文件 / 抓网页全是空壳”，关键词检索很难同时召回 MicroVM 沙箱与无头浏览器清洗管线。"
+    },
+    {
+      "id": "codebase-refactoring-and-perf-audit",
+      "intent_zh": "跨仓库安全批量重构、慢命令热点剖析与工程质量/安全门禁自动化",
+      "intent_en": "Safe repo-wide AST refactoring, slow command profiling, and automated engineering/security checks",
+      "user_symptom_examples": [
+        "全仓库批量替换旧 API 调用用正则老是误改注释和字符串怎么办",
+        "测试和构建脚本跑得特别慢怎么自动找出瓶颈并验证提速",
+        "Audit third-party skills and codebase security holes before merging"
       ],
-      "why_not_keywords": "解决“504 超时”需要架构级主从配对（FastAPI 网关 + Celery 异步队列），单靠关键词搜不到任务队列。"
+      "primary_tools": ["ast-grep", "ripgrep", "hyperfine", "ruff", "uv"],
+      "community_accelerators": ["fast-anything", "safe-anything", "ratchet", "trail-code"],
+      "companion_ops": ["gh-cli"],
+      "why_not_keywords": "用户描述的是“正则误伤注释/脚本太慢”，需要映射到 Tree-sitter AST 重构（ast-grep）与统计学基准剖析。"
+    },
+    {
+      "id": "local-multimodal-edge-and-rag",
+      "intent_zh": "本地离线私有化大模型推理、嵌入式向量检索与全双工低延迟语音交互",
+      "intent_en": "Local offline LLM serving, embedded serverless vector search, and real-time full-duplex voice agents",
+      "user_symptom_examples": [
+        "不想买云端 API 也不想装重型向量数据库，在本地电脑跑离线知识库和模型",
+        "做一个能随时打断说话、听懂语气的实时语音通话 AI 助手",
+        "High-throughput local GPU serving with prefix caching for multi-turn agents"
+      ],
+      "primary_tools": ["ollama", "vllm", "lancedb", "livekit-agents", "llama-cpp"],
+      "community_accelerators": ["xerj", "sophon-realtime", "speech-cpp", "agent-memory"],
+      "companion_ops": ["qdrant"],
+      "why_not_keywords": "本地部署需按硬件与并发量在 Ollama/llama.cpp/vLLM 与 LanceDB/XERJ/Qdrant 间精准选型。"
     }
   ],
   "decision_trees": [
     {
-      "category_zh": "3D 与空间计算四选一消歧",
+      "category_zh": "3D 与空间计算六选一消歧",
       "category_en": "3D & Spatial Stack Disambiguation",
-      "question_zh": "任务的目标几何形态与运行环境是什么？",
-      "question_en": "What is the target geometry representation and runtime?",
+      "question_zh": "任务的目标几何形态、交付格式与运行环境是什么？",
+      "question_en": "What is the target geometry representation, export format, and runtime?",
       "branches": [
         {
           "condition_zh": "参数化机械零件 / 布尔开孔 / 水密 3D 打印件 / 工程尺寸图 / 零 GPU 极速四视图",
@@ -126,29 +146,43 @@
           "condition_en": "Existing .blend scenes / skeletal rigging / PBR UV baking / photorealistic Cycles raytracing",
           "pick": "blender-cli",
           "origin": "official",
-          "reason_zh": "官方全功能三维管线，适合有机网格与物理级离线渲染"
+          "reason_zh": "官方全功能三维管线；若需消除冷启动可叠加社区 `baku` 或 `rust-blender-mcp`"
         },
         {
           "condition_zh": "浏览器端交互式 3D 产品展示 / 自定义 Shader / React 状态联动",
           "condition_en": "Interactive browser 3D scenes / custom shaders / declarative React state sync",
           "pick": "three-r3f",
           "origin": "official",
-          "reason_zh": "Web3D 事实标准，组件化管理相机、光照与交互事件"
+          "reason_zh": "Web3D 事实标准；发布前配合官方 `gltf-transform` 压缩模型体积"
         },
         {
-          "condition_zh": "实景拍摄重建的 3D Gaussian Splatting（.ply / .spz）在网页端流式浏览",
-          "condition_en": "Real-world captured 3D Gaussian Splatting (.ply / .spz) with browser WebGPU LOD streaming",
+          "condition_zh": "实景拍摄重建的 3D Gaussian Splatting（.ply / .spz）网页流式浏览或运镜视频",
+          "condition_en": "Real-world captured 3D Gaussian Splatting (.ply / .spz) web streaming or walkthrough video",
           "pick": "gaussian-splat-lite",
           "origin": "community",
-          "reason_zh": "原生渲染高斯点云与流式 LOD，避免强转三角网格导致画质崩塌"
+          "reason_zh": "原生渲染高斯点云与流式 LOD；需要运镜成片可叠加 `splat-walkthrough`"
+        },
+        {
+          "condition_zh": "AI 生成或扫描的 STL/OBJ 存在破面、非流形边无法切片打印",
+          "condition_en": "AI-generated or scanned STL/OBJ meshes with holes or non-manifold edges",
+          "pick": "mesh-repair-mcp",
+          "origin": "community",
+          "reason_zh": "专用 3D 网格修复 MCP，可自动检测修复并预览水密结果"
+        },
+        {
+          "condition_zh": "真实行星级椭球地球 / 倾斜摄影 3D Tiles / 卫星与航空三维轨迹",
+          "condition_en": "Planetary WGS84 3D globe / OGC 3D Tiles photogrammetry / satellite tracks",
+          "pick": "cesiumjs",
+          "origin": "official",
+          "reason_zh": "真实三维地球曲率与 3D Tiles 行业标准引擎"
         }
       ]
     },
     {
-      "category_zh": "语音合成与转写（TTS / ASR）环境消歧",
-      "category_en": "Speech Synthesis & Recognition Disambiguation",
-      "question_zh": "部署环境是否有 Python/GPU，对时间戳精度有何要求？",
-      "question_en": "Is Python/GPU available, and do you need word-level alignment?",
+      "category_zh": "语音合成、转写与实时通话（TTS / ASR / Full-Duplex）消歧",
+      "category_en": "Speech Synthesis, ASR & Realtime Voice Disambiguation",
+      "question_zh": "部署环境是否有 Python/GPU，需要离线配音、逐词字幕还是实时全双工通话？",
+      "question_en": "Do you need studio TTS, word-level ASR, edge C++ inference, or real-time full-duplex voice?",
       "branches": [
         {
           "condition_zh": "高自然度多语种/情绪可控成片配音（Python / GPU 或官方推理网关）",
@@ -170,28 +204,150 @@
           "pick": "speech-cpp",
           "origin": "community",
           "reason_zh": "单文件 C++ 原生二进制直接跑量化语音模型，免装数 GB PyTorch"
+        },
+        {
+          "condition_zh": "生产级 WebRTC 实时语音/视频通话 Agent（低延迟打断与房间调度）",
+          "condition_en": "Production WebRTC real-time voice/video agent with interruption handling",
+          "pick": "livekit-agents",
+          "origin": "official",
+          "reason_zh": "工业级 WebRTC 媒体通道与打断状态机；纯本地全双工开源模型可选 `sophon-realtime`"
         }
       ]
     },
     {
-      "category_zh": "视频生成与剪辑编排分工",
-      "category_en": "Video Generation vs. Footage Editing Disambiguation",
-      "question_zh": "是从零用代码渲染动态视觉，还是对已有音视频素材做剪辑压制？",
-      "question_en": "Are you rendering motion graphics from code or editing existing media streams?",
+      "category_zh": "视频生成、逆向分析与剪辑编排分工",
+      "category_en": "Video Generation, Analysis & Editing Disambiguation",
+      "question_zh": "是从零用代码渲染动态视觉、逆向分析参考视频，还是剪辑压制已有素材？",
+      "question_en": "Are you rendering from code, reverse-engineering a reference clip, or editing footage?",
       "branches": [
         {
           "condition_zh": "数据驱动动效、UI 演示、动态排版字幕从零渲染为视频",
           "condition_en": "Render data-driven UI animations, charts, and styled kinetic captions from code",
           "pick": "remotion",
           "origin": "official",
-          "reason_zh": "官方 React 编程视频底座；若需现成商业宣传片运镜模板可叠加社区 `video-shotcraft`"
+          "reason_zh": "官方 React 编程视频底座；商业宣传片运镜可叠加 `video-shotcraft`，科普风可叠加 `explainer-video`"
         },
         {
           "condition_zh": "已有视频/音轨的转码、拼接、抽帧、响度标准化与音画混流",
           "condition_en": "Transcode, trim, mux, normalize loudness, or extract frames on existing media files",
           "pick": "ffmpeg",
           "origin": "official",
-          "reason_zh": "官方底层媒体瑞士军刀；若需让 Coding Agent 自动带 ffprobe 成片自检契约可叠加社区 `ffmpeg-skill`"
+          "reason_zh": "官方底层媒体瑞士军刀；Coding Agent 自动质检可叠加 `ffmpeg-skill`"
+        },
+        {
+          "condition_zh": "把爆款参考视频逐镜头拆解成结构化分镜脚本以便 AI 复刻",
+          "condition_en": "Reverse-engineer a reference video shot-by-shot into a remake blueprint",
+          "pick": "rea-video",
+          "origin": "community",
+          "reason_zh": "输出标准 VIDEO.md 逐镜拆解文档，消除大模型盲猜剪辑节奏的问题"
+        }
+      ]
+    },
+    {
+      "category_zh": "文档解析、检索与排版生成（PDF / Office / Typesetting）消歧",
+      "category_en": "Document Parsing, Retrieval & PDF Generation Disambiguation",
+      "question_zh": "是解析复杂版式 PDF、快速转办公附件、长文档问答检索，还是生成出版级 PDF？",
+      "question_en": "Are you parsing complex PDFs, converting Office docs, querying long reports, or generating PDFs?",
+      "branches": [
+        {
+          "condition_zh": "多栏论文、扫描件或复杂跨页财务表格高保真还原为 Markdown/JSON",
+          "condition_en": "High-fidelity parsing of multi-column PDFs, scans, and complex tables",
+          "pick": "docling",
+          "origin": "official",
+          "reason_zh": "IBM 官方版面分析与表格识别引擎，避免纯文本抽取把多栏表格搅乱"
+        },
+        {
+          "condition_zh": "日常 Word/Excel/PPT/HTML 极速转为轻量 Markdown 给 Agent 阅读",
+          "condition_en": "Fast lightweight conversion of Office files and HTML to Markdown",
+          "pick": "markitdown",
+          "origin": "official",
+          "reason_zh": "微软开源极简转换工具，零重型视觉模型开销"
+        },
+        {
+          "condition_zh": "几百页财报/合同 PDF/PPTX 需要低 Token 精准页级检索问答",
+          "condition_en": "Page-level precision retrieval across 200-page financial PDFs/decks",
+          "pick": "pdfctx",
+          "origin": "community",
+          "reason_zh": "专为 Agent 设计的文档检索 MCP，避免把整篇 PDF 硬塞进上下文"
+        },
+        {
+          "condition_zh": "从代码/模板毫秒级编译出版级 PDF 报告、数学公式与简历",
+          "condition_en": "Compile publication-grade PDFs, math specs, and reports in milliseconds",
+          "pick": "typst",
+          "origin": "official",
+          "reason_zh": "Rust 现代可编程排版引擎，比 LaTeX 更简洁且编译快百倍"
+        }
+      ]
+    },
+    {
+      "category_zh": "数据大表分析与本地/生产检索选型",
+      "category_en": "Tabular Analytics & Hybrid Search Stack Disambiguation",
+      "question_zh": "是处理 GB 级结构化表格，还是本地/生产级全文+语义检索？",
+      "question_en": "Are you analyzing GB-scale tabular files or building local/production hybrid search?",
+      "branches": [
+        {
+          "condition_zh": "直接用 SQL 秒级查询本地或 S3 上的 GB 级 Parquet/CSV/JSON",
+          "condition_en": "Query multi-GB Parquet/CSV/JSON directly with SQL in-process",
+          "pick": "duckdb",
+          "origin": "official",
+          "reason_zh": "进程内列式分析引擎，零建库运维且彻底告别 Pandas OOM"
+        },
+        {
+          "condition_zh": "Python 复杂多步数据清洗、特征工程与超内存流式 DataFrame 流水线",
+          "condition_en": "Complex multi-step Python ETL and out-of-core DataFrame transforms",
+          "pick": "polars",
+          "origin": "official",
+          "reason_zh": "多线程 Rust DataFrame，比 Pandas 快 5–50 倍"
+        },
+        {
+          "condition_zh": "单文件零运维对本地代码库、日志、CSV、PDF 做 BM25+向量混合检索 MCP",
+          "condition_en": "Single-binary local BM25 + vector hybrid search MCP over code, logs, and PDFs",
+          "pick": "xerj",
+          "origin": "community",
+          "reason_zh": "纯 Rust 单文件二进制即开即用，免去重型数据库部署"
+        },
+        {
+          "condition_zh": "生产级多租户百万向量混合检索与复杂载荷过滤",
+          "condition_en": "Production multi-tenant million-scale vector + sparse search with payload filters",
+          "pick": "qdrant",
+          "origin": "official",
+          "reason_zh": "Rust 生产级向量库；若需嵌入式无服务器本地持久化则选官方 `lancedb`"
+        }
+      ]
+    },
+    {
+      "category_zh": "浏览器自动化与 Agent 代码沙箱安全选型",
+      "category_en": "Browser Automation & Agent Sandbox Disambiguation",
+      "question_zh": "需要跑 E2E 测试、全站抓 Markdown、受控防泄漏浏览，还是隔离执行不可信代码？",
+      "question_en": "Do you need E2E testing, web-to-Markdown crawling, guarded browsing, or untrusted code sandboxing?",
+      "branches": [
+        {
+          "condition_zh": "完整跨浏览器 E2E 测试、渲染验收截图与网络拦截",
+          "condition_en": "Full cross-browser E2E testing, visual screenshots, and network interception",
+          "pick": "playwright",
+          "origin": "official",
+          "reason_zh": "微软官方自动化标准；若需网络白名单防 Cookie 泄漏可叠加社区 `betterwright`"
+        },
+        {
+          "condition_zh": "高并发低内存纯 Rust 无头浏览器专供 AI Agent 浏览网页",
+          "condition_en": "Ultra-lightweight Rust headless browser built specifically for AI agents",
+          "pick": "moli",
+          "origin": "community",
+          "reason_zh": "大幅降低 Chromium 内存与冷启动开销，适合高并发 Agent 浏览"
+        },
+        {
+          "condition_zh": "把动态文档站/官网自动清洗为低噪 Markdown 或结构化 JSON",
+          "condition_en": "Crawl JS-rendered websites into clean LLM-ready Markdown/JSON",
+          "pick": "firecrawl",
+          "origin": "official",
+          "reason_zh": "自带动态渲染与正文去噪，省去 80% HTML 垃圾 Token"
+        },
+        {
+          "condition_zh": "云端 Firecracker MicroVM 毫秒级隔离执行不可信 AI 生成代码",
+          "condition_en": "Cloud Firecracker MicroVM sandbox for untrusted LLM-generated code",
+          "pick": "e2b",
+          "origin": "official",
+          "reason_zh": "强硬件虚拟化隔离；本地无守护进程/路径受限沙箱可选社区 `strands-box` 或 `kern`"
         }
       ]
     }

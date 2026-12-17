@@ -34,11 +34,19 @@ SUMMARY_PATH = PENDING_DIR / "daily_summary.md"
 
 GITHUB_API = "https://api.github.com/search/repositories"
 KNOWN_OFFICIAL_ORGS = {
-    "anthropics", "astral-sh", "blender", "celery", "cloudflare", "deepseek-ai", "facebook", "fastapi", "ffmpeg", "google", "google-deepmind", "google-gemini", "greensock", "huggingface", "langchain-ai", "maplibre", "meta-llama", "microsoft", "modelcontextprotocol", "mrdoob", "numpy", "openai", "pmndrs", "qwenlm", "redis", "remotion-dev", "scipy", "supabase", "unity-technologies", "vercel", "vercel-labs", "visgl"
+    "anthropics", "apache", "astral-sh", "bevyengine", "biomejs", "blender",
+    "browserbase", "BurntSushi", "burntsushi", "celery", "cloudflare", "deepseek-ai",
+    "docling-project", "duckdb", "e2b-dev", "facebook", "fastapi", "ffmpeg",
+    "firecrawl", "godotengine", "google", "google-deepmind", "google-gemini",
+    "greensock", "huggingface", "langchain-ai", "lancedb", "livekit", "maplibre",
+    "meta-llama", "microsoft", "modelcontextprotocol", "mrdoob", "numpy", "ollama",
+    "openai", "oven-sh", "playwright", "pmndrs", "pola-rs", "pydantic", "qdrant",
+    "qwenlm", "redis", "remotion-dev", "scipy", "sharkdp", "supabase", "typst",
+    "unity-technologies", "vercel", "vercel-labs", "visgl", "vllm-project"
 }
 USER_AGENT = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
-# Atomic, high-precision vertical search profiles (no nested boolean parens)
+# Atomic, high-precision vertical search profiles across all 5 domains
 SEARCH_PROFILES: list[dict[str, Any]] = [
     {
         "name": "mcp-servers",
@@ -104,6 +112,70 @@ SEARCH_PROFILES: list[dict[str, Any]] = [
         "min_stars_new": 60,
         "min_stars_active": 220,
     },
+    {
+        "name": "browser-automation-agent",
+        "query": "browser agent playwright",
+        "domains": ["dev-infra", "agent-ops"],
+        "default_type": "cli",
+        "min_stars_new": 80,
+        "min_stars_active": 300,
+    },
+    {
+        "name": "agent-sandbox-runtime",
+        "query": "sandbox ai agent",
+        "domains": ["dev-infra", "agent-ops"],
+        "default_type": "infra",
+        "min_stars_new": 80,
+        "min_stars_active": 300,
+    },
+    {
+        "name": "pdf-ocr-doc-parsing",
+        "query": "pdf markdown llm",
+        "domains": ["data-docs", "agent-ops"],
+        "default_type": "cli",
+        "min_stars_new": 80,
+        "min_stars_active": 300,
+    },
+    {
+        "name": "local-rag-search-mcp",
+        "query": "rag mcp search",
+        "domains": ["data-docs", "agent-ops"],
+        "default_type": "mcp",
+        "min_stars_new": 80,
+        "min_stars_active": 250,
+    },
+    {
+        "name": "duckdb-polars-data-ai",
+        "query": "duckdb agent",
+        "domains": ["data-docs", "agent-ops"],
+        "default_type": "library",
+        "min_stars_new": 50,
+        "min_stars_active": 180,
+    },
+    {
+        "name": "game-engine-mcp",
+        "query": "godot mcp",
+        "domains": ["3d-game", "agent-ops"],
+        "default_type": "mcp",
+        "min_stars_new": 50,
+        "min_stars_active": 150,
+    },
+    {
+        "name": "agent-memory-eval",
+        "query": "agent memory mcp",
+        "domains": ["agent-ops", "data-docs"],
+        "default_type": "mcp",
+        "min_stars_new": 80,
+        "min_stars_active": 280,
+    },
+    {
+        "name": "cad-3d-printing-agent",
+        "query": "cad mcp 3d",
+        "domains": ["3d-game", "agent-ops"],
+        "default_type": "mcp",
+        "min_stars_new": 40,
+        "min_stars_active": 120,
+    },
 ]
 
 DOMAIN_KEYWORDS: dict[str, tuple[str, ...]] = {
@@ -113,11 +185,19 @@ DOMAIN_KEYWORDS: dict[str, tuple[str, ...]] = {
     ),
     "3d-game": (
         "3d", "threejs", "three.js", "webgl", "webgpu", "blender", "unity", "unreal",
-        "godot", "mesh", "gltf", "glb", "gaussian", "splat", "shader", "spatial", "cad", "game"
+        "godot", "bevy", "mesh", "gltf", "glb", "gaussian", "splat", "shader", "spatial", "cad", "game"
     ),
     "agent-ops": (
-        "agent", "mcp", "cli", "workflow", "orchestration", "codex", "fastapi", "redis",
-        "celery", "queue", "worker", "scipy", "numpy", "harness", "context", "sandbox", "server"
+        "agent", "mcp", "workflow", "orchestration", "codex", "fastapi", "redis",
+        "celery", "queue", "worker", "harness", "context", "skill", "server", "observability"
+    ),
+    "data-docs": (
+        "pdf", "ocr", "markdown", "docling", "duckdb", "polars", "parquet", "sql",
+        "rag", "bm25", "vector", "embedding", "numpy", "scipy", "typst", "latex", "search", "database"
+    ),
+    "dev-infra": (
+        "browser", "playwright", "headless", "scrape", "crawl", "sandbox", "docker",
+        "container", "vm", "cli", "rust", "ast", "lint", "profiler", "benchmark", "security", "shell"
     ),
 }
 
@@ -218,6 +298,9 @@ def infer_type(repo: dict[str, Any], default_type: str) -> str:
     ]).lower()
     if "mcp" in blob or "model-context-protocol" in blob:
         return "mcp"
+    if any(k in blob for k in ("sandbox", "container", "queue", "worker", "database", "server")):
+        if default_type == "infra":
+            return "infra"
     if any(k in blob for k in ("cli", "command-line", "terminal")):
         return "cli"
     if any(k in blob for k in ("tts", "asr", "checkpoint", "weights", "gaussian", "diffusion", "voice")):
@@ -311,7 +394,7 @@ def write_summary(
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Daily GitHub vertical tool scanner")
-    parser.add_argument("--per-page", type=int, default=4, help="Results fetched per query track")
+    parser.add_argument("--per-page", type=int, default=5, help="Results fetched per query track")
     parser.add_argument("--dry-run", action="store_true", help="Print planned queries without calling GitHub API")
     args = parser.parse_args()
 
@@ -328,7 +411,7 @@ def main() -> int:
         return 0
 
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    delay = 0.8 if token else 4.5
+    delay = 2.2 if token else 4.5
 
     existing_tools = load_json(REGISTRY_TOOLS, default=[])
     existing_repos = {
@@ -367,7 +450,6 @@ def main() -> int:
                 if full_lower in skip_repos:
                     continue
                 if full_lower in by_repo:
-                    # Merge inferred domains if discovered across multiple vertical profiles
                     extra_doms = infer_domains(repo, profile["domains"])
                     for d in extra_doms:
                         if d not in by_repo[full_lower]["domains"]:
@@ -388,7 +470,7 @@ def main() -> int:
     if newly_added or not CANDIDATES_PATH.exists():
         save_json(CANDIDATES_PATH, {
             "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "scanner_version": "1.2.0",
+            "scanner_version": "1.3.0",
             "candidates": pending_list,
         })
         seen_set = set(seen_doc.get("seen", [])) | {c["repo_full_name"].lower() for c in newly_added}

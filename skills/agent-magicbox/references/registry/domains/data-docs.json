@@ -1,0 +1,712 @@
+{
+  "domain": "data-docs",
+  "name": "Data, Search, Scientific Compute & Docs",
+  "zh_name": "数据工程、检索、科学计算与文档解析",
+  "scope": "High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs, hybrid BM25+vector search, scientific numerical solvers, and programmable typesetting.",
+  "last_updated": "2026-12-17T05:22:36Z",
+  "tool_count": 27,
+  "official_count": 19,
+  "community_count": 8,
+  "tools": [
+    {
+      "id": "python-numpy-scipy",
+      "origin": "official",
+      "maintainer": "NumPy & SciPy Core",
+      "task": "向量化数值计算、线性代数、信号处理、统计建模与最优化求解",
+      "tool": "Python + NumPy + SciPy",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "3d-game"
+      ],
+      "tags": [
+        "scientific-computing",
+        "matrix",
+        "optimization",
+        "signal-processing",
+        "simulation"
+      ],
+      "when_to_use": "需要进行矩阵运算、数值积分、插值拟合、几何/物理仿真计算或音频/信号滤波分析时使用。",
+      "avoid_fallback": "不要用纯 Python 嵌套 for 循环手写矩阵乘法、FFT 或数值优化器导致性能暴跌与精度缺陷。",
+      "invoke_hint": "pip install numpy scipy",
+      "source_url": "https://github.com/scipy/scipy",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "xerj",
+      "origin": "community",
+      "maintainer": "@xerj-org",
+      "task": "单文件纯 Rust 混合检索引擎与 MCP Server（对代码、文档、JSONL/CSV 与 PDF 提供 BM25 + 向量检索）",
+      "tool": "XERJ",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "bm25",
+        "claude-code",
+        "cli",
+        "code-search",
+        "cursor",
+        "database"
+      ],
+      "when_to_use": "需要为 Agent 提供本地低延迟海量代码库、日志、表格或 PDF 混合全文+语义检索（免重型数据库部署）时使用。",
+      "avoid_fallback": "不要对上百 MB 的日志或 PDF 目录反复跑全量 grep 塞爆上下文，也不必为轻量本地检索额外部署整套分布式集群。",
+      "invoke_hint": "curl -fsSL https://xerj.org/get | sh -s -- --with-model",
+      "source_url": "https://github.com/xerj-org/xerj",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "echarts",
+      "origin": "official",
+      "maintainer": "Apache Software Foundation",
+      "task": "企业级开源数据可视化图表库，内置数十种统计图表、大屏地图、大数据采样与交互联动",
+      "tool": "Apache ECharts",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs"
+      ],
+      "tags": [
+        "charts",
+        "data-viz",
+        "dashboard",
+        "canvas",
+        "svg",
+        "bi"
+      ],
+      "when_to_use": "需要快速交付折线/柱状/K线/桑基/关系图、大屏联动刷选或十万点级 Canvas 统计图表时使用。",
+      "avoid_fallback": "不要为了常见统计图表从零手算 SVG 坐标轴、刻度格式化与 Tooltip 碰撞避让。",
+      "invoke_hint": "npm install echarts",
+      "source_url": "https://github.com/apache/echarts",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "d3",
+      "origin": "official",
+      "maintainer": "Observable / Mike Bostock",
+      "task": "数据驱动文档与底层可视化原语库（比例尺、力导向图、地理投影、树图与定制信息图）",
+      "tool": "D3.js",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs"
+      ],
+      "tags": [
+        "data-viz",
+        "svg",
+        "scales",
+        "force-graph",
+        "geo",
+        "custom-viz"
+      ],
+      "when_to_use": "需要构建非标定制信息图、复杂力导向网络、层次打包图或精确地理投影算法时使用。",
+      "avoid_fallback": "不要在非标拓扑/信息图上硬改现成图表库配置项，也不要手写不稳定的弹簧斥力物理循环。",
+      "invoke_hint": "npm install d3",
+      "source_url": "https://github.com/d3/d3",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mermaid",
+      "origin": "official",
+      "maintainer": "Mermaid.js",
+      "task": "基于文本声明的流程图、时序图、ER 图、状态机与架构图渲染引擎（原生兼容 Markdown）",
+      "tool": "Mermaid",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "data-docs"
+      ],
+      "tags": [
+        "diagram",
+        "flowchart",
+        "sequence",
+        "erd",
+        "architecture",
+        "markdown"
+      ],
+      "when_to_use": "需要让 Agent 用版本可控的纯文本声明自动生成清晰架构图、时序图或数据库 ER 图时使用。",
+      "avoid_fallback": "不要手画易错位的 ASCII 字符框线图，也不要手动硬算绝对坐标拼装连线 SVG。",
+      "invoke_hint": "npm install mermaid  # or npx @mermaid-js/mermaid-cli -i in.mmd -o out.svg",
+      "source_url": "https://github.com/mermaid-js/mermaid",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trimesh",
+      "origin": "official",
+      "maintainer": "Michael Dawson-Haggerty",
+      "task": "纯 Python 三角网格加载、水密性检查、体积/碰撞体计算、布尔运算与 STL/OBJ/GLB 转换库",
+      "tool": "Trimesh",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "data-docs"
+      ],
+      "tags": [
+        "mesh",
+        "stl",
+        "glb",
+        "3d-printing",
+        "geometry",
+        "python",
+        "watertight"
+      ],
+      "when_to_use": "需要在 Python 后端或数据脚本中快速检测 3D 模型水密性、计算包围盒/体积、切片或格式转换时使用。",
+      "avoid_fallback": "不要仅为读取网格顶点数、算体积或检查法线方向就启动整套 Blender 进程。",
+      "invoke_hint": "pip install 'trimesh[easy]'",
+      "source_url": "https://github.com/mikedh/trimesh",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "open3d",
+      "origin": "official",
+      "maintainer": "Intel ISL / Open3D",
+      "task": "现代三维点云处理、配准（ICP）、表面重建（Poisson/TSDF）与 RGB-D 传感器数据处理库",
+      "tool": "Open3D",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "data-docs"
+      ],
+      "tags": [
+        "point-cloud",
+        "lidar",
+        "rgbd",
+        "reconstruction",
+        "3d",
+        "cpp",
+        "python"
+      ],
+      "when_to_use": "需要处理激光雷达（LiDAR）点云滤波、多视角点云配准、泊松表面重建或深度图转网格时使用。",
+      "avoid_fallback": "不要用纯 Python 列表循环手写 K-D 树近邻搜索与点云法向量估计。",
+      "invoke_hint": "pip install open3d",
+      "source_url": "https://github.com/isl-org/Open3D",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dbt-charts",
+      "origin": "official",
+      "maintainer": "dbt Labs",
+      "task": "dbt 官方推出的声明式 YAML 数据看板规范，让 AI Agent 可直接用版本化 YAML + SQL 构建可审查图表",
+      "tool": "dbt-charts",
+      "type": "workflow",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "dbt",
+        "sql",
+        "yaml",
+        "dashboard",
+        "bi",
+        "agent-friendly"
+      ],
+      "when_to_use": "需要在 dbt 数据仓库之上让 Agent 自动生成可 Git Diff、可复现的指标看板而非一次性截图时使用。",
+      "avoid_fallback": "不要让 Agent 在 BI 界面手动点选不可版本化的看板或硬编码脱离数仓口径的 SQL 碎片。",
+      "invoke_hint": "pip install dbt-charts  # declarative YAML dashboards over dbt SQL",
+      "source_url": "https://github.com/dbt-labs/dbt-charts",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "duckdb",
+      "origin": "official",
+      "maintainer": "DuckDB Foundation",
+      "task": "进程内高性能列式分析型数据库，无需建库即可直接用 SQL 秒级查询 GB 级 Parquet/CSV/JSON/远程 S3",
+      "tool": "DuckDB",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "sql",
+        "olap",
+        "parquet",
+        "csv",
+        "json",
+        "analytics",
+        "embedded"
+      ],
+      "when_to_use": "需要让 Agent 对大体积 CSV/Parquet/JSONL 执行复杂聚合、多表 JOIN、窗口函数或格式转换时优先使用。",
+      "avoid_fallback": "不要用 pandas.read_csv 把数 GB 文件全量读进内存导致 OOM，也不必为一次性分析启动整套 Postgres 集群。",
+      "invoke_hint": "duckdb -c \"SELECT * FROM 'data/*.parquet' LIMIT 10;\"",
+      "source_url": "https://github.com/duckdb/duckdb",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "polars",
+      "origin": "official",
+      "maintainer": "Polars",
+      "task": "Rust 编写的多线程列式 DataFrame 引擎，支持惰性查询优化（LazyFrame）与流式处理超内存大表",
+      "tool": "Polars",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "dataframe",
+        "rust",
+        "python",
+        "lazy-eval",
+        "parquet",
+        "etl"
+      ],
+      "when_to_use": "需要在 Python 数据管线中对百万至亿级行表格做高速清洗、特征工程与 ETL（比 Pandas 快 5–50 倍）时使用。",
+      "avoid_fallback": "不要在百万行以上数据清洗中使用 Pandas 逐行 apply(lambda) 导致单核阻塞数十分钟。",
+      "invoke_hint": "uv add polars",
+      "source_url": "https://github.com/pola-rs/polars",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "docling",
+      "origin": "official",
+      "maintainer": "IBM / LF AI (docling-project)",
+      "task": "IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON",
+      "tool": "Docling",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "pdf",
+        "ocr",
+        "layout",
+        "tables",
+        "markdown",
+        "rag",
+        "document-parsing"
+      ],
+      "when_to_use": "需要解析含复杂跨页表格、公式、多栏排版的论文/财报/合同 PDF 喂给 Agent 或 RAG 管线时使用。",
+      "avoid_fallback": "不要用仅抽纯文本流的简单库（如老旧 pypdf 裸提取）把多栏排版和财务报表搅成乱序字符流。",
+      "invoke_hint": "docling report.pdf --to md",
+      "source_url": "https://github.com/docling-project/docling",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "markitdown",
+      "origin": "official",
+      "maintainer": "Microsoft",
+      "task": "微软开源的轻量文档转 Markdown 工具，一键将 Office（Word/Excel/PPT）、PDF、HTML、音频转为 LLM 友好文本",
+      "tool": "MarkItDown",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "markdown",
+        "office",
+        "docx",
+        "xlsx",
+        "pptx",
+        "pdf",
+        "llm"
+      ],
+      "when_to_use": "需要极速将各类日常办公附件（Word/Excel/PPT/HTML）统一转为低 Token 消耗的 Markdown 给 Agent 阅读时使用。",
+      "avoid_fallback": "不要把原始 XML/二进制 Office 文件或满是样板标签的裸 HTML 直接塞进模型上下文。",
+      "invoke_hint": "pip install 'markitdown[all]' && markitdown deck.pptx > deck.md",
+      "source_url": "https://github.com/microsoft/markitdown",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "typst",
+      "origin": "official",
+      "maintainer": "Typst GmbH",
+      "task": "Rust 编写的现代可编程排版引擎，毫秒级增量编译出版级 PDF、数学公式、简历与技术白皮书",
+      "tool": "Typst",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "web-av"
+      ],
+      "tags": [
+        "pdf",
+        "typesetting",
+        "latex-alternative",
+        "rust",
+        "academic",
+        "reports"
+      ],
+      "when_to_use": "需要让 Agent 稳定生成精美排版 PDF、数学文档、技术规范或动态数据报告（比 LaTeX 语法更简洁且编译快百倍）时使用。",
+      "avoid_fallback": "不要在无复杂宏包历史包袱的新报告里硬写动辄数千行脆弱的 LaTeX 报错样板或低质 HTML 打印截图。",
+      "invoke_hint": "typst compile report.typ report.pdf",
+      "source_url": "https://github.com/typst/typst",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pymupdf",
+      "origin": "official",
+      "maintainer": "Artifex Software",
+      "task": "基于 C 库 MuPDF 的极速 Python PDF 读写、页面渲染转图、表单操作与区域文字坐标提取工具",
+      "tool": "PyMuPDF (fitz)",
+      "type": "library",
+      "domains": [
+        "data-docs"
+      ],
+      "tags": [
+        "pdf",
+        "python",
+        "rendering",
+        "extraction",
+        "annotations",
+        "forms"
+      ],
+      "when_to_use": "需要毫秒级按坐标抽取 PDF 文本块、将 PDF 页面渲染为高清 PNG 给视觉模型审阅或批量拆分/加密 PDF 时使用。",
+      "avoid_fallback": "不要用纯 Python 慢速解析器逐页渲染上百页 PDF 导致内存飙升和超时。",
+      "invoke_hint": "pip install pymupdf pymupdf4llm",
+      "source_url": "https://github.com/pymupdf/PyMuPDF",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "qdrant",
+      "origin": "official",
+      "maintainer": "Qdrant",
+      "task": "纯 Rust 编写的生产级向量数据库，原生支持稠密+稀疏混合检索（BM25+Vector）、载荷过滤与量化加速",
+      "tool": "Qdrant",
+      "type": "infra",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "vector-db",
+        "rust",
+        "hybrid-search",
+        "rag",
+        "embeddings",
+        "filtering"
+      ],
+      "when_to_use": "需要为线上多租户 RAG 或大规模 Agent 长期记忆提供毫秒级百万向量混合检索与精确元数据过滤时使用。",
+      "avoid_fallback": "不要在十万级以上向量规模下还用内存暴力余弦相似度循环或无过滤能力的简陋文件索引。",
+      "invoke_hint": "docker run -p 6333:6333 qdrant/qdrant",
+      "source_url": "https://github.com/qdrant/qdrant",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "lancedb",
+      "origin": "official",
+      "maintainer": "LanceDB",
+      "task": "基于 Lance 列式格式的嵌入式/无服务器多模态向量数据库，无需独立运维服务即可持久化存储向量与原始媒体",
+      "tool": "LanceDB",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "vector-db",
+        "embedded",
+        "multimodal",
+        "arrow",
+        "serverless",
+        "rag"
+      ],
+      "when_to_use": "需要在本地应用、桌面 Agent 或无状态 Serverless 函数中零运维持久化百万级向量与全文索引时使用。",
+      "avoid_fallback": "不要为了单机桌面或嵌入式 Agent 项目强制要求用户额外安装和维护重型分布式数据库集群。",
+      "invoke_hint": "pip install lancedb",
+      "source_url": "https://github.com/lancedb/lancedb",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pandoc",
+      "origin": "official",
+      "maintainer": "John MacFarlane",
+      "task": "文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转",
+      "tool": "Pandoc",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "document",
+        "converter",
+        "markdown",
+        "docx",
+        "epub",
+        "latex",
+        "html"
+      ],
+      "when_to_use": "需要在学术论文、技术文档与出版格式之间执行带目录、脚注和 BibTeX 引文的批量转换时使用。",
+      "avoid_fallback": "不要手写正则替换脚本去把 Markdown 强行转成 DOCX 或 LaTeX 导致嵌套列表与转义符全乱。",
+      "invoke_hint": "pandoc report.md -o report.docx --toc --citeproc",
+      "source_url": "https://github.com/jgm/pandoc",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "firecrawl",
+      "origin": "official",
+      "maintainer": "Firecrawl (Mendable)",
+      "task": "专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON",
+      "tool": "Firecrawl",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "crawl",
+        "scrape",
+        "markdown",
+        "web-to-llm",
+        "mcp",
+        "structured-extraction"
+      ],
+      "when_to_use": "需要将文档站点、竞品官网或动态页面批量清洗为低噪 Markdown/Schema 数据喂给 Agent 时使用。",
+      "avoid_fallback": "不要把包含上万行导航栏、脚本和广告标签的原始 HTML 直接灌入上下文浪费 80% Token。",
+      "invoke_hint": "npx -y firecrawl-mcp  # or self-host via docker compose",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ripgrep",
+      "origin": "official",
+      "maintainer": "Andrew Gallant (BurntSushi)",
+      "task": "Rust 编写的超高速递归代码搜索工具，自动尊重 .gitignore 并跳过二进制文件（Coding Agent 搜索标配）",
+      "tool": "ripgrep (rg)",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "data-docs"
+      ],
+      "tags": [
+        "search",
+        "regex",
+        "rust",
+        "cli",
+        "code-search",
+        "fast"
+      ],
+      "when_to_use": "需要在大型代码库中毫秒级定位符号、报错文本或配置项且避免扫进 node_modules/.git 时首选使用。",
+      "avoid_fallback": "不要使用不忽略 node_modules 和编译产物的裸 grep -rn 刷爆上下文输出。",
+      "invoke_hint": "rg -n --glob '*.ts' 'createRouter' src/",
+      "source_url": "https://github.com/BurntSushi/ripgrep",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "jq",
+      "origin": "official",
+      "maintainer": "jqlang",
+      "task": "轻量级命令行 JSON 查询、切片、过滤与结构重组处理器（Shell 与 API 调试必备）",
+      "tool": "jq",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "data-docs"
+      ],
+      "tags": [
+        "json",
+        "cli",
+        "filter",
+        "pipeline",
+        "api",
+        "shell"
+      ],
+      "when_to_use": "需要在终端里从庞大的 API JSON 或日志文件里精准抽取关键字段，减少喂给 Agent 的冗余 Token 时使用。",
+      "avoid_fallback": "不要用 awk/sed/grep 正则去硬切嵌套 JSON，也不要把未裁剪的数万行 JSON 全量打印进上下文。",
+      "invoke_hint": "jq '.items[] | {name: .full_name, stars: .stargazers_count}' resp.json",
+      "source_url": "https://github.com/jqlang/jq",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trail-code",
+      "origin": "community",
+      "maintainer": "@trailhq",
+      "task": "面向团队所有 Coding Agent（Claude Code/Cursor/Codex）的共享持久化工程记忆 MCP",
+      "tool": "Trail-Code",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "code-graph",
+        "codex",
+        "context-engineering",
+        "cursor"
+      ],
+      "when_to_use": "需要让团队内不同成员与不同 Coding Agent 共享架构决策、踩坑记录与代码库上下文记忆时使用。",
+      "avoid_fallback": "不要让团队成员每天在各自新会话里反复重新向 Agent 解释相同的业务约定与历史坑点。",
+      "invoke_hint": "git clone https://github.com/trailhq/Trail-Code  # shared coding-agent memory MCP",
+      "source_url": "https://github.com/trailhq/Trail-Code",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "aoci-code",
+      "origin": "community",
+      "maintainer": "@aoci-spec",
+      "task": "可随 Git 版本演进的代码库与数据库 Schema 持久地图 MCP，降低大型仓库上下文检索成本",
+      "tool": "aoci-code",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "agent-memory",
+        "agents-md",
+        "ai-coding",
+        "ai-context",
+        "claude-code",
+        "code-indexing",
+        "code-intelligence",
+        "codex"
+      ],
+      "when_to_use": "在大型业务仓库中需要让 Agent 一眼看清模块依赖、表结构关系而无需反复全仓扫文件时使用。",
+      "avoid_fallback": "不要在每次新对话开始时都让 Agent 重新 ls/grep 上千个文件去猜测表结构和模块边界。",
+      "invoke_hint": "git clone https://github.com/aoci-spec/aoci-code  # Git-versioned codebase & DB map MCP",
+      "source_url": "https://github.com/aoci-spec/aoci-code",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "agent-memory",
+      "origin": "community",
+      "maintainer": "@tigerless-labs",
+      "task": "以纯 Markdown 为单一事实来源的本地持久化 Agent 长期记忆运行时与 MCP Server",
+      "tool": "agent-memory",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "llm",
+        "local-first",
+        "long-term-memory",
+        "markdown"
+      ],
+      "when_to_use": "需要人类可直接打开编辑、Git 托管且支持本地排序检索的透明 Agent 长期记忆层时使用。",
+      "avoid_fallback": "不要把关键用户偏好与项目经验锁进不透明、无法人工纠错的私有黑盒向量库里。",
+      "invoke_hint": "git clone https://github.com/tigerless-labs/agent-memory  # Markdown-first local memory MCP",
+      "source_url": "https://github.com/tigerless-labs/agent-memory",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "navop",
+      "origin": "community",
+      "maintainer": "@feigeCode",
+      "task": "基于 Rust + GPUI 构建的原生极速数据库、服务器与 AI 一体化桌面工作台（零 Electron 负担）",
+      "tool": "Navop",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "clickhouse",
+        "database-client",
+        "desktop-app",
+        "duckdb",
+        "gpui",
+        "mongodb",
+        "mssql"
+      ],
+      "when_to_use": "需要低内存、毫秒启动的一体化原生数据库/SSH 运维客户端并联动 AI 辅助查询时使用。",
+      "avoid_fallback": "不要同时打开三四个各占 1GB 内存的 Electron 数据库/终端客户端拖慢开发机。",
+      "invoke_hint": "git clone https://github.com/feigeCode/navop  # Rust + GPUI DB & server workspace",
+      "source_url": "https://github.com/feigeCode/navop",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "weavon",
+      "origin": "community",
+      "maintainer": "@weavon",
+      "task": "安全 Rust 编写的 Pandoc 3.14 无缝替代品（支持 56 种输入、83 种输出格式、Lua 5.4 与引文）",
+      "tool": "Weavon",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "better-pandoc",
+        "citeproc",
+        "document-converter",
+        "docx",
+        "drop-in-replacement",
+        "epub",
+        "faster-pandoc",
+        "html"
+      ],
+      "when_to_use": "需要在 CI 或高频文档转换管线中获得比传统 Haskell 版 Pandoc 更小体积、更快冷启动的格式转换时使用。",
+      "avoid_fallback": "不要在轻量容器镜像里为了常规 Markdown/DOCX/HTML 转换塞入庞大的多百 MB 传统排版依赖。",
+      "invoke_hint": "git clone https://github.com/weavon/weavon  # safe Rust drop-in Pandoc replacement",
+      "source_url": "https://github.com/weavon/weavon",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "skillcorpus",
+      "origin": "community",
+      "maintainer": "@EverMind-AI",
+      "task": "将分散的 SKILL.md 文件整理为可检索、可评测语料库的开源 Agent Skill 检索与评测基础设施",
+      "tool": "SkillCorpus",
+      "type": "workflow",
+      "domains": [
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "agent-memory",
+        "agent-skills",
+        "ai-agents",
+        "benchmark",
+        "dataset",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "when_to_use": "当组织内积累了数十至上百个 SKILL.md，需要统一索引检索、对比召回率与自动化路由评测时使用。",
+      "avoid_fallback": "不要把上百个 SKILL.md 全量硬塞进系统提示词导致上下文爆炸与指令互相覆盖。",
+      "invoke_hint": "git clone https://github.com/EverMind-AI/SkillCorpus  # SKILL.md corpus & retrieval eval",
+      "source_url": "https://github.com/EverMind-AI/SkillCorpus",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pdfctx",
+      "origin": "community",
+      "maintainer": "@StanislavV01",
+      "task": "面向 AI Agent 的高精度文档检索 MCP（支持 PDF/Word/PPT/HTML，低成本复现高分财报问答精度）",
+      "tool": "pdfctx",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "agents",
+        "ai-agents",
+        "claude",
+        "document-retrieval",
+        "fastapi",
+        "financebench",
+        "llm",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 对长篇财报、研报 PDF、PPTX 做精准页级/段落级上下文检索而不塞爆窗口时使用。",
+      "avoid_fallback": "不要把 200 页 PDF 整篇转成纯文本直接塞进对话窗口导致关键表格被截断遗忘。",
+      "invoke_hint": "git clone https://github.com/StanislavV01/pdfctx  # document retrieval MCP",
+      "source_url": "https://github.com/StanislavV01/pdfctx",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

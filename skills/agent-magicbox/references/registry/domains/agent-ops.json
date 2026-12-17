@@ -1,12 +1,12 @@
 {
   "domain": "agent-ops",
-  "name": "Agent Workflows, Backend & Compute Ops",
-  "zh_name": "Agent 编排、后端服务与计算底座",
-  "scope": "Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation.",
-  "last_updated": "2026-12-17T05:05:59Z",
-  "tool_count": 15,
-  "official_count": 8,
-  "community_count": 7,
+  "name": "Agent Workflows, MCP & Backend Ops",
+  "zh_name": "Agent 编排、MCP 与后端服务",
+  "scope": "Autonomous coding and multi-agent harnesses, context observability, MCP servers/SDKs, skill ecosystems, high-performance APIs, and distributed task queues.",
+  "last_updated": "2026-12-17T05:22:36Z",
+  "tool_count": 74,
+  "official_count": 31,
+  "community_count": 43,
   "tools": [
     {
       "id": "qwen3-tts",
@@ -112,6 +112,7 @@
       "tool": "Python + NumPy + SciPy",
       "type": "library",
       "domains": [
+        "data-docs",
         "agent-ops",
         "3d-game"
       ],
@@ -185,7 +186,8 @@
       "tool": "Codex + Agent Workflow",
       "type": "workflow",
       "domains": [
-        "agent-ops"
+        "agent-ops",
+        "dev-infra"
       ],
       "tags": [
         "agent",
@@ -337,6 +339,7 @@
       "tool": "XERJ",
       "type": "mcp",
       "domains": [
+        "data-docs",
         "agent-ops"
       ],
       "tags": [
@@ -380,6 +383,1527 @@
       "avoid_fallback": "不要在仅需轻量本地语音推理的客户端环境强装数 GB 的 PyTorch + CUDA 工具链。",
       "invoke_hint": "curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh",
       "source_url": "https://github.com/nyosegawa/speech.cpp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "livekit-agents",
+      "origin": "official",
+      "maintainer": "LiveKit",
+      "task": "基于 WebRTC 的生产级实时音视频多模态 AI Agent 框架（低延迟打断、VAD、房间调度）",
+      "tool": "LiveKit Agents",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "webrtc",
+        "voice-agent",
+        "realtime",
+        "multimodal",
+        "streaming",
+        "audio"
+      ],
+      "when_to_use": "需要构建电话级低延迟实时语音/视频通话 Agent、支持说话人打断与回声消除时使用。",
+      "avoid_fallback": "不要用普通 HTTP 轮询或无抖动缓冲的裸 WebSocket 传原始 PCM 硬凑实时双向语音通话。",
+      "invoke_hint": "pip install 'livekit-agents[openai,silero]'",
+      "source_url": "https://github.com/livekit/agents",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mcp-sdk-python",
+      "origin": "official",
+      "maintainer": "Model Context Protocol",
+      "task": "官方 Model Context Protocol Python SDK（含 FastMCP），快速将 Python 能力封装为标准 MCP Server/Client",
+      "tool": "MCP Python SDK",
+      "type": "mcp",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "mcp",
+        "python",
+        "fastmcp",
+        "tools",
+        "protocol",
+        "sdk"
+      ],
+      "when_to_use": "需要将 Python 数据管线、模型推理或内部系统以标准 MCP 协议暴露给 Claude/Codex/Gemini 等 Agent 时使用。",
+      "avoid_fallback": "不要手写不兼容 JSON-RPC 2.0 生命周期与能力协商规范的自定义 stdio 字符串协议。",
+      "invoke_hint": "uv add 'mcp[cli]' && mcp dev server.py",
+      "source_url": "https://github.com/modelcontextprotocol/python-sdk",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mcp-sdk-ts",
+      "origin": "official",
+      "maintainer": "Model Context Protocol",
+      "task": "官方 Model Context Protocol TypeScript SDK，支持 stdio 与 Streamable HTTP 传输构建标准 MCP 服务",
+      "tool": "MCP TypeScript SDK",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "web-av"
+      ],
+      "tags": [
+        "mcp",
+        "typescript",
+        "nodejs",
+        "tools",
+        "protocol",
+        "sdk"
+      ],
+      "when_to_use": "需要在 Node.js/TypeScript 生态构建跨 IDE/Agent 复用的标准 MCP 工具服务器或客户端宿主时使用。",
+      "avoid_fallback": "不要用裸 Express 路由拼装未经 Schema 校验的自定义工具调用端点替代标准 MCP 协议。",
+      "invoke_hint": "npm install @modelcontextprotocol/sdk zod",
+      "source_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "claude-code",
+      "origin": "official",
+      "maintainer": "Anthropic",
+      "task": "Anthropic 官方终端自主编码 Agent，原生支持 SKILL.md、MCP、子 Agent 编排与仓库级测试闭环",
+      "tool": "Claude Code",
+      "type": "workflow",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "coding-agent",
+        "cli",
+        "claude",
+        "skills",
+        "mcp",
+        "refactoring"
+      ],
+      "when_to_use": "需要在本地终端或 CI 中执行深度仓库理解、多文件重构、Hook 治理与 Skill 驱动工程交付时使用。",
+      "avoid_fallback": "不要通过人工在网页聊天框反复复制粘贴十几段文件片段来完成跨模块重构。",
+      "invoke_hint": "npm install -g @anthropic-ai/claude-code && claude",
+      "source_url": "https://github.com/anthropics/claude-code",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pydantic-ai",
+      "origin": "official",
+      "maintainer": "Pydantic",
+      "task": "类型安全的 Python Agent 框架，依托 Pydantic 严格校验结构化输出、依赖注入与多模型路由",
+      "tool": "PydanticAI",
+      "type": "library",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "agent",
+        "python",
+        "pydantic",
+        "structured-output",
+        "type-safe",
+        "llm"
+      ],
+      "when_to_use": "需要在生产 Python 后端编写可测试、强类型校验、支持自动重试修正 Schema 的 Agent 服务时使用。",
+      "avoid_fallback": "不要用正则硬抠大模型 Markdown JSON 输出并祈祷字段类型不出错。",
+      "invoke_hint": "uv add pydantic-ai",
+      "source_url": "https://github.com/pydantic/pydantic-ai",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "langgraph",
+      "origin": "official",
+      "maintainer": "LangChain AI",
+      "task": "支持有状态循环图、持久化 Checkpoint、时间旅行调试与人工审批中断的多 Agent 编排引擎",
+      "tool": "LangGraph",
+      "type": "workflow",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "agent",
+        "state-machine",
+        "graph",
+        "human-in-the-loop",
+        "checkpoint",
+        "multi-agent"
+      ],
+      "when_to_use": "需要构建长周期、可暂停等待人工审批、支持断点续跑与复杂条件分支的多 Agent 状态机时使用。",
+      "avoid_fallback": "不要用无限 while 循环加全局变量硬扛需要持久化恢复与人工介入的多 Agent 流程。",
+      "invoke_hint": "pip install langgraph",
+      "source_url": "https://github.com/langchain-ai/langgraph",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "temporal",
+      "origin": "official",
+      "maintainer": "Temporal Technologies",
+      "task": "持久化执行（Durable Execution）工作流引擎，保障跨数小时/数天的 Agent 与微服务流程崩溃可自动续跑",
+      "tool": "Temporal",
+      "type": "infra",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "durable-execution",
+        "workflow",
+        "retries",
+        "distributed",
+        "long-running"
+      ],
+      "when_to_use": "需要保证跨多服务、涉及支付/审批/长时间等待的 Agent 任务在进程崩溃后严格不丢状态、不重复扣费时使用。",
+      "avoid_fallback": "不要仅靠脆弱的 Cron 定时任务和数据库状态字段轮询来维护复杂跨服务长流程。",
+      "invoke_hint": "temporal server start-dev",
+      "source_url": "https://github.com/temporalio/temporal",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "vllm",
+      "origin": "official",
+      "maintainer": "vLLM Project",
+      "task": "基于 PagedAttention 与前缀缓存的高吞吐开源 LLM 推理引擎，提供 OpenAI 兼容生产级服务",
+      "tool": "vLLM",
+      "type": "infra",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "llm-serving",
+        "gpu",
+        "pagedattention",
+        "openai-api",
+        "inference",
+        "throughput"
+      ],
+      "when_to_use": "需要在 GPU 服务器上高并发私有化部署开源大模型、开启 Prefix Caching 降低多轮 Agent 首字延迟时使用。",
+      "avoid_fallback": "不要在生产高并发场景直接用 HuggingFace transformers 的 model.generate() 单条阻塞推理。",
+      "invoke_hint": "vllm serve Qwen/Qwen2.5-Coder-32B-Instruct --enable-prefix-caching",
+      "source_url": "https://github.com/vllm-project/vllm",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ollama",
+      "origin": "official",
+      "maintainer": "Ollama",
+      "task": "一键拉取并本地运行开源大模型与 Embedding 模型的跨平台运行时（支持工具调用与结构化输出）",
+      "tool": "Ollama",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "local-llm",
+        "inference",
+        "gguf",
+        "cli",
+        "openai-api",
+        "privacy"
+      ],
+      "when_to_use": "需要在个人笔记本/工作站零配置运行本地离线模型、开发调试 Agent 工具调用或隐私数据推理时使用。",
+      "avoid_fallback": "不要为本地开发调试阶段就手工编译复杂 CUDA 推理栈并手写模型权重分片加载脚本。",
+      "invoke_hint": "ollama run qwen2.5-coder:14b",
+      "source_url": "https://github.com/ollama/ollama",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "llama-cpp",
+      "origin": "official",
+      "maintainer": "ggml-org",
+      "task": "纯 C/C++ 无依赖大模型量化推理引擎，支持 Apple Metal、CUDA、Vulkan 与纯 CPU 边缘部署",
+      "tool": "llama.cpp",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "cpp",
+        "gguf",
+        "quantization",
+        "cpu",
+        "metal",
+        "vulkan",
+        "edge-ai"
+      ],
+      "when_to_use": "需要在无 Python 环境、受限显存或边缘硬件上极致压榨 GGUF 量化模型吞吐与内存占用时使用。",
+      "avoid_fallback": "不要在内存受限的边缘设备或纯 C++ 客户端里强塞完整的 Python + PyTorch 运行时。",
+      "invoke_hint": "llama-server -hf Qwen/Qwen2.5-Coder-7B-Instruct-GGUF --port 8080",
+      "source_url": "https://github.com/ggml-org/llama.cpp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "langfuse",
+      "origin": "official",
+      "maintainer": "Langfuse",
+      "task": "开源 LLM 工程可观测性平台，提供嵌套 Trace 追踪、Token 成本统计、Prompt 版本管理与在线评估",
+      "tool": "Langfuse",
+      "type": "infra",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "observability",
+        "tracing",
+        "evals",
+        "prompt-management",
+        "llmops",
+        "cost"
+      ],
+      "when_to_use": "需要在线上生产环境持续监控多步 Agent 调用链耗时、失败原因、Token 花费并沉淀回归评测集时使用。",
+      "avoid_fallback": "不要仅靠 print() 日志在终端里排查线上多轮 Agent 工具调用失败与隐性成本泄漏。",
+      "invoke_hint": "docker compose up -d  # self-hosted LLM tracing & evals",
+      "source_url": "https://github.com/langfuse/langfuse",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dbt-charts",
+      "origin": "official",
+      "maintainer": "dbt Labs",
+      "task": "dbt 官方推出的声明式 YAML 数据看板规范，让 AI Agent 可直接用版本化 YAML + SQL 构建可审查图表",
+      "tool": "dbt-charts",
+      "type": "workflow",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "dbt",
+        "sql",
+        "yaml",
+        "dashboard",
+        "bi",
+        "agent-friendly"
+      ],
+      "when_to_use": "需要在 dbt 数据仓库之上让 Agent 自动生成可 Git Diff、可复现的指标看板而非一次性截图时使用。",
+      "avoid_fallback": "不要让 Agent 在 BI 界面手动点选不可版本化的看板或硬编码脱离数仓口径的 SQL 碎片。",
+      "invoke_hint": "pip install dbt-charts  # declarative YAML dashboards over dbt SQL",
+      "source_url": "https://github.com/dbt-labs/dbt-charts",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "duckdb",
+      "origin": "official",
+      "maintainer": "DuckDB Foundation",
+      "task": "进程内高性能列式分析型数据库，无需建库即可直接用 SQL 秒级查询 GB 级 Parquet/CSV/JSON/远程 S3",
+      "tool": "DuckDB",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "sql",
+        "olap",
+        "parquet",
+        "csv",
+        "json",
+        "analytics",
+        "embedded"
+      ],
+      "when_to_use": "需要让 Agent 对大体积 CSV/Parquet/JSONL 执行复杂聚合、多表 JOIN、窗口函数或格式转换时优先使用。",
+      "avoid_fallback": "不要用 pandas.read_csv 把数 GB 文件全量读进内存导致 OOM，也不必为一次性分析启动整套 Postgres 集群。",
+      "invoke_hint": "duckdb -c \"SELECT * FROM 'data/*.parquet' LIMIT 10;\"",
+      "source_url": "https://github.com/duckdb/duckdb",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "polars",
+      "origin": "official",
+      "maintainer": "Polars",
+      "task": "Rust 编写的多线程列式 DataFrame 引擎，支持惰性查询优化（LazyFrame）与流式处理超内存大表",
+      "tool": "Polars",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "dataframe",
+        "rust",
+        "python",
+        "lazy-eval",
+        "parquet",
+        "etl"
+      ],
+      "when_to_use": "需要在 Python 数据管线中对百万至亿级行表格做高速清洗、特征工程与 ETL（比 Pandas 快 5–50 倍）时使用。",
+      "avoid_fallback": "不要在百万行以上数据清洗中使用 Pandas 逐行 apply(lambda) 导致单核阻塞数十分钟。",
+      "invoke_hint": "uv add polars",
+      "source_url": "https://github.com/pola-rs/polars",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "docling",
+      "origin": "official",
+      "maintainer": "IBM / LF AI (docling-project)",
+      "task": "IBM 开源的高精度文档解析引擎，将复杂多栏 PDF、扫描件、DOCX、PPTX 精准还原为保留表格结构的 Markdown/JSON",
+      "tool": "Docling",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "pdf",
+        "ocr",
+        "layout",
+        "tables",
+        "markdown",
+        "rag",
+        "document-parsing"
+      ],
+      "when_to_use": "需要解析含复杂跨页表格、公式、多栏排版的论文/财报/合同 PDF 喂给 Agent 或 RAG 管线时使用。",
+      "avoid_fallback": "不要用仅抽纯文本流的简单库（如老旧 pypdf 裸提取）把多栏排版和财务报表搅成乱序字符流。",
+      "invoke_hint": "docling report.pdf --to md",
+      "source_url": "https://github.com/docling-project/docling",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "markitdown",
+      "origin": "official",
+      "maintainer": "Microsoft",
+      "task": "微软开源的轻量文档转 Markdown 工具，一键将 Office（Word/Excel/PPT）、PDF、HTML、音频转为 LLM 友好文本",
+      "tool": "MarkItDown",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "markdown",
+        "office",
+        "docx",
+        "xlsx",
+        "pptx",
+        "pdf",
+        "llm"
+      ],
+      "when_to_use": "需要极速将各类日常办公附件（Word/Excel/PPT/HTML）统一转为低 Token 消耗的 Markdown 给 Agent 阅读时使用。",
+      "avoid_fallback": "不要把原始 XML/二进制 Office 文件或满是样板标签的裸 HTML 直接塞进模型上下文。",
+      "invoke_hint": "pip install 'markitdown[all]' && markitdown deck.pptx > deck.md",
+      "source_url": "https://github.com/microsoft/markitdown",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "qdrant",
+      "origin": "official",
+      "maintainer": "Qdrant",
+      "task": "纯 Rust 编写的生产级向量数据库，原生支持稠密+稀疏混合检索（BM25+Vector）、载荷过滤与量化加速",
+      "tool": "Qdrant",
+      "type": "infra",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "vector-db",
+        "rust",
+        "hybrid-search",
+        "rag",
+        "embeddings",
+        "filtering"
+      ],
+      "when_to_use": "需要为线上多租户 RAG 或大规模 Agent 长期记忆提供毫秒级百万向量混合检索与精确元数据过滤时使用。",
+      "avoid_fallback": "不要在十万级以上向量规模下还用内存暴力余弦相似度循环或无过滤能力的简陋文件索引。",
+      "invoke_hint": "docker run -p 6333:6333 qdrant/qdrant",
+      "source_url": "https://github.com/qdrant/qdrant",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "lancedb",
+      "origin": "official",
+      "maintainer": "LanceDB",
+      "task": "基于 Lance 列式格式的嵌入式/无服务器多模态向量数据库，无需独立运维服务即可持久化存储向量与原始媒体",
+      "tool": "LanceDB",
+      "type": "library",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "vector-db",
+        "embedded",
+        "multimodal",
+        "arrow",
+        "serverless",
+        "rag"
+      ],
+      "when_to_use": "需要在本地应用、桌面 Agent 或无状态 Serverless 函数中零运维持久化百万级向量与全文索引时使用。",
+      "avoid_fallback": "不要为了单机桌面或嵌入式 Agent 项目强制要求用户额外安装和维护重型分布式数据库集群。",
+      "invoke_hint": "pip install lancedb",
+      "source_url": "https://github.com/lancedb/lancedb",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "firecrawl",
+      "origin": "official",
+      "maintainer": "Firecrawl (Mendable)",
+      "task": "专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON",
+      "tool": "Firecrawl",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "crawl",
+        "scrape",
+        "markdown",
+        "web-to-llm",
+        "mcp",
+        "structured-extraction"
+      ],
+      "when_to_use": "需要将文档站点、竞品官网或动态页面批量清洗为低噪 Markdown/Schema 数据喂给 Agent 时使用。",
+      "avoid_fallback": "不要把包含上万行导航栏、脚本和广告标签的原始 HTML 直接灌入上下文浪费 80% Token。",
+      "invoke_hint": "npx -y firecrawl-mcp  # or self-host via docker compose",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "e2b",
+      "origin": "official",
+      "maintainer": "E2B",
+      "task": "基于 Firecracker MicroVM 的毫秒级隔离云沙箱，安全执行 AI Agent 生成的不可信代码与终端命令",
+      "tool": "E2B Code Interpreter Sandbox",
+      "type": "infra",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "sandbox",
+        "microvm",
+        "firecracker",
+        "code-execution",
+        "security",
+        "ai-agents"
+      ],
+      "when_to_use": "需要在多租户 SaaS 或自动化 Agent 中安全运行模型生成的 Python/JS 代码、文件处理与包安装时使用。",
+      "avoid_fallback": "不要直接在宿主机上用 Python exec() 或无隔离 subprocess 直接运行大模型生成的任意代码。",
+      "invoke_hint": "pip install e2b-code-interpreter",
+      "source_url": "https://github.com/e2b-dev/e2b",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "uv",
+      "origin": "official",
+      "maintainer": "Astral",
+      "task": "Rust 编写的极速 Python 包管理、虚拟环境与多版本解释器管理器（比 pip/poetry 快 10–100 倍）",
+      "tool": "uv",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "python",
+        "package-manager",
+        "virtualenv",
+        "rust",
+        "fast",
+        "cli"
+      ],
+      "when_to_use": "需要让 Agent 在秒级内创建隔离环境、解析锁文件、运行临时依赖脚本（uv run --with）时首选使用。",
+      "avoid_fallback": "不要污染系统全局 Python 环境，也不要在 Agent 循环里忍受 pip 动辄数分钟的依赖回溯。",
+      "invoke_hint": "uv init && uv add fastapi && uv run python app.py",
+      "source_url": "https://github.com/astral-sh/uv",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ast-grep",
+      "origin": "official",
+      "maintainer": "ast-grep",
+      "task": "基于 Tree-sitter 语法树的结构化代码搜索与安全批量重构工具，按 AST 节点精准匹配而非脆弱文本正则",
+      "tool": "ast-grep (sg)",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ast",
+        "refactoring",
+        "codemod",
+        "rust",
+        "code-search",
+        "structural"
+      ],
+      "when_to_use": "需要跨数十个文件精准重命名 API 调用、迁移废弃语法或做结构化安全审计时使用。",
+      "avoid_fallback": "不要用脆弱的 sed/正则跨文件暴力替换代码，极易误伤注释、字符串字面量与多行表达式。",
+      "invoke_hint": "ast-grep -p 'console.log($$$ARGS)' -r 'logger.debug($$$ARGS)' -l ts",
+      "source_url": "https://github.com/ast-grep/ast-grep",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gh-cli",
+      "origin": "official",
+      "maintainer": "GitHub",
+      "task": "GitHub 官方命令行工具，支持免手拼认证头直接操作仓库、PR、Issue、Actions 工作流与 REST/GraphQL API",
+      "tool": "GitHub CLI (gh)",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "issues",
+        "actions",
+        "api",
+        "cli"
+      ],
+      "when_to_use": "需要让 Agent 创建 PR、查看 CI 失败日志、发布 Release 或调用 GitHub API 自动化运维时使用。",
+      "avoid_fallback": "不要手写脆弱的 curl + 明文 Token 拼接脚本来重复实现 PR/Issue/Actions 状态查询。",
+      "invoke_hint": "gh pr create --fill && gh run watch",
+      "source_url": "https://github.com/cli/cli",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "moli",
+      "origin": "community",
+      "maintainer": "@lexmount",
+      "task": "专为 AI Agent 打造的纯 Rust 轻量高速高兼容性无头浏览器引擎",
+      "tool": "Moli",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "ai-tools",
+        "browser",
+        "browser-automation",
+        "cloud-browser",
+        "headless",
+        "headless-browser",
+        "kitesurf"
+      ],
+      "when_to_use": "需要在高并发 Agent 网页浏览、抓取或低内存容器环境替代笨重 Chrome 实例时使用。",
+      "avoid_fallback": "不要在只需轻量并发网页阅读的 Agent 集群里拉起几十个吃满内存的完整桌面浏览器进程。",
+      "invoke_hint": "git clone https://github.com/lexmount/moli  # Rust headless browser for AI agents",
+      "source_url": "https://github.com/lexmount/moli",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "solidcraft",
+      "origin": "community",
+      "maintainer": "@tangency-labs",
+      "task": "纯 Rust 编写的开源参数化 3D CAD 应用与内核（支持桌面、Web 与 Agent 驱动实体建模）",
+      "tool": "SolidCraft",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "brep",
+        "cad",
+        "egui",
+        "mcp",
+        "parametric-cad",
+        "rust",
+        "step"
+      ],
+      "when_to_use": "需要带交互草图/约束预览的开源现代 Rust 参数化 CAD 工程或跨端实体建模工作流时使用。",
+      "avoid_fallback": "不要用纯三角网格建模器硬做需要参数约束与特征树回溯的工业 CAD 结构件。",
+      "invoke_hint": "git clone https://github.com/tangency-labs/solidcraft  # Rust parametric 3D CAD",
+      "source_url": "https://github.com/tangency-labs/solidcraft",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rea-video",
+      "origin": "community",
+      "maintainer": "@JuneYaooo",
+      "task": "逐镜头逆向拆解任意实拍/AI/代码视频并输出开放 VIDEO.md 复刻蓝图的 Agent 技能",
+      "tool": "rea-video",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-video",
+        "aigc-detection",
+        "claude-code",
+        "codex",
+        "ffmpeg",
+        "prompt-engineering",
+        "remotion"
+      ],
+      "when_to_use": "需要分析爆款视频分镜节奏、转场技法并让 Coding Agent 按 VIDEO.md 复刻同款风格视频时使用。",
+      "avoid_fallback": "不要仅凭一段笼统文字描述让大模型盲猜参考视频的镜头时长、景别与剪辑节奏。",
+      "invoke_hint": "npx skills add JuneYaooo/rea-video  # outputs structured VIDEO.md shot breakdowns",
+      "source_url": "https://github.com/JuneYaooo/rea-video",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trail-code",
+      "origin": "community",
+      "maintainer": "@trailhq",
+      "task": "面向团队所有 Coding Agent（Claude Code/Cursor/Codex）的共享持久化工程记忆 MCP",
+      "tool": "Trail-Code",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "code-graph",
+        "codex",
+        "context-engineering",
+        "cursor"
+      ],
+      "when_to_use": "需要让团队内不同成员与不同 Coding Agent 共享架构决策、踩坑记录与代码库上下文记忆时使用。",
+      "avoid_fallback": "不要让团队成员每天在各自新会话里反复重新向 Agent 解释相同的业务约定与历史坑点。",
+      "invoke_hint": "git clone https://github.com/trailhq/Trail-Code  # shared coding-agent memory MCP",
+      "source_url": "https://github.com/trailhq/Trail-Code",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "bla",
+      "origin": "community",
+      "maintainer": "@qybaihe",
+      "task": "面向 JS/TS、Electron、WASM、Python 与原生二进制的开源蓝队防护 MCP Server 与 CLI",
+      "tool": "BLA (Blue Defense MCP)",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "adversarial-ai",
+        "ai-security",
+        "android-security",
+        "binary-protection",
+        "claude-code",
+        "codex",
+        "cursor",
+        "electron-security"
+      ],
+      "when_to_use": "需要对客户端代码、Electron 包或发布产物做防逆向加固与对抗性 AI 静态分析防护时使用。",
+      "avoid_fallback": "不要把未做完整性保护与敏感逻辑剥离的客户端源码/密钥直接打进明文 ASAR 或前端包发布。",
+      "invoke_hint": "git clone https://github.com/qybaihe/bla  # Blue Defense MCP & CLI",
+      "source_url": "https://github.com/qybaihe/bla",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "blender-skills",
+      "origin": "community",
+      "maintainer": "@arjun988",
+      "task": "覆盖从白模搭建到引擎导出的 94 个 Blender 专家级 Agent Skill 与 MCP 生产管线",
+      "tool": "blender-skills (94 Specialists)",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-models",
+        "agent",
+        "agent-skills",
+        "blender",
+        "blender-addon",
+        "blender-mcp",
+        "claude-code",
+        "claude-skills"
+      ],
+      "when_to_use": "需要让 Coding Agent 按专业 3D 美术流程在 Blender 中完成白模、材质、灯光到游戏引擎导出时使用。",
+      "avoid_fallback": "不要让大模型在缺乏领域分步规范的情况下一次性盲写几百行报错频发的裸 bpy 脚本。",
+      "invoke_hint": "npx skills add arjun988/blender-skills  # 94 specialist Blender MCP skills",
+      "source_url": "https://github.com/arjun988/blender-skills",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "fast-anything",
+      "origin": "community",
+      "maintainer": "@EL4CTEO",
+      "task": "自动定位并优化慢命令/热点代码的 Rust 性能分析与隔离验证 MCP（“修掉最慢的那 5%”）",
+      "tool": "fast-anything",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp"
+      ],
+      "when_to_use": "遇到构建慢、测试慢或脚本耗时过长，需要 Agent 自动 Profile 热点并在沙箱副本里实测提速时使用。",
+      "avoid_fallback": "不要在没有任何火焰图/Profile 数据的情况下凭直觉盲目重构“以为很慢”的非热点代码。",
+      "invoke_hint": "git clone https://github.com/EL4CTEO/fast-anything  # profile & prove speedups via MCP",
+      "source_url": "https://github.com/EL4CTEO/fast-anything",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "opengame",
+      "origin": "community",
+      "maintainer": "@nexu-io",
+      "task": "面向 Unity 与 Unreal 的 AI 游戏开发编排 Agent 与 MCP 套件（兼容 20+ Coding Agent）",
+      "tool": "OpenGame",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh"
+      ],
+      "when_to_use": "需要让 Coding Agent 结合现成玩法模板与引擎工具链端到端构建 Unity/Unreal 游戏原型时使用。",
+      "avoid_fallback": "不要在没有引擎实时场景反馈的情况下让 Agent 盲写脱离 Inspector 绑定的孤立 C#/C++ 脚本。",
+      "invoke_hint": "git clone https://github.com/nexu-io/opengame  # Unity & Unreal MCP game agent",
+      "source_url": "https://github.com/nexu-io/opengame",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openchatcut",
+      "origin": "community",
+      "maintainer": "@0xsline",
+      "task": "开源本地优先的对话式多轨 AI 视频剪辑器（专业时间轴 + Agent 驱动剪辑工作流）",
+      "tool": "OpenChatCut",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "agentic-ai",
+        "ai-agent",
+        "ai-video-editor",
+        "capcut",
+        "chatcut",
+        "claude-code",
+        "codex"
+      ],
+      "when_to_use": "需要结合自然语言指令与可视化多轨时间轴在本地精细微调剪辑、音轨与字幕时使用。",
+      "avoid_fallback": "不要用纯黑盒云端剪辑或反复重跑全量 FFmpeg 命令来做需要人机协同微调的多轨剪辑。",
+      "invoke_hint": "git clone https://github.com/0xsline/OpenChatCut  # local-first conversational video editor",
+      "source_url": "https://github.com/0xsline/OpenChatCut",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "qwen-audio-agent",
+      "origin": "community",
+      "maintainer": "@QwenAudio",
+      "task": "面向 Coding/AI Agent 的实时语音运行时，让 Agent 在后台干活的同时保持自然语音在线交互",
+      "tool": "qwen-audio-agent",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "acp",
+        "agent",
+        "agentic-ai",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "opencode"
+      ],
+      "when_to_use": "需要给 Claude Code/Codex/OpenCode 等终端 Agent 装上低延迟实时语音对话伴侣层时使用。",
+      "avoid_fallback": "不要用串行“说完→等整段转写→等任务跑完→再整段朗读”的卡顿模式做实时语音协作。",
+      "invoke_hint": "git clone https://github.com/QwenAudio/qwen-audio-agent  # realtime voice runtime for agents",
+      "source_url": "https://github.com/QwenAudio/qwen-audio-agent",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "aoci-code",
+      "origin": "community",
+      "maintainer": "@aoci-spec",
+      "task": "可随 Git 版本演进的代码库与数据库 Schema 持久地图 MCP，降低大型仓库上下文检索成本",
+      "tool": "aoci-code",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "agent-memory",
+        "agents-md",
+        "ai-coding",
+        "ai-context",
+        "claude-code",
+        "code-indexing",
+        "code-intelligence",
+        "codex"
+      ],
+      "when_to_use": "在大型业务仓库中需要让 Agent 一眼看清模块依赖、表结构关系而无需反复全仓扫文件时使用。",
+      "avoid_fallback": "不要在每次新对话开始时都让 Agent 重新 ls/grep 上千个文件去猜测表结构和模块边界。",
+      "invoke_hint": "git clone https://github.com/aoci-spec/aoci-code  # Git-versioned codebase & DB map MCP",
+      "source_url": "https://github.com/aoci-spec/aoci-code",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "motion-skills",
+      "origin": "community",
+      "maintainer": "@iart-ai",
+      "task": "56 个开源动态图形、交互动效与视觉编排 Agent Skills 集合",
+      "tool": "motion-skills (56 Skills)",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-animation",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "data-visualization"
+      ],
+      "when_to_use": "需要让 Agent 产出具设计感的缓动曲线、品牌动效、交互过渡与动态图形而非生硬默认动画时使用。",
+      "avoid_fallback": "不要让大模型仅用线性 linear 缓动和千篇一律的 fadeIn 硬凑产品级动态视觉。",
+      "invoke_hint": "npx skills add iart-ai/motion-skills  # 56 motion graphics agent skills",
+      "source_url": "https://github.com/iart-ai/motion-skills",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "zword",
+      "origin": "community",
+      "maintainer": "@sai2fast",
+      "task": "专为 AI Agent 打造的纯 Rust 二进制逆向反编译引擎，秒级反编译且所有结论锚定原始字节",
+      "tool": "zword",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-native-engines"
+      ],
+      "when_to_use": "需要让安全分析 Agent 快速反编译二进制、核验漏洞或逆向协议且杜绝大模型凭空幻觉时使用。",
+      "avoid_fallback": "不要直接把裸 hexdump 或截断的 objdump 文本塞给 LLM 导致地址偏移幻觉。",
+      "invoke_hint": "git clone https://github.com/sai2fast/zword  # Rust binary reverse-engineering engine",
+      "source_url": "https://github.com/sai2fast/zword",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "agent-memory",
+      "origin": "community",
+      "maintainer": "@tigerless-labs",
+      "task": "以纯 Markdown 为单一事实来源的本地持久化 Agent 长期记忆运行时与 MCP Server",
+      "tool": "agent-memory",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "llm",
+        "local-first",
+        "long-term-memory",
+        "markdown"
+      ],
+      "when_to_use": "需要人类可直接打开编辑、Git 托管且支持本地排序检索的透明 Agent 长期记忆层时使用。",
+      "avoid_fallback": "不要把关键用户偏好与项目经验锁进不透明、无法人工纠错的私有黑盒向量库里。",
+      "invoke_hint": "git clone https://github.com/tigerless-labs/agent-memory  # Markdown-first local memory MCP",
+      "source_url": "https://github.com/tigerless-labs/agent-memory",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "explainer-video",
+      "origin": "community",
+      "maintainer": "@doorlessai",
+      "task": "用纯 Three.js 与 Canvas 代码复现 100+ 爆款科普频道（Vox/Kurzgesagt/3Blue1Brown）视觉风格",
+      "tool": "explainer-video",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization"
+      ],
+      "when_to_use": "需要制作高信息密度科普讲解动画、数学可视化或杂志级信息图视频时使用。",
+      "avoid_fallback": "不要用呆板的 PPT 翻页录屏来制作需要空间隐喻与流畅镜头推拉的科普讲解视频。",
+      "invoke_hint": "npx skills add doorlessai/explainer-video  # 100+ explainer channel styles",
+      "source_url": "https://github.com/doorlessai/explainer-video",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dsh-blender-plugin",
+      "origin": "community",
+      "maintainer": "@sixtysevenlf",
+      "task": "DeepSeek Harness × Blender 直连插件（15 个工具，支持视口捕获、无头 Worker 与事务回滚）",
+      "tool": "dsh-blender-plugin",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "ai-agent",
+        "automation",
+        "blender",
+        "bpy",
+        "cycles",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "when_to_use": "在 DeepSeek Harness 中需要让 AI 安全驱动 GUI/无头 Blender 建模并支持出错一键回滚时使用。",
+      "avoid_fallback": "不要在无事务回滚机制下让 Agent 直接覆盖修改珍贵的原始 .blend 生产工程文件。",
+      "invoke_hint": "dsh plugin add dsh-blender-plugin  # 15 Blender tools with rollback",
+      "source_url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "fastsh",
+      "origin": "community",
+      "maintainer": "@QwinkleTee",
+      "task": "单文件纯 Rust Windows 10/11 原生命令执行器、智能网页提纯器与 MCP Server",
+      "tool": "fastsh",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "mcp-servers"
+      ],
+      "when_to_use": "在 Windows 环境下解决 PowerShell/CMD 编码乱码、进程挂起与慢启动，同时为 Agent 提供原生 MCP 时使用。",
+      "avoid_fallback": "不要在 Windows Agent 中反复拼装易受转义和 GBK/UTF-8 编码破坏的嵌套 cmd /c 命令。",
+      "invoke_hint": "git clone https://github.com/QwinkleTee/fastsh  # standalone Rust Windows runner & MCP",
+      "source_url": "https://github.com/QwinkleTee/fastsh",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "captae",
+      "origin": "community",
+      "maintainer": "@sol1560",
+      "task": "跨平台本地媒体下载与素材库管理桌面端（Rust/Tauri），内置浏览器扩展与 AI 助手 MCP Server",
+      "tool": "Captae",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "yt-dlp"
+      ],
+      "when_to_use": "需要把网页音视频素材自动归档到本地媒体库并让 AI Agent 直接按 MCP 检索调用素材时使用。",
+      "avoid_fallback": "不要把散落在下载文件夹里的几十个无命名临时视频文件靠人工逐个找给 Agent 处理。",
+      "invoke_hint": "git clone https://github.com/sol1560/Captae  # local media library + MCP",
+      "source_url": "https://github.com/sol1560/Captae",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "navop",
+      "origin": "community",
+      "maintainer": "@feigeCode",
+      "task": "基于 Rust + GPUI 构建的原生极速数据库、服务器与 AI 一体化桌面工作台（零 Electron 负担）",
+      "tool": "Navop",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "clickhouse",
+        "database-client",
+        "desktop-app",
+        "duckdb",
+        "gpui",
+        "mongodb",
+        "mssql"
+      ],
+      "when_to_use": "需要低内存、毫秒启动的一体化原生数据库/SSH 运维客户端并联动 AI 辅助查询时使用。",
+      "avoid_fallback": "不要同时打开三四个各占 1GB 内存的 Electron 数据库/终端客户端拖慢开发机。",
+      "invoke_hint": "git clone https://github.com/feigeCode/navop  # Rust + GPUI DB & server workspace",
+      "source_url": "https://github.com/feigeCode/navop",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gufo",
+      "origin": "community",
+      "maintainer": "@gufo-org",
+      "task": "面向 AMD Strix Halo 统一内存平台的开源单二进制全模态引擎（文本/向量/语音/图像/视频）",
+      "tool": "Gufo",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "amd",
+        "asr",
+        "gfx1151",
+        "image-generation",
+        "llm",
+        "ryzen-ai",
+        "strix-halo",
+        "tts"
+      ],
+      "when_to_use": "在 AMD Ryzen AI / Strix Halo（gfx1151）大统一内存工作站上本地部署全模态模型与 OpenAI 兼容服务时使用。",
+      "avoid_fallback": "不要在 AMD 统一内存主机上徒劳强行适配仅支持 NVIDIA CUDA 的推理脚本。",
+      "invoke_hint": "git clone https://github.com/gufo-org/gufo  # AMD Strix Halo multimodal AI engine",
+      "source_url": "https://github.com/gufo-org/gufo",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rust-blender-mcp",
+      "origin": "community",
+      "maintainer": "@EL4CTEO",
+      "task": "纯 Rust 重写的高性能 Blender MCP 桥接服务器，工具调用延迟降低 ~20 倍",
+      "tool": "rust-blender-mcp",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev"
+      ],
+      "when_to_use": "当 Agent 高频与 Blender 实例交互（数百次细粒度材质/变换调用）遇到 Python MCP 桥接瓶颈时使用。",
+      "avoid_fallback": "不要在高频细粒度 3D 场景编辑循环中忍受每次工具调用数百毫秒的序列化开销。",
+      "invoke_hint": "git clone https://github.com/EL4CTEO/rust-blender-mcp  # 20x faster Rust Blender MCP",
+      "source_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "safe-anything",
+      "origin": "community",
+      "maintainer": "@erkamyaman",
+      "task": "面向代码仓库与 AI Agent 技能/配置的安全审计 MCP（在上线前主动揪出注入与越权漏洞）",
+      "tool": "safe-anything",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "devsecops",
+        "mcp",
+        "osv"
+      ],
+      "when_to_use": "在合并 Agent 编写的代码或引入第三方社区 Skill/MCP 前，需要自动化执行安全漏洞与提示词注入审计时使用。",
+      "avoid_fallback": "不要未经安全审计就直接给第三方社区 MCP 授予宿主机读写与外网访问权限。",
+      "invoke_hint": "git clone https://github.com/erkamyaman/safe-anything  # security reviewer MCP",
+      "source_url": "https://github.com/erkamyaman/safe-anything",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "crucible",
+      "origin": "community",
+      "maintainer": "@codepawl",
+      "task": "专为 AI Agent 编程驱动而设计的现代 3D 引擎（支持高斯泼溅与脚本化实时场景构建）",
+      "tool": "Crucible",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-engine",
+        "agentic-ai",
+        "ai-agents",
+        "blender",
+        "claude-code",
+        "game-engine",
+        "gaussian-splatting"
+      ],
+      "when_to_use": "需要让 AI Agent 直接以代码和 MCP 工具实时搭建、检视并迭代交互式 3D 场景时使用。",
+      "avoid_fallback": "不要强迫 Agent 去操作为人类鼠标点击设计的复杂传统 3D 编辑器菜单。",
+      "invoke_hint": "git clone https://github.com/codepawl/crucible  # 3D engine driven by AI agents",
+      "source_url": "https://github.com/codepawl/crucible",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "tiny-voca",
+      "origin": "community",
+      "maintainer": "@n4ze3m",
+      "task": "仅 4.5M 参数、从零训练的超轻量 ONNX 双音色英语神经语音合成模型",
+      "tool": "tiny-voca",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "onnx",
+        "text-to-speech",
+        "tts"
+      ],
+      "when_to_use": "需要在纯 CPU、浏览器边缘端或极低内存容器里以毫秒延迟合成清晰英文语音时使用。",
+      "avoid_fallback": "不要为了简单的英文状态播报或边缘设备提示音去加载数 GB 的重型多模态语音大模型。",
+      "invoke_hint": "git clone https://github.com/n4ze3m/tiny-voca  # 4.5M-param ONNX English TTS",
+      "source_url": "https://github.com/n4ze3m/tiny-voca",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "baku",
+      "origin": "community",
+      "maintainer": "@anomalyco",
+      "task": "Agent 优先的无头 Blender 常驻守护进程（CLI + MCP + JS 版 bpy API，消除每次冷启动开销）",
+      "tool": "Baku",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-gltf-blender-spatial"
+      ],
+      "when_to_use": "需要频繁调用无头 Blender 做增量 3D 修改、避免每次重新启动进程耗时数秒时使用。",
+      "avoid_fallback": "不要在 Agent 多轮微调场景时每改一个参数就冷重启一次 Blender 进程。",
+      "invoke_hint": "git clone https://github.com/anomalyco/baku  # warm headless Blender daemon + MCP",
+      "source_url": "https://github.com/anomalyco/baku",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "lumreels",
+      "origin": "community",
+      "maintainer": "@lumtekvn",
+      "task": "160+ 风格文本转 9:16 竖屏短视频 MCP（AI 为每镜编写 HTML/SVG/WebGL 并配乐配音渲染 MP4）",
+      "tool": "LumReels",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "ai-video",
+        "claude",
+        "claude-code",
+        "faceless-video",
+        "hyperframes",
+        "mcp",
+        "mcp-server"
+      ],
+      "when_to_use": "需要批量生成抖音/Reels/Shorts 竖屏视觉短片、支持自定义视觉风格与配乐合成时使用。",
+      "avoid_fallback": "不要用横屏 16:9 模板硬裁左右黑边去凑竖屏短视频。",
+      "invoke_hint": "git clone https://github.com/lumtekvn/lumreels  # 9:16 vertical video MCP",
+      "source_url": "https://github.com/lumtekvn/lumreels",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sophon-realtime",
+      "origin": "community",
+      "maintainer": "@adventists-ai",
+      "task": "开源全双工语音大模型（听懂语气并以对应语气回应），支持单卡 vLLM-Omni 或 Mac MLX 离线零样本克隆",
+      "tool": "sophon-realtime",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "apple-silicon",
+        "full-duplex",
+        "livekit",
+        "macos",
+        "mlx",
+        "offline",
+        "open-source",
+        "openai-realtime"
+      ],
+      "when_to_use": "需要构建具备真实语气感知、随时可打断且支持本地 Mac/单卡部署的开源全双工语音对话系统时使用。",
+      "avoid_fallback": "不要用无情感感知的串联 ASR→文本LLM→TTS 管线去勉强模拟自然全双工情感通话。",
+      "invoke_hint": "git clone https://github.com/adventists-ai/sophon-realtime  # full-duplex voice model",
+      "source_url": "https://github.com/adventists-ai/sophon-realtime",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "strands-box",
+      "origin": "community",
+      "maintainer": "@strands-agents",
+      "task": "轻量级 AI Agent 执行沙箱，细粒度限制 Agent 可执行的命令、文件读写路径与外网访问白名单",
+      "tool": "Strands Box",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-safety",
+        "containment",
+        "egress",
+        "harness"
+      ],
+      "when_to_use": "需要在本地或 CI 中运行自主 Agent 且严格限制其只能访问项目目录、禁止越权联网或删库时使用。",
+      "avoid_fallback": "不要在宿主机无隔离权限下直接放任自主 Agent 执行未知命令或修改用户家目录。",
+      "invoke_hint": "git clone https://github.com/strands-agents/box  # policy-restricted agent sandbox",
+      "source_url": "https://github.com/strands-agents/box",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "agent-sim",
+      "origin": "community",
+      "maintainer": "@Developing-Gamer",
+      "task": "在无 GPU 的 Linux VM 上为 AI Agent 提供 macOS 与 iOS 模拟器环境的 MCP 工具链",
+      "tool": "agent-sim",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "ios",
+        "ios-simulator",
+        "linux",
+        "mac",
+        "macos",
+        "mcp"
+      ],
+      "when_to_use": "需要在 Linux CI/云端 Agent 沙箱中自动化测试或交互验证 iOS/macOS 应用界面时使用。",
+      "avoid_fallback": "不要在缺乏真机/模拟器运行环境时仅靠静态阅读 Swift 代码盲猜 iOS 界面布局与运行时行为。",
+      "invoke_hint": "git clone https://github.com/Developing-Gamer/agent-sim  # macOS/iOS simulators on Linux",
+      "source_url": "https://github.com/Developing-Gamer/agent-sim",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "skillcorpus",
+      "origin": "community",
+      "maintainer": "@EverMind-AI",
+      "task": "将分散的 SKILL.md 文件整理为可检索、可评测语料库的开源 Agent Skill 检索与评测基础设施",
+      "tool": "SkillCorpus",
+      "type": "workflow",
+      "domains": [
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "agent-memory",
+        "agent-skills",
+        "ai-agents",
+        "benchmark",
+        "dataset",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "when_to_use": "当组织内积累了数十至上百个 SKILL.md，需要统一索引检索、对比召回率与自动化路由评测时使用。",
+      "avoid_fallback": "不要把上百个 SKILL.md 全量硬塞进系统提示词导致上下文爆炸与指令互相覆盖。",
+      "invoke_hint": "git clone https://github.com/EverMind-AI/SkillCorpus  # SKILL.md corpus & retrieval eval",
+      "source_url": "https://github.com/EverMind-AI/SkillCorpus",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pdfctx",
+      "origin": "community",
+      "maintainer": "@StanislavV01",
+      "task": "面向 AI Agent 的高精度文档检索 MCP（支持 PDF/Word/PPT/HTML，低成本复现高分财报问答精度）",
+      "tool": "pdfctx",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "agents",
+        "ai-agents",
+        "claude",
+        "document-retrieval",
+        "fastapi",
+        "financebench",
+        "llm",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 对长篇财报、研报 PDF、PPTX 做精准页级/段落级上下文检索而不塞爆窗口时使用。",
+      "avoid_fallback": "不要把 200 页 PDF 整篇转成纯文本直接塞进对话窗口导致关键表格被截断遗忘。",
+      "invoke_hint": "git clone https://github.com/StanislavV01/pdfctx  # document retrieval MCP",
+      "source_url": "https://github.com/StanislavV01/pdfctx",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ratchet",
+      "origin": "community",
+      "maintainer": "@itsthecsguy",
+      "task": "纯 Rust 编写的 Skill 与 Agent 规则类型检查器，把 CLAUDE.md / AGENTS.md / SKILL.md 护栏转为确定性校验",
+      "tool": "Ratchet",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "linter",
+        "rust"
+      ],
+      "when_to_use": "需要在 CI 中自动校验仓库内的 SKILL.md 与 AGENTS.md 规则是否一致、无失效路径与冲突约束时使用。",
+      "avoid_fallback": "不要仅靠人工肉眼维护越写越长的 AGENTS.md/SKILL.md 导致规则陈旧或互相矛盾。",
+      "invoke_hint": "git clone https://github.com/itsthecsguy/ratchet  # typecheck AGENTS.md & SKILL.md",
+      "source_url": "https://github.com/itsthecsguy/ratchet",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "kern",
+      "origin": "community",
+      "maintainer": "@getkern",
+      "task": "无 Root 权限、无常驻守护进程的容器、AI Agent 沙箱与隔离浏览器运行时",
+      "tool": "Kern",
+      "type": "infra",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "cgroups",
+        "code-execution",
+        "code-interpreter",
+        "container-runtime",
+        "containers",
+        "daemonless",
+        "docker"
+      ],
+      "when_to_use": "需要在无 Docker Daemon 或受限非特权 Linux 环境安全拉起 Agent 沙箱与隔离浏览器时使用。",
+      "avoid_fallback": "不要为了跑一个隔离 Agent 任务在宿主机强行开启高危 root 特权容器守护进程。",
+      "invoke_hint": "git clone https://github.com/getkern/kern  # rootless daemonless agent sandbox runtime",
+      "source_url": "https://github.com/getkern/kern",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "betterwright",
+      "origin": "community",
+      "maintainer": "@BetterWright",
+      "task": "带网络策略白名单与加密状态持久化的 AI Agent 专用受控 Playwright 浏览器",
+      "tool": "BetterWright",
+      "type": "workflow",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "browser-automation-agent"
+      ],
+      "when_to_use": "需要让 Agent 复用持久化浏览器会话同时通过网络白名单防止提示词注入导致敏感 Cookie 外泄时使用。",
+      "avoid_fallback": "不要让 Agent 在无网络出口限制的浏览器里直接操作携带生产 Cookie 的个人账号。",
+      "invoke_hint": "git clone https://github.com/BetterWright/betterwright  # policy-guarded Playwright for agents",
+      "source_url": "https://github.com/BetterWright/betterwright",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mesh-repair-mcp",
+      "origin": "community",
+      "maintainer": "@alphadl",
+      "task": "本地 3D 网格修复 MCP Server，支持检测并修复 Blender/STL/OBJ 非流形边、孔洞与法线翻转并预览",
+      "tool": "mesh-repair-mcp",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "blender",
+        "geometry-processing",
+        "mcp-server",
+        "mesh-repair",
+        "python",
+        "triangle-mesh"
+      ],
+      "when_to_use": "当 AI 生成或扫描得到的 STL/OBJ 存在破面、非流形边无法切片 3D 打印时，让 Agent 自动诊断修复。",
+      "avoid_fallback": "不要把未经流形检查与法线修复的 AI 生成网格直接发给 3D 打印切片软件导致悬空错层。",
+      "invoke_hint": "git clone https://github.com/alphadl/mesh-repair-mcp  # local 3D mesh repair MCP",
+      "source_url": "https://github.com/alphadl/mesh-repair-mcp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "splat-walkthrough",
+      "origin": "community",
+      "maintainer": "@michaelrubloff",
+      "task": "将 3D Gaussian Splatting 场景编导为完全可控运镜视频的 Coding Agent Skill（对接 Remotion）",
+      "tool": "splat-walkthrough",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-reconstruction",
+        "3dgs",
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills",
+        "gaussian-splats",
+        "gaussian-splatting"
+      ],
+      "when_to_use": "需要把实景扫描的 3DGS 点云资产做成丝滑电影级运镜漫游宣传片而非静态网页截图时使用。",
+      "avoid_fallback": "不要靠人工在网页里手拖鼠标录屏来制作晃动卡顿的 3DGS 场景展示视频。",
+      "invoke_hint": "npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill",
+      "source_url": "https://github.com/michaelrubloff/splat-walkthrough",
       "last_verified": "2026-12-17"
     }
   ]

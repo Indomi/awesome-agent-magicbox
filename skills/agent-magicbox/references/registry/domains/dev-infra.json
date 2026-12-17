@@ -1,0 +1,1054 @@
+{
+  "domain": "dev-infra",
+  "name": "Browser Automation, Sandboxes & Dev Infra",
+  "zh_name": "浏览器自动化、沙箱安全与工程效能",
+  "scope": "Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling.",
+  "last_updated": "2026-12-17T05:22:36Z",
+  "tool_count": 41,
+  "official_count": 25,
+  "community_count": 16,
+  "tools": [
+    {
+      "id": "codex-agent-workflow",
+      "origin": "official",
+      "maintainer": "OpenAI",
+      "task": "多步骤代码工程生成、仓库级重构、自动化测试验证与可编排 Agent 工作流",
+      "tool": "Codex + Agent Workflow",
+      "type": "workflow",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "agent",
+        "codex",
+        "coding-agent",
+        "automation",
+        "mcp",
+        "orchestration"
+      ],
+      "when_to_use": "需要让 Coding Agent 在隔离沙箱中规划、改代码、跑测试、调用 MCP 工具并形成闭环交付时使用。",
+      "avoid_fallback": "不要把跨文件复杂工程塞进单次无工具、无验证的一次性对话补全里盲目输出。",
+      "invoke_hint": "codex exec --full-auto 'Run tests and fix failing modules'",
+      "source_url": "https://github.com/openai/codex",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "nextjs",
+      "origin": "official",
+      "maintainer": "Vercel",
+      "task": "构建支持服务端渲染（SSR）、静态生成、API 路由与 SEO 优化的全栈 React Web 应用",
+      "tool": "Next.js",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "react",
+        "ssr",
+        "rsc",
+        "fullstack",
+        "web",
+        "seo"
+      ],
+      "when_to_use": "需要首屏 SEO、服务端数据预取、全栈路由或生产级 React Web 交付时使用。",
+      "avoid_fallback": "不要用纯客户端 SPA 硬做强 SEO 内容站，也不要手写脆弱的自定义 Express+React SSR 胶水。",
+      "invoke_hint": "npx create-next-app@latest",
+      "source_url": "https://github.com/vercel/next.js",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "yt-dlp",
+      "origin": "official",
+      "maintainer": "yt-dlp Maintainers",
+      "task": "支持上千个音视频站点的命令行媒体、字幕与元数据提取工具（FFmpeg 流水线前置标配）",
+      "tool": "yt-dlp",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "video",
+        "audio",
+        "download",
+        "subtitles",
+        "media",
+        "cli"
+      ],
+      "when_to_use": "需要拉取公开视频/播客音轨、字幕文件或流媒体元信息供后续 WhisperX/FFmpeg 分析处理时使用。",
+      "avoid_fallback": "不要手写脆弱的页面 HTML 正则去扒 HLS/DASH 视频分片直链。",
+      "invoke_hint": "yt-dlp -f 'bv*+ba/b' --write-auto-subs --sub-lang en,zh <URL>",
+      "source_url": "https://github.com/yt-dlp/yt-dlp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "imagemagick",
+      "origin": "official",
+      "maintainer": "ImageMagick Studio",
+      "task": "命令行全能图像批处理引擎，支持 200+ 格式互转、拼图、水印、色彩空间转换与 GIF/WebP 优化",
+      "tool": "ImageMagick",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "image",
+        "cli",
+        "convert",
+        "resize",
+        "compositing",
+        "spritesheet"
+      ],
+      "when_to_use": "需要在脚本或 CI 中批量转格式、裁切拼图、生成雪碧图或处理 CMYK/TIFF/ICO 等专业图像格式时使用。",
+      "avoid_fallback": "不要在 Shell 流水线里仅为缩放/转格式就启动整套浏览器截图或重型 GUI 图像软件。",
+      "invoke_hint": "magick input.png -resize 1200x -strip -quality 85 output.webp",
+      "source_url": "https://github.com/ImageMagick/ImageMagick",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sharp",
+      "origin": "official",
+      "maintainer": "Lovell Fuller / libvips",
+      "task": "基于 libvips 的 Node.js 高性能流式图像处理库，比传统方案快 4-5 倍且内存占用极低",
+      "tool": "Sharp (libvips)",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "image",
+        "nodejs",
+        "libvips",
+        "webp",
+        "avif",
+        "performance"
+      ],
+      "when_to_use": "需要在 Node.js/TypeScript 后端或构建管线中高速批量压缩、生成多分辨率缩略图与 AVIF/WebP 时使用。",
+      "avoid_fallback": "不要在 Node.js 服务端用纯 JS 像素解码库或浏览器 Canvas 模拟来处理高并发图片缩放。",
+      "invoke_hint": "npm install sharp",
+      "source_url": "https://github.com/lovell/sharp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "godot",
+      "origin": "official",
+      "maintainer": "Godot Foundation",
+      "task": "完全开源轻量的 2D/3D 游戏引擎，原生支持无头 CLI 构建、文本化 .tscn 场景（极度友好 Agent 读写）",
+      "tool": "Godot Engine CLI",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra"
+      ],
+      "tags": [
+        "godot",
+        "game-engine",
+        "2d",
+        "3d",
+        "headless",
+        "gdscript",
+        "open-source"
+      ],
+      "when_to_use": "需要轻量开源、无版权税、且让 Coding Agent 直接读写文本化场景与 GDScript/C# 自动化打包的游戏项目时使用。",
+      "avoid_fallback": "不要为了中小型 2D/3D 独立游戏或原型验证强行引入数十 GB 的重型专有引擎栈。",
+      "invoke_hint": "godot --headless --path . --export-release 'Web' build/index.html",
+      "source_url": "https://github.com/godotengine/godot",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openscad",
+      "origin": "official",
+      "maintainer": "OpenSCAD Project",
+      "task": "老牌声明式脚本参数化实体 CAD 编译器，支持命令行批量传参编译 STL/3MF/DXF 工程件",
+      "tool": "OpenSCAD",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra"
+      ],
+      "tags": [
+        "cad",
+        "csg",
+        "parametric",
+        "3d-printing",
+        "stl",
+        "cli"
+      ],
+      "when_to_use": "需要维护已有 .scad 参数化库（如 BOSL2 齿轮/螺纹生态）并通过命令行批量生成变体 STL 时使用。",
+      "avoid_fallback": "不要在需要严格毫米级螺纹/齿轮公差的参数化零件上靠手工拖拽多边形网格去凑尺寸。",
+      "invoke_hint": "openscad -o part.stl -D 'width=40' model.scad",
+      "source_url": "https://github.com/openscad/openscad",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "claude-code",
+      "origin": "official",
+      "maintainer": "Anthropic",
+      "task": "Anthropic 官方终端自主编码 Agent，原生支持 SKILL.md、MCP、子 Agent 编排与仓库级测试闭环",
+      "tool": "Claude Code",
+      "type": "workflow",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "coding-agent",
+        "cli",
+        "claude",
+        "skills",
+        "mcp",
+        "refactoring"
+      ],
+      "when_to_use": "需要在本地终端或 CI 中执行深度仓库理解、多文件重构、Hook 治理与 Skill 驱动工程交付时使用。",
+      "avoid_fallback": "不要通过人工在网页聊天框反复复制粘贴十几段文件片段来完成跨模块重构。",
+      "invoke_hint": "npm install -g @anthropic-ai/claude-code && claude",
+      "source_url": "https://github.com/anthropics/claude-code",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "temporal",
+      "origin": "official",
+      "maintainer": "Temporal Technologies",
+      "task": "持久化执行（Durable Execution）工作流引擎，保障跨数小时/数天的 Agent 与微服务流程崩溃可自动续跑",
+      "tool": "Temporal",
+      "type": "infra",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "durable-execution",
+        "workflow",
+        "retries",
+        "distributed",
+        "long-running"
+      ],
+      "when_to_use": "需要保证跨多服务、涉及支付/审批/长时间等待的 Agent 任务在进程崩溃后严格不丢状态、不重复扣费时使用。",
+      "avoid_fallback": "不要仅靠脆弱的 Cron 定时任务和数据库状态字段轮询来维护复杂跨服务长流程。",
+      "invoke_hint": "temporal server start-dev",
+      "source_url": "https://github.com/temporalio/temporal",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ollama",
+      "origin": "official",
+      "maintainer": "Ollama",
+      "task": "一键拉取并本地运行开源大模型与 Embedding 模型的跨平台运行时（支持工具调用与结构化输出）",
+      "tool": "Ollama",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "local-llm",
+        "inference",
+        "gguf",
+        "cli",
+        "openai-api",
+        "privacy"
+      ],
+      "when_to_use": "需要在个人笔记本/工作站零配置运行本地离线模型、开发调试 Agent 工具调用或隐私数据推理时使用。",
+      "avoid_fallback": "不要为本地开发调试阶段就手工编译复杂 CUDA 推理栈并手写模型权重分片加载脚本。",
+      "invoke_hint": "ollama run qwen2.5-coder:14b",
+      "source_url": "https://github.com/ollama/ollama",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "llama-cpp",
+      "origin": "official",
+      "maintainer": "ggml-org",
+      "task": "纯 C/C++ 无依赖大模型量化推理引擎，支持 Apple Metal、CUDA、Vulkan 与纯 CPU 边缘部署",
+      "tool": "llama.cpp",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "cpp",
+        "gguf",
+        "quantization",
+        "cpu",
+        "metal",
+        "vulkan",
+        "edge-ai"
+      ],
+      "when_to_use": "需要在无 Python 环境、受限显存或边缘硬件上极致压榨 GGUF 量化模型吞吐与内存占用时使用。",
+      "avoid_fallback": "不要在内存受限的边缘设备或纯 C++ 客户端里强塞完整的 Python + PyTorch 运行时。",
+      "invoke_hint": "llama-server -hf Qwen/Qwen2.5-Coder-7B-Instruct-GGUF --port 8080",
+      "source_url": "https://github.com/ggml-org/llama.cpp",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "pandoc",
+      "origin": "official",
+      "maintainer": "John MacFarlane",
+      "task": "文档格式转换瑞士军刀，支持 Markdown、DOCX、LaTeX、EPUB、RST、HTML 与学术引文（CSL）双向无损互转",
+      "tool": "Pandoc",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "document",
+        "converter",
+        "markdown",
+        "docx",
+        "epub",
+        "latex",
+        "html"
+      ],
+      "when_to_use": "需要在学术论文、技术文档与出版格式之间执行带目录、脚注和 BibTeX 引文的批量转换时使用。",
+      "avoid_fallback": "不要手写正则替换脚本去把 Markdown 强行转成 DOCX 或 LaTeX 导致嵌套列表与转义符全乱。",
+      "invoke_hint": "pandoc report.md -o report.docx --toc --citeproc",
+      "source_url": "https://github.com/jgm/pandoc",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "playwright",
+      "origin": "official",
+      "maintainer": "Microsoft",
+      "task": "微软官方跨浏览器自动化与 E2E 测试框架（Chromium/Firefox/WebKit），支持自动等待、网络拦截与追踪录像",
+      "tool": "Playwright",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av"
+      ],
+      "tags": [
+        "browser",
+        "automation",
+        "testing",
+        "e2e",
+        "headless",
+        "mcp",
+        "scraping"
+      ],
+      "when_to_use": "需要驱动真实渲染引擎执行复杂前端交互测试、动态页面截图验收、登录态自动化或网络 Mock 时使用。",
+      "avoid_fallback": "不要用脆弱的 sleep(5) 硬编码 Selenium 旧脚本，也不要用 curl 尝试抓取重度 JS 渲染的单页应用。",
+      "invoke_hint": "npx playwright install chromium && npx playwright test",
+      "source_url": "https://github.com/microsoft/playwright",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "firecrawl",
+      "origin": "official",
+      "maintainer": "Firecrawl (Mendable)",
+      "task": "专为 AI Agent 打造的网页抓取与全站爬网引擎，将动态网页自动清洗为干净 Markdown 与结构化 JSON",
+      "tool": "Firecrawl",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "crawl",
+        "scrape",
+        "markdown",
+        "web-to-llm",
+        "mcp",
+        "structured-extraction"
+      ],
+      "when_to_use": "需要将文档站点、竞品官网或动态页面批量清洗为低噪 Markdown/Schema 数据喂给 Agent 时使用。",
+      "avoid_fallback": "不要把包含上万行导航栏、脚本和广告标签的原始 HTML 直接灌入上下文浪费 80% Token。",
+      "invoke_hint": "npx -y firecrawl-mcp  # or self-host via docker compose",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "e2b",
+      "origin": "official",
+      "maintainer": "E2B",
+      "task": "基于 Firecracker MicroVM 的毫秒级隔离云沙箱，安全执行 AI Agent 生成的不可信代码与终端命令",
+      "tool": "E2B Code Interpreter Sandbox",
+      "type": "infra",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "sandbox",
+        "microvm",
+        "firecracker",
+        "code-execution",
+        "security",
+        "ai-agents"
+      ],
+      "when_to_use": "需要在多租户 SaaS 或自动化 Agent 中安全运行模型生成的 Python/JS 代码、文件处理与包安装时使用。",
+      "avoid_fallback": "不要直接在宿主机上用 Python exec() 或无隔离 subprocess 直接运行大模型生成的任意代码。",
+      "invoke_hint": "pip install e2b-code-interpreter",
+      "source_url": "https://github.com/e2b-dev/e2b",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "uv",
+      "origin": "official",
+      "maintainer": "Astral",
+      "task": "Rust 编写的极速 Python 包管理、虚拟环境与多版本解释器管理器（比 pip/poetry 快 10–100 倍）",
+      "tool": "uv",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "python",
+        "package-manager",
+        "virtualenv",
+        "rust",
+        "fast",
+        "cli"
+      ],
+      "when_to_use": "需要让 Agent 在秒级内创建隔离环境、解析锁文件、运行临时依赖脚本（uv run --with）时首选使用。",
+      "avoid_fallback": "不要污染系统全局 Python 环境，也不要在 Agent 循环里忍受 pip 动辄数分钟的依赖回溯。",
+      "invoke_hint": "uv init && uv add fastapi && uv run python app.py",
+      "source_url": "https://github.com/astral-sh/uv",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ruff",
+      "origin": "official",
+      "maintainer": "Astral",
+      "task": "Rust 编写的超高速 Python Linter 与代码格式化工具，单一二进制替代 Flake8、isort、Black 与 pyupgrade",
+      "tool": "Ruff",
+      "type": "cli",
+      "domains": [
+        "dev-infra"
+      ],
+      "tags": [
+        "python",
+        "linter",
+        "formatter",
+        "rust",
+        "ci",
+        "code-quality"
+      ],
+      "when_to_use": "需要在 Agent 每次修改 Python 代码后毫秒级自动查错、清理未用导入并统一格式化风格时使用。",
+      "avoid_fallback": "不要把未做静态检查的 Python 代码直接提交，也不要串联五六个慢速老旧 Python lint 插件。",
+      "invoke_hint": "ruff check --fix . && ruff format .",
+      "source_url": "https://github.com/astral-sh/ruff",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "bun",
+      "origin": "official",
+      "maintainer": "Oven",
+      "task": "一体化高速 JavaScript/TypeScript 运行时、包管理器、打包器与测试框架，原生直跑 .ts/.tsx",
+      "tool": "Bun",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av"
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "runtime",
+        "bundler",
+        "test-runner",
+        "fast"
+      ],
+      "when_to_use": "需要极速安装前端依赖、零配置直接运行 TypeScript 工具脚本或毫秒级执行单测时使用。",
+      "avoid_fallback": "不要为了运行一个轻量 TypeScript 脚本专门配置繁琐的 ts-node + webpack + jest 复杂编译链。",
+      "invoke_hint": "bun install && bun test && bun run index.ts",
+      "source_url": "https://github.com/oven-sh/bun",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "biome",
+      "origin": "official",
+      "maintainer": "Biome",
+      "task": "Rust 编写的前端一体化 Linter 与格式化器（JS/TS/JSX/JSON/CSS），零配置冲突替代 ESLint + Prettier",
+      "tool": "Biome",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "web-av"
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "linter",
+        "formatter",
+        "rust",
+        "json",
+        "css"
+      ],
+      "when_to_use": "需要在前端或全栈 TS 仓库中让 Agent 快速通过统一格式与静态规则校验时使用。",
+      "avoid_fallback": "不要在 Agent 自动修复阶段陷入 ESLint 与 Prettier 互相打架的死循环。",
+      "invoke_hint": "npx @biomejs/biome check --write .",
+      "source_url": "https://github.com/biomejs/biome",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ripgrep",
+      "origin": "official",
+      "maintainer": "Andrew Gallant (BurntSushi)",
+      "task": "Rust 编写的超高速递归代码搜索工具，自动尊重 .gitignore 并跳过二进制文件（Coding Agent 搜索标配）",
+      "tool": "ripgrep (rg)",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "data-docs"
+      ],
+      "tags": [
+        "search",
+        "regex",
+        "rust",
+        "cli",
+        "code-search",
+        "fast"
+      ],
+      "when_to_use": "需要在大型代码库中毫秒级定位符号、报错文本或配置项且避免扫进 node_modules/.git 时首选使用。",
+      "avoid_fallback": "不要使用不忽略 node_modules 和编译产物的裸 grep -rn 刷爆上下文输出。",
+      "invoke_hint": "rg -n --glob '*.ts' 'createRouter' src/",
+      "source_url": "https://github.com/BurntSushi/ripgrep",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ast-grep",
+      "origin": "official",
+      "maintainer": "ast-grep",
+      "task": "基于 Tree-sitter 语法树的结构化代码搜索与安全批量重构工具，按 AST 节点精准匹配而非脆弱文本正则",
+      "tool": "ast-grep (sg)",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ast",
+        "refactoring",
+        "codemod",
+        "rust",
+        "code-search",
+        "structural"
+      ],
+      "when_to_use": "需要跨数十个文件精准重命名 API 调用、迁移废弃语法或做结构化安全审计时使用。",
+      "avoid_fallback": "不要用脆弱的 sed/正则跨文件暴力替换代码，极易误伤注释、字符串字面量与多行表达式。",
+      "invoke_hint": "ast-grep -p 'console.log($$$ARGS)' -r 'logger.debug($$$ARGS)' -l ts",
+      "source_url": "https://github.com/ast-grep/ast-grep",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "fd",
+      "origin": "official",
+      "maintainer": "David Peter (sharkdp)",
+      "task": "Rust 编写的现代快速文件查找工具，默认忽略 .gitignore 与隐藏目录，语法直观简洁",
+      "tool": "fd",
+      "type": "cli",
+      "domains": [
+        "dev-infra"
+      ],
+      "tags": [
+        "find",
+        "files",
+        "rust",
+        "cli",
+        "fast",
+        "gitignore"
+      ],
+      "when_to_use": "需要快速列出项目源码树、按扩展名筛选文件或配合 xargs/rg 批量处理文件时使用。",
+      "avoid_fallback": "不要用冗长且默认遍历 .git/node_modules 的传统 find . 命令浪费时间与 Token。",
+      "invoke_hint": "fd -e tsx -e ts src/",
+      "source_url": "https://github.com/sharkdp/fd",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "jq",
+      "origin": "official",
+      "maintainer": "jqlang",
+      "task": "轻量级命令行 JSON 查询、切片、过滤与结构重组处理器（Shell 与 API 调试必备）",
+      "tool": "jq",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "data-docs"
+      ],
+      "tags": [
+        "json",
+        "cli",
+        "filter",
+        "pipeline",
+        "api",
+        "shell"
+      ],
+      "when_to_use": "需要在终端里从庞大的 API JSON 或日志文件里精准抽取关键字段，减少喂给 Agent 的冗余 Token 时使用。",
+      "avoid_fallback": "不要用 awk/sed/grep 正则去硬切嵌套 JSON，也不要把未裁剪的数万行 JSON 全量打印进上下文。",
+      "invoke_hint": "jq '.items[] | {name: .full_name, stars: .stargazers_count}' resp.json",
+      "source_url": "https://github.com/jqlang/jq",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "hyperfine",
+      "origin": "official",
+      "maintainer": "David Peter (sharkdp)",
+      "task": "命令行统计学基准测试工具，自动热身、消除异常值并对比多个命令或优化前后的真实耗时差异",
+      "tool": "hyperfine",
+      "type": "cli",
+      "domains": [
+        "dev-infra"
+      ],
+      "tags": [
+        "benchmark",
+        "performance",
+        "cli",
+        "rust",
+        "statistics"
+      ],
+      "when_to_use": "需要客观量化验证性能优化前后速度提升、对比不同工具/算法执行耗时并导出 Markdown 基准报告时使用。",
+      "avoid_fallback": "不要仅凭单次 time 命令的偶然抖动就宣称优化生效。",
+      "invoke_hint": "hyperfine --warmup 3 'python old.py' 'python new.py'",
+      "source_url": "https://github.com/sharkdp/hyperfine",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gh-cli",
+      "origin": "official",
+      "maintainer": "GitHub",
+      "task": "GitHub 官方命令行工具，支持免手拼认证头直接操作仓库、PR、Issue、Actions 工作流与 REST/GraphQL API",
+      "tool": "GitHub CLI (gh)",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "github",
+        "git",
+        "pr",
+        "issues",
+        "actions",
+        "api",
+        "cli"
+      ],
+      "when_to_use": "需要让 Agent 创建 PR、查看 CI 失败日志、发布 Release 或调用 GitHub API 自动化运维时使用。",
+      "avoid_fallback": "不要手写脆弱的 curl + 明文 Token 拼接脚本来重复实现 PR/Issue/Actions 状态查询。",
+      "invoke_hint": "gh pr create --fill && gh run watch",
+      "source_url": "https://github.com/cli/cli",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "moli",
+      "origin": "community",
+      "maintainer": "@lexmount",
+      "task": "专为 AI Agent 打造的纯 Rust 轻量高速高兼容性无头浏览器引擎",
+      "tool": "Moli",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "ai-tools",
+        "browser",
+        "browser-automation",
+        "cloud-browser",
+        "headless",
+        "headless-browser",
+        "kitesurf"
+      ],
+      "when_to_use": "需要在高并发 Agent 网页浏览、抓取或低内存容器环境替代笨重 Chrome 实例时使用。",
+      "avoid_fallback": "不要在只需轻量并发网页阅读的 Agent 集群里拉起几十个吃满内存的完整桌面浏览器进程。",
+      "invoke_hint": "git clone https://github.com/lexmount/moli  # Rust headless browser for AI agents",
+      "source_url": "https://github.com/lexmount/moli",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "trail-code",
+      "origin": "community",
+      "maintainer": "@trailhq",
+      "task": "面向团队所有 Coding Agent（Claude Code/Cursor/Codex）的共享持久化工程记忆 MCP",
+      "tool": "Trail-Code",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "code-graph",
+        "codex",
+        "context-engineering",
+        "cursor"
+      ],
+      "when_to_use": "需要让团队内不同成员与不同 Coding Agent 共享架构决策、踩坑记录与代码库上下文记忆时使用。",
+      "avoid_fallback": "不要让团队成员每天在各自新会话里反复重新向 Agent 解释相同的业务约定与历史坑点。",
+      "invoke_hint": "git clone https://github.com/trailhq/Trail-Code  # shared coding-agent memory MCP",
+      "source_url": "https://github.com/trailhq/Trail-Code",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "bla",
+      "origin": "community",
+      "maintainer": "@qybaihe",
+      "task": "面向 JS/TS、Electron、WASM、Python 与原生二进制的开源蓝队防护 MCP Server 与 CLI",
+      "tool": "BLA (Blue Defense MCP)",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "adversarial-ai",
+        "ai-security",
+        "android-security",
+        "binary-protection",
+        "claude-code",
+        "codex",
+        "cursor",
+        "electron-security"
+      ],
+      "when_to_use": "需要对客户端代码、Electron 包或发布产物做防逆向加固与对抗性 AI 静态分析防护时使用。",
+      "avoid_fallback": "不要把未做完整性保护与敏感逻辑剥离的客户端源码/密钥直接打进明文 ASAR 或前端包发布。",
+      "invoke_hint": "git clone https://github.com/qybaihe/bla  # Blue Defense MCP & CLI",
+      "source_url": "https://github.com/qybaihe/bla",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "fast-anything",
+      "origin": "community",
+      "maintainer": "@EL4CTEO",
+      "task": "自动定位并优化慢命令/热点代码的 Rust 性能分析与隔离验证 MCP（“修掉最慢的那 5%”）",
+      "tool": "fast-anything",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp"
+      ],
+      "when_to_use": "遇到构建慢、测试慢或脚本耗时过长，需要 Agent 自动 Profile 热点并在沙箱副本里实测提速时使用。",
+      "avoid_fallback": "不要在没有任何火焰图/Profile 数据的情况下凭直觉盲目重构“以为很慢”的非热点代码。",
+      "invoke_hint": "git clone https://github.com/EL4CTEO/fast-anything  # profile & prove speedups via MCP",
+      "source_url": "https://github.com/EL4CTEO/fast-anything",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "aoci-code",
+      "origin": "community",
+      "maintainer": "@aoci-spec",
+      "task": "可随 Git 版本演进的代码库与数据库 Schema 持久地图 MCP，降低大型仓库上下文检索成本",
+      "tool": "aoci-code",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "agent-memory",
+        "agents-md",
+        "ai-coding",
+        "ai-context",
+        "claude-code",
+        "code-indexing",
+        "code-intelligence",
+        "codex"
+      ],
+      "when_to_use": "在大型业务仓库中需要让 Agent 一眼看清模块依赖、表结构关系而无需反复全仓扫文件时使用。",
+      "avoid_fallback": "不要在每次新对话开始时都让 Agent 重新 ls/grep 上千个文件去猜测表结构和模块边界。",
+      "invoke_hint": "git clone https://github.com/aoci-spec/aoci-code  # Git-versioned codebase & DB map MCP",
+      "source_url": "https://github.com/aoci-spec/aoci-code",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "zword",
+      "origin": "community",
+      "maintainer": "@sai2fast",
+      "task": "专为 AI Agent 打造的纯 Rust 二进制逆向反编译引擎，秒级反编译且所有结论锚定原始字节",
+      "tool": "zword",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-native-engines"
+      ],
+      "when_to_use": "需要让安全分析 Agent 快速反编译二进制、核验漏洞或逆向协议且杜绝大模型凭空幻觉时使用。",
+      "avoid_fallback": "不要直接把裸 hexdump 或截断的 objdump 文本塞给 LLM 导致地址偏移幻觉。",
+      "invoke_hint": "git clone https://github.com/sai2fast/zword  # Rust binary reverse-engineering engine",
+      "source_url": "https://github.com/sai2fast/zword",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "fastsh",
+      "origin": "community",
+      "maintainer": "@QwinkleTee",
+      "task": "单文件纯 Rust Windows 10/11 原生命令执行器、智能网页提纯器与 MCP Server",
+      "tool": "fastsh",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "mcp-servers"
+      ],
+      "when_to_use": "在 Windows 环境下解决 PowerShell/CMD 编码乱码、进程挂起与慢启动，同时为 Agent 提供原生 MCP 时使用。",
+      "avoid_fallback": "不要在 Windows Agent 中反复拼装易受转义和 GBK/UTF-8 编码破坏的嵌套 cmd /c 命令。",
+      "invoke_hint": "git clone https://github.com/QwinkleTee/fastsh  # standalone Rust Windows runner & MCP",
+      "source_url": "https://github.com/QwinkleTee/fastsh",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "navop",
+      "origin": "community",
+      "maintainer": "@feigeCode",
+      "task": "基于 Rust + GPUI 构建的原生极速数据库、服务器与 AI 一体化桌面工作台（零 Electron 负担）",
+      "tool": "Navop",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "clickhouse",
+        "database-client",
+        "desktop-app",
+        "duckdb",
+        "gpui",
+        "mongodb",
+        "mssql"
+      ],
+      "when_to_use": "需要低内存、毫秒启动的一体化原生数据库/SSH 运维客户端并联动 AI 辅助查询时使用。",
+      "avoid_fallback": "不要同时打开三四个各占 1GB 内存的 Electron 数据库/终端客户端拖慢开发机。",
+      "invoke_hint": "git clone https://github.com/feigeCode/navop  # Rust + GPUI DB & server workspace",
+      "source_url": "https://github.com/feigeCode/navop",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gufo",
+      "origin": "community",
+      "maintainer": "@gufo-org",
+      "task": "面向 AMD Strix Halo 统一内存平台的开源单二进制全模态引擎（文本/向量/语音/图像/视频）",
+      "tool": "Gufo",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "amd",
+        "asr",
+        "gfx1151",
+        "image-generation",
+        "llm",
+        "ryzen-ai",
+        "strix-halo",
+        "tts"
+      ],
+      "when_to_use": "在 AMD Ryzen AI / Strix Halo（gfx1151）大统一内存工作站上本地部署全模态模型与 OpenAI 兼容服务时使用。",
+      "avoid_fallback": "不要在 AMD 统一内存主机上徒劳强行适配仅支持 NVIDIA CUDA 的推理脚本。",
+      "invoke_hint": "git clone https://github.com/gufo-org/gufo  # AMD Strix Halo multimodal AI engine",
+      "source_url": "https://github.com/gufo-org/gufo",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "weavon",
+      "origin": "community",
+      "maintainer": "@weavon",
+      "task": "安全 Rust 编写的 Pandoc 3.14 无缝替代品（支持 56 种输入、83 种输出格式、Lua 5.4 与引文）",
+      "tool": "Weavon",
+      "type": "cli",
+      "domains": [
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "better-pandoc",
+        "citeproc",
+        "document-converter",
+        "docx",
+        "drop-in-replacement",
+        "epub",
+        "faster-pandoc",
+        "html"
+      ],
+      "when_to_use": "需要在 CI 或高频文档转换管线中获得比传统 Haskell 版 Pandoc 更小体积、更快冷启动的格式转换时使用。",
+      "avoid_fallback": "不要在轻量容器镜像里为了常规 Markdown/DOCX/HTML 转换塞入庞大的多百 MB 传统排版依赖。",
+      "invoke_hint": "git clone https://github.com/weavon/weavon  # safe Rust drop-in Pandoc replacement",
+      "source_url": "https://github.com/weavon/weavon",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "safe-anything",
+      "origin": "community",
+      "maintainer": "@erkamyaman",
+      "task": "面向代码仓库与 AI Agent 技能/配置的安全审计 MCP（在上线前主动揪出注入与越权漏洞）",
+      "tool": "safe-anything",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "devsecops",
+        "mcp",
+        "osv"
+      ],
+      "when_to_use": "在合并 Agent 编写的代码或引入第三方社区 Skill/MCP 前，需要自动化执行安全漏洞与提示词注入审计时使用。",
+      "avoid_fallback": "不要未经安全审计就直接给第三方社区 MCP 授予宿主机读写与外网访问权限。",
+      "invoke_hint": "git clone https://github.com/erkamyaman/safe-anything  # security reviewer MCP",
+      "source_url": "https://github.com/erkamyaman/safe-anything",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "strands-box",
+      "origin": "community",
+      "maintainer": "@strands-agents",
+      "task": "轻量级 AI Agent 执行沙箱，细粒度限制 Agent 可执行的命令、文件读写路径与外网访问白名单",
+      "tool": "Strands Box",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-safety",
+        "containment",
+        "egress",
+        "harness"
+      ],
+      "when_to_use": "需要在本地或 CI 中运行自主 Agent 且严格限制其只能访问项目目录、禁止越权联网或删库时使用。",
+      "avoid_fallback": "不要在宿主机无隔离权限下直接放任自主 Agent 执行未知命令或修改用户家目录。",
+      "invoke_hint": "git clone https://github.com/strands-agents/box  # policy-restricted agent sandbox",
+      "source_url": "https://github.com/strands-agents/box",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "agent-sim",
+      "origin": "community",
+      "maintainer": "@Developing-Gamer",
+      "task": "在无 GPU 的 Linux VM 上为 AI Agent 提供 macOS 与 iOS 模拟器环境的 MCP 工具链",
+      "tool": "agent-sim",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "ios",
+        "ios-simulator",
+        "linux",
+        "mac",
+        "macos",
+        "mcp"
+      ],
+      "when_to_use": "需要在 Linux CI/云端 Agent 沙箱中自动化测试或交互验证 iOS/macOS 应用界面时使用。",
+      "avoid_fallback": "不要在缺乏真机/模拟器运行环境时仅靠静态阅读 Swift 代码盲猜 iOS 界面布局与运行时行为。",
+      "invoke_hint": "git clone https://github.com/Developing-Gamer/agent-sim  # macOS/iOS simulators on Linux",
+      "source_url": "https://github.com/Developing-Gamer/agent-sim",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ratchet",
+      "origin": "community",
+      "maintainer": "@itsthecsguy",
+      "task": "纯 Rust 编写的 Skill 与 Agent 规则类型检查器，把 CLAUDE.md / AGENTS.md / SKILL.md 护栏转为确定性校验",
+      "tool": "Ratchet",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "linter",
+        "rust"
+      ],
+      "when_to_use": "需要在 CI 中自动校验仓库内的 SKILL.md 与 AGENTS.md 规则是否一致、无失效路径与冲突约束时使用。",
+      "avoid_fallback": "不要仅靠人工肉眼维护越写越长的 AGENTS.md/SKILL.md 导致规则陈旧或互相矛盾。",
+      "invoke_hint": "git clone https://github.com/itsthecsguy/ratchet  # typecheck AGENTS.md & SKILL.md",
+      "source_url": "https://github.com/itsthecsguy/ratchet",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "kern",
+      "origin": "community",
+      "maintainer": "@getkern",
+      "task": "无 Root 权限、无常驻守护进程的容器、AI Agent 沙箱与隔离浏览器运行时",
+      "tool": "Kern",
+      "type": "infra",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "cgroups",
+        "code-execution",
+        "code-interpreter",
+        "container-runtime",
+        "containers",
+        "daemonless",
+        "docker"
+      ],
+      "when_to_use": "需要在无 Docker Daemon 或受限非特权 Linux 环境安全拉起 Agent 沙箱与隔离浏览器时使用。",
+      "avoid_fallback": "不要为了跑一个隔离 Agent 任务在宿主机强行开启高危 root 特权容器守护进程。",
+      "invoke_hint": "git clone https://github.com/getkern/kern  # rootless daemonless agent sandbox runtime",
+      "source_url": "https://github.com/getkern/kern",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "betterwright",
+      "origin": "community",
+      "maintainer": "@BetterWright",
+      "task": "带网络策略白名单与加密状态持久化的 AI Agent 专用受控 Playwright 浏览器",
+      "tool": "BetterWright",
+      "type": "workflow",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "browser-automation-agent"
+      ],
+      "when_to_use": "需要让 Agent 复用持久化浏览器会话同时通过网络白名单防止提示词注入导致敏感 Cookie 外泄时使用。",
+      "avoid_fallback": "不要让 Agent 在无网络出口限制的浏览器里直接操作携带生产 Cookie 的个人账号。",
+      "invoke_hint": "git clone https://github.com/BetterWright/betterwright  # policy-guarded Playwright for agents",
+      "source_url": "https://github.com/BetterWright/betterwright",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}
