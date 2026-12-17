@@ -14,7 +14,7 @@ Works with **Claude Code** · **OpenAI Codex** · **Cursor** · **Gemini CLI** �
 [![Tools Count](https://img.shields.io/badge/Curated_Tools-112_Verified-10b981?style=flat-square)](./registry/tools.json)
 [![Live Studio](https://img.shields.io/badge/Visual_Studio-Preview_Light_%26_Dark-6366f1?style=flat-square&logo=github)](https://indomi.github.io/awesome-agent-magicbox/)
 [![Daily Scan](https://img.shields.io/github/actions/workflow/status/Indomi/awesome-agent-magicbox/daily-update.yml?branch=main&style=flat-square&label=Daily%20Discovery)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/daily-update.yml)
-[![Routing Eval](https://img.shields.io/badge/Zero--Keyword_Eval-18%2F18_Passed_(100%25)-10b981?style=flat-square)](./evals/run_evals.py)
+[![Routing Eval CI](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml/badge.svg)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](./LICENSE)
 
 [**🚀 10-Second Install**](#-run-it-in-10-seconds) · [**🌐 Live Visual Studio**](https://indomi.github.io/awesome-agent-magicbox/) · [**🧠 Where It Fits**](#-where-magicbox-fits-in-your-agent-stack) · [**🧩 Collection**](#-collection) · [**📐 Entry Anatomy**](#-whats-inside-each-routing-entry)
