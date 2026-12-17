@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>awesome-agent-magicbox — Agent 工具路由与可视化矩阵</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    code, pre, .font-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
+    .card-hover { transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease; }
+    .card-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 28px -12px rgba(15, 23, 42, 0.18); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen antialiased">
+
+  <!-- Top Header -->
+  <header class="bg-slate-950 text-white border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 via-violet-500 to-cyan-400 flex items-center justify-center font-bold text-white shadow-lg shadow-indigo-500/20">
+          MB
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight">awesome-agent-magicbox</h1>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-400/30">SKILL v1.1</span>
+          </div>
+          <p class="text-xs text-slate-400">面向 AI Agent 的多领域工具路由 Skill · 同步驱动人类可读可视化索引</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="tab-explorer" class="nav-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-600 text-white transition">工具视图</button>
+        <button id="tab-matrix" class="nav-tab px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition">多领域矩阵</button>
+        <button id="tab-skill" class="nav-tab px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition">SKILL.md 协议</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- KPI Strip -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4" id="kpi-strip"></section>
+
+    <!-- View 1: Explorer -->
+    <section id="view-explorer" class="space-y-5">
+      <!-- Filter & Search Bar -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3.5">
+        <div class="flex flex-col md:flex-row gap-3">
+          <div class="relative flex-1">
+            <input
+              id="search-input"
+              type="text"
+              placeholder="搜索工具名、任务场景、标签、when_to_use 或 avoid_fallback（如 ffmpeg / 3d / 字幕 / 队列）..."
+              class="w-full pl-4 pr-10 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/30 focus:border-indigo-500 text-sm"
+            />
+            <button id="clear-search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 text-xs font-medium">清除</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <select id="type-filter" class="px-3 py-2.5 rounded-xl border border-slate-200 bg-white text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/30">
+              <option value="all">全部类型</option>
+              <option value="library">Library（库/框架）</option>
+              <option value="cli">CLI（命令行工具）</option>
+              <option value="model">Model（AI 模型）</option>
+              <option value="workflow">Workflow（工作流）</option>
+              <option value="infra">Infra（基础设施）</option>
+              <option value="mcp">MCP Server</option>
+            </select>
+            <button id="toggle-multidomain" class="px-3 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs sm:text-sm font-medium text-slate-700 transition whitespace-nowrap">
+              仅看跨领域工具
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div id="domain-pills" class="flex flex-wrap gap-2"></div>
+          <div id="result-count" class="text-xs text-slate-500 font-medium"></div>
+        </div>
+      </div>
+
+      <!-- Tool Cards Grid -->
+      <div id="tools-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- View 2: Multi-Domain Matrix -->
+    <section id="view-matrix" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">多领域归属矩阵（Single Source of Truth -> Domain Views）</h2>
+            <p class="text-xs text-slate-500 mt-0.5">一个工具可同时标记多个领域；`build_views.py` 会自动将其投影到对应 `registry/domains/*.json`，兼顾 Agent 最小 Token 加载与跨界复用。</p>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500 bg-slate-50" id="matrix-head"></tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100" id="matrix-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 3: SKILL.md & Agent Routing Preview -->
+    <section id="view-skill" class="hidden space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-base font-bold text-slate-900">SKILL.md 渐进式路由协议</h2>
+            <button id="copy-skill-btn" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-medium transition">复制 SKILL.md</button>
+          </div>
+          <pre id="skill-md-preview" class="bg-slate-950 text-slate-200 p-4 rounded-xl text-xs leading-relaxed overflow-x-auto whitespace-pre-wrap"></pre>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+          <h2 class="text-base font-bold text-slate-900">Agent 路由链路与维护闭环</h2>
+          <ol class="space-y-3 text-xs text-slate-600">
+            <li class="p-3 rounded-xl bg-indigo-50/70 border border-indigo-100">
+              <div class="font-semibold text-indigo-900">1. 读取 `SKILL.md` + `registry/index.json`</div>
+              <p class="mt-1">Agent 根据用户意图匹配 `trigger_keywords` 与 `scope`，定位目标领域。</p>
+            </li>
+            <li class="p-3 rounded-xl bg-emerald-50/70 border border-emerald-100">
+              <div class="font-semibold text-emerald-900">2. 按需加载 `registry/domains/*.json`</div>
+              <p class="mt-1">仅拉取相关领域表，读取 `when_to_use`、`avoid_fallback` 与 `invoke_hint`。</p>
+            </li>
+            <li class="p-3 rounded-xl bg-amber-50/70 border border-amber-100">
+              <div class="font-semibold text-amber-900">3. 每日自动扫描 -> `pending/` 隔离审阅</div>
+              <p class="mt-1">GitHub Actions 每日 UTC 01:00 抓取高星新库写入缓冲区，杜绝直接污染主库。</p>
+            </li>
+            <li class="p-3 rounded-xl bg-slate-100 border border-slate-200">
+              <div class="font-semibold text-slate-900">4. 一键合入 + 自动刷新网页</div>
+              <p class="mt-1 font-mono text-[11px] text-slate-700">python3 scripts/merge_candidate.py --approve &lt;id&gt; --domains web-av,agent-ops</p>
+            </li>
+          </ol>
+          <div class="pt-2 border-t border-slate-100">
+            <div class="text-xs font-semibold text-slate-800 mb-2">待审核候选池（pending/candidates.json）</div>
+            <div id="pending-box" class="text-xs text-slate-500"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-medium shadow-xl"></div>
+
+  <!-- Embedded Fallback Snapshot (updated automatically by scripts/build_views.py) -->
+  <script id="magicbox-fallback-data" type="application/json">{"generated_at": "2026-12-17T03:15:38Z", "index": {"name": "awesome-agent-magicbox", "schema_version": "1.1.0", "last_updated": "2026-12-17T03:15:38Z", "total_tools": 14, "multi_domain_tools": 9, "source_of_truth": "registry/tools.json", "domains": [{"id": "web-av", "name": "Web, Motion & Audio/Video", "zh_name": "Web 交互、动效与音视频", "file": "registry/domains/web-av.json", "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.", "trigger_keywords": ["react", "typescript", "ui", "frontend", "animation", "gsap", "video", "remotion", "ffmpeg", "audio", "tts", "asr", "speech", "subtitle", "map", "gis", "deck.gl", "maplibre", "chart", "visualization"], "tool_count": 10, "tool_ids": ["react-ts", "remotion", "gsap", "three-r3f", "maplibre-deckgl", "qwen3-tts", "whisperx", "ffmpeg", "blender-cli", "fastapi"]}, {"id": "3d-game", "name": "3D Graphics, Spatial & Game Engines", "zh_name": "3D 渲染、建模与游戏引擎", "file": "registry/domains/3d-game.json", "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.", "trigger_keywords": ["3d", "three.js", "r3f", "webgl", "webgpu", "shader", "blender", "unity", "game", "mesh", "glb", "gltf", "render", "spatial", "simulation"], "tool_count": 5, "tool_ids": ["three-r3f", "maplibre-deckgl", "unity-cli", "blender-cli", "python-numpy-scipy"]}, {"id": "agent-ops", "name": "Agent Workflows, Backend & Compute Ops", "zh_name": "Agent 编排、后端服务与计算底座", "file": "registry/domains/agent-ops.json", "scope": "Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation.", "trigger_keywords": ["agent", "codex", "mcp", "workflow", "fastapi", "api", "backend", "redis", "celery", "queue", "async", "worker", "numpy", "scipy", "math", "optimization", "pipeline", "cli"], "tool_count": 8, "tool_ids": ["qwen3-tts", "whisperx", "ffmpeg", "unity-cli", "python-numpy-scipy", "fastapi", "redis-celery", "codex-agent-workflow"]}]}, "tools": [{"id": "react-ts", "task": "构建类型安全的交互式 Web 前端应用、复杂状态仪表盘与组件化界面", "tool": "React + TypeScript", "type": "library", "domains": ["web-av"], "tags": ["frontend", "ui", "spa", "typescript", "components"], "when_to_use": "需要构建可维护的交互式 Web 应用、多视图后台、复杂表单或组件化前端工程时使用。", "avoid_fallback": "不要用纯字符串拼接 HTML/jQuery 或无类型巨型单文件脚本硬写复杂状态交互。", "invoke_hint": "npm create vite@latest my-app -- --template react-ts", "source_url": "https://react.dev/", "last_verified": "2026-12-17"}, {"id": "remotion", "task": "使用 React 代码以编程方式生成、渲染数据驱动或模板化 MP4/WebM 视频", "tool": "Remotion", "type": "library", "domains": ["web-av"], "tags": ["video", "programmatic-video", "react", "motion-graphics", "mp4"], "when_to_use": "需要批量生成动态数据视频、产品演示动画、带精准字幕与转场的编程视频时使用。", "avoid_fallback": "不要用 Python PIL/OpenCV 逐帧画文字和矩形再拼视频，既难维护又缺乏排版与缓动质感。", "invoke_hint": "npx create-video@latest && npx remotion render src/index.ts MyComp out/video.mp4", "source_url": "https://github.com/remotion-dev/remotion", "last_verified": "2026-12-17"}, {"id": "gsap", "task": "实现高性能 Web 时间轴动画、滚动触发动效（ScrollTrigger）与 SVG 形变", "tool": "GSAP (GreenSock Animation Platform)", "type": "library", "domains": ["web-av"], "tags": ["animation", "timeline", "scrolltrigger", "svg", "motion"], "when_to_use": "需要精细编排多阶段时间轴动效、滚动联动视差、丝滑微交互或复杂 SVG 动画时使用。", "avoid_fallback": "不要手写嵌套 setTimeout/requestAnimationFrame 或臃肿难控的纯 CSS keyframes 来硬凑复杂编排。", "invoke_hint": "npm install gsap", "source_url": "https://github.com/greensock/GSAP", "last_verified": "2026-12-17"}, {"id": "three-r3f", "task": "在浏览器中构建声明式交互 3D 场景、产品展示、着色器与物理体验", "tool": "Three.js + React Three Fiber", "type": "library", "domains": ["3d-game", "web-av"], "tags": ["3d", "webgl", "webgpu", "react", "shader", "gltf"], "when_to_use": "需要在 Web 页面中嵌入交互式 3D 模型、空间可视化、粒子/着色器效果或轻量 3D 游戏时使用。", "avoid_fallback": "不要用 2D Canvas 伪造透视投影或手写裸 WebGL 样板代码从零管理矩阵与渲染循环。", "invoke_hint": "npm install three @react-three/fiber @react-three/drei", "source_url": "https://github.com/pmndrs/react-three-fiber", "last_verified": "2026-12-17"}, {"id": "maplibre-deckgl", "task": "渲染大规模矢量底图与百万级 GPU 加速地理空间/3D 数据图层", "tool": "MapLibre GL + deck.gl", "type": "library", "domains": ["web-av", "3d-game"], "tags": ["gis", "maps", "webgl", "geospatial", "data-viz", "3d-layers"], "when_to_use": "需要展示海量轨迹、热力图、3D 建筑/六边形聚合、物流路线或开源可控矢量地图时使用。", "avoid_fallback": "不要用普通 SVG 地图或未聚合的 DOM Marker 渲染上万个地理点位导致浏览器卡死。", "invoke_hint": "npm install maplibre-gl @deck.gl/core @deck.gl/layers @deck.gl/mapbox", "source_url": "https://github.com/visgl/deck.gl", "last_verified": "2026-12-17"}, {"id": "qwen3-tts", "task": "高质量多语种、可控情绪与音色的神经网络语音合成（TTS）", "tool": "Qwen3-TTS", "type": "model", "domains": ["web-av", "agent-ops"], "tags": ["tts", "speech-synthesis", "voice", "multilingual", "audio-ai"], "when_to_use": "需要自然拟人旁白、视频配音、多语言播客或低延迟语音 Agent 输出时使用。", "avoid_fallback": "不要退化为机械感极强的 espeak/pyttsx3 或硬编码系统 TTS 作为成品音频输出。", "invoke_hint": "pip install qwen-tts  # or invoke via official Qwen3-TTS inference API", "source_url": "https://github.com/QwenLM/Qwen3-TTS", "last_verified": "2026-12-17"}, {"id": "whisperx", "task": "高精度语音转写（ASR）、词级时间戳对齐与说话人分离（Diarization）", "tool": "WhisperX", "type": "model", "domains": ["web-av", "agent-ops"], "tags": ["asr", "transcription", "timestamps", "diarization", "subtitles"], "when_to_use": "需要音视频自动字幕（SRT/VTT）、精准词级对齐（供剪辑/Remotion 驱动）或多人会议纪要转写时使用。", "avoid_fallback": "不要直接拿普通无对齐 ASR 的粗略分段时间戳去做卡点剪辑或逐词高亮字幕。", "invoke_hint": "whisperx audio.wav --model large-v3 --align_model WAV2VEC2_ASR_LARGE_LV60K_960H --diarize", "source_url": "https://github.com/m-bain/whisperX", "last_verified": "2026-12-17"}, {"id": "ffmpeg", "task": "音视频转码、无损剪辑拼接、滤镜处理、抽帧与多轨混音自动化", "tool": "FFmpeg", "type": "cli", "domains": ["web-av", "agent-ops"], "tags": ["video", "audio", "transcoding", "cli", "media-pipeline"], "when_to_use": "需要批量压制、格式转换、音画合并、硬烧字幕、提取音轨或构建服务端媒体流水线时使用。", "avoid_fallback": "不要用纯 Python 循环逐帧读写解码来处理常规转码、裁剪或音画同步任务。", "invoke_hint": "ffmpeg -i input.mp4 -c:v libx264 -crf 20 -c:a aac output.mp4", "source_url": "https://github.com/FFmpeg/FFmpeg", "last_verified": "2026-12-17"}, {"id": "unity-cli", "task": "无头模式（Batchmode）自动化执行 Unity 场景构建、资源管线与多平台打包", "tool": "Unity CLI", "type": "cli", "domains": ["3d-game", "agent-ops"], "tags": ["unity", "game-engine", "ci-cd", "batchmode", "automation"], "when_to_use": "需要在 CI/CD 或 Agent 脚本中自动编译 Unity 工程、执行 Editor 脚本、跑测试或导出资源包时使用。", "avoid_fallback": "不要依赖人工手动点击 Unity Editor 菜单来完成可重复的构建、场景校验或资产导入流程。", "invoke_hint": "unity-editor -batchmode -nographics -quit -projectPath . -executeMethod BuildScript.PerformBuild", "source_url": "https://docs.unity3d.com/Manual/EditorCommandLineArguments.html", "last_verified": "2026-12-17"}, {"id": "blender-cli", "task": "无头模式脚本化 3D 建模、材质修改、GLB/FBX 资产批处理与离线 Cycles/EEVEE 渲染", "tool": "Blender CLI", "type": "cli", "domains": ["3d-game", "web-av"], "tags": ["blender", "3d", "python-bpy", "rendering", "asset-pipeline"], "when_to_use": "需要批量转换/减面 3D 模型、程序化生成几何体或离线渲染高质量产品图/动画序列时使用。", "avoid_fallback": "不要用 2D 绘图库硬拼伪 3D 效果图，或用脆弱的文本正则直接篡改复杂 OBJ/GLTF 网格文件。", "invoke_hint": "blender -b scene.blend -P scripts/render_batch.py -- --samples 64", "source_url": "https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html", "last_verified": "2026-12-17"}, {"id": "python-numpy-scipy", "task": "向量化数值计算、线性代数、信号处理、统计建模与最优化求解", "tool": "Python + NumPy + SciPy", "type": "library", "domains": ["agent-ops", "3d-game"], "tags": ["scientific-computing", "matrix", "optimization", "signal-processing", "simulation"], "when_to_use": "需要进行矩阵运算、数值积分、插值拟合、几何/物理仿真计算或音频/信号滤波分析时使用。", "avoid_fallback": "不要用纯 Python 嵌套 for 循环手写矩阵乘法、FFT 或数值优化器导致性能暴跌与精度缺陷。", "invoke_hint": "pip install numpy scipy", "source_url": "https://github.com/scipy/scipy", "last_verified": "2026-12-17"}, {"id": "fastapi", "task": "快速构建高性能异步 Python Web API、模型推理网关与自动 OpenAPI 文档服务", "tool": "FastAPI", "type": "library", "domains": ["agent-ops", "web-av"], "tags": ["backend", "api", "async", "pydantic", "openapi", "python"], "when_to_use": "需要将 AI 模型、Agent 工具或媒体处理能力封装为带严格类型校验的 REST/WebSocket/SSE 接口时使用。", "avoid_fallback": "不要用标准库 http.server 或无参数校验的临时脚本直接对外暴露生产级接口。", "invoke_hint": "pip install 'fastapi[standard]' && fastapi dev app/main.py", "source_url": "https://github.com/fastapi/fastapi", "last_verified": "2026-12-17"}, {"id": "redis-celery", "task": "分布式异步任务队列、耗时渲染/AI 推理作业调度、重试与状态缓存", "tool": "Redis + Celery", "type": "infra", "domains": ["agent-ops"], "tags": ["queue", "async-worker", "redis", "celery", "distributed", "scheduling"], "when_to_use": "需要解耦耗时任务（如视频渲染、3D 离线出图、大批量 ASR/TTS）、支持失败重试与水平扩展 Worker 时使用。", "avoid_fallback": "不要在 HTTP 请求线程里同步阻塞执行数分钟的长任务，也不要用内存 dict/threading 硬扛生产队列。", "invoke_hint": "celery -A tasks worker --loglevel=info --concurrency=4", "source_url": "https://github.com/celery/celery", "last_verified": "2026-12-17"}, {"id": "codex-agent-workflow", "task": "多步骤代码工程生成、仓库级重构、自动化测试验证与可编排 Agent 工作流", "tool": "Codex + Agent Workflow", "type": "workflow", "domains": ["agent-ops"], "tags": ["agent", "codex", "coding-agent", "automation", "mcp", "orchestration"], "when_to_use": "需要让 Coding Agent 在隔离沙箱中规划、改代码、跑测试、调用 MCP 工具并形成闭环交付时使用。", "avoid_fallback": "不要把跨文件复杂工程塞进单次无工具、无验证的一次性对话补全里盲目输出。", "invoke_hint": "codex exec --full-auto 'Run tests and fix failing modules'", "source_url": "https://github.com/openai/codex", "last_verified": "2026-12-17"}], "pending_count": 0, "pending_candidates": [], "skill_md": "---\nname: awesome-agent-magicbox\ndescription: Domain-aware tool routing skill for AI Agents. Use whenever selecting specialized libraries, CLIs, MCP servers, AI models, or backend stacks across Web/AV, 3D/Game, and Agent Ops tasks so the agent picks battle-tested tools and avoids low-quality fallbacks.\n---\n\n# awesome-agent-magicbox\n\nA structured, progressive-disclosure tool routing registry for AI Agents. Instead of guessing or falling back to primitive built-ins, consult this registry to pick the right specialized tool for each task.\n\n## Progressive Disclosure Routing Protocol\n\n1. **Read the lightweight index first**: Open `registry/index.json` to identify which domain(s) match the user's task (`web-av`, `3d-game`, `agent-ops`).\n2. **Load only the relevant domain table(s)**: Read `registry/domains/<domain>.json`. Because a single tool may span multiple domains (e.g., `maplibre-deckgl` bridges `web-av` and `3d-game`, `ffmpeg` bridges `web-av` and `agent-ops`), every domain file already contains all tools tagged for that domain.\n3. **Apply `when_to_use` and enforce `avoid_fallback`**:\n   - Match the task against `when_to_use`.\n   - Strictly obey `avoid_fallback` to prevent quality degradation (for example, do not draw complex UI/charts with Pillow or hand-write raw Canvas shaders when a dedicated library or CLI applies).\n   - Use `invoke_hint` as the starting command or package entrypoint.\n4. **Never read `pending/` during normal execution**: `pending/candidates.json` contains unverified GitHub discoveries awaiting human review. Do not route production tasks to `pending/` entries.\n\n## Multi-Domain Design\n\n- **Single Source of Truth (SSOT)**: All canonical tool entries live in `registry/tools.json`, where each entry carries a `domains` array (one or more domain IDs).\n- **Domain Views**: `registry/domains/*.json` and `registry/index.json` are generated projections built via `python3 scripts/build_views.py`. Never hand-edit `registry/domains/*.json` directly; edit `registry/tools.json` or use `scripts/merge_candidate.py`.\n\n## Schema Reference\n\nEach tool entry contains:\n- `id`: Stable kebab-case identifier\n- `task`: Core problem the tool solves\n- `tool`: Canonical tool/stack name\n- `type`: `library` | `cli` | `model` | `workflow` | `mcp` | `infra`\n- `domains`: Array of applicable domain IDs (`web-av`, `3d-game`, `agent-ops`)\n- `tags`: Searchable capability tags\n- `when_to_use`: Clear positive trigger criteria\n- `avoid_fallback`: Explicit anti-patterns the agent must avoid\n- `invoke_hint`: Minimal CLI/package invocation reference\n- `source_url`: Official repository or documentation URL\n- `last_verified`: ISO date (`YYYY-MM-DD`) of last human verification\n\n## Maintenance Commands (For Maintainers)\n\n- Scan GitHub for new high-signal tools: `python3 scripts/daily_scan.py`\n- List pending candidates: `python3 scripts/merge_candidate.py --list`\n- Approve candidate into one or more domains: `python3 scripts/merge_candidate.py --approve <id> --domains web-av,agent-ops`\n- Reject candidate permanently: `python3 scripts/merge_candidate.py --reject <id> --reason \"duplicate\"`\n- Rebuild domain tables, index, and visual web data: `python3 scripts/build_views.py`\n"}</script>
+
+  <script>
+    const DOMAIN_STYLE = {
+      'web-av':   { badge: 'bg-sky-50 text-sky-700 border-sky-200', dot: 'bg-sky-500', label: 'Web & AV' },
+      '3d-game':  { badge: 'bg-violet-50 text-violet-700 border-violet-200', dot: 'bg-violet-500', label: '3D & Game' },
+      'agent-ops':{ badge: 'bg-emerald-50 text-emerald-700 border-emerald-200', dot: 'bg-emerald-500', label: 'Agent & Ops' }
+    };
+
+    const TYPE_STYLE = {
+      library:  'bg-slate-100 text-slate-700',
+      cli:      'bg-amber-100 text-amber-800',
+      model:    'bg-fuchsia-100 text-fuchsia-800',
+      workflow: 'bg-indigo-100 text-indigo-800',
+      infra:    'bg-cyan-100 text-cyan-800',
+      mcp:      'bg-rose-100 text-rose-800'
+    };
+
+    const state = {
+      data: null,
+      activeTab: 'explorer',
+      domain: 'all',
+      type: 'all',
+      onlyMultiDomain: false,
+      query: ''
+    };
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => el.classList.add('hidden'), 2000);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(`已复制 ${label}`)).catch(() => fallbackCopy(text, label));
+      } else {
+        fallbackCopy(text, label);
+      }
+    }
+
+    function fallbackCopy(text, label) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(`已复制 ${label}`); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadData() {
+      // Try live data.json on GitHub Pages first; fall back seamlessly to embedded snapshot
+      try {
+        if (window.location.protocol.startsWith('http')) {
+          const resp = await fetch('./data.json', { cache: 'no-store' });
+          if (resp.ok) return await resp.json();
+        }
+      } catch (e) {}
+      const raw = document.getElementById('magicbox-fallback-data').textContent;
+      return JSON.parse(raw);
+    }
+
+    function renderKPIs() {
+      const { index, pending_count } = state.data;
+      const cards = [
+        { label: '已收录核心工具', value: index.total_tools, sub: 'Single Source of Truth (tools.json)', accent: 'text-indigo-600' },
+        { label: '覆盖垂类领域', value: index.domains.length, sub: '按需加载 domains/*.json', accent: 'text-sky-600' },
+        { label: '跨领域复用工具', value: index.multi_domain_tools, sub: '标记 2+ 个领域的桥接工具', accent: 'text-violet-600' },
+        { label: '待审候选池', value: pending_count, sub: `最近同步 ${index.last_updated.slice(0, 10)}`, accent: 'text-emerald-600' }
+      ];
+      document.getElementById('kpi-strip').innerHTML = cards.map(c => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-medium text-slate-500">${c.label}</div>
+          <div class="text-2xl font-bold mt-1 ${c.accent}">${c.value}</div>
+          <div class="text-[11px] text-slate-400 mt-1 truncate">${c.sub}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderDomainPills() {
+      const domains = state.data.index.domains;
+      const allBtn = `
+        <button data-domain="all" class="domain-pill px-3 py-1.5 rounded-full text-xs font-medium border transition ${
+          state.domain === 'all' ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-100'
+        }">全部领域 (${state.data.index.total_tools})</button>
+      `;
+      const pills = domains.map(d => {
+        const active = state.domain === d.id;
+        return `
+          <button data-domain="${d.id}" class="domain-pill px-3 py-1.5 rounded-full text-xs font-medium border transition ${
+            active ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
+          }">${escapeHtml(d.zh_name)} (${d.tool_count})</button>
+        `;
+      }).join('');
+      const container = document.getElementById('domain-pills');
+      container.innerHTML = allBtn + pills;
+      container.querySelectorAll('.domain-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.domain = btn.dataset.domain;
+          renderDomainPills();
+          renderTools();
+        });
+      });
+    }
+
+    function getFilteredTools() {
+      const q = state.query.trim().toLowerCase();
+      return state.data.tools.filter(t => {
+        if (state.domain !== 'all' && !t.domains.includes(state.domain)) return false;
+        if (state.type !== 'all' && t.type !== state.type) return false;
+        if (state.onlyMultiDomain && t.domains.length < 2) return false;
+        if (q) {
+          const hay = [
+            t.id, t.tool, t.task, t.type, t.when_to_use, t.avoid_fallback,
+            t.invoke_hint, ...(t.tags || []), ...(t.domains || [])
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderTools() {
+      const list = getFilteredTools();
+      document.getElementById('result-count').textContent = `显示 ${list.length} / ${state.data.tools.length} 个工具`;
+      const grid = document.getElementById('tools-grid');
+
+      if (!list.length) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-2xl border border-dashed border-slate-300 p-10 text-center text-sm text-slate-500">
+            没有匹配的工具，试试清空关键词或切换领域筛选。
+          </div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(t => {
+        const domainBadges = t.domains.map(did => {
+          const st = DOMAIN_STYLE[did] || { badge: 'bg-slate-100 text-slate-700 border-slate-200', dot: 'bg-slate-400', label: did };
+          return `<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-medium border ${st.badge}"><span class="w-1.5 h-1.5 rounded-full ${st.dot}"></span>${st.label}</span>`;
+        }).join('');
+
+        const typeBadge = TYPE_STYLE[t.type] || 'bg-slate-100 text-slate-700';
+
+        return `
+          <article class="card-hover bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between gap-4">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <h3 class="text-base font-bold text-slate-900">${escapeHtml(t.tool)}</h3>
+                    <span class="px-2 py-0.5 rounded-md text-[11px] font-mono font-medium ${typeBadge}">${escapeHtml(t.type)}</span>
+                  </div>
+                  <div class="text-[11px] font-mono text-slate-400 mt-0.5">#${escapeHtml(t.id)}</div>
+                </div>
+                <a href="${escapeHtml(t.source_url)}" target="_blank" rel="noopener noreferrer" class="text-xs text-indigo-600 hover:text-indigo-800 font-medium shrink-0">文档 ↗</a>
+              </div>
+
+              <div class="flex flex-wrap gap-1.5">${domainBadges}</div>
+
+              <p class="text-sm text-slate-700 leading-relaxed font-medium">${escapeHtml(t.task)}</p>
+
+              <div class="space-y-2 text-xs">
+                <div class="p-2.5 rounded-xl bg-emerald-50/70 border border-emerald-200/70 text-emerald-950">
+                  <span class="font-semibold text-emerald-700">✓ 何时使用：</span>${escapeHtml(t.when_to_use)}
+                </div>
+                <div class="p-2.5 rounded-xl bg-rose-50/70 border border-rose-200/70 text-rose-950">
+                  <span class="font-semibold text-rose-700">✕ 禁止退化：</span>${escapeHtml(t.avoid_fallback)}
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100 space-y-2">
+              <div class="flex items-center justify-between gap-2 bg-slate-900 text-slate-100 rounded-xl px-3 py-2">
+                <code class="text-[11px] truncate">${escapeHtml(t.invoke_hint || '')}</code>
+                <button data-copy="${escapeHtml(t.invoke_hint || '')}" class="copy-hint-btn text-[11px] text-indigo-300 hover:text-white font-medium shrink-0">复制</button>
+              </div>
+              <div class="flex items-center justify-between text-[11px] text-slate-400">
+                <span class="truncate">${(t.tags || []).slice(0, 4).map(x => '#' + x).join(' ')}</span>
+                <span class="shrink-0">验证: ${escapeHtml(t.last_verified)}</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.copy-hint-btn').forEach(btn => {
+        btn.addEventListener('click', () => copyText(btn.dataset.copy, '调用命令'));
+      });
+    }
+
+    function renderMatrix() {
+      const domains = state.data.index.domains;
+      const head = document.getElementById('matrix-head');
+      head.innerHTML = `
+        <th class="py-3 px-4 font-semibold">工具</th>
+        <th class="py-3 px-3 font-semibold">类型</th>
+        ${domains.map(d => `<th class="py-3 px-3 font-semibold text-center">${escapeHtml(d.zh_name)}</th>`).join('')}
+        <th class="py-3 px-4 font-semibold">核心任务</th>
+      `;
+
+      const body = document.getElementById('matrix-body');
+      body.innerHTML = state.data.tools.map(t => {
+        const isMulti = t.domains.length > 1;
+        return `
+          <tr class="hover:bg-slate-50/80 ${isMulti ? 'bg-indigo-50/20' : ''}">
+            <td class="py-3 px-4 font-semibold text-slate-900 whitespace-nowrap">
+              ${escapeHtml(t.tool)}
+              ${isMulti ? '<span class="ml-1.5 text-[10px] px-1.5 py-0.5 rounded bg-violet-100 text-violet-700 font-medium">跨领域</span>' : ''}
+            </td>
+            <td class="py-3 px-3"><span class="px-2 py-0.5 rounded text-xs font-mono ${TYPE_STYLE[t.type] || 'bg-slate-100'}">${escapeHtml(t.type)}</span></td>
+            ${domains.map(d => {
+              const hit = t.domains.includes(d.id);
+              return `<td class="py-3 px-3 text-center">${hit ? '<span class="inline-flex w-6 h-6 items-center justify-center rounded-full bg-indigo-600 text-white text-xs font-bold">✓</span>' : '<span class="text-slate-300">—</span>'}</td>`;
+            }).join('')}
+            <td class="py-3 px-4 text-xs text-slate-600 max-w-md">${escapeHtml(t.task)}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderSkillView() {
+      document.getElementById('skill-md-preview').textContent = state.data.skill_md || '';
+      const pending = state.data.pending_candidates || [];
+      const box = document.getElementById('pending-box');
+      if (!pending.length) {
+        box.innerHTML = '<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-500">当前无待审候选项目。GitHub Actions 每日 UTC 01:00 运行后会自动刷新此列表。</div>';
+      } else {
+        box.innerHTML = pending.map(c => `
+          <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 mb-2">
+            <div class="font-semibold text-slate-800">${escapeHtml(c.tool)} <span class="font-mono text-[10px] text-slate-400">★ ${c.metrics?.stars ?? 0}</span></div>
+            <div class="text-[11px] text-slate-500 mt-0.5">${escapeHtml(c.task)}</div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      ['explorer', 'matrix', 'skill'].forEach(name => {
+        document.getElementById(`view-${name}`).classList.toggle('hidden', name !== tab);
+        const btn = document.getElementById(`tab-${name}`);
+        if (name === tab) {
+          btn.className = 'nav-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-600 text-white transition';
+        } else {
+          btn.className = 'nav-tab px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition';
+        }
+      });
+    }
+
+    async function init() {
+      state.data = await loadData();
+      renderKPIs();
+      renderDomainPills();
+      renderTools();
+      renderMatrix();
+      renderSkillView();
+
+      document.getElementById('tab-explorer').addEventListener('click', () => switchTab('explorer'));
+      document.getElementById('tab-matrix').addEventListener('click', () => switchTab('matrix'));
+      document.getElementById('tab-skill').addEventListener('click', () => switchTab('skill'));
+
+      const searchInput = document.getElementById('search-input');
+      const clearBtn = document.getElementById('clear-search');
+      searchInput.addEventListener('input', e => {
+        state.query = e.target.value;
+        clearBtn.classList.toggle('hidden', !state.query);
+        renderTools();
+      });
+      clearBtn.addEventListener('click', () => {
+        state.query = '';
+        searchInput.value = '';
+        clearBtn.classList.add('hidden');
+        renderTools();
+      });
+
+      document.getElementById('type-filter').addEventListener('change', e => {
+        state.type = e.target.value;
+        renderTools();
+      });
+
+      const multiBtn = document.getElementById('toggle-multidomain');
+      multiBtn.addEventListener('click', () => {
+        state.onlyMultiDomain = !state.onlyMultiDomain;
+        multiBtn.className = state.onlyMultiDomain
+          ? 'px-3 py-2.5 rounded-xl border border-violet-600 bg-violet-600 text-white text-xs sm:text-sm font-medium transition whitespace-nowrap'
+          : 'px-3 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs sm:text-sm font-medium text-slate-700 transition whitespace-nowrap';
+        renderTools();
+      });
+
+      document.getElementById('copy-skill-btn').addEventListener('click', () => {
+        copyText(state.data.skill_md || '', 'SKILL.md');
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>

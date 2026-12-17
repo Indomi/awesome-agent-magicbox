@@ -1,0 +1,40 @@
+name: Daily Tool Discovery Scan
+
+on:
+  schedule:
+    - cron: '0 1 * * *' # Runs daily at 01:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run daily GitHub vertical scan
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/daily_scan.py
+          python3 scripts/build_views.py
+
+      - name: Commit and push only if pending data changed
+        run: |
+          if [[ -n "$(git status --porcelain pending/ docs/)" ]]; then
+            git config user.name "magicbox-bot"
+            git config user.email "actions@github.com"
+            git add pending/ docs/data.json docs/index.html
+            git commit -m "chore(scan): daily candidate discovery $(date -u +'%Y-%m-%d')"
+            git push
+          else
+            echo "No new candidates detected; skipping commit."
+          fi

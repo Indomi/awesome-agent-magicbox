@@ -1,0 +1,230 @@
+{
+  "domain": "web-av",
+  "name": "Web, Motion & Audio/Video",
+  "zh_name": "Web 交互、动效与音视频",
+  "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
+  "last_updated": "2026-12-17T03:15:38Z",
+  "tool_count": 10,
+  "tools": [
+    {
+      "id": "react-ts",
+      "task": "构建类型安全的交互式 Web 前端应用、复杂状态仪表盘与组件化界面",
+      "tool": "React + TypeScript",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "spa",
+        "typescript",
+        "components"
+      ],
+      "when_to_use": "需要构建可维护的交互式 Web 应用、多视图后台、复杂表单或组件化前端工程时使用。",
+      "avoid_fallback": "不要用纯字符串拼接 HTML/jQuery 或无类型巨型单文件脚本硬写复杂状态交互。",
+      "invoke_hint": "npm create vite@latest my-app -- --template react-ts",
+      "source_url": "https://react.dev/",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "remotion",
+      "task": "使用 React 代码以编程方式生成、渲染数据驱动或模板化 MP4/WebM 视频",
+      "tool": "Remotion",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "tags": [
+        "video",
+        "programmatic-video",
+        "react",
+        "motion-graphics",
+        "mp4"
+      ],
+      "when_to_use": "需要批量生成动态数据视频、产品演示动画、带精准字幕与转场的编程视频时使用。",
+      "avoid_fallback": "不要用 Python PIL/OpenCV 逐帧画文字和矩形再拼视频，既难维护又缺乏排版与缓动质感。",
+      "invoke_hint": "npx create-video@latest && npx remotion render src/index.ts MyComp out/video.mp4",
+      "source_url": "https://github.com/remotion-dev/remotion",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "gsap",
+      "task": "实现高性能 Web 时间轴动画、滚动触发动效（ScrollTrigger）与 SVG 形变",
+      "tool": "GSAP (GreenSock Animation Platform)",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "tags": [
+        "animation",
+        "timeline",
+        "scrolltrigger",
+        "svg",
+        "motion"
+      ],
+      "when_to_use": "需要精细编排多阶段时间轴动效、滚动联动视差、丝滑微交互或复杂 SVG 动画时使用。",
+      "avoid_fallback": "不要手写嵌套 setTimeout/requestAnimationFrame 或臃肿难控的纯 CSS keyframes 来硬凑复杂编排。",
+      "invoke_hint": "npm install gsap",
+      "source_url": "https://github.com/greensock/GSAP",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "three-r3f",
+      "task": "在浏览器中构建声明式交互 3D 场景、产品展示、着色器与物理体验",
+      "tool": "Three.js + React Three Fiber",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "3d",
+        "webgl",
+        "webgpu",
+        "react",
+        "shader",
+        "gltf"
+      ],
+      "when_to_use": "需要在 Web 页面中嵌入交互式 3D 模型、空间可视化、粒子/着色器效果或轻量 3D 游戏时使用。",
+      "avoid_fallback": "不要用 2D Canvas 伪造透视投影或手写裸 WebGL 样板代码从零管理矩阵与渲染循环。",
+      "invoke_hint": "npm install three @react-three/fiber @react-three/drei",
+      "source_url": "https://github.com/pmndrs/react-three-fiber",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "maplibre-deckgl",
+      "task": "渲染大规模矢量底图与百万级 GPU 加速地理空间/3D 数据图层",
+      "tool": "MapLibre GL + deck.gl",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "tags": [
+        "gis",
+        "maps",
+        "webgl",
+        "geospatial",
+        "data-viz",
+        "3d-layers"
+      ],
+      "when_to_use": "需要展示海量轨迹、热力图、3D 建筑/六边形聚合、物流路线或开源可控矢量地图时使用。",
+      "avoid_fallback": "不要用普通 SVG 地图或未聚合的 DOM Marker 渲染上万个地理点位导致浏览器卡死。",
+      "invoke_hint": "npm install maplibre-gl @deck.gl/core @deck.gl/layers @deck.gl/mapbox",
+      "source_url": "https://github.com/visgl/deck.gl",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "qwen3-tts",
+      "task": "高质量多语种、可控情绪与音色的神经网络语音合成（TTS）",
+      "tool": "Qwen3-TTS",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "tts",
+        "speech-synthesis",
+        "voice",
+        "multilingual",
+        "audio-ai"
+      ],
+      "when_to_use": "需要自然拟人旁白、视频配音、多语言播客或低延迟语音 Agent 输出时使用。",
+      "avoid_fallback": "不要退化为机械感极强的 espeak/pyttsx3 或硬编码系统 TTS 作为成品音频输出。",
+      "invoke_hint": "pip install qwen-tts  # or invoke via official Qwen3-TTS inference API",
+      "source_url": "https://github.com/QwenLM/Qwen3-TTS",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "whisperx",
+      "task": "高精度语音转写（ASR）、词级时间戳对齐与说话人分离（Diarization）",
+      "tool": "WhisperX",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "asr",
+        "transcription",
+        "timestamps",
+        "diarization",
+        "subtitles"
+      ],
+      "when_to_use": "需要音视频自动字幕（SRT/VTT）、精准词级对齐（供剪辑/Remotion 驱动）或多人会议纪要转写时使用。",
+      "avoid_fallback": "不要直接拿普通无对齐 ASR 的粗略分段时间戳去做卡点剪辑或逐词高亮字幕。",
+      "invoke_hint": "whisperx audio.wav --model large-v3 --align_model WAV2VEC2_ASR_LARGE_LV60K_960H --diarize",
+      "source_url": "https://github.com/m-bain/whisperX",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ffmpeg",
+      "task": "音视频转码、无损剪辑拼接、滤镜处理、抽帧与多轨混音自动化",
+      "tool": "FFmpeg",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "video",
+        "audio",
+        "transcoding",
+        "cli",
+        "media-pipeline"
+      ],
+      "when_to_use": "需要批量压制、格式转换、音画合并、硬烧字幕、提取音轨或构建服务端媒体流水线时使用。",
+      "avoid_fallback": "不要用纯 Python 循环逐帧读写解码来处理常规转码、裁剪或音画同步任务。",
+      "invoke_hint": "ffmpeg -i input.mp4 -c:v libx264 -crf 20 -c:a aac output.mp4",
+      "source_url": "https://github.com/FFmpeg/FFmpeg",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "blender-cli",
+      "task": "无头模式脚本化 3D 建模、材质修改、GLB/FBX 资产批处理与离线 Cycles/EEVEE 渲染",
+      "tool": "Blender CLI",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "blender",
+        "3d",
+        "python-bpy",
+        "rendering",
+        "asset-pipeline"
+      ],
+      "when_to_use": "需要批量转换/减面 3D 模型、程序化生成几何体或离线渲染高质量产品图/动画序列时使用。",
+      "avoid_fallback": "不要用 2D 绘图库硬拼伪 3D 效果图，或用脆弱的文本正则直接篡改复杂 OBJ/GLTF 网格文件。",
+      "invoke_hint": "blender -b scene.blend -P scripts/render_batch.py -- --samples 64",
+      "source_url": "https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "fastapi",
+      "task": "快速构建高性能异步 Python Web API、模型推理网关与自动 OpenAPI 文档服务",
+      "tool": "FastAPI",
+      "type": "library",
+      "domains": [
+        "agent-ops",
+        "web-av"
+      ],
+      "tags": [
+        "backend",
+        "api",
+        "async",
+        "pydantic",
+        "openapi",
+        "python"
+      ],
+      "when_to_use": "需要将 AI 模型、Agent 工具或媒体处理能力封装为带严格类型校验的 REST/WebSocket/SSE 接口时使用。",
+      "avoid_fallback": "不要用标准库 http.server 或无参数校验的临时脚本直接对外暴露生产级接口。",
+      "invoke_hint": "pip install 'fastapi[standard]' && fastapi dev app/main.py",
+      "source_url": "https://github.com/fastapi/fastapi",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "domain": "3d-game",
+  "name": "3D Graphics, Spatial & Game Engines",
+  "zh_name": "3D 渲染、建模与游戏引擎",
+  "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.",
+  "last_updated": "2026-12-17T03:15:38Z",
+  "tool_count": 5,
+  "tools": [
+    {
+      "id": "three-r3f",
+      "task": "在浏览器中构建声明式交互 3D 场景、产品展示、着色器与物理体验",
+      "tool": "Three.js + React Three Fiber",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "3d",
+        "webgl",
+        "webgpu",
+        "react",
+        "shader",
+        "gltf"
+      ],
+      "when_to_use": "需要在 Web 页面中嵌入交互式 3D 模型、空间可视化、粒子/着色器效果或轻量 3D 游戏时使用。",
+      "avoid_fallback": "不要用 2D Canvas 伪造透视投影或手写裸 WebGL 样板代码从零管理矩阵与渲染循环。",
+      "invoke_hint": "npm install three @react-three/fiber @react-three/drei",
+      "source_url": "https://github.com/pmndrs/react-three-fiber",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "maplibre-deckgl",
+      "task": "渲染大规模矢量底图与百万级 GPU 加速地理空间/3D 数据图层",
+      "tool": "MapLibre GL + deck.gl",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "tags": [
+        "gis",
+        "maps",
+        "webgl",
+        "geospatial",
+        "data-viz",
+        "3d-layers"
+      ],
+      "when_to_use": "需要展示海量轨迹、热力图、3D 建筑/六边形聚合、物流路线或开源可控矢量地图时使用。",
+      "avoid_fallback": "不要用普通 SVG 地图或未聚合的 DOM Marker 渲染上万个地理点位导致浏览器卡死。",
+      "invoke_hint": "npm install maplibre-gl @deck.gl/core @deck.gl/layers @deck.gl/mapbox",
+      "source_url": "https://github.com/visgl/deck.gl",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "unity-cli",
+      "task": "无头模式（Batchmode）自动化执行 Unity 场景构建、资源管线与多平台打包",
+      "tool": "Unity CLI",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "unity",
+        "game-engine",
+        "ci-cd",
+        "batchmode",
+        "automation"
+      ],
+      "when_to_use": "需要在 CI/CD 或 Agent 脚本中自动编译 Unity 工程、执行 Editor 脚本、跑测试或导出资源包时使用。",
+      "avoid_fallback": "不要依赖人工手动点击 Unity Editor 菜单来完成可重复的构建、场景校验或资产导入流程。",
+      "invoke_hint": "unity-editor -batchmode -nographics -quit -projectPath . -executeMethod BuildScript.PerformBuild",
+      "source_url": "https://docs.unity3d.com/Manual/EditorCommandLineArguments.html",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "blender-cli",
+      "task": "无头模式脚本化 3D 建模、材质修改、GLB/FBX 资产批处理与离线 Cycles/EEVEE 渲染",
+      "tool": "Blender CLI",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "blender",
+        "3d",
+        "python-bpy",
+        "rendering",
+        "asset-pipeline"
+      ],
+      "when_to_use": "需要批量转换/减面 3D 模型、程序化生成几何体或离线渲染高质量产品图/动画序列时使用。",
+      "avoid_fallback": "不要用 2D 绘图库硬拼伪 3D 效果图，或用脆弱的文本正则直接篡改复杂 OBJ/GLTF 网格文件。",
+      "invoke_hint": "blender -b scene.blend -P scripts/render_batch.py -- --samples 64",
+      "source_url": "https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "python-numpy-scipy",
+      "task": "向量化数值计算、线性代数、信号处理、统计建模与最优化求解",
+      "tool": "Python + NumPy + SciPy",
+      "type": "library",
+      "domains": [
+        "agent-ops",
+        "3d-game"
+      ],
+      "tags": [
+        "scientific-computing",
+        "matrix",
+        "optimization",
+        "signal-processing",
+        "simulation"
+      ],
+      "when_to_use": "需要进行矩阵运算、数值积分、插值拟合、几何/物理仿真计算或音频/信号滤波分析时使用。",
+      "avoid_fallback": "不要用纯 Python 嵌套 for 循环手写矩阵乘法、FFT 或数值优化器导致性能暴跌与精度缺陷。",
+      "invoke_hint": "pip install numpy scipy",
+      "source_url": "https://github.com/scipy/scipy",
+      "last_verified": "2026-12-17"
+    }
+  ]
+}

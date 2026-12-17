@@ -1,0 +1,82 @@
+[
+  {
+    "id": "web-av",
+    "name": "Web, Motion & Audio/Video",
+    "zh_name": "Web 交互、动效与音视频",
+    "file": "registry/domains/web-av.json",
+    "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
+    "trigger_keywords": [
+      "react",
+      "typescript",
+      "ui",
+      "frontend",
+      "animation",
+      "gsap",
+      "video",
+      "remotion",
+      "ffmpeg",
+      "audio",
+      "tts",
+      "asr",
+      "speech",
+      "subtitle",
+      "map",
+      "gis",
+      "deck.gl",
+      "maplibre",
+      "chart",
+      "visualization"
+    ]
+  },
+  {
+    "id": "3d-game",
+    "name": "3D Graphics, Spatial & Game Engines",
+    "zh_name": "3D 渲染、建模与游戏引擎",
+    "file": "registry/domains/3d-game.json",
+    "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.",
+    "trigger_keywords": [
+      "3d",
+      "three.js",
+      "r3f",
+      "webgl",
+      "webgpu",
+      "shader",
+      "blender",
+      "unity",
+      "game",
+      "mesh",
+      "glb",
+      "gltf",
+      "render",
+      "spatial",
+      "simulation"
+    ]
+  },
+  {
+    "id": "agent-ops",
+    "name": "Agent Workflows, Backend & Compute Ops",
+    "zh_name": "Agent 编排、后端服务与计算底座",
+    "file": "registry/domains/agent-ops.json",
+    "scope": "Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation.",
+    "trigger_keywords": [
+      "agent",
+      "codex",
+      "mcp",
+      "workflow",
+      "fastapi",
+      "api",
+      "backend",
+      "redis",
+      "celery",
+      "queue",
+      "async",
+      "worker",
+      "numpy",
+      "scipy",
+      "math",
+      "optimization",
+      "pipeline",
+      "cli"
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "name": "awesome-agent-magicbox",
+  "schema_version": "1.1.0",
+  "last_updated": "2026-12-17T03:15:38Z",
+  "total_tools": 14,
+  "multi_domain_tools": 9,
+  "source_of_truth": "registry/tools.json",
+  "domains": [
+    {
+      "id": "web-av",
+      "name": "Web, Motion & Audio/Video",
+      "zh_name": "Web 交互、动效与音视频",
+      "file": "registry/domains/web-av.json",
+      "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
+      "trigger_keywords": [
+        "react",
+        "typescript",
+        "ui",
+        "frontend",
+        "animation",
+        "gsap",
+        "video",
+        "remotion",
+        "ffmpeg",
+        "audio",
+        "tts",
+        "asr",
+        "speech",
+        "subtitle",
+        "map",
+        "gis",
+        "deck.gl",
+        "maplibre",
+        "chart",
+        "visualization"
+      ],
+      "tool_count": 10,
+      "tool_ids": [
+        "react-ts",
+        "remotion",
+        "gsap",
+        "three-r3f",
+        "maplibre-deckgl",
+        "qwen3-tts",
+        "whisperx",
+        "ffmpeg",
+        "blender-cli",
+        "fastapi"
+      ]
+    },
+    {
+      "id": "3d-game",
+      "name": "3D Graphics, Spatial & Game Engines",
+      "zh_name": "3D 渲染、建模与游戏引擎",
+      "file": "registry/domains/3d-game.json",
+      "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.",
+      "trigger_keywords": [
+        "3d",
+        "three.js",
+        "r3f",
+        "webgl",
+        "webgpu",
+        "shader",
+        "blender",
+        "unity",
+        "game",
+        "mesh",
+        "glb",
+        "gltf",
+        "render",
+        "spatial",
+        "simulation"
+      ],
+      "tool_count": 5,
+      "tool_ids": [
+        "three-r3f",
+        "maplibre-deckgl",
+        "unity-cli",
+        "blender-cli",
+        "python-numpy-scipy"
+      ]
+    },
+    {
+      "id": "agent-ops",
+      "name": "Agent Workflows, Backend & Compute Ops",
+      "zh_name": "Agent 编排、后端服务与计算底座",
+      "file": "registry/domains/agent-ops.json",
+      "scope": "Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation.",
+      "trigger_keywords": [
+        "agent",
+        "codex",
+        "mcp",
+        "workflow",
+        "fastapi",
+        "api",
+        "backend",
+        "redis",
+        "celery",
+        "queue",
+        "async",
+        "worker",
+        "numpy",
+        "scipy",
+        "math",
+        "optimization",
+        "pipeline",
+        "cli"
+      ],
+      "tool_count": 8,
+      "tool_ids": [
+        "qwen3-tts",
+        "whisperx",
+        "ffmpeg",
+        "unity-cli",
+        "python-numpy-scipy",
+        "fastapi",
+        "redis-celery",
+        "codex-agent-workflow"
+      ]
+    }
+  ]
+}
