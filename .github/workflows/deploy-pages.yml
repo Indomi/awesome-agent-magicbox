@@ -5,8 +5,8 @@ on:
     branches: [ main ]
     paths:
       - 'registry/**'
+      - 'skills/**'
       - 'docs/**'
-      - 'SKILL.md'
       - 'scripts/build_views.py'
   workflow_dispatch:
 

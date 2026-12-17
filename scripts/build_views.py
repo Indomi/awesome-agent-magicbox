@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """
-Projects registry/tools.json (Single Source of Truth) into:
-  1. registry/domains/<domain>.json  (per-domain views for low-token Agent loading)
-  2. registry/index.json             (lightweight domain router & counts)
-  3. docs/data.json                  (structured data for human visual web explorer)
-  4. docs/index.html                 (updates inline fallback JSON snapshot)
+Projects registry/tools.json (Maintainer Single Source of Truth) into:
+  1. skills/agent-magicbox/references/registry/domains/<domain>.json (isolated Agent runtime shards)
+  2. skills/agent-magicbox/references/registry/index.json            (isolated Agent router)
+  3. docs/data.json & docs/index.html                                (human GitHub Pages explorer)
 """
 
 from __future__ import annotations
@@ -16,8 +15,10 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-REGISTRY_DIR = ROOT / "registry"
-DOMAINS_DIR = REGISTRY_DIR / "domains"
+MAINTAINER_REGISTRY_DIR = ROOT / "registry"
+SKILL_DIR = ROOT / "skills" / "agent-magicbox"
+SKILL_REGISTRY_DIR = SKILL_DIR / "references" / "registry"
+SKILL_DOMAINS_DIR = SKILL_REGISTRY_DIR / "domains"
 DOCS_DIR = ROOT / "docs"
 PENDING_DIR = ROOT / "pending"
 
@@ -57,15 +58,15 @@ def validate_tools(tools: list[dict[str, Any]], valid_domains: set[str]) -> None
 
 def build_all() -> dict[str, Any]:
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    domains_meta = load_json(REGISTRY_DIR / "domains_meta.json")
-    tools = load_json(REGISTRY_DIR / "tools.json")
+    domains_meta = load_json(MAINTAINER_REGISTRY_DIR / "domains_meta.json")
+    tools = load_json(MAINTAINER_REGISTRY_DIR / "tools.json")
     pending_raw = load_json(PENDING_DIR / "candidates.json", default={"candidates": []})
     pending_candidates = pending_raw.get("candidates", []) if isinstance(pending_raw, dict) else []
 
     valid_domains = {d["id"] for d in domains_meta}
     validate_tools(tools, valid_domains)
 
-    DOMAINS_DIR.mkdir(parents=True, exist_ok=True)
+    SKILL_DOMAINS_DIR.mkdir(parents=True, exist_ok=True)
     index_domains = []
 
     for meta in domains_meta:
@@ -80,12 +81,12 @@ def build_all() -> dict[str, Any]:
             "tool_count": len(domain_tools),
             "tools": domain_tools,
         }
-        save_json(DOMAINS_DIR / f"{did}.json", domain_payload)
+        save_json(SKILL_DOMAINS_DIR / f"{did}.json", domain_payload)
         index_domains.append({
             "id": did,
             "name": meta["name"],
             "zh_name": meta.get("zh_name", meta["name"]),
-            "file": f"registry/domains/{did}.json",
+            "file": f"references/registry/domains/{did}.json",
             "scope": meta["scope"],
             "trigger_keywords": meta.get("trigger_keywords", []),
             "tool_count": len(domain_tools),
@@ -94,19 +95,22 @@ def build_all() -> dict[str, Any]:
 
     multi_domain_count = sum(1 for t in tools if len(t["domains"]) > 1)
     index_payload = {
-        "name": "awesome-agent-magicbox",
-        "schema_version": "1.1.0",
+        "name": "agent-magicbox",
+        "repo": "awesome-agent-magicbox",
+        "schema_version": "1.2.0",
         "last_updated": now_iso,
         "total_tools": len(tools),
         "multi_domain_tools": multi_domain_count,
-        "source_of_truth": "registry/tools.json",
         "domains": index_domains,
     }
-    save_json(REGISTRY_DIR / "index.json", index_payload)
+    save_json(SKILL_REGISTRY_DIR / "index.json", index_payload)
 
-    skill_md_text = (ROOT / "SKILL.md").read_text(encoding="utf-8") if (ROOT / "SKILL.md").exists() else ""
+    skill_md_path = SKILL_DIR / "SKILL.md"
+    skill_md_text = skill_md_path.read_text(encoding="utf-8") if skill_md_path.exists() else ""
     web_payload = {
         "generated_at": now_iso,
+        "install_cmd": "npx skills add Indomi/awesome-agent-magicbox",
+        "skill_path": "skills/agent-magicbox",
         "index": index_payload,
         "tools": tools,
         "pending_count": len(pending_candidates),
@@ -115,7 +119,6 @@ def build_all() -> dict[str, Any]:
     }
     save_json(DOCS_DIR / "data.json", web_payload)
 
-    # Also refresh embedded fallback data in docs/index.html if markers exist
     index_html = DOCS_DIR / "index.html"
     if index_html.exists():
         html = index_html.read_text(encoding="utf-8")
@@ -135,6 +138,6 @@ if __name__ == "__main__":
     summary = build_all()
     print(
         f"[build_views] OK: {summary['total_tools']} tools "
-        f"({summary['multi_domain_tools']} multi-domain) projected across "
-        f"{len(summary['domains'])} domains at {summary['last_updated']}"
+        f"({summary['multi_domain_tools']} multi-domain) projected into "
+        f"skills/agent-magicbox/references/registry/ & docs/ at {summary['last_updated']}"
     )

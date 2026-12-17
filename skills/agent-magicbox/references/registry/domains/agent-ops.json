@@ -3,7 +3,7 @@
   "name": "Agent Workflows, Backend & Compute Ops",
   "zh_name": "Agent 编排、后端服务与计算底座",
   "scope": "Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation.",
-  "last_updated": "2026-12-17T03:15:38Z",
+  "last_updated": "2026-12-17T03:58:52Z",
   "tool_count": 8,
   "tools": [
     {

@@ -1,18 +1,20 @@
 {
-  "generated_at": "2026-12-17T03:15:38Z",
+  "generated_at": "2026-12-17T03:58:52Z",
+  "install_cmd": "npx skills add Indomi/awesome-agent-magicbox",
+  "skill_path": "skills/agent-magicbox",
   "index": {
-    "name": "awesome-agent-magicbox",
-    "schema_version": "1.1.0",
-    "last_updated": "2026-12-17T03:15:38Z",
+    "name": "agent-magicbox",
+    "repo": "awesome-agent-magicbox",
+    "schema_version": "1.2.0",
+    "last_updated": "2026-12-17T03:58:52Z",
     "total_tools": 14,
     "multi_domain_tools": 9,
-    "source_of_truth": "registry/tools.json",
     "domains": [
       {
         "id": "web-av",
         "name": "Web, Motion & Audio/Video",
         "zh_name": "Web 交互、动效与音视频",
-        "file": "registry/domains/web-av.json",
+        "file": "references/registry/domains/web-av.json",
         "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
         "trigger_keywords": [
           "react",
@@ -54,7 +56,7 @@
         "id": "3d-game",
         "name": "3D Graphics, Spatial & Game Engines",
         "zh_name": "3D 渲染、建模与游戏引擎",
-        "file": "registry/domains/3d-game.json",
+        "file": "references/registry/domains/3d-game.json",
         "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.",
         "trigger_keywords": [
           "3d",
@@ -86,7 +88,7 @@
         "id": "agent-ops",
         "name": "Agent Workflows, Backend & Compute Ops",
         "zh_name": "Agent 编排、后端服务与计算底座",
-        "file": "registry/domains/agent-ops.json",
+        "file": "references/registry/domains/agent-ops.json",
         "scope": "Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation.",
         "trigger_keywords": [
           "agent",
@@ -434,5 +436,5 @@
   ],
   "pending_count": 0,
   "pending_candidates": [],
-  "skill_md": "---\nname: awesome-agent-magicbox\ndescription: Domain-aware tool routing skill for AI Agents. Use whenever selecting specialized libraries, CLIs, MCP servers, AI models, or backend stacks across Web/AV, 3D/Game, and Agent Ops tasks so the agent picks battle-tested tools and avoids low-quality fallbacks.\n---\n\n# awesome-agent-magicbox\n\nA structured, progressive-disclosure tool routing registry for AI Agents. Instead of guessing or falling back to primitive built-ins, consult this registry to pick the right specialized tool for each task.\n\n## Progressive Disclosure Routing Protocol\n\n1. **Read the lightweight index first**: Open `registry/index.json` to identify which domain(s) match the user's task (`web-av`, `3d-game`, `agent-ops`).\n2. **Load only the relevant domain table(s)**: Read `registry/domains/<domain>.json`. Because a single tool may span multiple domains (e.g., `maplibre-deckgl` bridges `web-av` and `3d-game`, `ffmpeg` bridges `web-av` and `agent-ops`), every domain file already contains all tools tagged for that domain.\n3. **Apply `when_to_use` and enforce `avoid_fallback`**:\n   - Match the task against `when_to_use`.\n   - Strictly obey `avoid_fallback` to prevent quality degradation (for example, do not draw complex UI/charts with Pillow or hand-write raw Canvas shaders when a dedicated library or CLI applies).\n   - Use `invoke_hint` as the starting command or package entrypoint.\n4. **Never read `pending/` during normal execution**: `pending/candidates.json` contains unverified GitHub discoveries awaiting human review. Do not route production tasks to `pending/` entries.\n\n## Multi-Domain Design\n\n- **Single Source of Truth (SSOT)**: All canonical tool entries live in `registry/tools.json`, where each entry carries a `domains` array (one or more domain IDs).\n- **Domain Views**: `registry/domains/*.json` and `registry/index.json` are generated projections built via `python3 scripts/build_views.py`. Never hand-edit `registry/domains/*.json` directly; edit `registry/tools.json` or use `scripts/merge_candidate.py`.\n\n## Schema Reference\n\nEach tool entry contains:\n- `id`: Stable kebab-case identifier\n- `task`: Core problem the tool solves\n- `tool`: Canonical tool/stack name\n- `type`: `library` | `cli` | `model` | `workflow` | `mcp` | `infra`\n- `domains`: Array of applicable domain IDs (`web-av`, `3d-game`, `agent-ops`)\n- `tags`: Searchable capability tags\n- `when_to_use`: Clear positive trigger criteria\n- `avoid_fallback`: Explicit anti-patterns the agent must avoid\n- `invoke_hint`: Minimal CLI/package invocation reference\n- `source_url`: Official repository or documentation URL\n- `last_verified`: ISO date (`YYYY-MM-DD`) of last human verification\n\n## Maintenance Commands (For Maintainers)\n\n- Scan GitHub for new high-signal tools: `python3 scripts/daily_scan.py`\n- List pending candidates: `python3 scripts/merge_candidate.py --list`\n- Approve candidate into one or more domains: `python3 scripts/merge_candidate.py --approve <id> --domains web-av,agent-ops`\n- Reject candidate permanently: `python3 scripts/merge_candidate.py --reject <id> --reason \"duplicate\"`\n- Rebuild domain tables, index, and visual web data: `python3 scripts/build_views.py`\n"
+  "skill_md": "---\nname: agent-magicbox\ndescription: Domain-aware vertical tool routing skill for AI Agents across Web/AV, 3D/Game, and Agent Ops. Use whenever choosing libraries, CLIs, MCP servers, speech/3D models, or backend stacks (such as React+TS, Remotion, GSAP, Three.js+R3F, MapLibre+deck.gl, FFmpeg, WhisperX, Qwen3-TTS, Blender/Unity CLI, FastAPI, Celery, NumPy/SciPy) so the agent selects specialized tools and avoids low-quality fallbacks. Do NOT use for plain conversational Q&A that involves no technical stack or tool execution.\n---\n\n# Agent Magicbox\n\nRoute specialized technical tasks to battle-tested libraries, CLIs, models, and workflows using progressive disclosure instead of falling back to brittle built-ins.\n\n## When to Use\n\n- Choosing a frontend, motion, visualization, or programmatic video stack (`web-av`)\n- Generating, converting, rendering, or automating 3D scenes, spatial layers, or game engine builds (`3d-game`)\n- Speech synthesis (TTS), word-aligned transcription/diarization (ASR), or media transcoding pipelines (`web-av`, `agent-ops`)\n- Designing backend APIs, distributed async queues, numerical/scientific computing, or multi-step coding agent workflows (`agent-ops`)\n\n## Instructions\n\n1. **Inspect the lightweight domain router first**:\n   Read `references/registry/index.json` (relative to this skill directory) and match the task against each domain's `scope` and `trigger_keywords`.\n2. **Load only the matching domain shard(s)**:\n   Read `references/registry/domains/<domain>.json`. Cross-domain tools (such as `maplibre-deckgl`, `three-r3f`, `ffmpeg`, `whisperx`, `qwen3-tts`) are pre-projected into every applicable domain shard, so loading one shard gives complete coverage for that domain.\n3. **Enforce routing rules**:\n   - Select tools whose `when_to_use` matches the task requirements.\n   - Strictly obey `avoid_fallback` to block common quality regressions (for example, do not render data videos frame-by-frame with Pillow when `Remotion` applies; do not fake 3D or parse meshes with regex when `Three.js + R3F` or `Blender CLI` applies).\n   - Start execution from `invoke_hint` and verify version/arguments against `source_url` if needed.\n\n## Schema Fields\n\nEach entry in `references/registry/domains/<domain>.json` provides:\n`id`, `task`, `tool`, `type` (`library` | `cli` | `model` | `workflow` | `mcp` | `infra`), `domains`, `tags`, `when_to_use`, `avoid_fallback`, `invoke_hint`, `source_url`, and `last_verified`.\n"
 }
