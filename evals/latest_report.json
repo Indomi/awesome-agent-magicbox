@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:31:50Z",
+  "generated_at": "2026-12-17T05:46:19Z",
   "passed": 18,
   "total": 18,
   "pass_rate": 100.0,
@@ -62,7 +62,7 @@
         "langfuse",
         "deepseek-harness",
         "codex-agent-workflow",
-        "trail-code"
+        "dsh-desktop"
       ],
       "companions": [],
       "decision_trees": 0,

@@ -11,7 +11,7 @@
 原生支持 **Claude Code** · **OpenAI Codex** · **Cursor** · **Gemini CLI** · **GitHub Copilot** · **Windsurf**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![已收录工具](https://img.shields.io/badge/已验证核心工具-112_项-10b981?style=flat-square)](./registry/tools.json)
+[![已收录工具](https://img.shields.io/badge/已验证核心工具-130_项-10b981?style=flat-square)](./registry/tools.json)
 [![可视化沙盘](https://img.shields.io/badge/可视化路由工坊-暗黑_%26_纸感双主题-6366f1?style=flat-square&logo=github)](https://indomi.github.io/awesome-agent-magicbox/)
 [![每日扫描](https://img.shields.io/github/actions/workflow/status/Indomi/awesome-agent-magicbox/daily-update.yml?branch=main&style=flat-square&label=Daily%20Discovery)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/daily-update.yml)
 [![零关键词路由评测 CI](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml/badge.svg)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml)
@@ -108,7 +108,7 @@ npx skills add Indomi/awesome-agent-magicbox
 
 <!-- MAGICBOX_CATALOG_START -->
 
-### 🎬 Web 交互、动效与音视频 (`web-av` · 46 — 🏛️ 官方 29 / 🌱 社区 17)
+### 🎬 Web 交互、动效与音视频 (`web-av` · 55 — 🏛️ 官方 29 / 🌱 社区 26)
 
 _覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视化、代码驱动视频渲染、语音合成/对齐转写与音视频流水线。_
 
@@ -439,8 +439,71 @@ _覆盖现代交互前端、时间轴动效、大规模地理空间 WebGL 可视
   - 🚫 **禁止退化**: 不要靠人工在网页里手拖鼠标录屏来制作晃动卡顿的 3DGS 场景展示视频。
   - 💻 **快速调用**: `npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill`
   </details>
+- 🎬 **[anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** `🌱 社区创造 · @Vincentwei1021` · `★ 4.1k` · `workflow` · `🔀 跨领域: +agent-ops` — 主题进、配音科普视频出的 Coding Agent 技能，自动生成黑底动态图形讲解视频与 TTS 旁白
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 🧊 3D 渲染、空间计算与游戏引擎 (`3d-game` · 28 — 🏛️ 官方 14 / 🌱 社区 14)
+  - ✅ **何时使用**: 需要把任意技术概念、论文或话题一键转为结构清晰、带旁白的黑底动态图形讲解短视频时使用。
+  - 🚫 **禁止退化**: 不要把纯文字摘要直接录屏或拼成毫无视觉层次的静态白板图片。
+  - 💻 **快速调用**: `git clone https://github.com/Vincentwei1021/anything2explainer.git`
+  </details>
+- 🦴 **[Rigby2D](https://github.com/jaisurya-dev-art/rigby2d)** `🌱 社区创造 · @jaisurya-dev-art` · `★ 593` · `mcp` · `🔀 跨领域: +3d-game, agent-ops` — 开源 2D 骨骼动画编辑器（支持分层 PSD 自动绑骨、关键帧动画与游戏/影视导出 + MCP）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要将分层立绘 PSD 快速自动绑定 2D 骨骼并导出流畅角色动画用于游戏或短视频时使用。
+  - 🚫 **禁止退化**: 不要为了流畅 2D 角色动作逐帧重画几十张序列帧雪碧图。
+  - 💻 **快速调用**: `git clone https://github.com/jaisurya-dev-art/rigby2d.git`
+  </details>
+- 👁️ **[OpenLive](https://github.com/katipally/openlive)** `🌱 社区创造 · @katipally` · `★ 447` · `cli` · `🔀 跨领域: +agent-ops, dev-infra` — 开源端侧实时语音 + 视觉交互层，可接入任意模型或 Coding Agent 实现边看边聊协作
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要给本地 Coding Agent 或自定义模型叠加端侧实时看屏 + 语音对话交互层时使用。
+  - 🚫 **禁止退化**: 不要靠反复手动截屏粘贴到聊天框来让模型理解动态界面变化。
+  - 💻 **快速调用**: `git clone https://github.com/katipally/openlive.git`
+  </details>
+- 🎨 **[world-taste](https://github.com/StarKnightt/world-taste)** `🌱 社区创造 · @StarKnightt` · `★ 411` · `workflow` · `🔀 跨领域: +3d-game, agent-ops` — 赋予 Coding Agent 3D 世界审美指导、真实参考规范与浏览器视觉验收闭环的 Three.js Skill
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 当 Agent 写出的 Three.js 场景光照平淡、比例失调或“塑料感”重，需要美术指导与浏览器视觉自检时使用。
+  - 🚫 **禁止退化**: 不要在没有任何光照/色彩参考与渲染截图验收的情况下交付粗糙的默认灰盒 3D 场景。
+  - 💻 **快速调用**: `npx skills add StarKnightt/world-taste`
+  </details>
+- 📽️ **[oil-slide](https://github.com/oil-oil/oil-slide)** `🌱 社区创造 · @oil-oil` · `★ 342` · `workflow` · `🔀 跨领域: +agent-ops` — 面向 Agent 的视觉优先演示文稿生成 Skill（先按整页视觉设计成图，再高保真重建可编辑幻灯片）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Agent 产出超越普通单调文字模板、具备强视觉构图与设计张力的演示文稿时使用。
+  - 🚫 **禁止退化**: 不要直接用千篇一律的纯标题+五条项目符号模板敷衍高规格视觉演示。
+  - 💻 **快速调用**: `npx skills add oil-oil/oil-slide`
+  </details>
+- 📼 **[vhs-productions](https://github.com/dmitrykurash/vhs-productions)** `🌱 社区创造 · @dmitrykurash` · `★ 169` · `library` · `🔀 跨领域: +3d-game` — 69 款浏览器端复古模拟视频滤镜库（VHS 磁带、CRT 显像管、胶片颗粒、视频合成器 GLSL Shader）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要为 Remotion 视频或 Web 视觉作品一键叠加真实感复古 VHS/CRT/胶片质感与转场滤镜时使用。
+  - 🚫 **禁止退化**: 不要用粗糙的 CSS blur/sepia 滤镜硬凑复古胶片与 CRT 扫描线视觉效果。
+  - 💻 **快速调用**: `git clone https://github.com/dmitrykurash/vhs-productions.git`
+  </details>
+- 🧍 **[ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline)** `🌱 社区创造 · @bakboem` · `★ 160` · `mcp` · `🔀 跨领域: +3d-game, agent-ops` — 文本直出 60fps WebGPU 就绪绑定与动画 3D 角色管线（~1.1MB GLB，串联 Codex/Tripo/Blender/Mixamo）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要端到端把文本设定转为带骨骼动作、体积控制在 ~1MB 级可直接跑在网页的 3D 角色资产时使用。
+  - 🚫 **禁止退化**: 不要把未经绑定压缩、高达上百 MB 的静态 AI 裸模直接丢进浏览器动画场景。
+  - 💻 **快速调用**: `git clone https://github.com/bakboem/ai-3d-character-pipeline.git`
+  </details>
+- 💎 **[typegpu-kit](https://github.com/software-mansion/typegpu-kit)** `🌱 社区创造 · @software-mansion` · `★ 127` · `library` · `🔀 跨领域: +3d-game` — 基于 TypeGPU 的类型安全 WebGPU 3D 模块套件（光照场景、后处理、粒子、文本与 glTF 加载）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在 TypeScript 中直接基于现代 WebGPU 编写类型安全自定义着色器、粒子系统与后处理管线时使用。
+  - 🚫 **禁止退化**: 不要在 TypeScript WebGPU 项目里手写无类型校验、易出错的裸 WGSL 字符串拼接。
+  - 💻 **快速调用**: `npm install typegpu`
+  </details>
+- 🗣️ **[Libra-TTS](https://github.com/ekambrar100/Libra-TTS)** `🌱 社区创造 · @ekambrar100` · `★ 100` · `model` · `🔀 跨领域: +agent-ops` — 仅 0.3B 参数、支持 16 种语言与 8 种音色的超实时多语种开源语音合成模型（Mac/PC 本地流畅运行）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在普通笔记本或单机环境以超实时速度合成中/英/日等 16 语种语音且显存预算紧张时使用。
+  - 🚫 **禁止退化**: 不要为了常规多语种轻量配音强行部署占用数十 GB 显存的超大参数语音模型。
+  - 💻 **快速调用**: `pip install 'libra-tts[ja] @ git+https://github.com/ekambrar100/Libra-TTS'`
+  </details>
+
+### 🧊 3D 渲染、空间计算与游戏引擎 (`3d-game` · 37 — 🏛️ 官方 14 / 🌱 社区 23)
 
 _覆盖浏览器实时 3D 场景、参数化 CAD/CSG、3D 高斯泼溅、无头 Blender 管线与游戏引擎自动化构建打包。_
 
@@ -645,8 +708,71 @@ _覆盖浏览器实时 3D 场景、参数化 CAD/CSG、3D 高斯泼溅、无头 
   - 🚫 **禁止退化**: 不要靠人工在网页里手拖鼠标录屏来制作晃动卡顿的 3DGS 场景展示视频。
   - 💻 **快速调用**: `npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill`
   </details>
+- 🦴 **[Rigby2D](https://github.com/jaisurya-dev-art/rigby2d)** `🌱 社区创造 · @jaisurya-dev-art` · `★ 593` · `mcp` · `🔀 跨领域: +web-av, agent-ops` — 开源 2D 骨骼动画编辑器（支持分层 PSD 自动绑骨、关键帧动画与游戏/影视导出 + MCP）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### ⚙️ Agent 编排、MCP 与后端服务 (`agent-ops` · 74 — 🏛️ 官方 31 / 🌱 社区 43)
+  - ✅ **何时使用**: 需要将分层立绘 PSD 快速自动绑定 2D 骨骼并导出流畅角色动画用于游戏或短视频时使用。
+  - 🚫 **禁止退化**: 不要为了流畅 2D 角色动作逐帧重画几十张序列帧雪碧图。
+  - 💻 **快速调用**: `git clone https://github.com/jaisurya-dev-art/rigby2d.git`
+  </details>
+- 🎨 **[world-taste](https://github.com/StarKnightt/world-taste)** `🌱 社区创造 · @StarKnightt` · `★ 411` · `workflow` · `🔀 跨领域: +web-av, agent-ops` — 赋予 Coding Agent 3D 世界审美指导、真实参考规范与浏览器视觉验收闭环的 Three.js Skill
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 当 Agent 写出的 Three.js 场景光照平淡、比例失调或“塑料感”重，需要美术指导与浏览器视觉自检时使用。
+  - 🚫 **禁止退化**: 不要在没有任何光照/色彩参考与渲染截图验收的情况下交付粗糙的默认灰盒 3D 场景。
+  - 💻 **快速调用**: `npx skills add StarKnightt/world-taste`
+  </details>
+- 🏠 **[3D New Era AI](https://github.com/3dneweraai/3d-new-era-ai)** `🌱 社区创造 · @3dneweraai` · `★ 408` · `mcp` · `🔀 跨领域: +agent-ops` — 纯 Rust 编写的开源户型设计与室内 3D 编辑器（Sweet Home 3D 现代替代，支持 AI 对话驱动建筑布局）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要通过自然语言与 Agent 协作绘制建筑平面图、家具排布并实时生成三维室内漫游视图时使用。
+  - 🚫 **禁止退化**: 不要用通用多边形建模工具从零手拼墙体门窗尺寸来做室内户型方案。
+  - 💻 **快速调用**: `git clone https://github.com/3dneweraai/3d-new-era-ai.git`
+  </details>
+- ✏️ **[SketchCraft](https://github.com/jasonsutter87/sketchcraft)** `🌱 社区创造 · @jasonsutter87` · `★ 306` · `mcp` · `🔀 跨领域: +agent-ops` — 开源 SketchUp 风格推拉（Push/Pull）3D 建模器，支持脚本化轮廓拉伸与 Agent 协作
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要快速进行建筑体块、家具木工或直觉化轮廓推拉三维建模并支持脚本化控制时使用。
+  - 🚫 **禁止退化**: 不要为了简单的轮廓拉伸与体块推敲去配置复杂的高级 NURBS/曲面管线。
+  - 💻 **快速调用**: `git clone https://github.com/jasonsutter87/sketchcraft.git`
+  </details>
+- ⚡ **[OpenECraft](https://github.com/nilres/OpenECraft)** `🌱 社区创造 · @nilres` · `★ 213` · `mcp` · `🔀 跨领域: +agent-ops` — 纯 Rust 编写的开源电气 CAE 编辑器（原理图绘制、BOM 报表与 3D 电气柜布局 + MCP）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要绘制工业电气原理图、自动生成线号/BOM 报表并同步预览 3D 机柜布局时使用。
+  - 🚫 **禁止退化**: 不要用普通流程图软件画缺少电气连接关系与自动清单校验的工业原理图。
+  - 💻 **快速调用**: `cargo run --release -p openecraft`
+  </details>
+- 🛡️ **[game-release-guard](https://github.com/huangzhuzhu75-bit/game-release-guard)** `🌱 社区创造 · @huangzhuzhu75-bit` · `★ 182` · `mcp` · `🔀 跨领域: +dev-infra, agent-ops` — 面向 Unity / Godot / Unreal / Cocos / GameMaker 的游戏发布安全加固 MCP（去符号、防反编译、构筑校验）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 在打包发布商业游戏客户端前，需要自动化清理调试符号、检测敏感配置泄漏并做构建加固时使用。
+  - 🚫 **禁止退化**: 不要把保留完整调试符号、明文测试密钥或未加固脚本的 Debug 风格构建包直接上架。
+  - 💻 **快速调用**: `git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git`
+  </details>
+- 📼 **[vhs-productions](https://github.com/dmitrykurash/vhs-productions)** `🌱 社区创造 · @dmitrykurash` · `★ 169` · `library` · `🔀 跨领域: +web-av` — 69 款浏览器端复古模拟视频滤镜库（VHS 磁带、CRT 显像管、胶片颗粒、视频合成器 GLSL Shader）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要为 Remotion 视频或 Web 视觉作品一键叠加真实感复古 VHS/CRT/胶片质感与转场滤镜时使用。
+  - 🚫 **禁止退化**: 不要用粗糙的 CSS blur/sepia 滤镜硬凑复古胶片与 CRT 扫描线视觉效果。
+  - 💻 **快速调用**: `git clone https://github.com/dmitrykurash/vhs-productions.git`
+  </details>
+- 🧍 **[ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline)** `🌱 社区创造 · @bakboem` · `★ 160` · `mcp` · `🔀 跨领域: +web-av, agent-ops` — 文本直出 60fps WebGPU 就绪绑定与动画 3D 角色管线（~1.1MB GLB，串联 Codex/Tripo/Blender/Mixamo）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要端到端把文本设定转为带骨骼动作、体积控制在 ~1MB 级可直接跑在网页的 3D 角色资产时使用。
+  - 🚫 **禁止退化**: 不要把未经绑定压缩、高达上百 MB 的静态 AI 裸模直接丢进浏览器动画场景。
+  - 💻 **快速调用**: `git clone https://github.com/bakboem/ai-3d-character-pipeline.git`
+  </details>
+- 💎 **[typegpu-kit](https://github.com/software-mansion/typegpu-kit)** `🌱 社区创造 · @software-mansion` · `★ 127` · `library` · `🔀 跨领域: +web-av` — 基于 TypeGPU 的类型安全 WebGPU 3D 模块套件（光照场景、后处理、粒子、文本与 glTF 加载）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在 TypeScript 中直接基于现代 WebGPU 编写类型安全自定义着色器、粒子系统与后处理管线时使用。
+  - 🚫 **禁止退化**: 不要在 TypeScript WebGPU 项目里手写无类型校验、易出错的裸 WGSL 字符串拼接。
+  - 💻 **快速调用**: `npm install typegpu`
+  </details>
+
+### ⚙️ Agent 编排、MCP 与后端服务 (`agent-ops` · 90 — 🏛️ 官方 31 / 🌱 社区 59)
 
 _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观测性、高性能异步 API 网关、分布式任务队列与本地/GPU 模型推理。_
 
@@ -1173,8 +1299,120 @@ _覆盖自主编码与多 Agent 编排底座、MCP 协议 SDK、上下文可观�
   - 🚫 **禁止退化**: 不要靠人工在网页里手拖鼠标录屏来制作晃动卡顿的 3DGS 场景展示视频。
   - 💻 **快速调用**: `npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill`
   </details>
+- 📱 **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** `🌱 社区创造 · @ccch1mneyyy` · `★ 59.8k` · `workflow` — DeepSeek Harness 移动端与远程控制伴侣，在手机端运行或随时遥控电脑端 Agent 会话
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 📊 数据工程、检索、科学计算与文档解析 (`data-docs` · 27 — 🏛️ 官方 19 / 🌱 社区 8)
+  - ✅ **何时使用**: 需要在手机端随时查看、审批或远程遥控本地电脑上运行的 DeepSeek Harness Agent 团队时使用。
+  - 🚫 **禁止退化**: 不要靠裸 SSH 终端在手机小屏上硬敲长命令管理长时间运行的本地 Agent 会话。
+  - 💻 **快速调用**: `git clone https://github.com/ccch1mneyyy/dsh-Go.git && cd dsh-Go`
+  </details>
+- 🖥️ **[DSH Desktop](https://github.com/anywhere-labs/dsh-desktop)** `🌱 社区创造 · @anywhere-labs` · `★ 37.8k` · `workflow` — 基于“万物皆插件”架构打造的 DeepSeek Harness 现代化桌面端工作台
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要图形化桌面端统一管理 DeepSeek Harness 插件、多 Agent 会话与上下文面板时使用。
+  - 🚫 **禁止退化**: 不要在多个零散终端窗口之间手动来回切换监控复杂的插件化 Agent 团队。
+  - 💻 **快速调用**: `git clone https://github.com/anywhere-labs/dsh-desktop.git && git submodule update --init --recursive`
+  </details>
+- 🎬 **[anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** `🌱 社区创造 · @Vincentwei1021` · `★ 4.1k` · `workflow` · `🔀 跨领域: +web-av` — 主题进、配音科普视频出的 Coding Agent 技能，自动生成黑底动态图形讲解视频与 TTS 旁白
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要把任意技术概念、论文或话题一键转为结构清晰、带旁白的黑底动态图形讲解短视频时使用。
+  - 🚫 **禁止退化**: 不要把纯文字摘要直接录屏或拼成毫无视觉层次的静态白板图片。
+  - 💻 **快速调用**: `git clone https://github.com/Vincentwei1021/anything2explainer.git`
+  </details>
+- 📈 **[CNEquity](https://github.com/rootSunc/CNEquity)** `🌱 社区创造 · @rootSunc` · `★ 1.2k` · `mcp` · `🔀 跨领域: +data-docs` — 开源中国 A 股本地量化数据湖（86 个日更数据集，涵盖行情、财务、期货、资金流向与宏观，Python/SQL/AI 直查）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要面向沪深京 A 股量化研究、回测与基本面分析，让 Agent 通过本地 SQL/Python 稳定查询可复现数据时使用。
+  - 🚫 **禁止退化**: 不要每次分析都现爬易限流、口径不统一且缺失复权因子的第三方网页股票接口。
+  - 💻 **快速调用**: `pip install cnequity`
+  </details>
+- 📊 **[google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent)** `🌱 社区创造 · @meka-im` · `★ 682` · `mcp` · `🔀 跨领域: +data-docs` — 面向 AI Agent 的开源 MIT Google Trends 替代工具（CLI + MCP，基于 59 个基准锚点校准日级搜索量）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Agent 获取经过校准的搜索趋势与市场热度数据、避免传统 pytrends 频繁 429 报错时使用。
+  - 🚫 **禁止退化**: 不要用早已频繁失效的旧版 pytrends 爬虫或拍脑袋估算关键词搜索热度。
+  - 💻 **快速调用**: `npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty`
+  </details>
+- 🦴 **[Rigby2D](https://github.com/jaisurya-dev-art/rigby2d)** `🌱 社区创造 · @jaisurya-dev-art` · `★ 593` · `mcp` · `🔀 跨领域: +3d-game, web-av` — 开源 2D 骨骼动画编辑器（支持分层 PSD 自动绑骨、关键帧动画与游戏/影视导出 + MCP）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要将分层立绘 PSD 快速自动绑定 2D 骨骼并导出流畅角色动画用于游戏或短视频时使用。
+  - 🚫 **禁止退化**: 不要为了流畅 2D 角色动作逐帧重画几十张序列帧雪碧图。
+  - 💻 **快速调用**: `git clone https://github.com/jaisurya-dev-art/rigby2d.git`
+  </details>
+- 👁️ **[OpenLive](https://github.com/katipally/openlive)** `🌱 社区创造 · @katipally` · `★ 447` · `cli` · `🔀 跨领域: +web-av, dev-infra` — 开源端侧实时语音 + 视觉交互层，可接入任意模型或 Coding Agent 实现边看边聊协作
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要给本地 Coding Agent 或自定义模型叠加端侧实时看屏 + 语音对话交互层时使用。
+  - 🚫 **禁止退化**: 不要靠反复手动截屏粘贴到聊天框来让模型理解动态界面变化。
+  - 💻 **快速调用**: `git clone https://github.com/katipally/openlive.git`
+  </details>
+- 🎨 **[world-taste](https://github.com/StarKnightt/world-taste)** `🌱 社区创造 · @StarKnightt` · `★ 411` · `workflow` · `🔀 跨领域: +3d-game, web-av` — 赋予 Coding Agent 3D 世界审美指导、真实参考规范与浏览器视觉验收闭环的 Three.js Skill
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 当 Agent 写出的 Three.js 场景光照平淡、比例失调或“塑料感”重，需要美术指导与浏览器视觉自检时使用。
+  - 🚫 **禁止退化**: 不要在没有任何光照/色彩参考与渲染截图验收的情况下交付粗糙的默认灰盒 3D 场景。
+  - 💻 **快速调用**: `npx skills add StarKnightt/world-taste`
+  </details>
+- 🏠 **[3D New Era AI](https://github.com/3dneweraai/3d-new-era-ai)** `🌱 社区创造 · @3dneweraai` · `★ 408` · `mcp` · `🔀 跨领域: +3d-game` — 纯 Rust 编写的开源户型设计与室内 3D 编辑器（Sweet Home 3D 现代替代，支持 AI 对话驱动建筑布局）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要通过自然语言与 Agent 协作绘制建筑平面图、家具排布并实时生成三维室内漫游视图时使用。
+  - 🚫 **禁止退化**: 不要用通用多边形建模工具从零手拼墙体门窗尺寸来做室内户型方案。
+  - 💻 **快速调用**: `git clone https://github.com/3dneweraai/3d-new-era-ai.git`
+  </details>
+- 📽️ **[oil-slide](https://github.com/oil-oil/oil-slide)** `🌱 社区创造 · @oil-oil` · `★ 342` · `workflow` · `🔀 跨领域: +web-av` — 面向 Agent 的视觉优先演示文稿生成 Skill（先按整页视觉设计成图，再高保真重建可编辑幻灯片）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Agent 产出超越普通单调文字模板、具备强视觉构图与设计张力的演示文稿时使用。
+  - 🚫 **禁止退化**: 不要直接用千篇一律的纯标题+五条项目符号模板敷衍高规格视觉演示。
+  - 💻 **快速调用**: `npx skills add oil-oil/oil-slide`
+  </details>
+- ✏️ **[SketchCraft](https://github.com/jasonsutter87/sketchcraft)** `🌱 社区创造 · @jasonsutter87` · `★ 306` · `mcp` · `🔀 跨领域: +3d-game` — 开源 SketchUp 风格推拉（Push/Pull）3D 建模器，支持脚本化轮廓拉伸与 Agent 协作
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要快速进行建筑体块、家具木工或直觉化轮廓推拉三维建模并支持脚本化控制时使用。
+  - 🚫 **禁止退化**: 不要为了简单的轮廓拉伸与体块推敲去配置复杂的高级 NURBS/曲面管线。
+  - 💻 **快速调用**: `git clone https://github.com/jasonsutter87/sketchcraft.git`
+  </details>
+- 🖥️ **[agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)** `🌱 社区创造 · @CodeGeek04` · `★ 277` · `mcp` · `🔀 跨领域: +dev-infra` — 在本地电脑并发运行多个轻量隔离 Linux MicroVM 桌面的 AI Agent 沙箱集群 MCP
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要并发运行多个 Computer-Use / 桌面操作 Agent 且每个 Agent 拥有独立隔离图形桌面时使用。
+  - 🚫 **禁止退化**: 不要让多个桌面自动化 Agent 争抢宿主机唯一鼠标焦点或污染个人真实桌面环境。
+  - 💻 **快速调用**: `curl -fsSL https://raw.githubusercontent.com/CodeGeek04/agent-desktop-fleet/main/install.sh | sh`
+  </details>
+- ⚡ **[OpenECraft](https://github.com/nilres/OpenECraft)** `🌱 社区创造 · @nilres` · `★ 213` · `mcp` · `🔀 跨领域: +3d-game` — 纯 Rust 编写的开源电气 CAE 编辑器（原理图绘制、BOM 报表与 3D 电气柜布局 + MCP）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要绘制工业电气原理图、自动生成线号/BOM 报表并同步预览 3D 机柜布局时使用。
+  - 🚫 **禁止退化**: 不要用普通流程图软件画缺少电气连接关系与自动清单校验的工业原理图。
+  - 💻 **快速调用**: `cargo run --release -p openecraft`
+  </details>
+- 🛡️ **[game-release-guard](https://github.com/huangzhuzhu75-bit/game-release-guard)** `🌱 社区创造 · @huangzhuzhu75-bit` · `★ 182` · `mcp` · `🔀 跨领域: +3d-game, dev-infra` — 面向 Unity / Godot / Unreal / Cocos / GameMaker 的游戏发布安全加固 MCP（去符号、防反编译、构筑校验）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 在打包发布商业游戏客户端前，需要自动化清理调试符号、检测敏感配置泄漏并做构建加固时使用。
+  - 🚫 **禁止退化**: 不要把保留完整调试符号、明文测试密钥或未加固脚本的 Debug 风格构建包直接上架。
+  - 💻 **快速调用**: `git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git`
+  </details>
+- 🧍 **[ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline)** `🌱 社区创造 · @bakboem` · `★ 160` · `mcp` · `🔀 跨领域: +3d-game, web-av` — 文本直出 60fps WebGPU 就绪绑定与动画 3D 角色管线（~1.1MB GLB，串联 Codex/Tripo/Blender/Mixamo）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要端到端把文本设定转为带骨骼动作、体积控制在 ~1MB 级可直接跑在网页的 3D 角色资产时使用。
+  - 🚫 **禁止退化**: 不要把未经绑定压缩、高达上百 MB 的静态 AI 裸模直接丢进浏览器动画场景。
+  - 💻 **快速调用**: `git clone https://github.com/bakboem/ai-3d-character-pipeline.git`
+  </details>
+- 🗣️ **[Libra-TTS](https://github.com/ekambrar100/Libra-TTS)** `🌱 社区创造 · @ekambrar100` · `★ 100` · `model` · `🔀 跨领域: +web-av` — 仅 0.3B 参数、支持 16 种语言与 8 种音色的超实时多语种开源语音合成模型（Mac/PC 本地流畅运行）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要在普通笔记本或单机环境以超实时速度合成中/英/日等 16 语种语音且显存预算紧张时使用。
+  - 🚫 **禁止退化**: 不要为了常规多语种轻量配音强行部署占用数十 GB 显存的超大参数语音模型。
+  - 💻 **快速调用**: `pip install 'libra-tts[ja] @ git+https://github.com/ekambrar100/Libra-TTS'`
+  </details>
+
+### 📊 数据工程、检索、科学计算与文档解析 (`data-docs` · 29 — 🏛️ 官方 19 / 🌱 社区 10)
 
 _覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析、BM25+向量混合检索、科学计算与可编程出版级排版。_
 
@@ -1372,8 +1610,22 @@ _覆盖 GB 级表格分析（DuckDB/Polars）、高精度 PDF/OCR 文档解析�
   - 🚫 **禁止退化**: 不要把 200 页 PDF 整篇转成纯文本直接塞进对话窗口导致关键表格被截断遗忘。
   - 💻 **快速调用**: `git clone https://github.com/StanislavV01/pdfctx  # document retrieval MCP`
   </details>
+- 📈 **[CNEquity](https://github.com/rootSunc/CNEquity)** `🌱 社区创造 · @rootSunc` · `★ 1.2k` · `mcp` · `🔀 跨领域: +agent-ops` — 开源中国 A 股本地量化数据湖（86 个日更数据集，涵盖行情、财务、期货、资金流向与宏观，Python/SQL/AI 直查）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
 
-### 🛠️ 浏览器自动化、沙箱安全与工程效能 (`dev-infra` · 41 — 🏛️ 官方 25 / 🌱 社区 16)
+  - ✅ **何时使用**: 需要面向沪深京 A 股量化研究、回测与基本面分析，让 Agent 通过本地 SQL/Python 稳定查询可复现数据时使用。
+  - 🚫 **禁止退化**: 不要每次分析都现爬易限流、口径不统一且缺失复权因子的第三方网页股票接口。
+  - 💻 **快速调用**: `pip install cnequity`
+  </details>
+- 📊 **[google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent)** `🌱 社区创造 · @meka-im` · `★ 682` · `mcp` · `🔀 跨领域: +agent-ops` — 面向 AI Agent 的开源 MIT Google Trends 替代工具（CLI + MCP，基于 59 个基准锚点校准日级搜索量）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要让 Agent 获取经过校准的搜索趋势与市场热度数据、避免传统 pytrends 频繁 429 报错时使用。
+  - 🚫 **禁止退化**: 不要用早已频繁失效的旧版 pytrends 爬虫或拍脑袋估算关键词搜索热度。
+  - 💻 **快速调用**: `npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty`
+  </details>
+
+### 🛠️ 浏览器自动化、沙箱安全与工程效能 (`dev-infra` · 44 — 🏛️ 官方 25 / 🌱 社区 19)
 
 _覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码搜索与 AST 语法树重构、现代运行时与性能安全审计。_
 
@@ -1668,6 +1920,27 @@ _覆盖 Agent 专用无头浏览器、代码隔离沙箱、超高速 Rust 代码
   - ✅ **何时使用**: 需要让 Agent 复用持久化浏览器会话同时通过网络白名单防止提示词注入导致敏感 Cookie 外泄时使用。
   - 🚫 **禁止退化**: 不要让 Agent 在无网络出口限制的浏览器里直接操作携带生产 Cookie 的个人账号。
   - 💻 **快速调用**: `git clone https://github.com/BetterWright/betterwright  # policy-guarded Playwright for agents`
+  </details>
+- 👁️ **[OpenLive](https://github.com/katipally/openlive)** `🌱 社区创造 · @katipally` · `★ 447` · `cli` · `🔀 跨领域: +web-av, agent-ops` — 开源端侧实时语音 + 视觉交互层，可接入任意模型或 Coding Agent 实现边看边聊协作
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要给本地 Coding Agent 或自定义模型叠加端侧实时看屏 + 语音对话交互层时使用。
+  - 🚫 **禁止退化**: 不要靠反复手动截屏粘贴到聊天框来让模型理解动态界面变化。
+  - 💻 **快速调用**: `git clone https://github.com/katipally/openlive.git`
+  </details>
+- 🖥️ **[agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)** `🌱 社区创造 · @CodeGeek04` · `★ 277` · `mcp` · `🔀 跨领域: +agent-ops` — 在本地电脑并发运行多个轻量隔离 Linux MicroVM 桌面的 AI Agent 沙箱集群 MCP
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 需要并发运行多个 Computer-Use / 桌面操作 Agent 且每个 Agent 拥有独立隔离图形桌面时使用。
+  - 🚫 **禁止退化**: 不要让多个桌面自动化 Agent 争抢宿主机唯一鼠标焦点或污染个人真实桌面环境。
+  - 💻 **快速调用**: `curl -fsSL https://raw.githubusercontent.com/CodeGeek04/agent-desktop-fleet/main/install.sh | sh`
+  </details>
+- 🛡️ **[game-release-guard](https://github.com/huangzhuzhu75-bit/game-release-guard)** `🌱 社区创造 · @huangzhuzhu75-bit` · `★ 182` · `mcp` · `🔀 跨领域: +3d-game, agent-ops` — 面向 Unity / Godot / Unreal / Cocos / GameMaker 的游戏发布安全加固 MCP（去符号、防反编译、构筑校验）
+  <details><summary><sub>查看路由准则与调用命令</sub></summary>
+
+  - ✅ **何时使用**: 在打包发布商业游戏客户端前，需要自动化清理调试符号、检测敏感配置泄漏并做构建加固时使用。
+  - 🚫 **禁止退化**: 不要把保留完整调试符号、明文测试密钥或未加固脚本的 Debug 风格构建包直接上架。
+  - 💻 **快速调用**: `git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git`
   </details>
 
 <!-- MAGICBOX_CATALOG_END -->

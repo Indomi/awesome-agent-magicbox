@@ -3,10 +3,10 @@
   "name": "Data, Search, Scientific Compute & Docs",
   "zh_name": "数据工程、检索、科学计算与文档解析",
   "scope": "High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs, hybrid BM25+vector search, scientific numerical solvers, and programmable typesetting.",
-  "last_updated": "2026-12-17T05:31:50Z",
-  "tool_count": 27,
+  "last_updated": "2026-12-17T05:46:19Z",
+  "tool_count": 29,
   "official_count": 19,
-  "community_count": 8,
+  "community_count": 10,
   "tools": [
     {
       "id": "python-numpy-scipy",
@@ -706,6 +706,60 @@
       "avoid_fallback": "不要把 200 页 PDF 整篇转成纯文本直接塞进对话窗口导致关键表格被截断遗忘。",
       "invoke_hint": "git clone https://github.com/StanislavV01/pdfctx  # document retrieval MCP",
       "source_url": "https://github.com/StanislavV01/pdfctx",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "cnequity",
+      "origin": "community",
+      "maintainer": "@rootSunc",
+      "task": "开源中国 A 股本地量化数据湖（86 个日更数据集，涵盖行情、财务、期货、资金流向与宏观，Python/SQL/AI 直查）",
+      "tool": "CNEquity",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "a-share",
+        "a-shares",
+        "a-stock",
+        "ai-agents",
+        "akshare",
+        "algorithmic-trading",
+        "backtesting",
+        "china-stock-market"
+      ],
+      "when_to_use": "需要面向沪深京 A 股量化研究、回测与基本面分析，让 Agent 通过本地 SQL/Python 稳定查询可复现数据时使用。",
+      "avoid_fallback": "不要每次分析都现爬易限流、口径不统一且缺失复权因子的第三方网页股票接口。",
+      "invoke_hint": "pip install cnequity",
+      "source_url": "https://github.com/rootSunc/CNEquity",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "google-trends-for-agent",
+      "origin": "community",
+      "maintainer": "@meka-im",
+      "task": "面向 AI Agent 的开源 MIT Google Trends 替代工具（CLI + MCP，基于 59 个基准锚点校准日级搜索量）",
+      "tool": "google-trends-for-agent",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "apify",
+        "cli",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "google-trends",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 获取经过校准的搜索趋势与市场热度数据、避免传统 pytrends 频繁 429 报错时使用。",
+      "avoid_fallback": "不要用早已频繁失效的旧版 pytrends 爬虫或拍脑袋估算关键词搜索热度。",
+      "invoke_hint": "npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty",
+      "source_url": "https://github.com/meka-im/google-trends-for-agent",
       "last_verified": "2026-12-17"
     }
   ]

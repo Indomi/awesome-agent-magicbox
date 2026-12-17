@@ -2,11 +2,11 @@
   "name": "agent-magicbox",
   "repo": "Indomi/awesome-agent-magicbox",
   "schema_version": "1.5.0",
-  "last_updated": "2026-12-17T05:31:50Z",
-  "total_tools": 112,
+  "last_updated": "2026-12-17T05:46:19Z",
+  "total_tools": 130,
   "official_tools": 67,
-  "community_tools": 45,
-  "multi_domain_tools": 93,
+  "community_tools": 63,
+  "multi_domain_tools": 109,
   "domains": [
     {
       "id": "web-av",
@@ -39,9 +39,9 @@
         "svg",
         "canvas"
       ],
-      "tool_count": 46,
+      "tool_count": 55,
       "official_count": 29,
-      "community_count": 17,
+      "community_count": 26,
       "tool_ids": [
         "react-ts",
         "remotion",
@@ -88,7 +88,16 @@
         "tiny-voca",
         "lumreels",
         "sophon-realtime",
-        "splat-walkthrough"
+        "splat-walkthrough",
+        "anything2explainer",
+        "rigby2d",
+        "openlive",
+        "world-taste",
+        "oil-slide",
+        "vhs-productions",
+        "ai-3d-character-pipeline",
+        "typegpu-kit",
+        "libra-tts"
       ]
     },
     {
@@ -122,9 +131,9 @@
         "spatial",
         "simulation"
       ],
-      "tool_count": 28,
+      "tool_count": 37,
       "official_count": 14,
-      "community_count": 14,
+      "community_count": 23,
       "tool_ids": [
         "three-r3f",
         "maplibre-deckgl",
@@ -153,7 +162,16 @@
         "baku",
         "lumreels",
         "mesh-repair-mcp",
-        "splat-walkthrough"
+        "splat-walkthrough",
+        "rigby2d",
+        "world-taste",
+        "3d-new-era-ai",
+        "sketchcraft",
+        "openecraft",
+        "game-release-guard",
+        "vhs-productions",
+        "ai-3d-character-pipeline",
+        "typegpu-kit"
       ]
     },
     {
@@ -185,9 +203,9 @@
         "memory",
         "pipeline"
       ],
-      "tool_count": 74,
+      "tool_count": 90,
       "official_count": 31,
-      "community_count": 43,
+      "community_count": 59,
       "tool_ids": [
         "qwen3-tts",
         "whisperx",
@@ -262,7 +280,23 @@
         "kern",
         "betterwright",
         "mesh-repair-mcp",
-        "splat-walkthrough"
+        "splat-walkthrough",
+        "dsh-go",
+        "dsh-desktop",
+        "anything2explainer",
+        "cnequity",
+        "google-trends-for-agent",
+        "rigby2d",
+        "openlive",
+        "world-taste",
+        "3d-new-era-ai",
+        "oil-slide",
+        "sketchcraft",
+        "agent-desktop-fleet",
+        "openecraft",
+        "game-release-guard",
+        "ai-3d-character-pipeline",
+        "libra-tts"
       ]
     },
     {
@@ -297,9 +331,9 @@
         "plot",
         "echarts"
       ],
-      "tool_count": 27,
+      "tool_count": 29,
       "official_count": 19,
-      "community_count": 8,
+      "community_count": 10,
       "tool_ids": [
         "python-numpy-scipy",
         "xerj",
@@ -327,7 +361,9 @@
         "navop",
         "weavon",
         "skillcorpus",
-        "pdfctx"
+        "pdfctx",
+        "cnequity",
+        "google-trends-for-agent"
       ]
     },
     {
@@ -361,9 +397,9 @@
         "windows",
         "shell"
       ],
-      "tool_count": 41,
+      "tool_count": 44,
       "official_count": 25,
-      "community_count": 16,
+      "community_count": 19,
       "tool_ids": [
         "codex-agent-workflow",
         "nextjs",
@@ -405,7 +441,10 @@
         "agent-sim",
         "ratchet",
         "kern",
-        "betterwright"
+        "betterwright",
+        "openlive",
+        "agent-desktop-fleet",
+        "game-release-guard"
       ]
     }
   ],
@@ -2082,6 +2121,207 @@
         "agent-ops"
       ],
       "summary": "将 3D Gaussian Splatting 场景编导为完全可控运镜视频的 Coding Agent Skill（对接 Remotion）"
+    },
+    {
+      "id": "dsh-go",
+      "tool": "dsh-Go",
+      "origin": "community",
+      "type": "workflow",
+      "domains": [
+        "agent-ops"
+      ],
+      "summary": "DeepSeek Harness 移动端与远程控制伴侣，在手机端运行或随时遥控电脑端 Agent 会话"
+    },
+    {
+      "id": "dsh-desktop",
+      "tool": "DSH Desktop",
+      "origin": "community",
+      "type": "workflow",
+      "domains": [
+        "agent-ops"
+      ],
+      "summary": "基于“万物皆插件”架构打造的 DeepSeek Harness 现代化桌面端工作台"
+    },
+    {
+      "id": "anything2explainer",
+      "tool": "anything2explainer",
+      "origin": "community",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "主题进、配音科普视频出的 Coding Agent 技能，自动生成黑底动态图形讲解视频与 TTS 旁白"
+    },
+    {
+      "id": "cnequity",
+      "tool": "CNEquity",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "开源中国 A 股本地量化数据湖（86 个日更数据集，涵盖行情、财务、期货、资金流向与宏观，Python/SQL/AI 直查）"
+    },
+    {
+      "id": "google-trends-for-agent",
+      "tool": "google-trends-for-agent",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "summary": "面向 AI Agent 的开源 MIT Google Trends 替代工具（CLI + MCP，基于 59 个基准锚点校准日级搜索量）"
+    },
+    {
+      "id": "rigby2d",
+      "tool": "Rigby2D",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "开源 2D 骨骼动画编辑器（支持分层 PSD 自动绑骨、关键帧动画与游戏/影视导出 + MCP）"
+    },
+    {
+      "id": "openlive",
+      "tool": "OpenLive",
+      "origin": "community",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "summary": "开源端侧实时语音 + 视觉交互层，可接入任意模型或 Coding Agent 实现边看边聊协作"
+    },
+    {
+      "id": "world-taste",
+      "tool": "world-taste",
+      "origin": "community",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "赋予 Coding Agent 3D 世界审美指导、真实参考规范与浏览器视觉验收闭环的 Three.js Skill"
+    },
+    {
+      "id": "3d-new-era-ai",
+      "tool": "3D New Era AI",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "纯 Rust 编写的开源户型设计与室内 3D 编辑器（Sweet Home 3D 现代替代，支持 AI 对话驱动建筑布局）"
+    },
+    {
+      "id": "oil-slide",
+      "tool": "oil-slide",
+      "origin": "community",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "面向 Agent 的视觉优先演示文稿生成 Skill（先按整页视觉设计成图，再高保真重建可编辑幻灯片）"
+    },
+    {
+      "id": "sketchcraft",
+      "tool": "SketchCraft",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "开源 SketchUp 风格推拉（Push/Pull）3D 建模器，支持脚本化轮廓拉伸与 Agent 协作"
+    },
+    {
+      "id": "agent-desktop-fleet",
+      "tool": "agent-desktop-fleet",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "在本地电脑并发运行多个轻量隔离 Linux MicroVM 桌面的 AI Agent 沙箱集群 MCP"
+    },
+    {
+      "id": "openecraft",
+      "tool": "OpenECraft",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "summary": "纯 Rust 编写的开源电气 CAE 编辑器（原理图绘制、BOM 报表与 3D 电气柜布局 + MCP）"
+    },
+    {
+      "id": "game-release-guard",
+      "tool": "game-release-guard",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "summary": "面向 Unity / Godot / Unreal / Cocos / GameMaker 的游戏发布安全加固 MCP（去符号、防反编译、构筑校"
+    },
+    {
+      "id": "vhs-productions",
+      "tool": "vhs-productions",
+      "origin": "community",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "summary": "69 款浏览器端复古模拟视频滤镜库（VHS 磁带、CRT 显像管、胶片颗粒、视频合成器 GLSL Shader）"
+    },
+    {
+      "id": "ai-3d-character-pipeline",
+      "tool": "ai-3d-character-pipeline",
+      "origin": "community",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "文本直出 60fps WebGPU 就绪绑定与动画 3D 角色管线（~1.1MB GLB，串联 Codex/Tripo/Blender/Mixa"
+    },
+    {
+      "id": "typegpu-kit",
+      "tool": "typegpu-kit",
+      "origin": "community",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "summary": "基于 TypeGPU 的类型安全 WebGPU 3D 模块套件（光照场景、后处理、粒子、文本与 glTF 加载）"
+    },
+    {
+      "id": "libra-tts",
+      "tool": "Libra-TTS",
+      "origin": "community",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "仅 0.3B 参数、支持 16 种语言与 8 种音色的超实时多语种开源语音合成模型（Mac/PC 本地流畅运行）"
     }
   ]
 }

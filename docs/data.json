@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:31:50Z",
+  "generated_at": "2026-12-17T05:46:19Z",
   "install_cmd": "npx skills add Indomi/awesome-agent-magicbox",
   "repo_url": "https://github.com/Indomi/awesome-agent-magicbox",
   "pages_url": "https://indomi.github.io/awesome-agent-magicbox/",
@@ -8,11 +8,11 @@
     "name": "agent-magicbox",
     "repo": "Indomi/awesome-agent-magicbox",
     "schema_version": "1.5.0",
-    "last_updated": "2026-12-17T05:31:50Z",
-    "total_tools": 112,
+    "last_updated": "2026-12-17T05:46:19Z",
+    "total_tools": 130,
     "official_tools": 67,
-    "community_tools": 45,
-    "multi_domain_tools": 93,
+    "community_tools": 63,
+    "multi_domain_tools": 109,
     "domains": [
       {
         "id": "web-av",
@@ -45,9 +45,9 @@
           "svg",
           "canvas"
         ],
-        "tool_count": 46,
+        "tool_count": 55,
         "official_count": 29,
-        "community_count": 17,
+        "community_count": 26,
         "tool_ids": [
           "react-ts",
           "remotion",
@@ -94,7 +94,16 @@
           "tiny-voca",
           "lumreels",
           "sophon-realtime",
-          "splat-walkthrough"
+          "splat-walkthrough",
+          "anything2explainer",
+          "rigby2d",
+          "openlive",
+          "world-taste",
+          "oil-slide",
+          "vhs-productions",
+          "ai-3d-character-pipeline",
+          "typegpu-kit",
+          "libra-tts"
         ]
       },
       {
@@ -128,9 +137,9 @@
           "spatial",
           "simulation"
         ],
-        "tool_count": 28,
+        "tool_count": 37,
         "official_count": 14,
-        "community_count": 14,
+        "community_count": 23,
         "tool_ids": [
           "three-r3f",
           "maplibre-deckgl",
@@ -159,7 +168,16 @@
           "baku",
           "lumreels",
           "mesh-repair-mcp",
-          "splat-walkthrough"
+          "splat-walkthrough",
+          "rigby2d",
+          "world-taste",
+          "3d-new-era-ai",
+          "sketchcraft",
+          "openecraft",
+          "game-release-guard",
+          "vhs-productions",
+          "ai-3d-character-pipeline",
+          "typegpu-kit"
         ]
       },
       {
@@ -191,9 +209,9 @@
           "memory",
           "pipeline"
         ],
-        "tool_count": 74,
+        "tool_count": 90,
         "official_count": 31,
-        "community_count": 43,
+        "community_count": 59,
         "tool_ids": [
           "qwen3-tts",
           "whisperx",
@@ -268,7 +286,23 @@
           "kern",
           "betterwright",
           "mesh-repair-mcp",
-          "splat-walkthrough"
+          "splat-walkthrough",
+          "dsh-go",
+          "dsh-desktop",
+          "anything2explainer",
+          "cnequity",
+          "google-trends-for-agent",
+          "rigby2d",
+          "openlive",
+          "world-taste",
+          "3d-new-era-ai",
+          "oil-slide",
+          "sketchcraft",
+          "agent-desktop-fleet",
+          "openecraft",
+          "game-release-guard",
+          "ai-3d-character-pipeline",
+          "libra-tts"
         ]
       },
       {
@@ -303,9 +337,9 @@
           "plot",
           "echarts"
         ],
-        "tool_count": 27,
+        "tool_count": 29,
         "official_count": 19,
-        "community_count": 8,
+        "community_count": 10,
         "tool_ids": [
           "python-numpy-scipy",
           "xerj",
@@ -333,7 +367,9 @@
           "navop",
           "weavon",
           "skillcorpus",
-          "pdfctx"
+          "pdfctx",
+          "cnequity",
+          "google-trends-for-agent"
         ]
       },
       {
@@ -367,9 +403,9 @@
           "windows",
           "shell"
         ],
-        "tool_count": 41,
+        "tool_count": 44,
         "official_count": 25,
-        "community_count": 16,
+        "community_count": 19,
         "tool_ids": [
           "codex-agent-workflow",
           "nextjs",
@@ -411,7 +447,10 @@
           "agent-sim",
           "ratchet",
           "kern",
-          "betterwright"
+          "betterwright",
+          "openlive",
+          "agent-desktop-fleet",
+          "game-release-guard"
         ]
       }
     ],
@@ -2088,6 +2127,207 @@
           "agent-ops"
         ],
         "summary": "将 3D Gaussian Splatting 场景编导为完全可控运镜视频的 Coding Agent Skill（对接 Remotion）"
+      },
+      {
+        "id": "dsh-go",
+        "tool": "dsh-Go",
+        "origin": "community",
+        "type": "workflow",
+        "domains": [
+          "agent-ops"
+        ],
+        "summary": "DeepSeek Harness 移动端与远程控制伴侣，在手机端运行或随时遥控电脑端 Agent 会话"
+      },
+      {
+        "id": "dsh-desktop",
+        "tool": "DSH Desktop",
+        "origin": "community",
+        "type": "workflow",
+        "domains": [
+          "agent-ops"
+        ],
+        "summary": "基于“万物皆插件”架构打造的 DeepSeek Harness 现代化桌面端工作台"
+      },
+      {
+        "id": "anything2explainer",
+        "tool": "anything2explainer",
+        "origin": "community",
+        "type": "workflow",
+        "domains": [
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "主题进、配音科普视频出的 Coding Agent 技能，自动生成黑底动态图形讲解视频与 TTS 旁白"
+      },
+      {
+        "id": "cnequity",
+        "tool": "CNEquity",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "data-docs",
+          "agent-ops"
+        ],
+        "summary": "开源中国 A 股本地量化数据湖（86 个日更数据集，涵盖行情、财务、期货、资金流向与宏观，Python/SQL/AI 直查）"
+      },
+      {
+        "id": "google-trends-for-agent",
+        "tool": "google-trends-for-agent",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "data-docs",
+          "agent-ops"
+        ],
+        "summary": "面向 AI Agent 的开源 MIT Google Trends 替代工具（CLI + MCP，基于 59 个基准锚点校准日级搜索量）"
+      },
+      {
+        "id": "rigby2d",
+        "tool": "Rigby2D",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "3d-game",
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "开源 2D 骨骼动画编辑器（支持分层 PSD 自动绑骨、关键帧动画与游戏/影视导出 + MCP）"
+      },
+      {
+        "id": "openlive",
+        "tool": "OpenLive",
+        "origin": "community",
+        "type": "cli",
+        "domains": [
+          "web-av",
+          "agent-ops",
+          "dev-infra"
+        ],
+        "summary": "开源端侧实时语音 + 视觉交互层，可接入任意模型或 Coding Agent 实现边看边聊协作"
+      },
+      {
+        "id": "world-taste",
+        "tool": "world-taste",
+        "origin": "community",
+        "type": "workflow",
+        "domains": [
+          "3d-game",
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "赋予 Coding Agent 3D 世界审美指导、真实参考规范与浏览器视觉验收闭环的 Three.js Skill"
+      },
+      {
+        "id": "3d-new-era-ai",
+        "tool": "3D New Era AI",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "3d-game",
+          "agent-ops"
+        ],
+        "summary": "纯 Rust 编写的开源户型设计与室内 3D 编辑器（Sweet Home 3D 现代替代，支持 AI 对话驱动建筑布局）"
+      },
+      {
+        "id": "oil-slide",
+        "tool": "oil-slide",
+        "origin": "community",
+        "type": "workflow",
+        "domains": [
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "面向 Agent 的视觉优先演示文稿生成 Skill（先按整页视觉设计成图，再高保真重建可编辑幻灯片）"
+      },
+      {
+        "id": "sketchcraft",
+        "tool": "SketchCraft",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "3d-game",
+          "agent-ops"
+        ],
+        "summary": "开源 SketchUp 风格推拉（Push/Pull）3D 建模器，支持脚本化轮廓拉伸与 Agent 协作"
+      },
+      {
+        "id": "agent-desktop-fleet",
+        "tool": "agent-desktop-fleet",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "dev-infra",
+          "agent-ops"
+        ],
+        "summary": "在本地电脑并发运行多个轻量隔离 Linux MicroVM 桌面的 AI Agent 沙箱集群 MCP"
+      },
+      {
+        "id": "openecraft",
+        "tool": "OpenECraft",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "3d-game",
+          "agent-ops"
+        ],
+        "summary": "纯 Rust 编写的开源电气 CAE 编辑器（原理图绘制、BOM 报表与 3D 电气柜布局 + MCP）"
+      },
+      {
+        "id": "game-release-guard",
+        "tool": "game-release-guard",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "3d-game",
+          "dev-infra",
+          "agent-ops"
+        ],
+        "summary": "面向 Unity / Godot / Unreal / Cocos / GameMaker 的游戏发布安全加固 MCP（去符号、防反编译、构筑校"
+      },
+      {
+        "id": "vhs-productions",
+        "tool": "vhs-productions",
+        "origin": "community",
+        "type": "library",
+        "domains": [
+          "web-av",
+          "3d-game"
+        ],
+        "summary": "69 款浏览器端复古模拟视频滤镜库（VHS 磁带、CRT 显像管、胶片颗粒、视频合成器 GLSL Shader）"
+      },
+      {
+        "id": "ai-3d-character-pipeline",
+        "tool": "ai-3d-character-pipeline",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "3d-game",
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "文本直出 60fps WebGPU 就绪绑定与动画 3D 角色管线（~1.1MB GLB，串联 Codex/Tripo/Blender/Mixa"
+      },
+      {
+        "id": "typegpu-kit",
+        "tool": "typegpu-kit",
+        "origin": "community",
+        "type": "library",
+        "domains": [
+          "3d-game",
+          "web-av"
+        ],
+        "summary": "基于 TypeGPU 的类型安全 WebGPU 3D 模块套件（光照场景、后处理、粒子、文本与 glTF 加载）"
+      },
+      {
+        "id": "libra-tts",
+        "tool": "Libra-TTS",
+        "origin": "community",
+        "type": "model",
+        "domains": [
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "仅 0.3B 参数、支持 16 种语言与 8 种音色的超实时多语种开源语音合成模型（Mac/PC 本地流畅运行）"
       }
     ]
   },
@@ -5494,14 +5734,11 @@
       "source_url": "https://github.com/michaelrubloff/splat-walkthrough",
       "last_verified": "2026-12-17",
       "stars": 169
-    }
-  ],
-  "pending_count": 59,
-  "pending_candidates": [
+    },
     {
       "id": "dsh-go",
-      "repo_full_name": "ccch1mneyyy/dsh-Go",
-      "task": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "origin": "community",
+      "maintainer": "@ccch1mneyyy",
       "tool": "dsh-Go",
       "type": "workflow",
       "domains": [
@@ -5517,28 +5754,23 @@
         "dsh",
         "dsh-plugin"
       ],
-      "when_to_use": "TODO(review): 当任务涉及 dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/ccch1mneyyy/dsh-Go  # inspect README for CLI/MCP/package quickstart",
+      "icon": "📱",
+      "task": "DeepSeek Harness 移动端与远程控制伴侣，在手机端运行或随时遥控电脑端 Agent 会话",
+      "task_en": "Mobile companion & remote controller for DeepSeek Harness to run agents on-device or steer your PC remotely",
+      "when_to_use": "需要在手机端随时查看、审批或远程遥控本地电脑上运行的 DeepSeek Harness Agent 团队时使用。",
+      "when_to_use_en": "Use to monitor, approve, or remotely control local DeepSeek Harness sessions from your phone.",
+      "avoid_fallback": "不要靠裸 SSH 终端在手机小屏上硬敲长命令管理长时间运行的本地 Agent 会话。",
+      "avoid_fallback_en": "Do not wrestle with raw SSH terminals on a tiny phone screen to steer long-running desktop agents.",
+      "invoke_hint": "git clone https://github.com/ccch1mneyyy/dsh-Go.git && cd dsh-Go",
       "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
       "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 59802,
-        "language": "Dart",
-        "created_at": "2026-10-25",
-        "pushed_at": "2026-12-17",
-        "track": "breakout-180d",
-        "profile": "agent-harness-context"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@ccch1mneyyy"
+      "stars": 59802
     },
     {
       "id": "dsh-desktop",
-      "repo_full_name": "anywhere-labs/dsh-desktop",
-      "task": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
-      "tool": "dsh-desktop",
+      "origin": "community",
+      "maintainer": "@anywhere-labs",
+      "tool": "DSH Desktop",
       "type": "workflow",
       "domains": [
         "agent-ops"
@@ -5553,92 +5785,527 @@
         "dsh-plugin",
         "dsh-plugin-desktop"
       ],
-      "when_to_use": "TODO(review): 当任务涉及 为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/anywhere-labs/dsh-desktop  # inspect README for CLI/MCP/package quickstart",
+      "icon": "🖥️",
+      "task": "基于“万物皆插件”架构打造的 DeepSeek Harness 现代化桌面端工作台",
+      "task_en": "Modern plugin-first desktop workspace built for the DeepSeek Harness (DSH) ecosystem",
+      "when_to_use": "需要图形化桌面端统一管理 DeepSeek Harness 插件、多 Agent 会话与上下文面板时使用。",
+      "when_to_use_en": "Use when you want a native desktop workspace for managing DeepSeek Harness plugins and multi-agent sessions.",
+      "avoid_fallback": "不要在多个零散终端窗口之间手动来回切换监控复杂的插件化 Agent 团队。",
+      "avoid_fallback_en": "Do not juggle scattered terminal tabs to oversee plugin-heavy multi-agent workflows.",
+      "invoke_hint": "git clone https://github.com/anywhere-labs/dsh-desktop.git && git submodule update --init --recursive",
       "source_url": "https://github.com/anywhere-labs/dsh-desktop",
       "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 37842,
-        "language": "TypeScript",
-        "created_at": "2026-08-13",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "agent-harness-context"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@anywhere-labs"
+      "stars": 37842
     },
     {
-      "id": "awesome-dsh-plugin",
+      "id": "anything2explainer",
       "origin": "community",
-      "maintainer": "@awesome-dsh-plugin",
-      "repo_full_name": "awesome-dsh-plugin/awesome-dsh-plugin",
-      "task": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
-      "tool": "awesome-dsh-plugin",
+      "maintainer": "@Vincentwei1021",
+      "tool": "anything2explainer",
       "type": "workflow",
       "domains": [
+        "web-av",
         "agent-ops"
       ],
       "tags": [
-        "awesome",
-        "awesome-list",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin"
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "claude-code-skill",
+        "codex",
+        "edge-tts",
+        "educational-video"
       ],
-      "when_to_use": "TODO(review): 当任务涉及 A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/awesome-dsh-plugin/awesome-dsh-plugin  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+      "icon": "🎬",
+      "task": "主题进、配音科普视频出的 Coding Agent 技能，自动生成黑底动态图形讲解视频与 TTS 旁白",
+      "task_en": "Topic-in, narrated explainer-video-out skill generating black-canvas motion graphics with TTS voiceover",
+      "when_to_use": "需要把任意技术概念、论文或话题一键转为结构清晰、带旁白的黑底动态图形讲解短视频时使用。",
+      "when_to_use_en": "Use to turn any technical topic or paper into a clean black-canvas motion-graphics explainer video with narration.",
+      "avoid_fallback": "不要把纯文字摘要直接录屏或拼成毫无视觉层次的静态白板图片。",
+      "avoid_fallback_en": "Do not turn technical explainers into flat text slides when coded motion graphics explain concepts faster.",
+      "invoke_hint": "git clone https://github.com/Vincentwei1021/anything2explainer.git",
+      "source_url": "https://github.com/Vincentwei1021/anything2explainer",
       "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 26762,
-        "language": "JavaScript",
-        "created_at": "2026-08-13",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "agent-harness-context"
-      },
-      "discovered_at": "2026-12-17"
+      "stars": 4135
     },
     {
-      "id": "dataelement-dsh-desktop",
+      "id": "cnequity",
       "origin": "community",
-      "maintainer": "@dataelement",
-      "repo_full_name": "dataelement/dsh-desktop",
-      "task": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
-      "tool": "dsh-desktop",
-      "type": "workflow",
+      "maintainer": "@rootSunc",
+      "tool": "CNEquity",
+      "type": "mcp",
       "domains": [
+        "data-docs",
         "agent-ops"
       ],
       "tags": [
-        "agent",
-        "apps",
-        "deepseek",
-        "deepseek-harness",
-        "deepseek-harness-desktop",
-        "desktop",
-        "dsh-desktop",
-        "dsh-plugin"
+        "a-share",
+        "a-shares",
+        "a-stock",
+        "ai-agents",
+        "akshare",
+        "algorithmic-trading",
+        "backtesting",
+        "china-stock-market"
       ],
-      "when_to_use": "TODO(review): 当任务涉及 DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/dataelement/dsh-desktop  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/dataelement/dsh-desktop",
+      "icon": "📈",
+      "task": "开源中国 A 股本地量化数据湖（86 个日更数据集，涵盖行情、财务、期货、资金流向与宏观，Python/SQL/AI 直查）",
+      "task_en": "Open-source local China A-share financial data lake (86 daily datasets for Python, SQL, and AI agent analysis)",
+      "when_to_use": "需要面向沪深京 A 股量化研究、回测与基本面分析，让 Agent 通过本地 SQL/Python 稳定查询可复现数据时使用。",
+      "when_to_use_en": "Use for reproducible China A-share quantitative research, backtesting, and financial data queries via SQL/Python/AI.",
+      "avoid_fallback": "不要每次分析都现爬易限流、口径不统一且缺失复权因子的第三方网页股票接口。",
+      "avoid_fallback_en": "Do not scrape rate-limited, unadjusted web quote endpoints ad-hoc for quantitative backtesting.",
+      "invoke_hint": "pip install cnequity",
+      "source_url": "https://github.com/rootSunc/CNEquity",
       "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 20605,
-        "language": "JavaScript",
-        "created_at": "2026-08-13",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "agent-harness-context"
-      },
-      "discovered_at": "2026-12-17"
+      "stars": 1197
     },
+    {
+      "id": "google-trends-for-agent",
+      "origin": "community",
+      "maintainer": "@meka-im",
+      "tool": "google-trends-for-agent",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "apify",
+        "cli",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "google-trends",
+        "mcp"
+      ],
+      "icon": "📊",
+      "task": "面向 AI Agent 的开源 MIT Google Trends 替代工具（CLI + MCP，基于 59 个基准锚点校准日级搜索量）",
+      "task_en": "MIT-licensed pytrends alternative for AI agents (CLI & MCP) with calibrated daily search volume anchors",
+      "when_to_use": "需要让 Agent 获取经过校准的搜索趋势与市场热度数据、避免传统 pytrends 频繁 429 报错时使用。",
+      "when_to_use_en": "Use when agents need calibrated search-trend signals via CLI or MCP without flaky pytrends 429 failures.",
+      "avoid_fallback": "不要用早已频繁失效的旧版 pytrends 爬虫或拍脑袋估算关键词搜索热度。",
+      "avoid_fallback_en": "Do not rely on brittle legacy pytrends scrapers or guess market search interest.",
+      "invoke_hint": "npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty",
+      "source_url": "https://github.com/meka-im/google-trends-for-agent",
+      "last_verified": "2026-12-17",
+      "stars": 682
+    },
+    {
+      "id": "rigby2d",
+      "origin": "community",
+      "maintainer": "@jaisurya-dev-art",
+      "tool": "Rigby2D",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "2d-animation",
+        "ai",
+        "animation",
+        "animation-editor",
+        "cocos-creator",
+        "defold",
+        "film",
+        "game-development"
+      ],
+      "icon": "🦴",
+      "task": "开源 2D 骨骼动画编辑器（支持分层 PSD 自动绑骨、关键帧动画与游戏/影视导出 + MCP）",
+      "task_en": "Open-source 2D skeletal animation editor with layered PSD auto-rigging and game/film export",
+      "when_to_use": "需要将分层立绘 PSD 快速自动绑定 2D 骨骼并导出流畅角色动画用于游戏或短视频时使用。",
+      "when_to_use_en": "Use to auto-rig layered PSD artwork into 2D skeletal animations for games and motion videos.",
+      "avoid_fallback": "不要为了流畅 2D 角色动作逐帧重画几十张序列帧雪碧图。",
+      "avoid_fallback_en": "Do not redraw dozens of frame-by-frame sprite sheets when 2D skeletal rigging handles smooth motion.",
+      "invoke_hint": "git clone https://github.com/jaisurya-dev-art/rigby2d.git",
+      "source_url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "last_verified": "2026-12-17",
+      "stars": 593
+    },
+    {
+      "id": "openlive",
+      "origin": "community",
+      "maintainer": "@katipally",
+      "tool": "OpenLive",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "conversational-ai",
+        "cursor",
+        "hermes",
+        "local-first"
+      ],
+      "icon": "👁️",
+      "task": "开源端侧实时语音 + 视觉交互层，可接入任意模型或 Coding Agent 实现边看边聊协作",
+      "task_en": "Open-source on-device voice + vision layer attachable to any LLM or coding agent",
+      "when_to_use": "需要给本地 Coding Agent 或自定义模型叠加端侧实时看屏 + 语音对话交互层时使用。",
+      "when_to_use_en": "Use to add a local on-device voice and vision interaction layer on top of any coding agent or model.",
+      "avoid_fallback": "不要靠反复手动截屏粘贴到聊天框来让模型理解动态界面变化。",
+      "avoid_fallback_en": "Do not manually screenshot and paste UI frames repeatedly when a live voice+vision layer fits.",
+      "invoke_hint": "git clone https://github.com/katipally/openlive.git",
+      "source_url": "https://github.com/katipally/openlive",
+      "last_verified": "2026-12-17",
+      "stars": 447
+    },
+    {
+      "id": "world-taste",
+      "origin": "community",
+      "maintainer": "@StarKnightt",
+      "tool": "world-taste",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-game",
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "browser-game",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "icon": "🎨",
+      "task": "赋予 Coding Agent 3D 世界审美指导、真实参考规范与浏览器视觉验收闭环的 Three.js Skill",
+      "task_en": "Coding agent skill providing 3D art direction, real visual references, and automated browser checks for Three.js",
+      "when_to_use": "当 Agent 写出的 Three.js 场景光照平淡、比例失调或“塑料感”重，需要美术指导与浏览器视觉自检时使用。",
+      "when_to_use_en": "Use when agent-built Three.js scenes look flat or plastic and need art direction plus browser visual verification.",
+      "avoid_fallback": "不要在没有任何光照/色彩参考与渲染截图验收的情况下交付粗糙的默认灰盒 3D 场景。",
+      "avoid_fallback_en": "Do not ship flat default-lit graybox Three.js scenes without art direction and rendered browser inspection.",
+      "invoke_hint": "npx skills add StarKnightt/world-taste",
+      "source_url": "https://github.com/StarKnightt/world-taste",
+      "last_verified": "2026-12-17",
+      "stars": 411
+    },
+    {
+      "id": "3d-new-era-ai",
+      "origin": "community",
+      "maintainer": "@3dneweraai",
+      "tool": "3D New Era AI",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-modeling",
+        "ai",
+        "ai-agents",
+        "architecture",
+        "cad",
+        "chatgpt",
+        "claude"
+      ],
+      "icon": "🏠",
+      "task": "纯 Rust 编写的开源户型设计与室内 3D 编辑器（Sweet Home 3D 现代替代，支持 AI 对话驱动建筑布局）",
+      "task_en": "Open-source Rust home design and 3D floor-plan editor driven by AI conversation",
+      "when_to_use": "需要通过自然语言与 Agent 协作绘制建筑平面图、家具排布并实时生成三维室内漫游视图时使用。",
+      "when_to_use_en": "Use for AI-assisted architectural floor-plan drafting and interactive 3D interior visualization.",
+      "avoid_fallback": "不要用通用多边形建模工具从零手拼墙体门窗尺寸来做室内户型方案。",
+      "avoid_fallback_en": "Do not manually assemble walls and doors vertex-by-vertex in generic polygon editors for floor plans.",
+      "invoke_hint": "git clone https://github.com/3dneweraai/3d-new-era-ai.git",
+      "source_url": "https://github.com/3dneweraai/3d-new-era-ai",
+      "last_verified": "2026-12-17",
+      "stars": 408
+    },
+    {
+      "id": "oil-slide",
+      "origin": "community",
+      "maintainer": "@oil-oil",
+      "tool": "oil-slide",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-design",
+        "ai-presentation",
+        "ai-slides",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor"
+      ],
+      "icon": "📽️",
+      "task": "面向 Agent 的视觉优先演示文稿生成 Skill（先按整页视觉设计成图，再高保真重建可编辑幻灯片）",
+      "task_en": "Image-first presentation generator skill for agents: designs each slide visually first, then rebuilds editable decks",
+      "when_to_use": "需要让 Agent 产出超越普通单调文字模板、具备强视觉构图与设计张力的演示文稿时使用。",
+      "when_to_use_en": "Use when agents need visually striking slide decks instead of repetitive bullet-point templates.",
+      "avoid_fallback": "不要直接用千篇一律的纯标题+五条项目符号模板敷衍高规格视觉演示。",
+      "avoid_fallback_en": "Do not churn out monotonous text-only bullet slides for high-impact visual presentations.",
+      "invoke_hint": "npx skills add oil-oil/oil-slide",
+      "source_url": "https://github.com/oil-oil/oil-slide",
+      "last_verified": "2026-12-17",
+      "stars": 342
+    },
+    {
+      "id": "sketchcraft",
+      "origin": "community",
+      "maintainer": "@jasonsutter87",
+      "tool": "SketchCraft",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "architecture",
+        "cad",
+        "mcp",
+        "rust",
+        "tauri"
+      ],
+      "icon": "✏️",
+      "task": "开源 SketchUp 风格推拉（Push/Pull）3D 建模器，支持脚本化轮廓拉伸与 Agent 协作",
+      "task_en": "Open-source SketchUp alternative with intuitive outline drawing, Push/Pull 3D extrusion, and scripting",
+      "when_to_use": "需要快速进行建筑体块、家具木工或直觉化轮廓推拉三维建模并支持脚本化控制时使用。",
+      "when_to_use_en": "Use for fast architectural massing, woodworking, or scripted Push/Pull 3D extrusion workflows.",
+      "avoid_fallback": "不要为了简单的轮廓拉伸与体块推敲去配置复杂的高级 NURBS/曲面管线。",
+      "avoid_fallback_en": "Do not reach for complex NURBS surfacing suites for quick architectural massing and Push/Pull extrusions.",
+      "invoke_hint": "git clone https://github.com/jasonsutter87/sketchcraft.git",
+      "source_url": "https://github.com/jasonsutter87/sketchcraft",
+      "last_verified": "2026-12-17",
+      "stars": 306
+    },
+    {
+      "id": "agent-desktop-fleet",
+      "origin": "community",
+      "maintainer": "@CodeGeek04",
+      "tool": "agent-desktop-fleet",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "computer-use",
+        "mcp",
+        "microvm",
+        "model-context-protocol",
+        "sandbox"
+      ],
+      "icon": "🖥️",
+      "task": "在本地电脑并发运行多个轻量隔离 Linux MicroVM 桌面的 AI Agent 沙箱集群 MCP",
+      "task_en": "Run multiple lightweight sandboxed Linux microVM desktops locally for GUI/computer-use AI agents via MCP",
+      "when_to_use": "需要并发运行多个 Computer-Use / 桌面操作 Agent 且每个 Agent 拥有独立隔离图形桌面时使用。",
+      "when_to_use_en": "Use when running concurrent computer-use GUI agents that each need an isolated lightweight Linux microVM desktop.",
+      "avoid_fallback": "不要让多个桌面自动化 Agent 争抢宿主机唯一鼠标焦点或污染个人真实桌面环境。",
+      "avoid_fallback_en": "Do not let GUI automation agents fight over your host mouse cursor or pollute your personal desktop.",
+      "invoke_hint": "curl -fsSL https://raw.githubusercontent.com/CodeGeek04/agent-desktop-fleet/main/install.sh | sh",
+      "source_url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "last_verified": "2026-12-17",
+      "stars": 277
+    },
+    {
+      "id": "openecraft",
+      "origin": "community",
+      "maintainer": "@nilres",
+      "tool": "OpenECraft",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "cad",
+        "cae",
+        "control-panel",
+        "ecad",
+        "egui",
+        "electrical-cad",
+        "electrical-engineering"
+      ],
+      "icon": "⚡",
+      "task": "纯 Rust 编写的开源电气 CAE 编辑器（原理图绘制、BOM 报表与 3D 电气柜布局 + MCP）",
+      "task_en": "Open-source Rust electrical CAE editor for schematics, engineering reports, and 3D control-panel layout",
+      "when_to_use": "需要绘制工业电气原理图、自动生成线号/BOM 报表并同步预览 3D 机柜布局时使用。",
+      "when_to_use_en": "Use for industrial electrical schematics, automated BOM/wiring reports, and 3D panel layouts.",
+      "avoid_fallback": "不要用普通流程图软件画缺少电气连接关系与自动清单校验的工业原理图。",
+      "avoid_fallback_en": "Do not draw industrial electrical schematics in generic diagram tools lacking netlist and BOM validation.",
+      "invoke_hint": "cargo run --release -p openecraft",
+      "source_url": "https://github.com/nilres/OpenECraft",
+      "last_verified": "2026-12-17",
+      "stars": 213
+    },
+    {
+      "id": "game-release-guard",
+      "origin": "community",
+      "maintainer": "@huangzhuzhu75-bit",
+      "tool": "game-release-guard",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-skills",
+        "anti-tamper",
+        "asset-protection",
+        "cocos-creator",
+        "game-security",
+        "gamemaker",
+        "godot",
+        "golang"
+      ],
+      "icon": "🛡️",
+      "task": "面向 Unity / Godot / Unreal / Cocos / GameMaker 的游戏发布安全加固 MCP（去符号、防反编译、构筑校验）",
+      "task_en": "Release hardening MCP for Unity, Godot, Unreal, Cocos & GameMaker: strip symbols, obfuscate, and audit builds",
+      "when_to_use": "在打包发布商业游戏客户端前，需要自动化清理调试符号、检测敏感配置泄漏并做构建加固时使用。",
+      "when_to_use_en": "Use before shipping Unity, Godot, or Unreal builds to strip debug symbols, obfuscate, and audit release artifacts.",
+      "avoid_fallback": "不要把保留完整调试符号、明文测试密钥或未加固脚本的 Debug 风格构建包直接上架。",
+      "avoid_fallback_en": "Do not ship game builds containing unstripped debug symbols, plaintext dev keys, or unaudited binaries.",
+      "invoke_hint": "git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git",
+      "source_url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
+      "last_verified": "2026-12-17",
+      "stars": 182
+    },
+    {
+      "id": "vhs-productions",
+      "origin": "community",
+      "maintainer": "@dmitrykurash",
+      "tool": "vhs-productions",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "tags": [
+        "crt",
+        "glitch",
+        "glsl",
+        "motion-design",
+        "remotion",
+        "shaders",
+        "vhs",
+        "video-filters"
+      ],
+      "icon": "📼",
+      "task": "69 款浏览器端复古模拟视频滤镜库（VHS 磁带、CRT 显像管、胶片颗粒、视频合成器 GLSL Shader）",
+      "task_en": "69 browser-ready analogue video filters (VHS tape, CRT tubes, film grain, video-synth GLSL shaders) for Remotion/Web",
+      "when_to_use": "需要为 Remotion 视频或 Web 视觉作品一键叠加真实感复古 VHS/CRT/胶片质感与转场滤镜时使用。",
+      "when_to_use_en": "Use to apply authentic VHS, CRT, film-grain, and analogue synth GLSL shaders to browser visuals or Remotion videos.",
+      "avoid_fallback": "不要用粗糙的 CSS blur/sepia 滤镜硬凑复古胶片与 CRT 扫描线视觉效果。",
+      "avoid_fallback_en": "Do not fake authentic VHS/CRT scanline and phosphor aesthetics with basic CSS blur/sepia filters.",
+      "invoke_hint": "git clone https://github.com/dmitrykurash/vhs-productions.git",
+      "source_url": "https://github.com/dmitrykurash/vhs-productions",
+      "last_verified": "2026-12-17",
+      "stars": 169
+    },
+    {
+      "id": "ai-3d-character-pipeline",
+      "origin": "community",
+      "maintainer": "@bakboem",
+      "tool": "ai-3d-character-pipeline",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-pipeline",
+        "blender",
+        "codex",
+        "game-dev",
+        "gltf",
+        "mixamo",
+        "tripo",
+        "tripo-mcp"
+      ],
+      "icon": "🧍",
+      "task": "文本直出 60fps WebGPU 就绪绑定与动画 3D 角色管线（~1.1MB GLB，串联 Codex/Tripo/Blender/Mixamo）",
+      "task_en": "Text-to-60fps WebGPU-ready rigged & animated 3D character pipeline (~1.1 MB GLB via Codex, Tripo MCP, Blender, Mixamo)",
+      "when_to_use": "需要端到端把文本设定转为带骨骼动作、体积控制在 ~1MB 级可直接跑在网页的 3D 角色资产时使用。",
+      "when_to_use_en": "Use to generate rigged, animated, WebGPU-ready (~1.1 MB GLB) 3D characters end-to-end from text prompts.",
+      "avoid_fallback": "不要把未经绑定压缩、高达上百 MB 的静态 AI 裸模直接丢进浏览器动画场景。",
+      "avoid_fallback_en": "Do not drop unrigged, 100MB static AI mesh exports straight into interactive browser character scenes.",
+      "invoke_hint": "git clone https://github.com/bakboem/ai-3d-character-pipeline.git",
+      "source_url": "https://github.com/bakboem/ai-3d-character-pipeline",
+      "last_verified": "2026-12-17",
+      "stars": 160
+    },
+    {
+      "id": "typegpu-kit",
+      "origin": "community",
+      "maintainer": "@software-mansion",
+      "tool": "typegpu-kit",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "gpu",
+        "graphics",
+        "react-native",
+        "shaders",
+        "typegpu",
+        "typescript",
+        "webgpu",
+        "wgsl"
+      ],
+      "icon": "💎",
+      "task": "基于 TypeGPU 的类型安全 WebGPU 3D 模块套件（光照场景、后处理、粒子、文本与 glTF 加载）",
+      "task_en": "Type-safe WebGPU 3D modules on TypeGPU for lit scenes, post-processing, particles, text, and glTF models",
+      "when_to_use": "需要在 TypeScript 中直接基于现代 WebGPU 编写类型安全自定义着色器、粒子系统与后处理管线时使用。",
+      "when_to_use_en": "Use for type-safe TypeScript WebGPU rendering pipelines with custom shaders, particles, and post-processing.",
+      "avoid_fallback": "不要在 TypeScript WebGPU 项目里手写无类型校验、易出错的裸 WGSL 字符串拼接。",
+      "avoid_fallback_en": "Do not hand-concatenate untyped WGSL shader strings when type-safe TypeGPU modules catch errors at compile time.",
+      "invoke_hint": "npm install typegpu",
+      "source_url": "https://github.com/software-mansion/typegpu-kit",
+      "last_verified": "2026-12-17",
+      "stars": 127
+    },
+    {
+      "id": "libra-tts",
+      "origin": "community",
+      "maintainer": "@ekambrar100",
+      "tool": "Libra-TTS",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "tts-asr-voice-ai"
+      ],
+      "icon": "🗣️",
+      "task": "仅 0.3B 参数、支持 16 种语言与 8 种音色的超实时多语种开源语音合成模型（Mac/PC 本地流畅运行）",
+      "task_en": "Compact 0.3B-parameter multilingual TTS supporting 16 languages and 8 voices faster than real time on Mac/PC",
+      "when_to_use": "需要在普通笔记本或单机环境以超实时速度合成中/英/日等 16 语种语音且显存预算紧张时使用。",
+      "when_to_use_en": "Use for fast, lightweight 16-language local TTS on a Mac or PC when VRAM is limited.",
+      "avoid_fallback": "不要为了常规多语种轻量配音强行部署占用数十 GB 显存的超大参数语音模型。",
+      "avoid_fallback_en": "Do not deploy massive multi-GPU speech models when a 0.3B faster-than-realtime multilingual TTS fits.",
+      "invoke_hint": "pip install 'libra-tts[ja] @ git+https://github.com/ekambrar100/Libra-TTS'",
+      "source_url": "https://github.com/ekambrar100/Libra-TTS",
+      "last_verified": "2026-12-17",
+      "stars": 100
+    }
+  ],
+  "pending_count": 31,
+  "pending_candidates": [
     {
       "id": "linger",
       "origin": "community",
@@ -5715,35 +6382,6 @@
       "maintainer": "@EL4CTEO"
     },
     {
-      "id": "awesome-remote-mcp-servers",
-      "origin": "community",
-      "maintainer": "@punkpeye",
-      "repo_full_name": "punkpeye/awesome-remote-mcp-servers",
-      "task": "A collection of remote MCP servers.",
-      "tool": "awesome-remote-mcp-servers",
-      "type": "mcp",
-      "domains": [
-        "agent-ops"
-      ],
-      "tags": [
-        "mcp"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 A collection of remote MCP servers. 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/punkpeye/awesome-remote-mcp-servers  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 5942,
-        "language": "Unknown",
-        "created_at": "2026-09-08",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "mcp-servers"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
       "id": "scenario-labs-skills",
       "repo_full_name": "scenario-labs/skills",
       "task": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and ",
@@ -5780,117 +6418,6 @@
       "discovered_at": "2026-12-17",
       "origin": "community",
       "maintainer": "@scenario-labs"
-    },
-    {
-      "id": "anything2explainer",
-      "repo_full_name": "Vincentwei1021/anything2explainer",
-      "task": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS ",
-      "tool": "anything2explainer",
-      "type": "model",
-      "domains": [
-        "web-av",
-        "agent-ops"
-      ],
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "claude-code",
-        "claude-code-skill",
-        "codex",
-        "edge-tts",
-        "educational-video"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a blac 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/Vincentwei1021/anything2explainer  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/Vincentwei1021/anything2explainer",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 4135,
-        "language": "TypeScript",
-        "created_at": "2026-09-08",
-        "pushed_at": "2026-12-14",
-        "track": "breakout-180d",
-        "profile": "programmatic-video-motion"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@Vincentwei1021"
-    },
-    {
-      "id": "awesome-claude-video-skills",
-      "repo_full_name": "zhuyansen/awesome-claude-video-skills",
-      "task": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
-      "tool": "awesome-claude-video-skills",
-      "type": "workflow",
-      "domains": [
-        "web-av",
-        "agent-ops"
-      ],
-      "tags": [
-        "agent-skills",
-        "awesome-list",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "hyperframes",
-        "motion-graphics",
-        "opus-5-5"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180  且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/zhuyansen/awesome-claude-video-skills  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/zhuyansen/awesome-claude-video-skills",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 3940,
-        "language": "Unknown",
-        "created_at": "2026-09-27",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "programmatic-video-motion"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@zhuyansen"
-    },
-    {
-      "id": "ex-ussr-kinship-research",
-      "origin": "community",
-      "maintainer": "@DenisSergeevitch",
-      "repo_full_name": "DenisSergeevitch/ex-ussr-kinship-research",
-      "task": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former",
-      "tool": "ex-ussr-kinship-research",
-      "type": "workflow",
-      "domains": [
-        "agent-ops",
-        "data-docs"
-      ],
-      "tags": [
-        "agent-skills",
-        "archives",
-        "claude-code",
-        "codex",
-        "family-history",
-        "familysearch",
-        "genealogy",
-        "ussr"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, de 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 3101,
-        "language": "Python",
-        "created_at": "2026-10-25",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "agent-native-engines"
-      },
-      "discovered_at": "2026-12-17"
     },
     {
       "id": "blender-plugin",
@@ -5965,43 +6492,6 @@
         "pushed_at": "2026-12-07",
         "track": "rising-30d",
         "profile": "agent-memory-eval"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "cnequity",
-      "origin": "community",
-      "maintainer": "@rootSunc",
-      "repo_full_name": "rootSunc/CNEquity",
-      "task": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock",
-      "tool": "CNEquity",
-      "type": "mcp",
-      "domains": [
-        "data-docs",
-        "agent-ops"
-      ],
-      "tags": [
-        "a-share",
-        "a-shares",
-        "a-stock",
-        "ai-agents",
-        "akshare",
-        "algorithmic-trading",
-        "backtesting",
-        "china-stock-market"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/rootSunc/CNEquity  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/rootSunc/CNEquity",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 1197,
-        "language": "Python",
-        "created_at": "2026-06-28",
-        "pushed_at": "2026-12-14",
-        "track": "breakout-180d",
-        "profile": "duckdb-polars-data-ai"
       },
       "discovered_at": "2026-12-17"
     },
@@ -6297,43 +6787,6 @@
       "discovered_at": "2026-12-17"
     },
     {
-      "id": "google-trends-for-agent",
-      "repo_full_name": "meka-im/google-trends-for-agent",
-      "task": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-      "tool": "google-trends-for-agent",
-      "type": "mcp",
-      "domains": [
-        "agent-ops",
-        "web-av"
-      ],
-      "tags": [
-        "ai-agents",
-        "apify",
-        "cli",
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh-plugin",
-        "google-trends",
-        "mcp"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/meka-im/google-trends-for-agent  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/meka-im/google-trends-for-agent",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 682,
-        "language": "TypeScript",
-        "created_at": "2026-11-25",
-        "pushed_at": "2026-12-17",
-        "track": "rising-30d",
-        "profile": "agent-harness-context"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@meka-im"
-    },
-    {
       "id": "opentv",
       "repo_full_name": "nexu-io/opentv",
       "task": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ codin",
@@ -6371,45 +6824,6 @@
       "maintainer": "@nexu-io"
     },
     {
-      "id": "rigby2d",
-      "origin": "community",
-      "maintainer": "@jaisurya-dev-art",
-      "repo_full_name": "jaisurya-dev-art/rigby2d",
-      "task": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render vi",
-      "tool": "rigby2d",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "web-av",
-        "dev-infra"
-      ],
-      "tags": [
-        "2d-animation",
-        "ai",
-        "animation",
-        "animation-editor",
-        "cocos-creator",
-        "defold",
-        "film",
-        "game-development"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with mesh 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/jaisurya-dev-art/rigby2d  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/jaisurya-dev-art/rigby2d",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 593,
-        "language": "JavaScript",
-        "created_at": "2026-10-13",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "game-engine-mcp"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
       "id": "hi-harness",
       "origin": "community",
       "maintainer": "@hi-harness",
@@ -6444,82 +6858,6 @@
         "pushed_at": "2026-12-17",
         "track": "rising-30d",
         "profile": "agent-harness-context"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "ai-all-round-bench",
-      "repo_full_name": "Wendystar0628/AI-All-Round-Bench",
-      "task": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10 categorie",
-      "tool": "AI-All-Round-Bench",
-      "type": "workflow",
-      "domains": [
-        "3d-game",
-        "web-av",
-        "agent-ops"
-      ],
-      "tags": [
-        "agentic-coding",
-        "ai-agents",
-        "ai-benchmark",
-        "benchmark",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "cuda"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/Wendystar0628/AI-All-Round-Bench  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 533,
-        "language": "JavaScript",
-        "created_at": "2026-10-24",
-        "pushed_at": "2026-12-15",
-        "track": "breakout-180d",
-        "profile": "webgpu-geospatial-viz"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@Wendystar0628"
-    },
-    {
-      "id": "openlive",
-      "origin": "community",
-      "maintainer": "@katipally",
-      "repo_full_name": "katipally/openlive",
-      "task": "Opensource, on-device voice + vision layer for AI agents. Bring any model or coding agent; the whole speech loop (VAD, STT, TTS, barge-in) runs locall",
-      "tool": "openlive",
-      "type": "cli",
-      "domains": [
-        "web-av",
-        "agent-ops",
-        "dev-infra"
-      ],
-      "tags": [
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "conversational-ai",
-        "cursor",
-        "hermes",
-        "local-first"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Opensource, on-device voice + vision layer for AI agents. Bring any model or coding agent; the whole 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/katipally/openlive  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/katipally/openlive",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 447,
-        "language": "TypeScript",
-        "created_at": "2026-07-09",
-        "pushed_at": "2026-12-14",
-        "track": "breakout-180d",
-        "profile": "tts-asr-voice-ai"
       },
       "discovered_at": "2026-12-17"
     },
@@ -6674,44 +7012,6 @@
       "discovered_at": "2026-12-17"
     },
     {
-      "id": "world-taste",
-      "repo_full_name": "StarKnightt/world-taste",
-      "task": "Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds.",
-      "tool": "world-taste",
-      "type": "workflow",
-      "domains": [
-        "3d-game",
-        "web-av",
-        "agent-ops"
-      ],
-      "tags": [
-        "3d",
-        "3d-game",
-        "agent-skill",
-        "agent-skills",
-        "ai-agents",
-        "browser-game",
-        "claude-code",
-        "claude-code-skills"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for  且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/StarKnightt/world-taste  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/StarKnightt/world-taste",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 411,
-        "language": "JavaScript",
-        "created_at": "2026-11-17",
-        "pushed_at": "2026-12-16",
-        "track": "rising-30d",
-        "profile": "webgpu-geospatial-viz"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@StarKnightt"
-    },
-    {
       "id": "mirabase",
       "origin": "community",
       "maintainer": "@mirabase",
@@ -6745,188 +7045,6 @@
         "pushed_at": "2026-12-17",
         "track": "rising-30d",
         "profile": "agent-memory-eval"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "3d-new-era-ai",
-      "origin": "community",
-      "maintainer": "@3dneweraai",
-      "repo_full_name": "3dneweraai/3d-new-era-ai",
-      "task": "Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes r",
-      "tool": "3d-new-era-ai",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "dev-infra"
-      ],
-      "tags": [
-        "3d",
-        "3d-modeling",
-        "ai",
-        "ai-agents",
-        "architecture",
-        "cad",
-        "chatgpt",
-        "claude"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in  且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/3dneweraai/3d-new-era-ai  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/3dneweraai/3d-new-era-ai",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 408,
-        "language": "Rust",
-        "created_at": "2026-09-13",
-        "pushed_at": "2026-12-14",
-        "track": "breakout-180d",
-        "profile": "cad-3d-printing-agent"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "golden-line",
-      "repo_full_name": "StarKnightt/golden-line",
-      "task": "An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet N",
-      "tool": "golden-line",
-      "type": "library",
-      "domains": [
-        "3d-game",
-        "web-av"
-      ],
-      "tags": [
-        "3d",
-        "cinematic",
-        "claude-code",
-        "creative-coding",
-        "github-pages",
-        "golden-hour",
-        "javascript",
-        "procedural-generation"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/StarKnightt/golden-line  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/StarKnightt/golden-line",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 377,
-        "language": "HTML",
-        "created_at": "2026-11-29",
-        "pushed_at": "2026-12-11",
-        "track": "rising-30d",
-        "profile": "webgpu-geospatial-viz"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@StarKnightt"
-    },
-    {
-      "id": "oil-slide",
-      "origin": "community",
-      "maintainer": "@oil-oil",
-      "repo_full_name": "oil-oil/oil-slide",
-      "task": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xia",
-      "tool": "oil-slide",
-      "type": "workflow",
-      "domains": [
-        "agent-ops"
-      ],
-      "tags": [
-        "agent-skills",
-        "ai-design",
-        "ai-presentation",
-        "ai-slides",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "cursor"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 AI presentation generator for agents: designs the whole deck as images first, then rebuilds every sl 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/oil-oil/oil-slide  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/oil-oil/oil-slide",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 342,
-        "language": "Python",
-        "created_at": "2026-11-27",
-        "pushed_at": "2026-12-16",
-        "track": "rising-30d",
-        "profile": "agent-harness-context"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "sketchcraft",
-      "origin": "community",
-      "maintainer": "@jasonsutter87",
-      "repo_full_name": "jasonsutter87/sketchcraft",
-      "task": "SketchCraft: free, open-source SketchUp alternative. Draw an outline. Push/Pull 3D modeler in Rust: desktop app, CLI and MCP server.",
-      "tool": "sketchcraft",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "dev-infra"
-      ],
-      "tags": [
-        "3d-modeling",
-        "architecture",
-        "cad",
-        "mcp",
-        "rust",
-        "tauri"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 SketchCraft: free, open-source SketchUp alternative. Draw an outline. Push/Pull 3D modeler in Rust:  且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/jasonsutter87/sketchcraft  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/jasonsutter87/sketchcraft",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 306,
-        "language": "Rust",
-        "created_at": "2026-11-13",
-        "pushed_at": "2026-12-17",
-        "track": "breakout-180d",
-        "profile": "cad-3d-printing-agent"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "agent-desktop-fleet",
-      "origin": "community",
-      "maintainer": "@CodeGeek04",
-      "repo_full_name": "CodeGeek04/agent-desktop-fleet",
-      "task": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
-      "tool": "agent-desktop-fleet",
-      "type": "mcp",
-      "domains": [
-        "dev-infra",
-        "agent-ops"
-      ],
-      "tags": [
-        "ai-agents",
-        "computer-use",
-        "mcp",
-        "microvm",
-        "model-context-protocol",
-        "sandbox"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tool 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/CodeGeek04/agent-desktop-fleet  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/CodeGeek04/agent-desktop-fleet",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 277,
-        "language": "Go",
-        "created_at": "2026-11-27",
-        "pushed_at": "2026-12-06",
-        "track": "rising-30d",
-        "profile": "agent-sandbox-runtime"
       },
       "discovered_at": "2026-12-17"
     },
@@ -7000,44 +7118,6 @@
       "discovered_at": "2026-12-17"
     },
     {
-      "id": "openecraft",
-      "origin": "community",
-      "maintainer": "@nilres",
-      "repo_full_name": "nilres/OpenECraft",
-      "task": "Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web",
-      "tool": "OpenECraft",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "dev-infra"
-      ],
-      "tags": [
-        "3d",
-        "cad",
-        "cae",
-        "control-panel",
-        "ecad",
-        "egui",
-        "electrical-cad",
-        "electrical-engineering"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop a 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/nilres/OpenECraft  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/nilres/OpenECraft",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 213,
-        "language": "Rust",
-        "created_at": "2026-10-19",
-        "pushed_at": "2026-12-17",
-        "track": "breakout-180d",
-        "profile": "cad-3d-printing-agent"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
       "id": "corpdock",
       "origin": "community",
       "maintainer": "@corpdock-ai",
@@ -7077,44 +7157,6 @@
       "discovered_at": "2026-12-17"
     },
     {
-      "id": "game-release-guard",
-      "origin": "community",
-      "maintainer": "@huangzhuzhu75-bit",
-      "repo_full_name": "huangzhuzhu75-bit/game-release-guard",
-      "task": "Release hardening for Unity, Godot, Unreal, Cocos & GameMaker. Strip symbols, obfuscate builds, and protect game code & assets from unpacking.",
-      "tool": "game-release-guard",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "dev-infra"
-      ],
-      "tags": [
-        "ai-skills",
-        "anti-tamper",
-        "asset-protection",
-        "cocos-creator",
-        "game-security",
-        "gamemaker",
-        "godot",
-        "golang"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Release hardening for Unity, Godot, Unreal, Cocos & GameMaker. Strip symbols, obfuscate builds, and  且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/huangzhuzhu75-bit/game-release-guard  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 182,
-        "language": "Python",
-        "created_at": "2026-11-25",
-        "pushed_at": "2026-12-15",
-        "track": "rising-30d",
-        "profile": "game-engine-mcp"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
       "id": "swarmcns",
       "origin": "community",
       "maintainer": "@swarmcns",
@@ -7150,81 +7192,6 @@
         "profile": "agent-memory-eval"
       },
       "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "vhs-productions",
-      "repo_full_name": "dmitrykurash/vhs-productions",
-      "task": "69 analogue video filters for the browser (VHS tape, CRT tubes, video-synth instruments, lens, film, transitions) and the editor from vhs.productions.",
-      "tool": "vhs-productions",
-      "type": "library",
-      "domains": [
-        "web-av",
-        "3d-game"
-      ],
-      "tags": [
-        "crt",
-        "glitch",
-        "glsl",
-        "motion-design",
-        "remotion",
-        "shaders",
-        "vhs",
-        "video-filters"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 69 analogue video filters for the browser (VHS tape, CRT tubes, video-synth instruments, lens, film, 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/dmitrykurash/vhs-productions  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/dmitrykurash/vhs-productions",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 169,
-        "language": "TypeScript",
-        "created_at": "2026-12-07",
-        "pushed_at": "2026-12-07",
-        "track": "rising-30d",
-        "profile": "programmatic-video-motion"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@dmitrykurash"
-    },
-    {
-      "id": "ai-3d-character-pipeline",
-      "repo_full_name": "bakboem/ai-3d-character-pipeline",
-      "task": "Turn text prompts into 60fps WebGPU-ready rigged & animated 3D characters (~1.1 MB GLB) — whole-body dressed modeling via Codex CLI, Tripo Studio MCP,",
-      "tool": "ai-3d-character-pipeline",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "web-av"
-      ],
-      "tags": [
-        "3d-pipeline",
-        "blender",
-        "codex",
-        "game-dev",
-        "gltf",
-        "mixamo",
-        "tripo",
-        "tripo-mcp"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Turn text prompts into 60fps WebGPU-ready rigged & animated 3D characters (~1.1 MB GLB) — whole-body 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/bakboem/ai-3d-character-pipeline  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/bakboem/ai-3d-character-pipeline",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 160,
-        "language": "Python",
-        "created_at": "2026-11-30",
-        "pushed_at": "2026-12-13",
-        "track": "rising-30d",
-        "profile": "3d-gltf-blender-spatial"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@bakboem"
     },
     {
       "id": "skills",
@@ -7331,117 +7298,6 @@
       "maintainer": "@directed-games"
     },
     {
-      "id": "awesome-ai-archviz",
-      "origin": "community",
-      "maintainer": "@QuantGeekDev",
-      "repo_full_name": "QuantGeekDev/awesome-ai-archviz",
-      "task": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.",
-      "tool": "awesome-ai-archviz",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops"
-      ],
-      "tags": [
-        "aec",
-        "architecture",
-        "archviz",
-        "awesome",
-        "awesome-list",
-        "bim",
-        "blender",
-        "generative-ai"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 A curated list of open-source and source-available AI tools for architectural visualization: photo → 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/QuantGeekDev/awesome-ai-archviz  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/QuantGeekDev/awesome-ai-archviz",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 144,
-        "language": "Unknown",
-        "created_at": "2026-12-01",
-        "pushed_at": "2026-12-01",
-        "track": "rising-30d",
-        "profile": "3d-gltf-blender-spatial"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "typegpu-kit",
-      "origin": "community",
-      "maintainer": "@software-mansion",
-      "repo_full_name": "software-mansion/typegpu-kit",
-      "task": "GPU modules on TypeGPU for lit 3D scenes, post-processing, particles, text, glTF models and simulations, on the web and React Native",
-      "tool": "typegpu-kit",
-      "type": "library",
-      "domains": [
-        "3d-game",
-        "web-av"
-      ],
-      "tags": [
-        "gpu",
-        "graphics",
-        "react-native",
-        "shaders",
-        "typegpu",
-        "typescript",
-        "webgpu",
-        "wgsl"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 GPU modules on TypeGPU for lit 3D scenes, post-processing, particles, text, glTF models and simulati 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/software-mansion/typegpu-kit  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/software-mansion/typegpu-kit",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 127,
-        "language": "TypeScript",
-        "created_at": "2026-11-19",
-        "pushed_at": "2026-12-17",
-        "track": "rising-30d",
-        "profile": "webgpu-geospatial-viz"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "tiny-voca-de",
-      "repo_full_name": "marselnenaj/tiny-voca-de",
-      "task": "Small German conversational text-to-speech: two voices in 20 MB, 270x real time on a CPU. Built on tiny-voca.",
-      "tool": "tiny-voca-de",
-      "type": "model",
-      "domains": [
-        "web-av",
-        "agent-ops"
-      ],
-      "tags": [
-        "cpu",
-        "deutsch",
-        "german",
-        "onnx",
-        "speech-synthesis",
-        "text-to-speech",
-        "tiny-voca",
-        "tts"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Small German conversational text-to-speech: two voices in 20 MB, 270x real time on a CPU. Built on t 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/marselnenaj/tiny-voca-de  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/marselnenaj/tiny-voca-de",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 112,
-        "language": "Python",
-        "created_at": "2026-12-01",
-        "pushed_at": "2026-12-17",
-        "track": "rising-30d",
-        "profile": "tts-asr-voice-ai"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@marselnenaj"
-    },
-    {
       "id": "content-machine",
       "origin": "community",
       "maintainer": "@Sujals18",
@@ -7516,36 +7372,6 @@
       "discovered_at": "2026-12-17"
     },
     {
-      "id": "libra-tts",
-      "repo_full_name": "ekambrar100/Libra-TTS",
-      "task": "Multilingual text-to-speech: 16 languages, 8 voices, 0.3B parameters, faster than real time on a Mac or a PC",
-      "tool": "Libra-TTS",
-      "type": "model",
-      "domains": [
-        "web-av",
-        "agent-ops"
-      ],
-      "tags": [
-        "tts-asr-voice-ai"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Multilingual text-to-speech: 16 languages, 8 voices, 0.3B parameters, faster than real time on a Mac 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/ekambrar100/Libra-TTS  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/ekambrar100/Libra-TTS",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 100,
-        "language": "Python",
-        "created_at": "2026-11-19",
-        "pushed_at": "2026-12-13",
-        "track": "rising-30d",
-        "profile": "tts-asr-voice-ai"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@ekambrar100"
-    },
-    {
       "id": "software-factory",
       "origin": "community",
       "maintainer": "@agentrail-co",
@@ -7580,45 +7406,6 @@
         "pushed_at": "2026-12-17",
         "track": "rising-30d",
         "profile": "agent-sandbox-runtime"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "community-video-editing-skills",
-      "origin": "community",
-      "maintainer": "@subclip-app",
-      "repo_full_name": "subclip-app/community-video-editing-skills",
-      "task": "The largest free directory of video editing skills for AI agents: Claude Code, Codex, Cursor and Subclip. Looping previews, one command install, open ",
-      "tool": "community-video-editing-skills",
-      "type": "mcp",
-      "domains": [
-        "web-av",
-        "3d-game",
-        "agent-ops",
-        "dev-infra"
-      ],
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "claude-code",
-        "codex",
-        "community",
-        "cursor"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 The largest free directory of video editing skills for AI agents: Claude Code, Codex, Cursor and Sub 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/subclip-app/community-video-editing-skills  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/subclip-app/community-video-editing-skills",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 94,
-        "language": "JavaScript",
-        "created_at": "2026-11-22",
-        "pushed_at": "2026-12-16",
-        "track": "rising-30d",
-        "profile": "programmatic-video-motion"
       },
       "discovered_at": "2026-12-17"
     },

@@ -3,10 +3,10 @@
   "name": "3D Graphics, Spatial & Game Engines",
   "zh_name": "3D 渲染、空间计算与游戏引擎",
   "scope": "Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, headless Blender pipelines, and automated game engine builds (Unity, Godot, Bevy).",
-  "last_updated": "2026-12-17T05:31:50Z",
-  "tool_count": 28,
+  "last_updated": "2026-12-17T05:46:19Z",
+  "tool_count": 37,
   "official_count": 14,
-  "community_count": 14,
+  "community_count": 23,
   "tools": [
     {
       "id": "three-r3f",
@@ -734,6 +734,251 @@
       "avoid_fallback": "不要靠人工在网页里手拖鼠标录屏来制作晃动卡顿的 3DGS 场景展示视频。",
       "invoke_hint": "npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill",
       "source_url": "https://github.com/michaelrubloff/splat-walkthrough",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rigby2d",
+      "origin": "community",
+      "maintainer": "@jaisurya-dev-art",
+      "task": "开源 2D 骨骼动画编辑器（支持分层 PSD 自动绑骨、关键帧动画与游戏/影视导出 + MCP）",
+      "tool": "Rigby2D",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "2d-animation",
+        "ai",
+        "animation",
+        "animation-editor",
+        "cocos-creator",
+        "defold",
+        "film",
+        "game-development"
+      ],
+      "when_to_use": "需要将分层立绘 PSD 快速自动绑定 2D 骨骼并导出流畅角色动画用于游戏或短视频时使用。",
+      "avoid_fallback": "不要为了流畅 2D 角色动作逐帧重画几十张序列帧雪碧图。",
+      "invoke_hint": "git clone https://github.com/jaisurya-dev-art/rigby2d.git",
+      "source_url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "world-taste",
+      "origin": "community",
+      "maintainer": "@StarKnightt",
+      "task": "赋予 Coding Agent 3D 世界审美指导、真实参考规范与浏览器视觉验收闭环的 Three.js Skill",
+      "tool": "world-taste",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-game",
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "browser-game",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "when_to_use": "当 Agent 写出的 Three.js 场景光照平淡、比例失调或“塑料感”重，需要美术指导与浏览器视觉自检时使用。",
+      "avoid_fallback": "不要在没有任何光照/色彩参考与渲染截图验收的情况下交付粗糙的默认灰盒 3D 场景。",
+      "invoke_hint": "npx skills add StarKnightt/world-taste",
+      "source_url": "https://github.com/StarKnightt/world-taste",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "3d-new-era-ai",
+      "origin": "community",
+      "maintainer": "@3dneweraai",
+      "task": "纯 Rust 编写的开源户型设计与室内 3D 编辑器（Sweet Home 3D 现代替代，支持 AI 对话驱动建筑布局）",
+      "tool": "3D New Era AI",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-modeling",
+        "ai",
+        "ai-agents",
+        "architecture",
+        "cad",
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "需要通过自然语言与 Agent 协作绘制建筑平面图、家具排布并实时生成三维室内漫游视图时使用。",
+      "avoid_fallback": "不要用通用多边形建模工具从零手拼墙体门窗尺寸来做室内户型方案。",
+      "invoke_hint": "git clone https://github.com/3dneweraai/3d-new-era-ai.git",
+      "source_url": "https://github.com/3dneweraai/3d-new-era-ai",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sketchcraft",
+      "origin": "community",
+      "maintainer": "@jasonsutter87",
+      "task": "开源 SketchUp 风格推拉（Push/Pull）3D 建模器，支持脚本化轮廓拉伸与 Agent 协作",
+      "tool": "SketchCraft",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "architecture",
+        "cad",
+        "mcp",
+        "rust",
+        "tauri"
+      ],
+      "when_to_use": "需要快速进行建筑体块、家具木工或直觉化轮廓推拉三维建模并支持脚本化控制时使用。",
+      "avoid_fallback": "不要为了简单的轮廓拉伸与体块推敲去配置复杂的高级 NURBS/曲面管线。",
+      "invoke_hint": "git clone https://github.com/jasonsutter87/sketchcraft.git",
+      "source_url": "https://github.com/jasonsutter87/sketchcraft",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openecraft",
+      "origin": "community",
+      "maintainer": "@nilres",
+      "task": "纯 Rust 编写的开源电气 CAE 编辑器（原理图绘制、BOM 报表与 3D 电气柜布局 + MCP）",
+      "tool": "OpenECraft",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "cad",
+        "cae",
+        "control-panel",
+        "ecad",
+        "egui",
+        "electrical-cad",
+        "electrical-engineering"
+      ],
+      "when_to_use": "需要绘制工业电气原理图、自动生成线号/BOM 报表并同步预览 3D 机柜布局时使用。",
+      "avoid_fallback": "不要用普通流程图软件画缺少电气连接关系与自动清单校验的工业原理图。",
+      "invoke_hint": "cargo run --release -p openecraft",
+      "source_url": "https://github.com/nilres/OpenECraft",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "game-release-guard",
+      "origin": "community",
+      "maintainer": "@huangzhuzhu75-bit",
+      "task": "面向 Unity / Godot / Unreal / Cocos / GameMaker 的游戏发布安全加固 MCP（去符号、防反编译、构筑校验）",
+      "tool": "game-release-guard",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-skills",
+        "anti-tamper",
+        "asset-protection",
+        "cocos-creator",
+        "game-security",
+        "gamemaker",
+        "godot",
+        "golang"
+      ],
+      "when_to_use": "在打包发布商业游戏客户端前，需要自动化清理调试符号、检测敏感配置泄漏并做构建加固时使用。",
+      "avoid_fallback": "不要把保留完整调试符号、明文测试密钥或未加固脚本的 Debug 风格构建包直接上架。",
+      "invoke_hint": "git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git",
+      "source_url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "vhs-productions",
+      "origin": "community",
+      "maintainer": "@dmitrykurash",
+      "task": "69 款浏览器端复古模拟视频滤镜库（VHS 磁带、CRT 显像管、胶片颗粒、视频合成器 GLSL Shader）",
+      "tool": "vhs-productions",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "tags": [
+        "crt",
+        "glitch",
+        "glsl",
+        "motion-design",
+        "remotion",
+        "shaders",
+        "vhs",
+        "video-filters"
+      ],
+      "when_to_use": "需要为 Remotion 视频或 Web 视觉作品一键叠加真实感复古 VHS/CRT/胶片质感与转场滤镜时使用。",
+      "avoid_fallback": "不要用粗糙的 CSS blur/sepia 滤镜硬凑复古胶片与 CRT 扫描线视觉效果。",
+      "invoke_hint": "git clone https://github.com/dmitrykurash/vhs-productions.git",
+      "source_url": "https://github.com/dmitrykurash/vhs-productions",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ai-3d-character-pipeline",
+      "origin": "community",
+      "maintainer": "@bakboem",
+      "task": "文本直出 60fps WebGPU 就绪绑定与动画 3D 角色管线（~1.1MB GLB，串联 Codex/Tripo/Blender/Mixamo）",
+      "tool": "ai-3d-character-pipeline",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-pipeline",
+        "blender",
+        "codex",
+        "game-dev",
+        "gltf",
+        "mixamo",
+        "tripo",
+        "tripo-mcp"
+      ],
+      "when_to_use": "需要端到端把文本设定转为带骨骼动作、体积控制在 ~1MB 级可直接跑在网页的 3D 角色资产时使用。",
+      "avoid_fallback": "不要把未经绑定压缩、高达上百 MB 的静态 AI 裸模直接丢进浏览器动画场景。",
+      "invoke_hint": "git clone https://github.com/bakboem/ai-3d-character-pipeline.git",
+      "source_url": "https://github.com/bakboem/ai-3d-character-pipeline",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "typegpu-kit",
+      "origin": "community",
+      "maintainer": "@software-mansion",
+      "task": "基于 TypeGPU 的类型安全 WebGPU 3D 模块套件（光照场景、后处理、粒子、文本与 glTF 加载）",
+      "tool": "typegpu-kit",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "gpu",
+        "graphics",
+        "react-native",
+        "shaders",
+        "typegpu",
+        "typescript",
+        "webgpu",
+        "wgsl"
+      ],
+      "when_to_use": "需要在 TypeScript 中直接基于现代 WebGPU 编写类型安全自定义着色器、粒子系统与后处理管线时使用。",
+      "avoid_fallback": "不要在 TypeScript WebGPU 项目里手写无类型校验、易出错的裸 WGSL 字符串拼接。",
+      "invoke_hint": "npm install typegpu",
+      "source_url": "https://github.com/software-mansion/typegpu-kit",
       "last_verified": "2026-12-17"
     }
   ]

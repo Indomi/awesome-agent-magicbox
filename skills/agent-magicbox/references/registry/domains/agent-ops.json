@@ -3,10 +3,10 @@
   "name": "Agent Workflows, MCP & Backend Ops",
   "zh_name": "Agent 编排、MCP 与后端服务",
   "scope": "Autonomous coding and multi-agent harnesses, context observability, MCP servers/SDKs, skill ecosystems, high-performance APIs, and distributed task queues.",
-  "last_updated": "2026-12-17T05:31:50Z",
-  "tool_count": 74,
+  "last_updated": "2026-12-17T05:46:19Z",
+  "tool_count": 90,
   "official_count": 31,
-  "community_count": 43,
+  "community_count": 59,
   "tools": [
     {
       "id": "qwen3-tts",
@@ -1904,6 +1904,430 @@
       "avoid_fallback": "不要靠人工在网页里手拖鼠标录屏来制作晃动卡顿的 3DGS 场景展示视频。",
       "invoke_hint": "npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill",
       "source_url": "https://github.com/michaelrubloff/splat-walkthrough",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dsh-go",
+      "origin": "community",
+      "maintainer": "@ccch1mneyyy",
+      "task": "DeepSeek Harness 移动端与远程控制伴侣，在手机端运行或随时遥控电脑端 Agent 会话",
+      "tool": "dsh-Go",
+      "type": "workflow",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "when_to_use": "需要在手机端随时查看、审批或远程遥控本地电脑上运行的 DeepSeek Harness Agent 团队时使用。",
+      "avoid_fallback": "不要靠裸 SSH 终端在手机小屏上硬敲长命令管理长时间运行的本地 Agent 会话。",
+      "invoke_hint": "git clone https://github.com/ccch1mneyyy/dsh-Go.git && cd dsh-Go",
+      "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dsh-desktop",
+      "origin": "community",
+      "maintainer": "@anywhere-labs",
+      "task": "基于“万物皆插件”架构打造的 DeepSeek Harness 现代化桌面端工作台",
+      "tool": "DSH Desktop",
+      "type": "workflow",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "cordis",
+        "cordis-plugin",
+        "deepseek",
+        "deepseek-harness",
+        "desktop",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugin-desktop"
+      ],
+      "when_to_use": "需要图形化桌面端统一管理 DeepSeek Harness 插件、多 Agent 会话与上下文面板时使用。",
+      "avoid_fallback": "不要在多个零散终端窗口之间手动来回切换监控复杂的插件化 Agent 团队。",
+      "invoke_hint": "git clone https://github.com/anywhere-labs/dsh-desktop.git && git submodule update --init --recursive",
+      "source_url": "https://github.com/anywhere-labs/dsh-desktop",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "anything2explainer",
+      "origin": "community",
+      "maintainer": "@Vincentwei1021",
+      "task": "主题进、配音科普视频出的 Coding Agent 技能，自动生成黑底动态图形讲解视频与 TTS 旁白",
+      "tool": "anything2explainer",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "claude-code-skill",
+        "codex",
+        "edge-tts",
+        "educational-video"
+      ],
+      "when_to_use": "需要把任意技术概念、论文或话题一键转为结构清晰、带旁白的黑底动态图形讲解短视频时使用。",
+      "avoid_fallback": "不要把纯文字摘要直接录屏或拼成毫无视觉层次的静态白板图片。",
+      "invoke_hint": "git clone https://github.com/Vincentwei1021/anything2explainer.git",
+      "source_url": "https://github.com/Vincentwei1021/anything2explainer",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "cnequity",
+      "origin": "community",
+      "maintainer": "@rootSunc",
+      "task": "开源中国 A 股本地量化数据湖（86 个日更数据集，涵盖行情、财务、期货、资金流向与宏观，Python/SQL/AI 直查）",
+      "tool": "CNEquity",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "a-share",
+        "a-shares",
+        "a-stock",
+        "ai-agents",
+        "akshare",
+        "algorithmic-trading",
+        "backtesting",
+        "china-stock-market"
+      ],
+      "when_to_use": "需要面向沪深京 A 股量化研究、回测与基本面分析，让 Agent 通过本地 SQL/Python 稳定查询可复现数据时使用。",
+      "avoid_fallback": "不要每次分析都现爬易限流、口径不统一且缺失复权因子的第三方网页股票接口。",
+      "invoke_hint": "pip install cnequity",
+      "source_url": "https://github.com/rootSunc/CNEquity",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "google-trends-for-agent",
+      "origin": "community",
+      "maintainer": "@meka-im",
+      "task": "面向 AI Agent 的开源 MIT Google Trends 替代工具（CLI + MCP，基于 59 个基准锚点校准日级搜索量）",
+      "tool": "google-trends-for-agent",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "apify",
+        "cli",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "google-trends",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 获取经过校准的搜索趋势与市场热度数据、避免传统 pytrends 频繁 429 报错时使用。",
+      "avoid_fallback": "不要用早已频繁失效的旧版 pytrends 爬虫或拍脑袋估算关键词搜索热度。",
+      "invoke_hint": "npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty",
+      "source_url": "https://github.com/meka-im/google-trends-for-agent",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rigby2d",
+      "origin": "community",
+      "maintainer": "@jaisurya-dev-art",
+      "task": "开源 2D 骨骼动画编辑器（支持分层 PSD 自动绑骨、关键帧动画与游戏/影视导出 + MCP）",
+      "tool": "Rigby2D",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "2d-animation",
+        "ai",
+        "animation",
+        "animation-editor",
+        "cocos-creator",
+        "defold",
+        "film",
+        "game-development"
+      ],
+      "when_to_use": "需要将分层立绘 PSD 快速自动绑定 2D 骨骼并导出流畅角色动画用于游戏或短视频时使用。",
+      "avoid_fallback": "不要为了流畅 2D 角色动作逐帧重画几十张序列帧雪碧图。",
+      "invoke_hint": "git clone https://github.com/jaisurya-dev-art/rigby2d.git",
+      "source_url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openlive",
+      "origin": "community",
+      "maintainer": "@katipally",
+      "task": "开源端侧实时语音 + 视觉交互层，可接入任意模型或 Coding Agent 实现边看边聊协作",
+      "tool": "OpenLive",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "conversational-ai",
+        "cursor",
+        "hermes",
+        "local-first"
+      ],
+      "when_to_use": "需要给本地 Coding Agent 或自定义模型叠加端侧实时看屏 + 语音对话交互层时使用。",
+      "avoid_fallback": "不要靠反复手动截屏粘贴到聊天框来让模型理解动态界面变化。",
+      "invoke_hint": "git clone https://github.com/katipally/openlive.git",
+      "source_url": "https://github.com/katipally/openlive",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "world-taste",
+      "origin": "community",
+      "maintainer": "@StarKnightt",
+      "task": "赋予 Coding Agent 3D 世界审美指导、真实参考规范与浏览器视觉验收闭环的 Three.js Skill",
+      "tool": "world-taste",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-game",
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "browser-game",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "when_to_use": "当 Agent 写出的 Three.js 场景光照平淡、比例失调或“塑料感”重，需要美术指导与浏览器视觉自检时使用。",
+      "avoid_fallback": "不要在没有任何光照/色彩参考与渲染截图验收的情况下交付粗糙的默认灰盒 3D 场景。",
+      "invoke_hint": "npx skills add StarKnightt/world-taste",
+      "source_url": "https://github.com/StarKnightt/world-taste",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "3d-new-era-ai",
+      "origin": "community",
+      "maintainer": "@3dneweraai",
+      "task": "纯 Rust 编写的开源户型设计与室内 3D 编辑器（Sweet Home 3D 现代替代，支持 AI 对话驱动建筑布局）",
+      "tool": "3D New Era AI",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-modeling",
+        "ai",
+        "ai-agents",
+        "architecture",
+        "cad",
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "需要通过自然语言与 Agent 协作绘制建筑平面图、家具排布并实时生成三维室内漫游视图时使用。",
+      "avoid_fallback": "不要用通用多边形建模工具从零手拼墙体门窗尺寸来做室内户型方案。",
+      "invoke_hint": "git clone https://github.com/3dneweraai/3d-new-era-ai.git",
+      "source_url": "https://github.com/3dneweraai/3d-new-era-ai",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "oil-slide",
+      "origin": "community",
+      "maintainer": "@oil-oil",
+      "task": "面向 Agent 的视觉优先演示文稿生成 Skill（先按整页视觉设计成图，再高保真重建可编辑幻灯片）",
+      "tool": "oil-slide",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-design",
+        "ai-presentation",
+        "ai-slides",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor"
+      ],
+      "when_to_use": "需要让 Agent 产出超越普通单调文字模板、具备强视觉构图与设计张力的演示文稿时使用。",
+      "avoid_fallback": "不要直接用千篇一律的纯标题+五条项目符号模板敷衍高规格视觉演示。",
+      "invoke_hint": "npx skills add oil-oil/oil-slide",
+      "source_url": "https://github.com/oil-oil/oil-slide",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "sketchcraft",
+      "origin": "community",
+      "maintainer": "@jasonsutter87",
+      "task": "开源 SketchUp 风格推拉（Push/Pull）3D 建模器，支持脚本化轮廓拉伸与 Agent 协作",
+      "tool": "SketchCraft",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "architecture",
+        "cad",
+        "mcp",
+        "rust",
+        "tauri"
+      ],
+      "when_to_use": "需要快速进行建筑体块、家具木工或直觉化轮廓推拉三维建模并支持脚本化控制时使用。",
+      "avoid_fallback": "不要为了简单的轮廓拉伸与体块推敲去配置复杂的高级 NURBS/曲面管线。",
+      "invoke_hint": "git clone https://github.com/jasonsutter87/sketchcraft.git",
+      "source_url": "https://github.com/jasonsutter87/sketchcraft",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "agent-desktop-fleet",
+      "origin": "community",
+      "maintainer": "@CodeGeek04",
+      "task": "在本地电脑并发运行多个轻量隔离 Linux MicroVM 桌面的 AI Agent 沙箱集群 MCP",
+      "tool": "agent-desktop-fleet",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "computer-use",
+        "mcp",
+        "microvm",
+        "model-context-protocol",
+        "sandbox"
+      ],
+      "when_to_use": "需要并发运行多个 Computer-Use / 桌面操作 Agent 且每个 Agent 拥有独立隔离图形桌面时使用。",
+      "avoid_fallback": "不要让多个桌面自动化 Agent 争抢宿主机唯一鼠标焦点或污染个人真实桌面环境。",
+      "invoke_hint": "curl -fsSL https://raw.githubusercontent.com/CodeGeek04/agent-desktop-fleet/main/install.sh | sh",
+      "source_url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openecraft",
+      "origin": "community",
+      "maintainer": "@nilres",
+      "task": "纯 Rust 编写的开源电气 CAE 编辑器（原理图绘制、BOM 报表与 3D 电气柜布局 + MCP）",
+      "tool": "OpenECraft",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "cad",
+        "cae",
+        "control-panel",
+        "ecad",
+        "egui",
+        "electrical-cad",
+        "electrical-engineering"
+      ],
+      "when_to_use": "需要绘制工业电气原理图、自动生成线号/BOM 报表并同步预览 3D 机柜布局时使用。",
+      "avoid_fallback": "不要用普通流程图软件画缺少电气连接关系与自动清单校验的工业原理图。",
+      "invoke_hint": "cargo run --release -p openecraft",
+      "source_url": "https://github.com/nilres/OpenECraft",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "game-release-guard",
+      "origin": "community",
+      "maintainer": "@huangzhuzhu75-bit",
+      "task": "面向 Unity / Godot / Unreal / Cocos / GameMaker 的游戏发布安全加固 MCP（去符号、防反编译、构筑校验）",
+      "tool": "game-release-guard",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-skills",
+        "anti-tamper",
+        "asset-protection",
+        "cocos-creator",
+        "game-security",
+        "gamemaker",
+        "godot",
+        "golang"
+      ],
+      "when_to_use": "在打包发布商业游戏客户端前，需要自动化清理调试符号、检测敏感配置泄漏并做构建加固时使用。",
+      "avoid_fallback": "不要把保留完整调试符号、明文测试密钥或未加固脚本的 Debug 风格构建包直接上架。",
+      "invoke_hint": "git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git",
+      "source_url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ai-3d-character-pipeline",
+      "origin": "community",
+      "maintainer": "@bakboem",
+      "task": "文本直出 60fps WebGPU 就绪绑定与动画 3D 角色管线（~1.1MB GLB，串联 Codex/Tripo/Blender/Mixamo）",
+      "tool": "ai-3d-character-pipeline",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-pipeline",
+        "blender",
+        "codex",
+        "game-dev",
+        "gltf",
+        "mixamo",
+        "tripo",
+        "tripo-mcp"
+      ],
+      "when_to_use": "需要端到端把文本设定转为带骨骼动作、体积控制在 ~1MB 级可直接跑在网页的 3D 角色资产时使用。",
+      "avoid_fallback": "不要把未经绑定压缩、高达上百 MB 的静态 AI 裸模直接丢进浏览器动画场景。",
+      "invoke_hint": "git clone https://github.com/bakboem/ai-3d-character-pipeline.git",
+      "source_url": "https://github.com/bakboem/ai-3d-character-pipeline",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "libra-tts",
+      "origin": "community",
+      "maintainer": "@ekambrar100",
+      "task": "仅 0.3B 参数、支持 16 种语言与 8 种音色的超实时多语种开源语音合成模型（Mac/PC 本地流畅运行）",
+      "tool": "Libra-TTS",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "tts-asr-voice-ai"
+      ],
+      "when_to_use": "需要在普通笔记本或单机环境以超实时速度合成中/英/日等 16 语种语音且显存预算紧张时使用。",
+      "avoid_fallback": "不要为了常规多语种轻量配音强行部署占用数十 GB 显存的超大参数语音模型。",
+      "invoke_hint": "pip install 'libra-tts[ja] @ git+https://github.com/ekambrar100/Libra-TTS'",
+      "source_url": "https://github.com/ekambrar100/Libra-TTS",
       "last_verified": "2026-12-17"
     }
   ]

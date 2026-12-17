@@ -3,10 +3,10 @@
   "name": "Browser Automation, Sandboxes & Dev Infra",
   "zh_name": "浏览器自动化、沙箱安全与工程效能",
   "scope": "Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling.",
-  "last_updated": "2026-12-17T05:31:50Z",
-  "tool_count": 41,
+  "last_updated": "2026-12-17T05:46:19Z",
+  "tool_count": 44,
   "official_count": 25,
-  "community_count": 16,
+  "community_count": 19,
   "tools": [
     {
       "id": "codex-agent-workflow",
@@ -1048,6 +1048,87 @@
       "avoid_fallback": "不要让 Agent 在无网络出口限制的浏览器里直接操作携带生产 Cookie 的个人账号。",
       "invoke_hint": "git clone https://github.com/BetterWright/betterwright  # policy-guarded Playwright for agents",
       "source_url": "https://github.com/BetterWright/betterwright",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openlive",
+      "origin": "community",
+      "maintainer": "@katipally",
+      "task": "开源端侧实时语音 + 视觉交互层，可接入任意模型或 Coding Agent 实现边看边聊协作",
+      "tool": "OpenLive",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "conversational-ai",
+        "cursor",
+        "hermes",
+        "local-first"
+      ],
+      "when_to_use": "需要给本地 Coding Agent 或自定义模型叠加端侧实时看屏 + 语音对话交互层时使用。",
+      "avoid_fallback": "不要靠反复手动截屏粘贴到聊天框来让模型理解动态界面变化。",
+      "invoke_hint": "git clone https://github.com/katipally/openlive.git",
+      "source_url": "https://github.com/katipally/openlive",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "agent-desktop-fleet",
+      "origin": "community",
+      "maintainer": "@CodeGeek04",
+      "task": "在本地电脑并发运行多个轻量隔离 Linux MicroVM 桌面的 AI Agent 沙箱集群 MCP",
+      "tool": "agent-desktop-fleet",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "computer-use",
+        "mcp",
+        "microvm",
+        "model-context-protocol",
+        "sandbox"
+      ],
+      "when_to_use": "需要并发运行多个 Computer-Use / 桌面操作 Agent 且每个 Agent 拥有独立隔离图形桌面时使用。",
+      "avoid_fallback": "不要让多个桌面自动化 Agent 争抢宿主机唯一鼠标焦点或污染个人真实桌面环境。",
+      "invoke_hint": "curl -fsSL https://raw.githubusercontent.com/CodeGeek04/agent-desktop-fleet/main/install.sh | sh",
+      "source_url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "game-release-guard",
+      "origin": "community",
+      "maintainer": "@huangzhuzhu75-bit",
+      "task": "面向 Unity / Godot / Unreal / Cocos / GameMaker 的游戏发布安全加固 MCP（去符号、防反编译、构筑校验）",
+      "tool": "game-release-guard",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-skills",
+        "anti-tamper",
+        "asset-protection",
+        "cocos-creator",
+        "game-security",
+        "gamemaker",
+        "godot",
+        "golang"
+      ],
+      "when_to_use": "在打包发布商业游戏客户端前，需要自动化清理调试符号、检测敏感配置泄漏并做构建加固时使用。",
+      "avoid_fallback": "不要把保留完整调试符号、明文测试密钥或未加固脚本的 Debug 风格构建包直接上架。",
+      "invoke_hint": "git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git",
+      "source_url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
       "last_verified": "2026-12-17"
     }
   ]

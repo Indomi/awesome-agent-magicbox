@@ -3,10 +3,10 @@
   "name": "Web, Motion & Audio/Video",
   "zh_name": "Web 交互、动效与音视频",
   "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
-  "last_updated": "2026-12-17T05:31:50Z",
-  "tool_count": 46,
+  "last_updated": "2026-12-17T05:46:19Z",
+  "tool_count": 55,
   "official_count": 29,
-  "community_count": 17,
+  "community_count": 26,
   "tools": [
     {
       "id": "react-ts",
@@ -1180,6 +1180,246 @@
       "avoid_fallback": "不要靠人工在网页里手拖鼠标录屏来制作晃动卡顿的 3DGS 场景展示视频。",
       "invoke_hint": "npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill",
       "source_url": "https://github.com/michaelrubloff/splat-walkthrough",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "anything2explainer",
+      "origin": "community",
+      "maintainer": "@Vincentwei1021",
+      "task": "主题进、配音科普视频出的 Coding Agent 技能，自动生成黑底动态图形讲解视频与 TTS 旁白",
+      "tool": "anything2explainer",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "claude-code-skill",
+        "codex",
+        "edge-tts",
+        "educational-video"
+      ],
+      "when_to_use": "需要把任意技术概念、论文或话题一键转为结构清晰、带旁白的黑底动态图形讲解短视频时使用。",
+      "avoid_fallback": "不要把纯文字摘要直接录屏或拼成毫无视觉层次的静态白板图片。",
+      "invoke_hint": "git clone https://github.com/Vincentwei1021/anything2explainer.git",
+      "source_url": "https://github.com/Vincentwei1021/anything2explainer",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "rigby2d",
+      "origin": "community",
+      "maintainer": "@jaisurya-dev-art",
+      "task": "开源 2D 骨骼动画编辑器（支持分层 PSD 自动绑骨、关键帧动画与游戏/影视导出 + MCP）",
+      "tool": "Rigby2D",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "2d-animation",
+        "ai",
+        "animation",
+        "animation-editor",
+        "cocos-creator",
+        "defold",
+        "film",
+        "game-development"
+      ],
+      "when_to_use": "需要将分层立绘 PSD 快速自动绑定 2D 骨骼并导出流畅角色动画用于游戏或短视频时使用。",
+      "avoid_fallback": "不要为了流畅 2D 角色动作逐帧重画几十张序列帧雪碧图。",
+      "invoke_hint": "git clone https://github.com/jaisurya-dev-art/rigby2d.git",
+      "source_url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "openlive",
+      "origin": "community",
+      "maintainer": "@katipally",
+      "task": "开源端侧实时语音 + 视觉交互层，可接入任意模型或 Coding Agent 实现边看边聊协作",
+      "tool": "OpenLive",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "conversational-ai",
+        "cursor",
+        "hermes",
+        "local-first"
+      ],
+      "when_to_use": "需要给本地 Coding Agent 或自定义模型叠加端侧实时看屏 + 语音对话交互层时使用。",
+      "avoid_fallback": "不要靠反复手动截屏粘贴到聊天框来让模型理解动态界面变化。",
+      "invoke_hint": "git clone https://github.com/katipally/openlive.git",
+      "source_url": "https://github.com/katipally/openlive",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "world-taste",
+      "origin": "community",
+      "maintainer": "@StarKnightt",
+      "task": "赋予 Coding Agent 3D 世界审美指导、真实参考规范与浏览器视觉验收闭环的 Three.js Skill",
+      "tool": "world-taste",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d",
+        "3d-game",
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "browser-game",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "when_to_use": "当 Agent 写出的 Three.js 场景光照平淡、比例失调或“塑料感”重，需要美术指导与浏览器视觉自检时使用。",
+      "avoid_fallback": "不要在没有任何光照/色彩参考与渲染截图验收的情况下交付粗糙的默认灰盒 3D 场景。",
+      "invoke_hint": "npx skills add StarKnightt/world-taste",
+      "source_url": "https://github.com/StarKnightt/world-taste",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "oil-slide",
+      "origin": "community",
+      "maintainer": "@oil-oil",
+      "task": "面向 Agent 的视觉优先演示文稿生成 Skill（先按整页视觉设计成图，再高保真重建可编辑幻灯片）",
+      "tool": "oil-slide",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-design",
+        "ai-presentation",
+        "ai-slides",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor"
+      ],
+      "when_to_use": "需要让 Agent 产出超越普通单调文字模板、具备强视觉构图与设计张力的演示文稿时使用。",
+      "avoid_fallback": "不要直接用千篇一律的纯标题+五条项目符号模板敷衍高规格视觉演示。",
+      "invoke_hint": "npx skills add oil-oil/oil-slide",
+      "source_url": "https://github.com/oil-oil/oil-slide",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "vhs-productions",
+      "origin": "community",
+      "maintainer": "@dmitrykurash",
+      "task": "69 款浏览器端复古模拟视频滤镜库（VHS 磁带、CRT 显像管、胶片颗粒、视频合成器 GLSL Shader）",
+      "tool": "vhs-productions",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "tags": [
+        "crt",
+        "glitch",
+        "glsl",
+        "motion-design",
+        "remotion",
+        "shaders",
+        "vhs",
+        "video-filters"
+      ],
+      "when_to_use": "需要为 Remotion 视频或 Web 视觉作品一键叠加真实感复古 VHS/CRT/胶片质感与转场滤镜时使用。",
+      "avoid_fallback": "不要用粗糙的 CSS blur/sepia 滤镜硬凑复古胶片与 CRT 扫描线视觉效果。",
+      "invoke_hint": "git clone https://github.com/dmitrykurash/vhs-productions.git",
+      "source_url": "https://github.com/dmitrykurash/vhs-productions",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ai-3d-character-pipeline",
+      "origin": "community",
+      "maintainer": "@bakboem",
+      "task": "文本直出 60fps WebGPU 就绪绑定与动画 3D 角色管线（~1.1MB GLB，串联 Codex/Tripo/Blender/Mixamo）",
+      "tool": "ai-3d-character-pipeline",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-pipeline",
+        "blender",
+        "codex",
+        "game-dev",
+        "gltf",
+        "mixamo",
+        "tripo",
+        "tripo-mcp"
+      ],
+      "when_to_use": "需要端到端把文本设定转为带骨骼动作、体积控制在 ~1MB 级可直接跑在网页的 3D 角色资产时使用。",
+      "avoid_fallback": "不要把未经绑定压缩、高达上百 MB 的静态 AI 裸模直接丢进浏览器动画场景。",
+      "invoke_hint": "git clone https://github.com/bakboem/ai-3d-character-pipeline.git",
+      "source_url": "https://github.com/bakboem/ai-3d-character-pipeline",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "typegpu-kit",
+      "origin": "community",
+      "maintainer": "@software-mansion",
+      "task": "基于 TypeGPU 的类型安全 WebGPU 3D 模块套件（光照场景、后处理、粒子、文本与 glTF 加载）",
+      "tool": "typegpu-kit",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "gpu",
+        "graphics",
+        "react-native",
+        "shaders",
+        "typegpu",
+        "typescript",
+        "webgpu",
+        "wgsl"
+      ],
+      "when_to_use": "需要在 TypeScript 中直接基于现代 WebGPU 编写类型安全自定义着色器、粒子系统与后处理管线时使用。",
+      "avoid_fallback": "不要在 TypeScript WebGPU 项目里手写无类型校验、易出错的裸 WGSL 字符串拼接。",
+      "invoke_hint": "npm install typegpu",
+      "source_url": "https://github.com/software-mansion/typegpu-kit",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "libra-tts",
+      "origin": "community",
+      "maintainer": "@ekambrar100",
+      "task": "仅 0.3B 参数、支持 16 种语言与 8 种音色的超实时多语种开源语音合成模型（Mac/PC 本地流畅运行）",
+      "tool": "Libra-TTS",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "tts-asr-voice-ai"
+      ],
+      "when_to_use": "需要在普通笔记本或单机环境以超实时速度合成中/英/日等 16 语种语音且显存预算紧张时使用。",
+      "avoid_fallback": "不要为了常规多语种轻量配音强行部署占用数十 GB 显存的超大参数语音模型。",
+      "invoke_hint": "pip install 'libra-tts[ja] @ git+https://github.com/ekambrar100/Libra-TTS'",
+      "source_url": "https://github.com/ekambrar100/Libra-TTS",
       "last_verified": "2026-12-17"
     }
   ]

@@ -11,7 +11,7 @@
 Works with **Claude Code** · **OpenAI Codex** · **Cursor** · **Gemini CLI** · **GitHub Copilot** · **Windsurf**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools Count](https://img.shields.io/badge/Curated_Tools-112_Verified-10b981?style=flat-square)](./registry/tools.json)
+[![Tools Count](https://img.shields.io/badge/Curated_Tools-130_Verified-10b981?style=flat-square)](./registry/tools.json)
 [![Live Studio](https://img.shields.io/badge/Visual_Studio-Preview_Light_%26_Dark-6366f1?style=flat-square&logo=github)](https://indomi.github.io/awesome-agent-magicbox/)
 [![Daily Scan](https://img.shields.io/github/actions/workflow/status/Indomi/awesome-agent-magicbox/daily-update.yml?branch=main&style=flat-square&label=Daily%20Discovery)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/daily-update.yml)
 [![Routing Eval CI](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml/badge.svg)](https://github.com/Indomi/awesome-agent-magicbox/actions/workflows/routing-eval.yml)
@@ -108,7 +108,7 @@ Then prompt your agent naturally:
 
 <!-- MAGICBOX_CATALOG_START -->
 
-### 🎬 Web, Motion & Audio/Video (`web-av` · 46 — 🏛️ Official 29 / 🌱 Community 17)
+### 🎬 Web, Motion & Audio/Video (`web-av` · 55 — 🏛️ Official 29 / 🌱 Community 26)
 
 _Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding._
 
@@ -439,8 +439,71 @@ _Interactive web UI, motion graphics, geospatial WebGL visualization, programmat
   - 🚫 **Avoid fallback**: Do not manually drag a mouse and screen-record shaky 3DGS walkthroughs.
   - 💻 **Quickstart**: `npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill`
   </details>
+- 🎬 **[anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** `🌱 Community · @Vincentwei1021` · `★ 4.1k` · `workflow` · `🔀 +agent-ops` — Topic-in, narrated explainer-video-out skill generating black-canvas motion graphics with TTS voiceover
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 🧊 3D Graphics, Spatial & Game Engines (`3d-game` · 28 — 🏛️ Official 14 / 🌱 Community 14)
+  - ✅ **When to use**: Use to turn any technical topic or paper into a clean black-canvas motion-graphics explainer video with narration.
+  - 🚫 **Avoid fallback**: Do not turn technical explainers into flat text slides when coded motion graphics explain concepts faster.
+  - 💻 **Quickstart**: `git clone https://github.com/Vincentwei1021/anything2explainer.git`
+  </details>
+- 🦴 **[Rigby2D](https://github.com/jaisurya-dev-art/rigby2d)** `🌱 Community · @jaisurya-dev-art` · `★ 593` · `mcp` · `🔀 +3d-game, agent-ops` — Open-source 2D skeletal animation editor with layered PSD auto-rigging and game/film export
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to auto-rig layered PSD artwork into 2D skeletal animations for games and motion videos.
+  - 🚫 **Avoid fallback**: Do not redraw dozens of frame-by-frame sprite sheets when 2D skeletal rigging handles smooth motion.
+  - 💻 **Quickstart**: `git clone https://github.com/jaisurya-dev-art/rigby2d.git`
+  </details>
+- 👁️ **[OpenLive](https://github.com/katipally/openlive)** `🌱 Community · @katipally` · `★ 447` · `cli` · `🔀 +agent-ops, dev-infra` — Open-source on-device voice + vision layer attachable to any LLM or coding agent
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to add a local on-device voice and vision interaction layer on top of any coding agent or model.
+  - 🚫 **Avoid fallback**: Do not manually screenshot and paste UI frames repeatedly when a live voice+vision layer fits.
+  - 💻 **Quickstart**: `git clone https://github.com/katipally/openlive.git`
+  </details>
+- 🎨 **[world-taste](https://github.com/StarKnightt/world-taste)** `🌱 Community · @StarKnightt` · `★ 411` · `workflow` · `🔀 +3d-game, agent-ops` — Coding agent skill providing 3D art direction, real visual references, and automated browser checks for Three.js
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agent-built Three.js scenes look flat or plastic and need art direction plus browser visual verification.
+  - 🚫 **Avoid fallback**: Do not ship flat default-lit graybox Three.js scenes without art direction and rendered browser inspection.
+  - 💻 **Quickstart**: `npx skills add StarKnightt/world-taste`
+  </details>
+- 📽️ **[oil-slide](https://github.com/oil-oil/oil-slide)** `🌱 Community · @oil-oil` · `★ 342` · `workflow` · `🔀 +agent-ops` — Image-first presentation generator skill for agents: designs each slide visually first, then rebuilds editable decks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agents need visually striking slide decks instead of repetitive bullet-point templates.
+  - 🚫 **Avoid fallback**: Do not churn out monotonous text-only bullet slides for high-impact visual presentations.
+  - 💻 **Quickstart**: `npx skills add oil-oil/oil-slide`
+  </details>
+- 📼 **[vhs-productions](https://github.com/dmitrykurash/vhs-productions)** `🌱 Community · @dmitrykurash` · `★ 169` · `library` · `🔀 +3d-game` — 69 browser-ready analogue video filters (VHS tape, CRT tubes, film grain, video-synth GLSL shaders) for Remotion/Web
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to apply authentic VHS, CRT, film-grain, and analogue synth GLSL shaders to browser visuals or Remotion videos.
+  - 🚫 **Avoid fallback**: Do not fake authentic VHS/CRT scanline and phosphor aesthetics with basic CSS blur/sepia filters.
+  - 💻 **Quickstart**: `git clone https://github.com/dmitrykurash/vhs-productions.git`
+  </details>
+- 🧍 **[ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline)** `🌱 Community · @bakboem` · `★ 160` · `mcp` · `🔀 +3d-game, agent-ops` — Text-to-60fps WebGPU-ready rigged & animated 3D character pipeline (~1.1 MB GLB via Codex, Tripo MCP, Blender, Mixamo)
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to generate rigged, animated, WebGPU-ready (~1.1 MB GLB) 3D characters end-to-end from text prompts.
+  - 🚫 **Avoid fallback**: Do not drop unrigged, 100MB static AI mesh exports straight into interactive browser character scenes.
+  - 💻 **Quickstart**: `git clone https://github.com/bakboem/ai-3d-character-pipeline.git`
+  </details>
+- 💎 **[typegpu-kit](https://github.com/software-mansion/typegpu-kit)** `🌱 Community · @software-mansion` · `★ 127` · `library` · `🔀 +3d-game` — Type-safe WebGPU 3D modules on TypeGPU for lit scenes, post-processing, particles, text, and glTF models
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for type-safe TypeScript WebGPU rendering pipelines with custom shaders, particles, and post-processing.
+  - 🚫 **Avoid fallback**: Do not hand-concatenate untyped WGSL shader strings when type-safe TypeGPU modules catch errors at compile time.
+  - 💻 **Quickstart**: `npm install typegpu`
+  </details>
+- 🗣️ **[Libra-TTS](https://github.com/ekambrar100/Libra-TTS)** `🌱 Community · @ekambrar100` · `★ 100` · `model` · `🔀 +agent-ops` — Compact 0.3B-parameter multilingual TTS supporting 16 languages and 8 voices faster than real time on Mac/PC
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for fast, lightweight 16-language local TTS on a Mac or PC when VRAM is limited.
+  - 🚫 **Avoid fallback**: Do not deploy massive multi-GPU speech models when a 0.3B faster-than-realtime multilingual TTS fits.
+  - 💻 **Quickstart**: `pip install 'libra-tts[ja] @ git+https://github.com/ekambrar100/Libra-TTS'`
+  </details>
+
+### 🧊 3D Graphics, Spatial & Game Engines (`3d-game` · 37 — 🏛️ Official 14 / 🌱 Community 23)
 
 _Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, headless Blender pipelines, and automated game engine builds (Unity, Godot, Bevy)._
 
@@ -645,8 +708,71 @@ _Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, he
   - 🚫 **Avoid fallback**: Do not manually drag a mouse and screen-record shaky 3DGS walkthroughs.
   - 💻 **Quickstart**: `npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill`
   </details>
+- 🦴 **[Rigby2D](https://github.com/jaisurya-dev-art/rigby2d)** `🌱 Community · @jaisurya-dev-art` · `★ 593` · `mcp` · `🔀 +web-av, agent-ops` — Open-source 2D skeletal animation editor with layered PSD auto-rigging and game/film export
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### ⚙️ Agent Workflows, MCP & Backend Ops (`agent-ops` · 74 — 🏛️ Official 31 / 🌱 Community 43)
+  - ✅ **When to use**: Use to auto-rig layered PSD artwork into 2D skeletal animations for games and motion videos.
+  - 🚫 **Avoid fallback**: Do not redraw dozens of frame-by-frame sprite sheets when 2D skeletal rigging handles smooth motion.
+  - 💻 **Quickstart**: `git clone https://github.com/jaisurya-dev-art/rigby2d.git`
+  </details>
+- 🎨 **[world-taste](https://github.com/StarKnightt/world-taste)** `🌱 Community · @StarKnightt` · `★ 411` · `workflow` · `🔀 +web-av, agent-ops` — Coding agent skill providing 3D art direction, real visual references, and automated browser checks for Three.js
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agent-built Three.js scenes look flat or plastic and need art direction plus browser visual verification.
+  - 🚫 **Avoid fallback**: Do not ship flat default-lit graybox Three.js scenes without art direction and rendered browser inspection.
+  - 💻 **Quickstart**: `npx skills add StarKnightt/world-taste`
+  </details>
+- 🏠 **[3D New Era AI](https://github.com/3dneweraai/3d-new-era-ai)** `🌱 Community · @3dneweraai` · `★ 408` · `mcp` · `🔀 +agent-ops` — Open-source Rust home design and 3D floor-plan editor driven by AI conversation
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for AI-assisted architectural floor-plan drafting and interactive 3D interior visualization.
+  - 🚫 **Avoid fallback**: Do not manually assemble walls and doors vertex-by-vertex in generic polygon editors for floor plans.
+  - 💻 **Quickstart**: `git clone https://github.com/3dneweraai/3d-new-era-ai.git`
+  </details>
+- ✏️ **[SketchCraft](https://github.com/jasonsutter87/sketchcraft)** `🌱 Community · @jasonsutter87` · `★ 306` · `mcp` · `🔀 +agent-ops` — Open-source SketchUp alternative with intuitive outline drawing, Push/Pull 3D extrusion, and scripting
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for fast architectural massing, woodworking, or scripted Push/Pull 3D extrusion workflows.
+  - 🚫 **Avoid fallback**: Do not reach for complex NURBS surfacing suites for quick architectural massing and Push/Pull extrusions.
+  - 💻 **Quickstart**: `git clone https://github.com/jasonsutter87/sketchcraft.git`
+  </details>
+- ⚡ **[OpenECraft](https://github.com/nilres/OpenECraft)** `🌱 Community · @nilres` · `★ 213` · `mcp` · `🔀 +agent-ops` — Open-source Rust electrical CAE editor for schematics, engineering reports, and 3D control-panel layout
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for industrial electrical schematics, automated BOM/wiring reports, and 3D panel layouts.
+  - 🚫 **Avoid fallback**: Do not draw industrial electrical schematics in generic diagram tools lacking netlist and BOM validation.
+  - 💻 **Quickstart**: `cargo run --release -p openecraft`
+  </details>
+- 🛡️ **[game-release-guard](https://github.com/huangzhuzhu75-bit/game-release-guard)** `🌱 Community · @huangzhuzhu75-bit` · `★ 182` · `mcp` · `🔀 +dev-infra, agent-ops` — Release hardening MCP for Unity, Godot, Unreal, Cocos & GameMaker: strip symbols, obfuscate, and audit builds
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use before shipping Unity, Godot, or Unreal builds to strip debug symbols, obfuscate, and audit release artifacts.
+  - 🚫 **Avoid fallback**: Do not ship game builds containing unstripped debug symbols, plaintext dev keys, or unaudited binaries.
+  - 💻 **Quickstart**: `git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git`
+  </details>
+- 📼 **[vhs-productions](https://github.com/dmitrykurash/vhs-productions)** `🌱 Community · @dmitrykurash` · `★ 169` · `library` · `🔀 +web-av` — 69 browser-ready analogue video filters (VHS tape, CRT tubes, film grain, video-synth GLSL shaders) for Remotion/Web
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to apply authentic VHS, CRT, film-grain, and analogue synth GLSL shaders to browser visuals or Remotion videos.
+  - 🚫 **Avoid fallback**: Do not fake authentic VHS/CRT scanline and phosphor aesthetics with basic CSS blur/sepia filters.
+  - 💻 **Quickstart**: `git clone https://github.com/dmitrykurash/vhs-productions.git`
+  </details>
+- 🧍 **[ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline)** `🌱 Community · @bakboem` · `★ 160` · `mcp` · `🔀 +web-av, agent-ops` — Text-to-60fps WebGPU-ready rigged & animated 3D character pipeline (~1.1 MB GLB via Codex, Tripo MCP, Blender, Mixamo)
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to generate rigged, animated, WebGPU-ready (~1.1 MB GLB) 3D characters end-to-end from text prompts.
+  - 🚫 **Avoid fallback**: Do not drop unrigged, 100MB static AI mesh exports straight into interactive browser character scenes.
+  - 💻 **Quickstart**: `git clone https://github.com/bakboem/ai-3d-character-pipeline.git`
+  </details>
+- 💎 **[typegpu-kit](https://github.com/software-mansion/typegpu-kit)** `🌱 Community · @software-mansion` · `★ 127` · `library` · `🔀 +web-av` — Type-safe WebGPU 3D modules on TypeGPU for lit scenes, post-processing, particles, text, and glTF models
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for type-safe TypeScript WebGPU rendering pipelines with custom shaders, particles, and post-processing.
+  - 🚫 **Avoid fallback**: Do not hand-concatenate untyped WGSL shader strings when type-safe TypeGPU modules catch errors at compile time.
+  - 💻 **Quickstart**: `npm install typegpu`
+  </details>
+
+### ⚙️ Agent Workflows, MCP & Backend Ops (`agent-ops` · 90 — 🏛️ Official 31 / 🌱 Community 59)
 
 _Autonomous coding and multi-agent harnesses, context observability, MCP servers/SDKs, skill ecosystems, high-performance APIs, and distributed task queues._
 
@@ -1173,8 +1299,120 @@ _Autonomous coding and multi-agent harnesses, context observability, MCP servers
   - 🚫 **Avoid fallback**: Do not manually drag a mouse and screen-record shaky 3DGS walkthroughs.
   - 💻 **Quickstart**: `npx skills add michaelrubloff/splat-walkthrough  # controllable 3DGS walkthrough video skill`
   </details>
+- 📱 **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** `🌱 Community · @ccch1mneyyy` · `★ 59.8k` · `workflow` — Mobile companion & remote controller for DeepSeek Harness to run agents on-device or steer your PC remotely
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 📊 Data, Search, Scientific Compute & Docs (`data-docs` · 27 — 🏛️ Official 19 / 🌱 Community 8)
+  - ✅ **When to use**: Use to monitor, approve, or remotely control local DeepSeek Harness sessions from your phone.
+  - 🚫 **Avoid fallback**: Do not wrestle with raw SSH terminals on a tiny phone screen to steer long-running desktop agents.
+  - 💻 **Quickstart**: `git clone https://github.com/ccch1mneyyy/dsh-Go.git && cd dsh-Go`
+  </details>
+- 🖥️ **[DSH Desktop](https://github.com/anywhere-labs/dsh-desktop)** `🌱 Community · @anywhere-labs` · `★ 37.8k` · `workflow` — Modern plugin-first desktop workspace built for the DeepSeek Harness (DSH) ecosystem
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when you want a native desktop workspace for managing DeepSeek Harness plugins and multi-agent sessions.
+  - 🚫 **Avoid fallback**: Do not juggle scattered terminal tabs to oversee plugin-heavy multi-agent workflows.
+  - 💻 **Quickstart**: `git clone https://github.com/anywhere-labs/dsh-desktop.git && git submodule update --init --recursive`
+  </details>
+- 🎬 **[anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** `🌱 Community · @Vincentwei1021` · `★ 4.1k` · `workflow` · `🔀 +web-av` — Topic-in, narrated explainer-video-out skill generating black-canvas motion graphics with TTS voiceover
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to turn any technical topic or paper into a clean black-canvas motion-graphics explainer video with narration.
+  - 🚫 **Avoid fallback**: Do not turn technical explainers into flat text slides when coded motion graphics explain concepts faster.
+  - 💻 **Quickstart**: `git clone https://github.com/Vincentwei1021/anything2explainer.git`
+  </details>
+- 📈 **[CNEquity](https://github.com/rootSunc/CNEquity)** `🌱 Community · @rootSunc` · `★ 1.2k` · `mcp` · `🔀 +data-docs` — Open-source local China A-share financial data lake (86 daily datasets for Python, SQL, and AI agent analysis)
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for reproducible China A-share quantitative research, backtesting, and financial data queries via SQL/Python/AI.
+  - 🚫 **Avoid fallback**: Do not scrape rate-limited, unadjusted web quote endpoints ad-hoc for quantitative backtesting.
+  - 💻 **Quickstart**: `pip install cnequity`
+  </details>
+- 📊 **[google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent)** `🌱 Community · @meka-im` · `★ 682` · `mcp` · `🔀 +data-docs` — MIT-licensed pytrends alternative for AI agents (CLI & MCP) with calibrated daily search volume anchors
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agents need calibrated search-trend signals via CLI or MCP without flaky pytrends 429 failures.
+  - 🚫 **Avoid fallback**: Do not rely on brittle legacy pytrends scrapers or guess market search interest.
+  - 💻 **Quickstart**: `npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty`
+  </details>
+- 🦴 **[Rigby2D](https://github.com/jaisurya-dev-art/rigby2d)** `🌱 Community · @jaisurya-dev-art` · `★ 593` · `mcp` · `🔀 +3d-game, web-av` — Open-source 2D skeletal animation editor with layered PSD auto-rigging and game/film export
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to auto-rig layered PSD artwork into 2D skeletal animations for games and motion videos.
+  - 🚫 **Avoid fallback**: Do not redraw dozens of frame-by-frame sprite sheets when 2D skeletal rigging handles smooth motion.
+  - 💻 **Quickstart**: `git clone https://github.com/jaisurya-dev-art/rigby2d.git`
+  </details>
+- 👁️ **[OpenLive](https://github.com/katipally/openlive)** `🌱 Community · @katipally` · `★ 447` · `cli` · `🔀 +web-av, dev-infra` — Open-source on-device voice + vision layer attachable to any LLM or coding agent
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to add a local on-device voice and vision interaction layer on top of any coding agent or model.
+  - 🚫 **Avoid fallback**: Do not manually screenshot and paste UI frames repeatedly when a live voice+vision layer fits.
+  - 💻 **Quickstart**: `git clone https://github.com/katipally/openlive.git`
+  </details>
+- 🎨 **[world-taste](https://github.com/StarKnightt/world-taste)** `🌱 Community · @StarKnightt` · `★ 411` · `workflow` · `🔀 +3d-game, web-av` — Coding agent skill providing 3D art direction, real visual references, and automated browser checks for Three.js
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agent-built Three.js scenes look flat or plastic and need art direction plus browser visual verification.
+  - 🚫 **Avoid fallback**: Do not ship flat default-lit graybox Three.js scenes without art direction and rendered browser inspection.
+  - 💻 **Quickstart**: `npx skills add StarKnightt/world-taste`
+  </details>
+- 🏠 **[3D New Era AI](https://github.com/3dneweraai/3d-new-era-ai)** `🌱 Community · @3dneweraai` · `★ 408` · `mcp` · `🔀 +3d-game` — Open-source Rust home design and 3D floor-plan editor driven by AI conversation
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for AI-assisted architectural floor-plan drafting and interactive 3D interior visualization.
+  - 🚫 **Avoid fallback**: Do not manually assemble walls and doors vertex-by-vertex in generic polygon editors for floor plans.
+  - 💻 **Quickstart**: `git clone https://github.com/3dneweraai/3d-new-era-ai.git`
+  </details>
+- 📽️ **[oil-slide](https://github.com/oil-oil/oil-slide)** `🌱 Community · @oil-oil` · `★ 342` · `workflow` · `🔀 +web-av` — Image-first presentation generator skill for agents: designs each slide visually first, then rebuilds editable decks
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agents need visually striking slide decks instead of repetitive bullet-point templates.
+  - 🚫 **Avoid fallback**: Do not churn out monotonous text-only bullet slides for high-impact visual presentations.
+  - 💻 **Quickstart**: `npx skills add oil-oil/oil-slide`
+  </details>
+- ✏️ **[SketchCraft](https://github.com/jasonsutter87/sketchcraft)** `🌱 Community · @jasonsutter87` · `★ 306` · `mcp` · `🔀 +3d-game` — Open-source SketchUp alternative with intuitive outline drawing, Push/Pull 3D extrusion, and scripting
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for fast architectural massing, woodworking, or scripted Push/Pull 3D extrusion workflows.
+  - 🚫 **Avoid fallback**: Do not reach for complex NURBS surfacing suites for quick architectural massing and Push/Pull extrusions.
+  - 💻 **Quickstart**: `git clone https://github.com/jasonsutter87/sketchcraft.git`
+  </details>
+- 🖥️ **[agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)** `🌱 Community · @CodeGeek04` · `★ 277` · `mcp` · `🔀 +dev-infra` — Run multiple lightweight sandboxed Linux microVM desktops locally for GUI/computer-use AI agents via MCP
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when running concurrent computer-use GUI agents that each need an isolated lightweight Linux microVM desktop.
+  - 🚫 **Avoid fallback**: Do not let GUI automation agents fight over your host mouse cursor or pollute your personal desktop.
+  - 💻 **Quickstart**: `curl -fsSL https://raw.githubusercontent.com/CodeGeek04/agent-desktop-fleet/main/install.sh | sh`
+  </details>
+- ⚡ **[OpenECraft](https://github.com/nilres/OpenECraft)** `🌱 Community · @nilres` · `★ 213` · `mcp` · `🔀 +3d-game` — Open-source Rust electrical CAE editor for schematics, engineering reports, and 3D control-panel layout
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for industrial electrical schematics, automated BOM/wiring reports, and 3D panel layouts.
+  - 🚫 **Avoid fallback**: Do not draw industrial electrical schematics in generic diagram tools lacking netlist and BOM validation.
+  - 💻 **Quickstart**: `cargo run --release -p openecraft`
+  </details>
+- 🛡️ **[game-release-guard](https://github.com/huangzhuzhu75-bit/game-release-guard)** `🌱 Community · @huangzhuzhu75-bit` · `★ 182` · `mcp` · `🔀 +3d-game, dev-infra` — Release hardening MCP for Unity, Godot, Unreal, Cocos & GameMaker: strip symbols, obfuscate, and audit builds
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use before shipping Unity, Godot, or Unreal builds to strip debug symbols, obfuscate, and audit release artifacts.
+  - 🚫 **Avoid fallback**: Do not ship game builds containing unstripped debug symbols, plaintext dev keys, or unaudited binaries.
+  - 💻 **Quickstart**: `git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git`
+  </details>
+- 🧍 **[ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline)** `🌱 Community · @bakboem` · `★ 160` · `mcp` · `🔀 +3d-game, web-av` — Text-to-60fps WebGPU-ready rigged & animated 3D character pipeline (~1.1 MB GLB via Codex, Tripo MCP, Blender, Mixamo)
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to generate rigged, animated, WebGPU-ready (~1.1 MB GLB) 3D characters end-to-end from text prompts.
+  - 🚫 **Avoid fallback**: Do not drop unrigged, 100MB static AI mesh exports straight into interactive browser character scenes.
+  - 💻 **Quickstart**: `git clone https://github.com/bakboem/ai-3d-character-pipeline.git`
+  </details>
+- 🗣️ **[Libra-TTS](https://github.com/ekambrar100/Libra-TTS)** `🌱 Community · @ekambrar100` · `★ 100` · `model` · `🔀 +web-av` — Compact 0.3B-parameter multilingual TTS supporting 16 languages and 8 voices faster than real time on Mac/PC
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use for fast, lightweight 16-language local TTS on a Mac or PC when VRAM is limited.
+  - 🚫 **Avoid fallback**: Do not deploy massive multi-GPU speech models when a 0.3B faster-than-realtime multilingual TTS fits.
+  - 💻 **Quickstart**: `pip install 'libra-tts[ja] @ git+https://github.com/ekambrar100/Libra-TTS'`
+  </details>
+
+### 📊 Data, Search, Scientific Compute & Docs (`data-docs` · 29 — 🏛️ Official 19 / 🌱 Community 10)
 
 _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs, hybrid BM25+vector search, scientific numerical solvers, and programmable typesetting._
 
@@ -1372,8 +1610,22 @@ _High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs
   - 🚫 **Avoid fallback**: Do not paste 200-page PDF dumps directly into chat context where key tables get truncated.
   - 💻 **Quickstart**: `git clone https://github.com/StanislavV01/pdfctx  # document retrieval MCP`
   </details>
+- 📈 **[CNEquity](https://github.com/rootSunc/CNEquity)** `🌱 Community · @rootSunc` · `★ 1.2k` · `mcp` · `🔀 +agent-ops` — Open-source local China A-share financial data lake (86 daily datasets for Python, SQL, and AI agent analysis)
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
 
-### 🛠️ Browser Automation, Sandboxes & Dev Infra (`dev-infra` · 41 — 🏛️ Official 25 / 🌱 Community 16)
+  - ✅ **When to use**: Use for reproducible China A-share quantitative research, backtesting, and financial data queries via SQL/Python/AI.
+  - 🚫 **Avoid fallback**: Do not scrape rate-limited, unadjusted web quote endpoints ad-hoc for quantitative backtesting.
+  - 💻 **Quickstart**: `pip install cnequity`
+  </details>
+- 📊 **[google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent)** `🌱 Community · @meka-im` · `★ 682` · `mcp` · `🔀 +agent-ops` — MIT-licensed pytrends alternative for AI agents (CLI & MCP) with calibrated daily search volume anchors
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when agents need calibrated search-trend signals via CLI or MCP without flaky pytrends 429 failures.
+  - 🚫 **Avoid fallback**: Do not rely on brittle legacy pytrends scrapers or guess market search interest.
+  - 💻 **Quickstart**: `npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty`
+  </details>
+
+### 🛠️ Browser Automation, Sandboxes & Dev Infra (`dev-infra` · 44 — 🏛️ Official 25 / 🌱 Community 19)
 
 _Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling._
 
@@ -1668,6 +1920,27 @@ _Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Ru
   - ✅ **When to use**: Use when agents need persistent Playwright browser sessions guarded by strict network egress policies.
   - 🚫 **Avoid fallback**: Do not let agents drive authenticated browser profiles without network egress guardrails.
   - 💻 **Quickstart**: `git clone https://github.com/BetterWright/betterwright  # policy-guarded Playwright for agents`
+  </details>
+- 👁️ **[OpenLive](https://github.com/katipally/openlive)** `🌱 Community · @katipally` · `★ 447` · `cli` · `🔀 +web-av, agent-ops` — Open-source on-device voice + vision layer attachable to any LLM or coding agent
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use to add a local on-device voice and vision interaction layer on top of any coding agent or model.
+  - 🚫 **Avoid fallback**: Do not manually screenshot and paste UI frames repeatedly when a live voice+vision layer fits.
+  - 💻 **Quickstart**: `git clone https://github.com/katipally/openlive.git`
+  </details>
+- 🖥️ **[agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)** `🌱 Community · @CodeGeek04` · `★ 277` · `mcp` · `🔀 +agent-ops` — Run multiple lightweight sandboxed Linux microVM desktops locally for GUI/computer-use AI agents via MCP
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use when running concurrent computer-use GUI agents that each need an isolated lightweight Linux microVM desktop.
+  - 🚫 **Avoid fallback**: Do not let GUI automation agents fight over your host mouse cursor or pollute your personal desktop.
+  - 💻 **Quickstart**: `curl -fsSL https://raw.githubusercontent.com/CodeGeek04/agent-desktop-fleet/main/install.sh | sh`
+  </details>
+- 🛡️ **[game-release-guard](https://github.com/huangzhuzhu75-bit/game-release-guard)** `🌱 Community · @huangzhuzhu75-bit` · `★ 182` · `mcp` · `🔀 +3d-game, agent-ops` — Release hardening MCP for Unity, Godot, Unreal, Cocos & GameMaker: strip symbols, obfuscate, and audit builds
+  <details><summary><sub>Routing Guardrails & Quickstart</sub></summary>
+
+  - ✅ **When to use**: Use before shipping Unity, Godot, or Unreal builds to strip debug symbols, obfuscate, and audit release artifacts.
+  - 🚫 **Avoid fallback**: Do not ship game builds containing unstripped debug symbols, plaintext dev keys, or unaudited binaries.
+  - 💻 **Quickstart**: `git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git`
   </details>
 
 <!-- MAGICBOX_CATALOG_END -->
