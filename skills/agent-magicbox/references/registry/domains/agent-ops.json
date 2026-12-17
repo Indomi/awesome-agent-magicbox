@@ -3,11 +3,15 @@
   "name": "Agent Workflows, Backend & Compute Ops",
   "zh_name": "Agent 编排、后端服务与计算底座",
   "scope": "Autonomous coding and multi-agent workflows, high-performance APIs, distributed task queues, scientific numerical computing, and media/data CLI automation.",
-  "last_updated": "2026-12-17T04:44:17Z",
+  "last_updated": "2026-12-17T05:05:59Z",
   "tool_count": 15,
+  "official_count": 8,
+  "community_count": 7,
   "tools": [
     {
       "id": "qwen3-tts",
+      "origin": "official",
+      "maintainer": "Alibaba Qwen (QwenLM)",
       "task": "高质量多语种、可控情绪与音色的神经网络语音合成（TTS）",
       "tool": "Qwen3-TTS",
       "type": "model",
@@ -30,6 +34,8 @@
     },
     {
       "id": "whisperx",
+      "origin": "community",
+      "maintainer": "@m-bain",
       "task": "高精度语音转写（ASR）、词级时间戳对齐与说话人分离（Diarization）",
       "tool": "WhisperX",
       "type": "model",
@@ -52,6 +58,8 @@
     },
     {
       "id": "ffmpeg",
+      "origin": "official",
+      "maintainer": "FFmpeg Project",
       "task": "音视频转码、无损剪辑拼接、滤镜处理、抽帧与多轨混音自动化",
       "tool": "FFmpeg",
       "type": "cli",
@@ -74,6 +82,8 @@
     },
     {
       "id": "unity-cli",
+      "origin": "official",
+      "maintainer": "Unity Technologies",
       "task": "无头模式（Batchmode）自动化执行 Unity 场景构建、资源管线与多平台打包",
       "tool": "Unity CLI",
       "type": "cli",
@@ -96,6 +106,8 @@
     },
     {
       "id": "python-numpy-scipy",
+      "origin": "official",
+      "maintainer": "NumPy & SciPy Core",
       "task": "向量化数值计算、线性代数、信号处理、统计建模与最优化求解",
       "tool": "Python + NumPy + SciPy",
       "type": "library",
@@ -118,6 +130,8 @@
     },
     {
       "id": "fastapi",
+      "origin": "official",
+      "maintainer": "FastAPI (tiangolo)",
       "task": "快速构建高性能异步 Python Web API、模型推理网关与自动 OpenAPI 文档服务",
       "tool": "FastAPI",
       "type": "library",
@@ -141,6 +155,8 @@
     },
     {
       "id": "redis-celery",
+      "origin": "official",
+      "maintainer": "Redis & Celery Project",
       "task": "分布式异步任务队列、耗时渲染/AI 推理作业调度、重试与状态缓存",
       "tool": "Redis + Celery",
       "type": "infra",
@@ -163,6 +179,8 @@
     },
     {
       "id": "codex-agent-workflow",
+      "origin": "official",
+      "maintainer": "OpenAI",
       "task": "多步骤代码工程生成、仓库级重构、自动化测试验证与可编排 Agent 工作流",
       "tool": "Codex + Agent Workflow",
       "type": "workflow",
@@ -185,6 +203,8 @@
     },
     {
       "id": "sculta",
+      "origin": "community",
+      "maintainer": "@wrong-nebula",
       "task": "专为 AI Agent 设计的 ~1.7MB 纯 Rust 无头 3D 多面体/CAD 建模引擎（支持 CLI、WASM 与 900-token 极简 MCP Server）",
       "tool": "Sculta",
       "type": "mcp",
@@ -211,6 +231,8 @@
     },
     {
       "id": "dsh-context",
+      "origin": "community",
+      "maintainer": "@bowenliang123",
       "task": "Agent 上下文生命周期洞察与多 Agent 协作拓扑观测（上下文组成拆解、缓存命中率、Token 成本归因与子 Agent 舰队面板）",
       "tool": "dsh-context",
       "type": "workflow",
@@ -233,6 +255,8 @@
     },
     {
       "id": "deepseek-harness",
+      "origin": "official",
+      "maintainer": "DeepSeek AI (deepseek-ai)",
       "task": "基于“万物皆插件”架构的开源多 Agent 运行底座与时空可组合编排框架",
       "tool": "DeepSeek Harness (dsh)",
       "type": "workflow",
@@ -253,6 +277,8 @@
     },
     {
       "id": "video-shotcraft",
+      "origin": "community",
+      "maintainer": "@Vincentwei1021",
       "task": "面向 Coding Agent 的电影级 Remotion 产品宣传片技能包（内置 124 张镜头配方卡与节拍同步模板）",
       "tool": "video-shotcraft",
       "type": "workflow",
@@ -278,6 +304,8 @@
     },
     {
       "id": "ffmpeg-skill",
+      "origin": "community",
+      "maintainer": "@kajisho5",
       "task": "将 41 个本地 FFmpeg 剪辑、字幕、混音与质检操作封装为带自检契约的 Agent Skill 与 MCP Server",
       "tool": "ffmpeg-skill",
       "type": "mcp",
@@ -303,6 +331,8 @@
     },
     {
       "id": "xerj",
+      "origin": "community",
+      "maintainer": "@xerj-org",
       "task": "单文件纯 Rust 混合检索引擎与 MCP Server（对代码、文档、JSONL/CSV 与 PDF 提供 BM25 + 向量检索）",
       "tool": "XERJ",
       "type": "mcp",
@@ -327,6 +357,8 @@
     },
     {
       "id": "speech-cpp",
+      "origin": "community",
+      "maintainer": "@nyosegawa",
       "task": "基于 C++/ggml 的零 Python 依赖本地语音运行时，单二进制集成 Qwen3-TTS、Qwen3-ASR 与 VAD",
       "tool": "speech.cpp",
       "type": "cli",

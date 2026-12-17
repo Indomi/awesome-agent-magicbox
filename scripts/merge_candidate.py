@@ -45,7 +45,8 @@ def list_candidates() -> int:
     for idx, c in enumerate(items, 1):
         stars = c.get("metrics", {}).get("stars", "-")
         doms = ",".join(c.get("domains", []))
-        print(f"{idx:2d}. [{c['id']}] {c['tool']} ({c['type']}) | domains: {doms} | stars: {stars}")
+        orig = c.get("origin", "community")
+        print(f"{idx:2d}. [{c['id']}] {c['tool']} ({orig} · {c['type']}) | domains: {doms} | stars: {stars}")
         print(f"    task: {c['task']}")
         print(f"    url : {c.get('source_url', '')}")
     return 0
@@ -81,6 +82,8 @@ def approve_candidate(args: argparse.Namespace) -> int:
 
     new_entry = {
         "id": match["id"],
+        "origin": args.origin or match.get("origin", "community"),
+        "maintainer": args.maintainer or match.get("maintainer", "Community"),
         "icon": args.icon or "🧰",
         "task": task_zh,
         "task_en": args.task_en or task_zh,
@@ -160,6 +163,8 @@ def main() -> int:
     group.add_argument("--sync", action="store_true", help="Rebuild domain tables, index.json, and docs/")
 
     parser.add_argument("--domains", help="Comma-separated domain IDs (e.g. web-av,3d-game)")
+    parser.add_argument("--origin", choices=["official", "community"], help="Official upstream vs community creation")
+    parser.add_argument("--maintainer", help="Maintainer org or @author handle")
     parser.add_argument("--icon", help="Emoji icon for UI cards")
     parser.add_argument("--tool", help="Override canonical tool name")
     parser.add_argument("--type", choices=["library", "cli", "model", "workflow", "mcp", "infra"])

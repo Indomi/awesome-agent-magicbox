@@ -1,31 +1,37 @@
 ---
 name: agent-magicbox
-description: Domain-aware vertical tool routing skill for AI Agents across Web/AV, 3D/Game, and Agent Ops. Use whenever choosing libraries, CLIs, MCP servers, speech/3D models, or backend stacks (such as React+TS, Remotion, GSAP, Three.js+R3F, MapLibre+deck.gl, FFmpeg, WhisperX, Qwen3-TTS, Blender/Unity CLI, FastAPI, Celery, NumPy/SciPy) so the agent selects specialized tools and avoids low-quality fallbacks. Do NOT use for plain conversational Q&A that involves no technical stack or tool execution.
+description: Domain-aware vertical tool routing skill for AI Agents across Web/AV, 3D/Game, and Agent Ops. Use whenever planning architecture or choosing libraries, CLIs, MCP servers, speech/3D models, or backend stacks so the agent selects battle-tested tools, pairs required companion infrastructure, distinguishes official vs. community packages, and blocks low-quality LLM fallbacks.
 ---
 
 # Agent Magicbox
 
-Route specialized technical tasks to battle-tested libraries, CLIs, models, and workflows using progressive disclosure instead of falling back to brittle built-ins.
+Route technical tasks to verified **official** stacks and **community** accelerators without wasting context tokens or falling prey to naive keyword mismatches.
 
-## When to Use
+## Why Not Keyword Matching Alone?
 
-- Choosing a frontend, motion, visualization, or programmatic video stack (`web-av`)
-- Generating, converting, rendering, or automating 3D scenes, spatial layers, or game engine builds (`3d-game`)
-- Speech synthesis (TTS), word-aligned transcription/diarization (ASR), or media transcoding pipelines (`web-av`, `agent-ops`)
-- Designing backend APIs, distributed async queues, numerical/scientific computing, or multi-step coding agent workflows (`agent-ops`)
+User prompts usually describe **symptoms or end goals** ("200k map points freeze the browser", "2-minute video API times out with 504", "flange with 4 counterbore holes for 3D printing") rather than tool names (`deck.gl`, `Celery`, `Sculta`). Route by **intent playbooks, companion dependencies, and constraint decision trees** instead of literal keyword grep.
 
-## Instructions
+## Routing Protocol (Choose Fast Path A or Path B)
 
-1. **Inspect the lightweight domain router first**:
-   Read `references/registry/index.json` (relative to this skill directory) and match the task against each domain's `scope` and `trigger_keywords`.
-2. **Load only the matching domain shard(s)**:
-   Read `references/registry/domains/<domain>.json`. Cross-domain tools (such as `maplibre-deckgl`, `three-r3f`, `ffmpeg`, `whisperx`, `qwen3-tts`) are pre-projected into every applicable domain shard, so loading one shard gives complete coverage for that domain.
-3. **Enforce routing rules**:
-   - Select tools whose `when_to_use` matches the task requirements.
-   - Strictly obey `avoid_fallback` to block common quality regressions (for example, do not render data videos frame-by-frame with Pillow when `Remotion` applies; do not fake 3D or parse meshes with regex when `Three.js + R3F` or `Blender CLI` applies).
-   - Start execution from `invoke_hint` and verify version/arguments against `source_url` if needed.
+### Path A — Shell-Capable Agents (Lowest Context Cost: ~350 Tokens)
+Run the bundled zero-dependency hybrid router (combines symptom-to-concept expansion, intent playbooks, companion co-retrieval, and disambiguation trees):
 
-## Schema Fields
+```bash
+python3 scripts/route.py "<user task or symptom>" --top 5
+```
 
-Each entry in `references/registry/domains/<domain>.json` provides:
-`id`, `task`, `tool`, `type` (`library` | `cli` | `model` | `workflow` | `mcp` | `infra`), `domains`, `tags`, `when_to_use`, `avoid_fallback`, `invoke_hint`, `source_url`, and `last_verified`.
+Add `--official-only` when strict enterprise policy forbids third-party community packages, or `--json` for structured output.
+
+### Path B — Read-Only Agents (Progressive Semantic Read)
+1. **Read `references/registry/index.json` first**:
+   - Match the user's goal against **`intent_playbooks`** (to catch multi-stage pipelines and hidden `companion_ops` like async queues).
+   - Consult **`decision_trees`** whenever multiple tools share a domain (e.g., parametric CAD `sculta` vs. `.blend`/Cycles `blender-cli` vs. browser `three-r3f` vs. 3DGS `gaussian-splat-lite`).
+   - Scan **`micro_catalog`** (1-line semantic digest of every tool) so no tool is missed due to vocabulary mismatch.
+2. **Load only the selected domain shard(s)** (`references/registry/domains/<domain>.json`) to inspect full `when_to_use`, `avoid_fallback`, and `invoke_hint`.
+
+## Provenance & Guardrail Rules
+
+1. **Official (`origin: "official"`) vs. Community (`origin: "community"`)**:
+   - Anchor core architecture on `official` upstream tools (`React+TS`, `Remotion`, `FFmpeg`, `Blender CLI`, `FastAPI`, `Redis+Celery`, `Qwen3-TTS`, `OpenAI Codex`, `DeepSeek Harness`).
+   - Layer `community` tools (`Sculta`, `dsh-context`, `WhisperX`, `video-shotcraft`, `ffmpeg-skill`, `XERJ`, `speech.cpp`) when their agent-native contract offers decisive speed, token, or alignment wins, respecting user supply-chain policy on third-party scripts.
+2. **Enforce `avoid_fallback`**: Never degrade to the anti-patterns explicitly banned in the matched entries.

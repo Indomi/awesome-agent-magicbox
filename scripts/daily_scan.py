@@ -33,6 +33,9 @@ SEEN_PATH = PENDING_DIR / "seen_repos.json"
 SUMMARY_PATH = PENDING_DIR / "daily_summary.md"
 
 GITHUB_API = "https://api.github.com/search/repositories"
+KNOWN_OFFICIAL_ORGS = {
+    "anthropics", "astral-sh", "blender", "celery", "cloudflare", "deepseek-ai", "facebook", "fastapi", "ffmpeg", "google", "google-deepmind", "google-gemini", "greensock", "huggingface", "langchain-ai", "maplibre", "meta-llama", "microsoft", "modelcontextprotocol", "mrdoob", "numpy", "openai", "pmndrs", "qwenlm", "redis", "remotion-dev", "scipy", "supabase", "unity-technologies", "vercel", "vercel-labs", "visgl"
+}
 USER_AGENT = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
 # Atomic, high-precision vertical search profiles (no nested boolean parens)
@@ -232,8 +235,13 @@ def build_candidate(repo: dict[str, Any], profile: dict[str, Any], track: str, t
     inferred_type = infer_type(repo, profile["default_type"])
     topics = (repo.get("topics") or [])[:8]
 
+    owner_login = (repo.get("owner") or {}).get("login") or full_name.split("/")[0]
+    origin = "official" if owner_login.lower() in KNOWN_OFFICIAL_ORGS else "community"
+    maintainer = owner_login if origin == "official" else f"@{owner_login}"
     return {
         "id": slugify(name),
+        "origin": origin,
+        "maintainer": maintainer,
         "repo_full_name": full_name,
         "task": desc[:150],
         "tool": name,
@@ -277,14 +285,14 @@ def write_summary(
         lines.extend([
             "## Newly Discovered Candidates",
             "",
-            "| ID | Repo | Type | Domains | Stars | Track | Description |",
-            "| --- | --- | --- | --- | ---: | --- | --- |",
+            "| ID | Origin | Repo | Type | Domains | Stars | Track | Description |",
+            "| --- | --- | --- | --- | --- | ---: | --- | --- |",
         ])
         for item in sorted(new_items, key=lambda x: x["metrics"]["stars"], reverse=True):
             doms = ", ".join(item["domains"])
             desc = item["task"].replace("|", "/").replace("\n", " ")[:95]
             lines.append(
-                f"| `{item['id']}` | [{item['repo_full_name']}]({item['source_url']}) "
+                f"| `{item['id']}` | {'🏛️ Official' if item.get('origin') == 'official' else '🌱 ' + item.get('maintainer', 'Community')} | [{item['repo_full_name']}]({item['source_url']}) "
                 f"| `{item['type']}` | `{doms}` | {item['metrics']['stars']} "
                 f"| {item['metrics']['track']} | {desc} |"
             )

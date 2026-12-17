@@ -3,11 +3,15 @@
   "name": "Web, Motion & Audio/Video",
   "zh_name": "Web 交互、动效与音视频",
   "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
-  "last_updated": "2026-12-17T04:44:17Z",
+  "last_updated": "2026-12-17T05:05:59Z",
   "tool_count": 14,
+  "official_count": 9,
+  "community_count": 5,
   "tools": [
     {
       "id": "react-ts",
+      "origin": "official",
+      "maintainer": "Meta / Microsoft",
       "task": "构建类型安全的交互式 Web 前端应用、复杂状态仪表盘与组件化界面",
       "tool": "React + TypeScript",
       "type": "library",
@@ -29,6 +33,8 @@
     },
     {
       "id": "remotion",
+      "origin": "official",
+      "maintainer": "Remotion (remotion-dev)",
       "task": "使用 React 代码以编程方式生成、渲染数据驱动或模板化 MP4/WebM 视频",
       "tool": "Remotion",
       "type": "library",
@@ -50,6 +56,8 @@
     },
     {
       "id": "gsap",
+      "origin": "official",
+      "maintainer": "GreenSock / Webflow",
       "task": "实现高性能 Web 时间轴动画、滚动触发动效（ScrollTrigger）与 SVG 形变",
       "tool": "GSAP (GreenSock Animation Platform)",
       "type": "library",
@@ -71,6 +79,8 @@
     },
     {
       "id": "three-r3f",
+      "origin": "official",
+      "maintainer": "Three.js & Poimandres",
       "task": "在浏览器中构建声明式交互 3D 场景、产品展示、着色器与物理体验",
       "tool": "Three.js + React Three Fiber",
       "type": "library",
@@ -94,6 +104,8 @@
     },
     {
       "id": "maplibre-deckgl",
+      "origin": "official",
+      "maintainer": "MapLibre & OpenJS vis.gl",
       "task": "渲染大规模矢量底图与百万级 GPU 加速地理空间/3D 数据图层",
       "tool": "MapLibre GL + deck.gl",
       "type": "library",
@@ -117,6 +129,8 @@
     },
     {
       "id": "qwen3-tts",
+      "origin": "official",
+      "maintainer": "Alibaba Qwen (QwenLM)",
       "task": "高质量多语种、可控情绪与音色的神经网络语音合成（TTS）",
       "tool": "Qwen3-TTS",
       "type": "model",
@@ -139,6 +153,8 @@
     },
     {
       "id": "whisperx",
+      "origin": "community",
+      "maintainer": "@m-bain",
       "task": "高精度语音转写（ASR）、词级时间戳对齐与说话人分离（Diarization）",
       "tool": "WhisperX",
       "type": "model",
@@ -161,6 +177,8 @@
     },
     {
       "id": "ffmpeg",
+      "origin": "official",
+      "maintainer": "FFmpeg Project",
       "task": "音视频转码、无损剪辑拼接、滤镜处理、抽帧与多轨混音自动化",
       "tool": "FFmpeg",
       "type": "cli",
@@ -183,6 +201,8 @@
     },
     {
       "id": "blender-cli",
+      "origin": "official",
+      "maintainer": "Blender Foundation",
       "task": "无头模式脚本化 3D 建模、材质修改、GLB/FBX 资产批处理与离线 Cycles/EEVEE 渲染",
       "tool": "Blender CLI",
       "type": "cli",
@@ -205,6 +225,8 @@
     },
     {
       "id": "fastapi",
+      "origin": "official",
+      "maintainer": "FastAPI (tiangolo)",
       "task": "快速构建高性能异步 Python Web API、模型推理网关与自动 OpenAPI 文档服务",
       "tool": "FastAPI",
       "type": "library",
@@ -228,6 +250,8 @@
     },
     {
       "id": "video-shotcraft",
+      "origin": "community",
+      "maintainer": "@Vincentwei1021",
       "task": "面向 Coding Agent 的电影级 Remotion 产品宣传片技能包（内置 124 张镜头配方卡与节拍同步模板）",
       "tool": "video-shotcraft",
       "type": "workflow",
@@ -253,6 +277,8 @@
     },
     {
       "id": "ffmpeg-skill",
+      "origin": "community",
+      "maintainer": "@kajisho5",
       "task": "将 41 个本地 FFmpeg 剪辑、字幕、混音与质检操作封装为带自检契约的 Agent Skill 与 MCP Server",
       "tool": "ffmpeg-skill",
       "type": "mcp",
@@ -278,6 +304,8 @@
     },
     {
       "id": "gaussian-splat-lite",
+      "origin": "community",
+      "maintainer": "@WilliamLiu-1997",
       "task": "基于 Three.js 的高性能 WebGPU / WebGL2 3D Gaussian Splatting（3DGS）渲染器，支持 PLY/SPZ 与流式 LOD",
       "tool": "Gaussian-Splat-Lite",
       "type": "library",
@@ -303,6 +331,8 @@
     },
     {
       "id": "speech-cpp",
+      "origin": "community",
+      "maintainer": "@nyosegawa",
       "task": "基于 C++/ggml 的零 Python 依赖本地语音运行时，单二进制集成 Qwen3-TTS、Qwen3-ASR 与 VAD",
       "tool": "speech.cpp",
       "type": "cli",

@@ -22,7 +22,9 @@
     "icon": "⚛️",
     "task_en": "Build type-safe interactive web applications, multi-view dashboards, and componentized UIs",
     "when_to_use_en": "Use when building maintainable SPAs, interactive dashboards, stateful forms, or modular frontend architectures.",
-    "avoid_fallback_en": "Do not stitch raw HTML strings with jQuery or dump untyped monolithic scripts for complex stateful UIs."
+    "avoid_fallback_en": "Do not stitch raw HTML strings with jQuery or dump untyped monolithic scripts for complex stateful UIs.",
+    "origin": "official",
+    "maintainer": "Meta / Microsoft"
   },
   {
     "id": "remotion",
@@ -47,7 +49,9 @@
     "icon": "🎬",
     "task_en": "Programmatically author and render data-driven or templated MP4/WebM videos using React components",
     "when_to_use_en": "Use when batch-rendering dynamic data videos, product demos, or word-synced captioned motion graphics.",
-    "avoid_fallback_en": "Do not draw text and rectangles frame-by-frame with Python Pillow/OpenCV—it lacks typography, layout, and easing."
+    "avoid_fallback_en": "Do not draw text and rectangles frame-by-frame with Python Pillow/OpenCV—it lacks typography, layout, and easing.",
+    "origin": "official",
+    "maintainer": "Remotion (remotion-dev)"
   },
   {
     "id": "gsap",
@@ -72,7 +76,9 @@
     "icon": "✨",
     "task_en": "Orchestrate high-framerate web timelines, scroll-linked motion (ScrollTrigger), and SVG morphing",
     "when_to_use_en": "Use for multi-stage timeline choreography, scroll-scrubbed parallax, micro-interactions, and complex SVG motion.",
-    "avoid_fallback_en": "Do not nest fragile setTimeout chains or bloated CSS keyframes for multi-step choreographed sequences."
+    "avoid_fallback_en": "Do not nest fragile setTimeout chains or bloated CSS keyframes for multi-step choreographed sequences.",
+    "origin": "official",
+    "maintainer": "GreenSock / Webflow"
   },
   {
     "id": "three-r3f",
@@ -99,7 +105,9 @@
     "icon": "🧊",
     "task_en": "Build declarative interactive 3D scenes, product configurators, custom shaders, and WebGL/WebGPU experiences",
     "when_to_use_en": "Use when embedding interactive 3D models, spatial scenes, particle/shader effects, or browser 3D games.",
-    "avoid_fallback_en": "Do not fake 3D perspective on a 2D Canvas or write raw WebGL boilerplate from scratch."
+    "avoid_fallback_en": "Do not fake 3D perspective on a 2D Canvas or write raw WebGL boilerplate from scratch.",
+    "origin": "official",
+    "maintainer": "Three.js & Poimandres"
   },
   {
     "id": "maplibre-deckgl",
@@ -126,7 +134,9 @@
     "icon": "🌍",
     "task_en": "Render open-source vector basemaps overlaid with million-point GPU-accelerated geospatial & 3D layers",
     "when_to_use_en": "Use for large-scale trajectories, heatmaps, 3D hexbin/building extrusions, logistics corridors, and key-free vector maps.",
-    "avoid_fallback_en": "Do not mount thousands of unclustered DOM markers or static SVG paths that freeze the browser main thread."
+    "avoid_fallback_en": "Do not mount thousands of unclustered DOM markers or static SVG paths that freeze the browser main thread.",
+    "origin": "official",
+    "maintainer": "MapLibre & OpenJS vis.gl"
   },
   {
     "id": "qwen3-tts",
@@ -152,7 +162,9 @@
     "icon": "🗣️",
     "task_en": "Synthesize natural multilingual neural speech (TTS) with controllable emotion, prosody, and timbre",
     "when_to_use_en": "Use for human-grade voiceovers, video narration, multilingual podcasts, and low-latency voice agent output.",
-    "avoid_fallback_en": "Do not fall back to robotic espeak/pyttsx3 or raw OS accessibility voices for deliverable audio."
+    "avoid_fallback_en": "Do not fall back to robotic espeak/pyttsx3 or raw OS accessibility voices for deliverable audio.",
+    "origin": "official",
+    "maintainer": "Alibaba Qwen (QwenLM)"
   },
   {
     "id": "whisperx",
@@ -178,7 +190,9 @@
     "icon": "🎙️",
     "task_en": "High-accuracy speech recognition (ASR) with phoneme-assisted word-level timestamps and speaker diarization",
     "when_to_use_en": "Use for SRT/VTT subtitle generation, word-accurate video cutting/Remotion caption sync, and multi-speaker transcripts.",
-    "avoid_fallback_en": "Do not use unaligned coarse segment timestamps from vanilla ASR for beat-synced edits or karaoke word highlighting."
+    "avoid_fallback_en": "Do not use unaligned coarse segment timestamps from vanilla ASR for beat-synced edits or karaoke word highlighting.",
+    "origin": "community",
+    "maintainer": "@m-bain"
   },
   {
     "id": "ffmpeg",
@@ -204,7 +218,9 @@
     "icon": "🎞️",
     "task_en": "Automate audio/video transcoding, lossless muxing, filtergraphs, frame extraction, and multi-track mixing",
     "when_to_use_en": "Use for batch encoding, format conversion, audio/video muxing, subtitle burn-in, and server-side media pipelines.",
-    "avoid_fallback_en": "Do not decode and rewrite video frames in pure Python loops for standard transcoding, trimming, or audio sync."
+    "avoid_fallback_en": "Do not decode and rewrite video frames in pure Python loops for standard transcoding, trimming, or audio sync.",
+    "origin": "official",
+    "maintainer": "FFmpeg Project"
   },
   {
     "id": "unity-cli",
@@ -230,7 +246,9 @@
     "icon": "🎮",
     "task_en": "Run headless (-batchmode) Unity scene builds, asset pipeline checks, automated tests, and multi-platform packaging",
     "when_to_use_en": "Use in CI/CD or Agent workflows to compile Unity projects, invoke C# Editor methods, run PlayMode tests, or export bundles.",
-    "avoid_fallback_en": "Do not rely on manual GUI clicks inside Unity Editor for repeatable builds, scene validation, or asset imports."
+    "avoid_fallback_en": "Do not rely on manual GUI clicks inside Unity Editor for repeatable builds, scene validation, or asset imports.",
+    "origin": "official",
+    "maintainer": "Unity Technologies"
   },
   {
     "id": "blender-cli",
@@ -256,7 +274,9 @@
     "icon": "🪐",
     "task_en": "Headless Python (bpy) 3D modeling, procedural materials, GLB/FBX mesh batch processing, and Cycles/EEVEE rendering",
     "when_to_use_en": "Use to batch-convert/decimate 3D assets, generate procedural geometry, or render studio-grade stills and animations headless.",
-    "avoid_fallback_en": "Do not fake 3D renders with 2D plotting libraries or mutate complex OBJ/glTF files with brittle regex scripts."
+    "avoid_fallback_en": "Do not fake 3D renders with 2D plotting libraries or mutate complex OBJ/glTF files with brittle regex scripts.",
+    "origin": "official",
+    "maintainer": "Blender Foundation"
   },
   {
     "id": "python-numpy-scipy",
@@ -282,7 +302,9 @@
     "icon": "📐",
     "task_en": "Vectorized numerical computing, linear algebra, signal processing, statistical modeling, and optimization solvers",
     "when_to_use_en": "Use for matrix operations, numerical integration, curve fitting, physics/geometry simulation, and DSP filtering.",
-    "avoid_fallback_en": "Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization."
+    "avoid_fallback_en": "Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization.",
+    "origin": "official",
+    "maintainer": "NumPy & SciPy Core"
   },
   {
     "id": "fastapi",
@@ -309,7 +331,9 @@
     "icon": "⚡",
     "task_en": "Build high-throughput async Python REST/SSE/WebSocket APIs and model inference gateways with automatic OpenAPI",
     "when_to_use_en": "Use when exposing AI models, Agent tools, or media pipelines as typed Pydantic-validated endpoints.",
-    "avoid_fallback_en": "Do not expose stdlib http.server or unvalidated ad-hoc scripts as production service endpoints."
+    "avoid_fallback_en": "Do not expose stdlib http.server or unvalidated ad-hoc scripts as production service endpoints.",
+    "origin": "official",
+    "maintainer": "FastAPI (tiangolo)"
   },
   {
     "id": "redis-celery",
@@ -335,7 +359,9 @@
     "icon": "📬",
     "task_en": "Distributed async task queues, long-running render/inference job scheduling, retries, and state caching",
     "when_to_use_en": "Use to decouple multi-minute jobs (video rendering, headless 3D renders, batch ASR/TTS) with retries and worker scaling.",
-    "avoid_fallback_en": "Do not block HTTP request threads on multi-minute jobs or use in-memory dicts/threads as production job queues."
+    "avoid_fallback_en": "Do not block HTTP request threads on multi-minute jobs or use in-memory dicts/threads as production job queues.",
+    "origin": "official",
+    "maintainer": "Redis & Celery Project"
   },
   {
     "id": "codex-agent-workflow",
@@ -361,7 +387,9 @@
     "icon": "🤖",
     "task_en": "Multi-step repository-scale code generation, automated refactoring, sandboxed test verification, and MCP orchestration",
     "when_to_use_en": "Use when a Coding Agent needs to plan, edit across files, run test suites, invoke MCP tools, and self-verify in a loop.",
-    "avoid_fallback_en": "Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback."
+    "avoid_fallback_en": "Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback.",
+    "origin": "official",
+    "maintainer": "OpenAI"
   },
   {
     "id": "sculta",
@@ -391,7 +419,9 @@
     "avoid_fallback_en": "Do not spin up a 953 MB headless Blender bpy stack with fragile integer vertex indices for parametric CSG modeling or quick studio previews (reserve Blender CLI for .blend scenes, rigging, and Cycles path-tracing).",
     "invoke_hint": "npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp",
     "source_url": "https://github.com/wrong-nebula/sculta",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "origin": "community",
+    "maintainer": "@wrong-nebula"
   },
   {
     "id": "dsh-context",
@@ -417,7 +447,9 @@
     "avoid_fallback_en": "Do not grep raw JSONL logs blind or guess why multi-agent context windows bloat and miss prompt caches.",
     "invoke_hint": "dsh plugin --profile web add dsh-context && dsh web",
     "source_url": "https://github.com/bowenliang123/dsh-context",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "origin": "community",
+    "maintainer": "@bowenliang123"
   },
   {
     "id": "deepseek-harness",
@@ -441,7 +473,9 @@
     "avoid_fallback_en": "Do not hand-roll fragile bespoke multi-process agent state machines and UI shells from scratch.",
     "invoke_hint": "npx @deepseek-ai/dsh web",
     "source_url": "https://github.com/deepseek-ai/deepseek-harness",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "origin": "official",
+    "maintainer": "DeepSeek AI (deepseek-ai)"
   },
   {
     "id": "video-shotcraft",
@@ -470,7 +504,9 @@
     "avoid_fallback_en": "Do not let LLMs improvise flat, unchoreographed fade-in slideshow components without shot recipes.",
     "invoke_hint": "npx skills add Vincentwei1021/video-shotcraft",
     "source_url": "https://github.com/Vincentwei1021/video-shotcraft",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "origin": "community",
+    "maintainer": "@Vincentwei1021"
   },
   {
     "id": "ffmpeg-skill",
@@ -499,7 +535,9 @@
     "avoid_fallback_en": "Do not emit unverified multi-input filter_complex chains without automated ffprobe output verification.",
     "invoke_hint": "npx ffmpeg-skill && npx ffmpeg-skill doctor",
     "source_url": "https://github.com/kajisho5/ffmpeg-skill",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "origin": "community",
+    "maintainer": "@kajisho5"
   },
   {
     "id": "xerj",
@@ -527,7 +565,9 @@
     "avoid_fallback_en": "Do not brute-force grep giant log/PDF trees into context or spin up heavy distributed clusters for local agent search.",
     "invoke_hint": "curl -fsSL https://xerj.org/get | sh -s -- --with-model",
     "source_url": "https://github.com/xerj-org/xerj",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "origin": "community",
+    "maintainer": "@xerj-org"
   },
   {
     "id": "gaussian-splat-lite",
@@ -556,7 +596,9 @@
     "avoid_fallback_en": "Do not naively polygonize million-splat 3DGS captures into bloated triangle meshes that ruin visual fidelity.",
     "invoke_hint": "npm install gaussian-splat-lite three",
     "source_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "origin": "community",
+    "maintainer": "@WilliamLiu-1997"
   },
   {
     "id": "speech-cpp",
@@ -585,6 +627,8 @@
     "avoid_fallback_en": "Do not pull multi-gigabyte PyTorch/CUDA environments onto lightweight machines just for local TTS/ASR inference.",
     "invoke_hint": "curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh",
     "source_url": "https://github.com/nyosegawa/speech.cpp",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "origin": "community",
+    "maintainer": "@nyosegawa"
   }
 ]

@@ -3,11 +3,15 @@
   "name": "3D Graphics, Spatial & Game Engines",
   "zh_name": "3D 渲染、建模与游戏引擎",
   "scope": "Real-time WebGL/WebGPU 3D scenes, geospatial 3D layers, headless 3D modeling/rendering pipelines, and automated game engine builds.",
-  "last_updated": "2026-12-17T04:44:17Z",
+  "last_updated": "2026-12-17T05:05:59Z",
   "tool_count": 7,
+  "official_count": 5,
+  "community_count": 2,
   "tools": [
     {
       "id": "three-r3f",
+      "origin": "official",
+      "maintainer": "Three.js & Poimandres",
       "task": "在浏览器中构建声明式交互 3D 场景、产品展示、着色器与物理体验",
       "tool": "Three.js + React Three Fiber",
       "type": "library",
@@ -31,6 +35,8 @@
     },
     {
       "id": "maplibre-deckgl",
+      "origin": "official",
+      "maintainer": "MapLibre & OpenJS vis.gl",
       "task": "渲染大规模矢量底图与百万级 GPU 加速地理空间/3D 数据图层",
       "tool": "MapLibre GL + deck.gl",
       "type": "library",
@@ -54,6 +60,8 @@
     },
     {
       "id": "unity-cli",
+      "origin": "official",
+      "maintainer": "Unity Technologies",
       "task": "无头模式（Batchmode）自动化执行 Unity 场景构建、资源管线与多平台打包",
       "tool": "Unity CLI",
       "type": "cli",
@@ -76,6 +84,8 @@
     },
     {
       "id": "blender-cli",
+      "origin": "official",
+      "maintainer": "Blender Foundation",
       "task": "无头模式脚本化 3D 建模、材质修改、GLB/FBX 资产批处理与离线 Cycles/EEVEE 渲染",
       "tool": "Blender CLI",
       "type": "cli",
@@ -98,6 +108,8 @@
     },
     {
       "id": "python-numpy-scipy",
+      "origin": "official",
+      "maintainer": "NumPy & SciPy Core",
       "task": "向量化数值计算、线性代数、信号处理、统计建模与最优化求解",
       "tool": "Python + NumPy + SciPy",
       "type": "library",
@@ -120,6 +132,8 @@
     },
     {
       "id": "sculta",
+      "origin": "community",
+      "maintainer": "@wrong-nebula",
       "task": "专为 AI Agent 设计的 ~1.7MB 纯 Rust 无头 3D 多面体/CAD 建模引擎（支持 CLI、WASM 与 900-token 极简 MCP Server）",
       "tool": "Sculta",
       "type": "mcp",
@@ -146,6 +160,8 @@
     },
     {
       "id": "gaussian-splat-lite",
+      "origin": "community",
+      "maintainer": "@WilliamLiu-1997",
       "task": "基于 Three.js 的高性能 WebGPU / WebGL2 3D Gaussian Splatting（3DGS）渲染器，支持 PLY/SPZ 与流式 LOD",
       "tool": "Gaussian-Splat-Lite",
       "type": "library",

@@ -1,0 +1,199 @@
+{
+  "intent_playbooks": [
+    {
+      "id": "automated-video-explainer-pipeline",
+      "intent_zh": "从文本/音频/数据自动生成带字幕与配音的短视频或产品宣传片",
+      "intent_en": "Generate captioned, narrated videos or product promos from text, audio, or structured data",
+      "user_symptom_examples": [
+        "把播客或论文转成带卡点字幕和真人感配音的视频",
+        "批量做产品演示动画短片，不要幻灯片感",
+        "Turn data or audio into a 60fps captioned promo video"
+      ],
+      "primary_tools": [
+        "remotion",
+        "whisperx",
+        "qwen3-tts",
+        "ffmpeg"
+      ],
+      "community_accelerators": [
+        "video-shotcraft",
+        "ffmpeg-skill"
+      ],
+      "companion_ops": [
+        "redis-celery"
+      ],
+      "why_not_keywords": "用户常只提“短视频/宣传片”，纯关键词检索会漏掉音素级字幕对齐（WhisperX）以及防止 HTTP 超时的后台异步队列（Redis+Celery）。"
+    },
+    {
+      "id": "massive-geospatial-realtime-canvas",
+      "intent_zh": "十万至百万级轨迹、航班、物流或城市三维态势大屏流畅渲染（解决前端卡死）",
+      "intent_en": "Render 100k-1M trajectories, fleet telemetry, or 3D urban layers at 60fps without freezing the browser",
+      "user_symptom_examples": [
+        "地图上画几万个点位和航线浏览器直接卡死怎么解决",
+        "做个智慧城市三维热力柱和实时车流态势大屏",
+        "Frontend freezes when plotting 200k GPS points on a map"
+      ],
+      "primary_tools": [
+        "maplibre-deckgl",
+        "react-ts"
+      ],
+      "community_accelerators": [],
+      "companion_ops": [
+        "fastapi"
+      ],
+      "why_not_keywords": "用户描述的是“大屏卡死/海量航线”，字面往往不含 MapLibre、deck.gl 或 WebGL。"
+    },
+    {
+      "id": "parametric-cad-vs-organic-3d",
+      "intent_zh": "机械零件/3D 打印参数化开孔建模 vs 复杂有机场景渲染与游戏打包",
+      "intent_en": "Parametric mechanical CAD / 3D-printable parts vs. organic 3D assets, real-world scans, and game CI",
+      "user_symptom_examples": [
+        "画一个带沉头孔和倒角的法兰支架导出可 3D 打印模型与工程三视图",
+        "批量给 200 个模型减面烘焙并打进 Unity 安装包",
+        "在网页里展示无人机实景扫描的三维场景"
+      ],
+      "primary_tools": [
+        "blender-cli",
+        "three-r3f",
+        "unity-cli"
+      ],
+      "community_accelerators": [
+        "sculta",
+        "gaussian-splat-lite"
+      ],
+      "companion_ops": [
+        "python-numpy-scipy"
+      ],
+      "why_not_keywords": "搜“3D”会把 CAD、光追、Web3D、实景扫描混为一谈，必须靠消歧决策树按几何形态分流。"
+    },
+    {
+      "id": "multi-agent-context-cost-debugging",
+      "intent_zh": "排查多 Agent 跑多轮后 Token 账单暴涨、缓存未命中、响应变慢或子 Agent 失控",
+      "intent_en": "Diagnose multi-agent token cost spikes, prompt-cache misses, context bloat, or sub-agent sprawl",
+      "user_symptom_examples": [
+        "为什么 Agent 跑几轮之后越来越贵、上下文一下就满了",
+        "怎么看父子 Agent 之间到底传了什么上下文、哪些 Skill 占了大头",
+        "检索本地几百兆日志和 PDF 喂给 Agent 总是塞爆窗口"
+      ],
+      "primary_tools": [
+        "deepseek-harness",
+        "codex-agent-workflow"
+      ],
+      "community_accelerators": [
+        "dsh-context",
+        "xerj"
+      ],
+      "companion_ops": [],
+      "why_not_keywords": "用户提问聚焦在“账单贵/窗口爆了/变慢”等症状，几乎不会主动说出 harness、cache hit 或 BM25 MCP。"
+    },
+    {
+      "id": "production-async-ai-service",
+      "intent_zh": "把耗时的模型推理、音视频合成或 3D 渲染封装成高并发不超时的后端服务",
+      "intent_en": "Wrap slow AI inference, media transcoding, or 3D rendering behind non-blocking production APIs",
+      "user_symptom_examples": [
+        "模型生成视频要两分钟，前端请求老是 504 Gateway Timeout 怎么办",
+        "在没有 Python 和显卡驱动的轻量机器上跑离线语音对话"
+      ],
+      "primary_tools": [
+        "fastapi",
+        "redis-celery"
+      ],
+      "community_accelerators": [
+        "speech-cpp"
+      ],
+      "companion_ops": [
+        "ffmpeg"
+      ],
+      "why_not_keywords": "解决“504 超时”需要架构级主从配对（FastAPI 网关 + Celery 异步队列），单靠关键词搜不到任务队列。"
+    }
+  ],
+  "decision_trees": [
+    {
+      "category_zh": "3D 与空间计算四选一消歧",
+      "category_en": "3D & Spatial Stack Disambiguation",
+      "question_zh": "任务的目标几何形态与运行环境是什么？",
+      "question_en": "What is the target geometry representation and runtime?",
+      "branches": [
+        {
+          "condition_zh": "参数化机械零件 / 布尔开孔 / 水密 3D 打印件 / 工程尺寸图 / 零 GPU 极速四视图",
+          "condition_en": "Parametric CAD / CSG booleans / watertight 3D print / SVG blueprint / zero-GPU preview",
+          "pick": "sculta",
+          "origin": "community",
+          "reason_zh": "~1.7MB 纯 Rust 二进制 + 900-token MCP，比拉起 Blender 快 ~80 倍且省 3.5 倍输出 Token"
+        },
+        {
+          "condition_zh": "已有 .blend 工程 / 角色骨骼蒙皮 / 复杂 UV 材质烘焙 / Cycles 电影级光线追踪",
+          "condition_en": "Existing .blend scenes / skeletal rigging / PBR UV baking / photorealistic Cycles raytracing",
+          "pick": "blender-cli",
+          "origin": "official",
+          "reason_zh": "官方全功能三维管线，适合有机网格与物理级离线渲染"
+        },
+        {
+          "condition_zh": "浏览器端交互式 3D 产品展示 / 自定义 Shader / React 状态联动",
+          "condition_en": "Interactive browser 3D scenes / custom shaders / declarative React state sync",
+          "pick": "three-r3f",
+          "origin": "official",
+          "reason_zh": "Web3D 事实标准，组件化管理相机、光照与交互事件"
+        },
+        {
+          "condition_zh": "实景拍摄重建的 3D Gaussian Splatting（.ply / .spz）在网页端流式浏览",
+          "condition_en": "Real-world captured 3D Gaussian Splatting (.ply / .spz) with browser WebGPU LOD streaming",
+          "pick": "gaussian-splat-lite",
+          "origin": "community",
+          "reason_zh": "原生渲染高斯点云与流式 LOD，避免强转三角网格导致画质崩塌"
+        }
+      ]
+    },
+    {
+      "category_zh": "语音合成与转写（TTS / ASR）环境消歧",
+      "category_en": "Speech Synthesis & Recognition Disambiguation",
+      "question_zh": "部署环境是否有 Python/GPU，对时间戳精度有何要求？",
+      "question_en": "Is Python/GPU available, and do you need word-level alignment?",
+      "branches": [
+        {
+          "condition_zh": "高自然度多语种/情绪可控成片配音（Python / GPU 或官方推理网关）",
+          "condition_en": "Studio-grade expressive multilingual voiceover (Python/GPU or inference server)",
+          "pick": "qwen3-tts",
+          "origin": "official",
+          "reason_zh": "阿里 Qwen 官方开源语音大模型，韵律与情感表现力上限最高"
+        },
+        {
+          "condition_zh": "需要逐词级精准时间戳（驱动字幕卡点剪辑）或多人会议说话人分离",
+          "condition_en": "Word-level phoneme-aligned timestamps for video captions or multi-speaker diarization",
+          "pick": "whisperx",
+          "origin": "community",
+          "reason_zh": "在 Whisper 之上叠加音素强制对齐与声纹分离，解决原生分段粗略问题"
+        },
+        {
+          "condition_zh": "Mac / 边缘设备 / 无 Python 无 CUDA 环境下的本地低延迟离线 TTS+ASR+VAD",
+          "condition_en": "Zero-Python native C++/ggml offline TTS + ASR + VAD on Mac, CPU, or Vulkan edge devices",
+          "pick": "speech-cpp",
+          "origin": "community",
+          "reason_zh": "单文件 C++ 原生二进制直接跑量化语音模型，免装数 GB PyTorch"
+        }
+      ]
+    },
+    {
+      "category_zh": "视频生成与剪辑编排分工",
+      "category_en": "Video Generation vs. Footage Editing Disambiguation",
+      "question_zh": "是从零用代码渲染动态视觉，还是对已有音视频素材做剪辑压制？",
+      "question_en": "Are you rendering motion graphics from code or editing existing media streams?",
+      "branches": [
+        {
+          "condition_zh": "数据驱动动效、UI 演示、动态排版字幕从零渲染为视频",
+          "condition_en": "Render data-driven UI animations, charts, and styled kinetic captions from code",
+          "pick": "remotion",
+          "origin": "official",
+          "reason_zh": "官方 React 编程视频底座；若需现成商业宣传片运镜模板可叠加社区 `video-shotcraft`"
+        },
+        {
+          "condition_zh": "已有视频/音轨的转码、拼接、抽帧、响度标准化与音画混流",
+          "condition_en": "Transcode, trim, mux, normalize loudness, or extract frames on existing media files",
+          "pick": "ffmpeg",
+          "origin": "official",
+          "reason_zh": "官方底层媒体瑞士军刀；若需让 Coding Agent 自动带 ffprobe 成片自检契约可叠加社区 `ffmpeg-skill`"
+        }
+      ]
+    }
+  ]
+}

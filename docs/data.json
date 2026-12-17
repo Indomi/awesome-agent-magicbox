@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:44:17Z",
+  "generated_at": "2026-12-17T05:05:59Z",
   "install_cmd": "npx skills add Indomi/awesome-agent-magicbox",
   "repo_url": "https://github.com/Indomi/awesome-agent-magicbox",
   "pages_url": "https://indomi.github.io/awesome-agent-magicbox/",
@@ -7,9 +7,11 @@
   "index": {
     "name": "agent-magicbox",
     "repo": "Indomi/awesome-agent-magicbox",
-    "schema_version": "1.2.0",
-    "last_updated": "2026-12-17T04:44:17Z",
+    "schema_version": "1.4.0",
+    "last_updated": "2026-12-17T05:05:59Z",
     "total_tools": 22,
+    "official_tools": 14,
+    "community_tools": 8,
     "multi_domain_tools": 14,
     "domains": [
       {
@@ -41,6 +43,8 @@
           "visualization"
         ],
         "tool_count": 14,
+        "official_count": 9,
+        "community_count": 5,
         "tool_ids": [
           "react-ts",
           "remotion",
@@ -82,6 +86,8 @@
           "simulation"
         ],
         "tool_count": 7,
+        "official_count": 5,
+        "community_count": 2,
         "tool_ids": [
           "three-r3f",
           "maplibre-deckgl",
@@ -119,6 +125,8 @@
           "cli"
         ],
         "tool_count": 15,
+        "official_count": 8,
+        "community_count": 7,
         "tool_ids": [
           "qwen3-tts",
           "whisperx",
@@ -136,6 +144,439 @@
           "xerj",
           "speech-cpp"
         ]
+      }
+    ],
+    "intent_playbooks": [
+      {
+        "id": "automated-video-explainer-pipeline",
+        "intent_zh": "从文本/音频/数据自动生成带字幕与配音的短视频或产品宣传片",
+        "intent_en": "Generate captioned, narrated videos or product promos from text, audio, or structured data",
+        "user_symptom_examples": [
+          "把播客或论文转成带卡点字幕和真人感配音的视频",
+          "批量做产品演示动画短片，不要幻灯片感",
+          "Turn data or audio into a 60fps captioned promo video"
+        ],
+        "primary_tools": [
+          "remotion",
+          "whisperx",
+          "qwen3-tts",
+          "ffmpeg"
+        ],
+        "community_accelerators": [
+          "video-shotcraft",
+          "ffmpeg-skill"
+        ],
+        "companion_ops": [
+          "redis-celery"
+        ],
+        "why_not_keywords": "用户常只提“短视频/宣传片”，纯关键词检索会漏掉音素级字幕对齐（WhisperX）以及防止 HTTP 超时的后台异步队列（Redis+Celery）。"
+      },
+      {
+        "id": "massive-geospatial-realtime-canvas",
+        "intent_zh": "十万至百万级轨迹、航班、物流或城市三维态势大屏流畅渲染（解决前端卡死）",
+        "intent_en": "Render 100k-1M trajectories, fleet telemetry, or 3D urban layers at 60fps without freezing the browser",
+        "user_symptom_examples": [
+          "地图上画几万个点位和航线浏览器直接卡死怎么解决",
+          "做个智慧城市三维热力柱和实时车流态势大屏",
+          "Frontend freezes when plotting 200k GPS points on a map"
+        ],
+        "primary_tools": [
+          "maplibre-deckgl",
+          "react-ts"
+        ],
+        "community_accelerators": [],
+        "companion_ops": [
+          "fastapi"
+        ],
+        "why_not_keywords": "用户描述的是“大屏卡死/海量航线”，字面往往不含 MapLibre、deck.gl 或 WebGL。"
+      },
+      {
+        "id": "parametric-cad-vs-organic-3d",
+        "intent_zh": "机械零件/3D 打印参数化开孔建模 vs 复杂有机场景渲染与游戏打包",
+        "intent_en": "Parametric mechanical CAD / 3D-printable parts vs. organic 3D assets, real-world scans, and game CI",
+        "user_symptom_examples": [
+          "画一个带沉头孔和倒角的法兰支架导出可 3D 打印模型与工程三视图",
+          "批量给 200 个模型减面烘焙并打进 Unity 安装包",
+          "在网页里展示无人机实景扫描的三维场景"
+        ],
+        "primary_tools": [
+          "blender-cli",
+          "three-r3f",
+          "unity-cli"
+        ],
+        "community_accelerators": [
+          "sculta",
+          "gaussian-splat-lite"
+        ],
+        "companion_ops": [
+          "python-numpy-scipy"
+        ],
+        "why_not_keywords": "搜“3D”会把 CAD、光追、Web3D、实景扫描混为一谈，必须靠消歧决策树按几何形态分流。"
+      },
+      {
+        "id": "multi-agent-context-cost-debugging",
+        "intent_zh": "排查多 Agent 跑多轮后 Token 账单暴涨、缓存未命中、响应变慢或子 Agent 失控",
+        "intent_en": "Diagnose multi-agent token cost spikes, prompt-cache misses, context bloat, or sub-agent sprawl",
+        "user_symptom_examples": [
+          "为什么 Agent 跑几轮之后越来越贵、上下文一下就满了",
+          "怎么看父子 Agent 之间到底传了什么上下文、哪些 Skill 占了大头",
+          "检索本地几百兆日志和 PDF 喂给 Agent 总是塞爆窗口"
+        ],
+        "primary_tools": [
+          "deepseek-harness",
+          "codex-agent-workflow"
+        ],
+        "community_accelerators": [
+          "dsh-context",
+          "xerj"
+        ],
+        "companion_ops": [],
+        "why_not_keywords": "用户提问聚焦在“账单贵/窗口爆了/变慢”等症状，几乎不会主动说出 harness、cache hit 或 BM25 MCP。"
+      },
+      {
+        "id": "production-async-ai-service",
+        "intent_zh": "把耗时的模型推理、音视频合成或 3D 渲染封装成高并发不超时的后端服务",
+        "intent_en": "Wrap slow AI inference, media transcoding, or 3D rendering behind non-blocking production APIs",
+        "user_symptom_examples": [
+          "模型生成视频要两分钟，前端请求老是 504 Gateway Timeout 怎么办",
+          "在没有 Python 和显卡驱动的轻量机器上跑离线语音对话"
+        ],
+        "primary_tools": [
+          "fastapi",
+          "redis-celery"
+        ],
+        "community_accelerators": [
+          "speech-cpp"
+        ],
+        "companion_ops": [
+          "ffmpeg"
+        ],
+        "why_not_keywords": "解决“504 超时”需要架构级主从配对（FastAPI 网关 + Celery 异步队列），单靠关键词搜不到任务队列。"
+      }
+    ],
+    "decision_trees": [
+      {
+        "category_zh": "3D 与空间计算四选一消歧",
+        "category_en": "3D & Spatial Stack Disambiguation",
+        "question_zh": "任务的目标几何形态与运行环境是什么？",
+        "question_en": "What is the target geometry representation and runtime?",
+        "branches": [
+          {
+            "condition_zh": "参数化机械零件 / 布尔开孔 / 水密 3D 打印件 / 工程尺寸图 / 零 GPU 极速四视图",
+            "condition_en": "Parametric CAD / CSG booleans / watertight 3D print / SVG blueprint / zero-GPU preview",
+            "pick": "sculta",
+            "origin": "community",
+            "reason_zh": "~1.7MB 纯 Rust 二进制 + 900-token MCP，比拉起 Blender 快 ~80 倍且省 3.5 倍输出 Token"
+          },
+          {
+            "condition_zh": "已有 .blend 工程 / 角色骨骼蒙皮 / 复杂 UV 材质烘焙 / Cycles 电影级光线追踪",
+            "condition_en": "Existing .blend scenes / skeletal rigging / PBR UV baking / photorealistic Cycles raytracing",
+            "pick": "blender-cli",
+            "origin": "official",
+            "reason_zh": "官方全功能三维管线，适合有机网格与物理级离线渲染"
+          },
+          {
+            "condition_zh": "浏览器端交互式 3D 产品展示 / 自定义 Shader / React 状态联动",
+            "condition_en": "Interactive browser 3D scenes / custom shaders / declarative React state sync",
+            "pick": "three-r3f",
+            "origin": "official",
+            "reason_zh": "Web3D 事实标准，组件化管理相机、光照与交互事件"
+          },
+          {
+            "condition_zh": "实景拍摄重建的 3D Gaussian Splatting（.ply / .spz）在网页端流式浏览",
+            "condition_en": "Real-world captured 3D Gaussian Splatting (.ply / .spz) with browser WebGPU LOD streaming",
+            "pick": "gaussian-splat-lite",
+            "origin": "community",
+            "reason_zh": "原生渲染高斯点云与流式 LOD，避免强转三角网格导致画质崩塌"
+          }
+        ]
+      },
+      {
+        "category_zh": "语音合成与转写（TTS / ASR）环境消歧",
+        "category_en": "Speech Synthesis & Recognition Disambiguation",
+        "question_zh": "部署环境是否有 Python/GPU，对时间戳精度有何要求？",
+        "question_en": "Is Python/GPU available, and do you need word-level alignment?",
+        "branches": [
+          {
+            "condition_zh": "高自然度多语种/情绪可控成片配音（Python / GPU 或官方推理网关）",
+            "condition_en": "Studio-grade expressive multilingual voiceover (Python/GPU or inference server)",
+            "pick": "qwen3-tts",
+            "origin": "official",
+            "reason_zh": "阿里 Qwen 官方开源语音大模型，韵律与情感表现力上限最高"
+          },
+          {
+            "condition_zh": "需要逐词级精准时间戳（驱动字幕卡点剪辑）或多人会议说话人分离",
+            "condition_en": "Word-level phoneme-aligned timestamps for video captions or multi-speaker diarization",
+            "pick": "whisperx",
+            "origin": "community",
+            "reason_zh": "在 Whisper 之上叠加音素强制对齐与声纹分离，解决原生分段粗略问题"
+          },
+          {
+            "condition_zh": "Mac / 边缘设备 / 无 Python 无 CUDA 环境下的本地低延迟离线 TTS+ASR+VAD",
+            "condition_en": "Zero-Python native C++/ggml offline TTS + ASR + VAD on Mac, CPU, or Vulkan edge devices",
+            "pick": "speech-cpp",
+            "origin": "community",
+            "reason_zh": "单文件 C++ 原生二进制直接跑量化语音模型，免装数 GB PyTorch"
+          }
+        ]
+      },
+      {
+        "category_zh": "视频生成与剪辑编排分工",
+        "category_en": "Video Generation vs. Footage Editing Disambiguation",
+        "question_zh": "是从零用代码渲染动态视觉，还是对已有音视频素材做剪辑压制？",
+        "question_en": "Are you rendering motion graphics from code or editing existing media streams?",
+        "branches": [
+          {
+            "condition_zh": "数据驱动动效、UI 演示、动态排版字幕从零渲染为视频",
+            "condition_en": "Render data-driven UI animations, charts, and styled kinetic captions from code",
+            "pick": "remotion",
+            "origin": "official",
+            "reason_zh": "官方 React 编程视频底座；若需现成商业宣传片运镜模板可叠加社区 `video-shotcraft`"
+          },
+          {
+            "condition_zh": "已有视频/音轨的转码、拼接、抽帧、响度标准化与音画混流",
+            "condition_en": "Transcode, trim, mux, normalize loudness, or extract frames on existing media files",
+            "pick": "ffmpeg",
+            "origin": "official",
+            "reason_zh": "官方底层媒体瑞士军刀；若需让 Coding Agent 自动带 ffprobe 成片自检契约可叠加社区 `ffmpeg-skill`"
+          }
+        ]
+      }
+    ],
+    "micro_catalog": [
+      {
+        "id": "react-ts",
+        "tool": "React + TypeScript",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "web-av"
+        ],
+        "summary": "构建类型安全的交互式 Web 前端应用、复杂状态仪表盘与组件化界面"
+      },
+      {
+        "id": "remotion",
+        "tool": "Remotion",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "web-av"
+        ],
+        "summary": "使用 React 代码以编程方式生成、渲染数据驱动或模板化 MP4/WebM 视频"
+      },
+      {
+        "id": "gsap",
+        "tool": "GSAP (GreenSock Animation Platform)",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "web-av"
+        ],
+        "summary": "实现高性能 Web 时间轴动画、滚动触发动效（ScrollTrigger）与 SVG 形变"
+      },
+      {
+        "id": "three-r3f",
+        "tool": "Three.js + React Three Fiber",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "3d-game",
+          "web-av"
+        ],
+        "summary": "在浏览器中构建声明式交互 3D 场景、产品展示、着色器与物理体验"
+      },
+      {
+        "id": "maplibre-deckgl",
+        "tool": "MapLibre GL + deck.gl",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "web-av",
+          "3d-game"
+        ],
+        "summary": "渲染大规模矢量底图与百万级 GPU 加速地理空间/3D 数据图层"
+      },
+      {
+        "id": "qwen3-tts",
+        "tool": "Qwen3-TTS",
+        "origin": "official",
+        "type": "model",
+        "domains": [
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "高质量多语种、可控情绪与音色的神经网络语音合成（TTS）"
+      },
+      {
+        "id": "whisperx",
+        "tool": "WhisperX",
+        "origin": "community",
+        "type": "model",
+        "domains": [
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "高精度语音转写（ASR）、词级时间戳对齐与说话人分离（Diarization）"
+      },
+      {
+        "id": "ffmpeg",
+        "tool": "FFmpeg",
+        "origin": "official",
+        "type": "cli",
+        "domains": [
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "音视频转码、无损剪辑拼接、滤镜处理、抽帧与多轨混音自动化"
+      },
+      {
+        "id": "unity-cli",
+        "tool": "Unity CLI",
+        "origin": "official",
+        "type": "cli",
+        "domains": [
+          "3d-game",
+          "agent-ops"
+        ],
+        "summary": "无头模式（Batchmode）自动化执行 Unity 场景构建、资源管线与多平台打包"
+      },
+      {
+        "id": "blender-cli",
+        "tool": "Blender CLI",
+        "origin": "official",
+        "type": "cli",
+        "domains": [
+          "3d-game",
+          "web-av"
+        ],
+        "summary": "无头模式脚本化 3D 建模、材质修改、GLB/FBX 资产批处理与离线 Cycles/EEVEE 渲染"
+      },
+      {
+        "id": "python-numpy-scipy",
+        "tool": "Python + NumPy + SciPy",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "agent-ops",
+          "3d-game"
+        ],
+        "summary": "向量化数值计算、线性代数、信号处理、统计建模与最优化求解"
+      },
+      {
+        "id": "fastapi",
+        "tool": "FastAPI",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "agent-ops",
+          "web-av"
+        ],
+        "summary": "快速构建高性能异步 Python Web API、模型推理网关与自动 OpenAPI 文档服务"
+      },
+      {
+        "id": "redis-celery",
+        "tool": "Redis + Celery",
+        "origin": "official",
+        "type": "infra",
+        "domains": [
+          "agent-ops"
+        ],
+        "summary": "分布式异步任务队列、耗时渲染/AI 推理作业调度、重试与状态缓存"
+      },
+      {
+        "id": "codex-agent-workflow",
+        "tool": "Codex + Agent Workflow",
+        "origin": "official",
+        "type": "workflow",
+        "domains": [
+          "agent-ops"
+        ],
+        "summary": "多步骤代码工程生成、仓库级重构、自动化测试验证与可编排 Agent 工作流"
+      },
+      {
+        "id": "sculta",
+        "tool": "Sculta",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "3d-game",
+          "agent-ops"
+        ],
+        "summary": "专为 AI Agent 设计的 ~1.7MB 纯 Rust 无头 3D 多面体/CAD 建模引擎（支持 CLI、WASM 与 900-token"
+      },
+      {
+        "id": "dsh-context",
+        "tool": "dsh-context",
+        "origin": "community",
+        "type": "workflow",
+        "domains": [
+          "agent-ops"
+        ],
+        "summary": "Agent 上下文生命周期洞察与多 Agent 协作拓扑观测（上下文组成拆解、缓存命中率、Token 成本归因与子 Agent 舰队面板）"
+      },
+      {
+        "id": "deepseek-harness",
+        "tool": "DeepSeek Harness (dsh)",
+        "origin": "official",
+        "type": "workflow",
+        "domains": [
+          "agent-ops"
+        ],
+        "summary": "基于“万物皆插件”架构的开源多 Agent 运行底座与时空可组合编排框架"
+      },
+      {
+        "id": "video-shotcraft",
+        "tool": "video-shotcraft",
+        "origin": "community",
+        "type": "workflow",
+        "domains": [
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "面向 Coding Agent 的电影级 Remotion 产品宣传片技能包（内置 124 张镜头配方卡与节拍同步模板）"
+      },
+      {
+        "id": "ffmpeg-skill",
+        "tool": "ffmpeg-skill",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "将 41 个本地 FFmpeg 剪辑、字幕、混音与质检操作封装为带自检契约的 Agent Skill 与 MCP Server"
+      },
+      {
+        "id": "xerj",
+        "tool": "XERJ",
+        "origin": "community",
+        "type": "mcp",
+        "domains": [
+          "agent-ops"
+        ],
+        "summary": "单文件纯 Rust 混合检索引擎与 MCP Server（对代码、文档、JSONL/CSV 与 PDF 提供 BM25 + 向量检索）"
+      },
+      {
+        "id": "gaussian-splat-lite",
+        "tool": "Gaussian-Splat-Lite",
+        "origin": "community",
+        "type": "library",
+        "domains": [
+          "3d-game",
+          "web-av"
+        ],
+        "summary": "基于 Three.js 的高性能 WebGPU / WebGL2 3D Gaussian Splatting（3DGS）渲染器，支持 PLY/S"
+      },
+      {
+        "id": "speech-cpp",
+        "tool": "speech.cpp",
+        "origin": "community",
+        "type": "cli",
+        "domains": [
+          "web-av",
+          "agent-ops"
+        ],
+        "summary": "基于 C++/ggml 的零 Python 依赖本地语音运行时，单二进制集成 Qwen3-TTS、Qwen3-ASR 与 VAD"
       }
     ]
   },
@@ -163,7 +604,9 @@
       "icon": "⚛️",
       "task_en": "Build type-safe interactive web applications, multi-view dashboards, and componentized UIs",
       "when_to_use_en": "Use when building maintainable SPAs, interactive dashboards, stateful forms, or modular frontend architectures.",
-      "avoid_fallback_en": "Do not stitch raw HTML strings with jQuery or dump untyped monolithic scripts for complex stateful UIs."
+      "avoid_fallback_en": "Do not stitch raw HTML strings with jQuery or dump untyped monolithic scripts for complex stateful UIs.",
+      "origin": "official",
+      "maintainer": "Meta / Microsoft"
     },
     {
       "id": "remotion",
@@ -188,7 +631,9 @@
       "icon": "🎬",
       "task_en": "Programmatically author and render data-driven or templated MP4/WebM videos using React components",
       "when_to_use_en": "Use when batch-rendering dynamic data videos, product demos, or word-synced captioned motion graphics.",
-      "avoid_fallback_en": "Do not draw text and rectangles frame-by-frame with Python Pillow/OpenCV—it lacks typography, layout, and easing."
+      "avoid_fallback_en": "Do not draw text and rectangles frame-by-frame with Python Pillow/OpenCV—it lacks typography, layout, and easing.",
+      "origin": "official",
+      "maintainer": "Remotion (remotion-dev)"
     },
     {
       "id": "gsap",
@@ -213,7 +658,9 @@
       "icon": "✨",
       "task_en": "Orchestrate high-framerate web timelines, scroll-linked motion (ScrollTrigger), and SVG morphing",
       "when_to_use_en": "Use for multi-stage timeline choreography, scroll-scrubbed parallax, micro-interactions, and complex SVG motion.",
-      "avoid_fallback_en": "Do not nest fragile setTimeout chains or bloated CSS keyframes for multi-step choreographed sequences."
+      "avoid_fallback_en": "Do not nest fragile setTimeout chains or bloated CSS keyframes for multi-step choreographed sequences.",
+      "origin": "official",
+      "maintainer": "GreenSock / Webflow"
     },
     {
       "id": "three-r3f",
@@ -240,7 +687,9 @@
       "icon": "🧊",
       "task_en": "Build declarative interactive 3D scenes, product configurators, custom shaders, and WebGL/WebGPU experiences",
       "when_to_use_en": "Use when embedding interactive 3D models, spatial scenes, particle/shader effects, or browser 3D games.",
-      "avoid_fallback_en": "Do not fake 3D perspective on a 2D Canvas or write raw WebGL boilerplate from scratch."
+      "avoid_fallback_en": "Do not fake 3D perspective on a 2D Canvas or write raw WebGL boilerplate from scratch.",
+      "origin": "official",
+      "maintainer": "Three.js & Poimandres"
     },
     {
       "id": "maplibre-deckgl",
@@ -267,7 +716,9 @@
       "icon": "🌍",
       "task_en": "Render open-source vector basemaps overlaid with million-point GPU-accelerated geospatial & 3D layers",
       "when_to_use_en": "Use for large-scale trajectories, heatmaps, 3D hexbin/building extrusions, logistics corridors, and key-free vector maps.",
-      "avoid_fallback_en": "Do not mount thousands of unclustered DOM markers or static SVG paths that freeze the browser main thread."
+      "avoid_fallback_en": "Do not mount thousands of unclustered DOM markers or static SVG paths that freeze the browser main thread.",
+      "origin": "official",
+      "maintainer": "MapLibre & OpenJS vis.gl"
     },
     {
       "id": "qwen3-tts",
@@ -293,7 +744,9 @@
       "icon": "🗣️",
       "task_en": "Synthesize natural multilingual neural speech (TTS) with controllable emotion, prosody, and timbre",
       "when_to_use_en": "Use for human-grade voiceovers, video narration, multilingual podcasts, and low-latency voice agent output.",
-      "avoid_fallback_en": "Do not fall back to robotic espeak/pyttsx3 or raw OS accessibility voices for deliverable audio."
+      "avoid_fallback_en": "Do not fall back to robotic espeak/pyttsx3 or raw OS accessibility voices for deliverable audio.",
+      "origin": "official",
+      "maintainer": "Alibaba Qwen (QwenLM)"
     },
     {
       "id": "whisperx",
@@ -319,7 +772,9 @@
       "icon": "🎙️",
       "task_en": "High-accuracy speech recognition (ASR) with phoneme-assisted word-level timestamps and speaker diarization",
       "when_to_use_en": "Use for SRT/VTT subtitle generation, word-accurate video cutting/Remotion caption sync, and multi-speaker transcripts.",
-      "avoid_fallback_en": "Do not use unaligned coarse segment timestamps from vanilla ASR for beat-synced edits or karaoke word highlighting."
+      "avoid_fallback_en": "Do not use unaligned coarse segment timestamps from vanilla ASR for beat-synced edits or karaoke word highlighting.",
+      "origin": "community",
+      "maintainer": "@m-bain"
     },
     {
       "id": "ffmpeg",
@@ -345,7 +800,9 @@
       "icon": "🎞️",
       "task_en": "Automate audio/video transcoding, lossless muxing, filtergraphs, frame extraction, and multi-track mixing",
       "when_to_use_en": "Use for batch encoding, format conversion, audio/video muxing, subtitle burn-in, and server-side media pipelines.",
-      "avoid_fallback_en": "Do not decode and rewrite video frames in pure Python loops for standard transcoding, trimming, or audio sync."
+      "avoid_fallback_en": "Do not decode and rewrite video frames in pure Python loops for standard transcoding, trimming, or audio sync.",
+      "origin": "official",
+      "maintainer": "FFmpeg Project"
     },
     {
       "id": "unity-cli",
@@ -371,7 +828,9 @@
       "icon": "🎮",
       "task_en": "Run headless (-batchmode) Unity scene builds, asset pipeline checks, automated tests, and multi-platform packaging",
       "when_to_use_en": "Use in CI/CD or Agent workflows to compile Unity projects, invoke C# Editor methods, run PlayMode tests, or export bundles.",
-      "avoid_fallback_en": "Do not rely on manual GUI clicks inside Unity Editor for repeatable builds, scene validation, or asset imports."
+      "avoid_fallback_en": "Do not rely on manual GUI clicks inside Unity Editor for repeatable builds, scene validation, or asset imports.",
+      "origin": "official",
+      "maintainer": "Unity Technologies"
     },
     {
       "id": "blender-cli",
@@ -397,7 +856,9 @@
       "icon": "🪐",
       "task_en": "Headless Python (bpy) 3D modeling, procedural materials, GLB/FBX mesh batch processing, and Cycles/EEVEE rendering",
       "when_to_use_en": "Use to batch-convert/decimate 3D assets, generate procedural geometry, or render studio-grade stills and animations headless.",
-      "avoid_fallback_en": "Do not fake 3D renders with 2D plotting libraries or mutate complex OBJ/glTF files with brittle regex scripts."
+      "avoid_fallback_en": "Do not fake 3D renders with 2D plotting libraries or mutate complex OBJ/glTF files with brittle regex scripts.",
+      "origin": "official",
+      "maintainer": "Blender Foundation"
     },
     {
       "id": "python-numpy-scipy",
@@ -423,7 +884,9 @@
       "icon": "📐",
       "task_en": "Vectorized numerical computing, linear algebra, signal processing, statistical modeling, and optimization solvers",
       "when_to_use_en": "Use for matrix operations, numerical integration, curve fitting, physics/geometry simulation, and DSP filtering.",
-      "avoid_fallback_en": "Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization."
+      "avoid_fallback_en": "Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization.",
+      "origin": "official",
+      "maintainer": "NumPy & SciPy Core"
     },
     {
       "id": "fastapi",
@@ -450,7 +913,9 @@
       "icon": "⚡",
       "task_en": "Build high-throughput async Python REST/SSE/WebSocket APIs and model inference gateways with automatic OpenAPI",
       "when_to_use_en": "Use when exposing AI models, Agent tools, or media pipelines as typed Pydantic-validated endpoints.",
-      "avoid_fallback_en": "Do not expose stdlib http.server or unvalidated ad-hoc scripts as production service endpoints."
+      "avoid_fallback_en": "Do not expose stdlib http.server or unvalidated ad-hoc scripts as production service endpoints.",
+      "origin": "official",
+      "maintainer": "FastAPI (tiangolo)"
     },
     {
       "id": "redis-celery",
@@ -476,7 +941,9 @@
       "icon": "📬",
       "task_en": "Distributed async task queues, long-running render/inference job scheduling, retries, and state caching",
       "when_to_use_en": "Use to decouple multi-minute jobs (video rendering, headless 3D renders, batch ASR/TTS) with retries and worker scaling.",
-      "avoid_fallback_en": "Do not block HTTP request threads on multi-minute jobs or use in-memory dicts/threads as production job queues."
+      "avoid_fallback_en": "Do not block HTTP request threads on multi-minute jobs or use in-memory dicts/threads as production job queues.",
+      "origin": "official",
+      "maintainer": "Redis & Celery Project"
     },
     {
       "id": "codex-agent-workflow",
@@ -502,7 +969,9 @@
       "icon": "🤖",
       "task_en": "Multi-step repository-scale code generation, automated refactoring, sandboxed test verification, and MCP orchestration",
       "when_to_use_en": "Use when a Coding Agent needs to plan, edit across files, run test suites, invoke MCP tools, and self-verify in a loop.",
-      "avoid_fallback_en": "Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback."
+      "avoid_fallback_en": "Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback.",
+      "origin": "official",
+      "maintainer": "OpenAI"
     },
     {
       "id": "sculta",
@@ -532,7 +1001,9 @@
       "avoid_fallback_en": "Do not spin up a 953 MB headless Blender bpy stack with fragile integer vertex indices for parametric CSG modeling or quick studio previews (reserve Blender CLI for .blend scenes, rigging, and Cycles path-tracing).",
       "invoke_hint": "npx -y sculta-3d eval --strict --out part.glb --render preview.png script.sculta  # MCP: npx -y -p sculta-3d sculta-mcp",
       "source_url": "https://github.com/wrong-nebula/sculta",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@wrong-nebula"
     },
     {
       "id": "dsh-context",
@@ -558,7 +1029,9 @@
       "avoid_fallback_en": "Do not grep raw JSONL logs blind or guess why multi-agent context windows bloat and miss prompt caches.",
       "invoke_hint": "dsh plugin --profile web add dsh-context && dsh web",
       "source_url": "https://github.com/bowenliang123/dsh-context",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@bowenliang123"
     },
     {
       "id": "deepseek-harness",
@@ -582,7 +1055,9 @@
       "avoid_fallback_en": "Do not hand-roll fragile bespoke multi-process agent state machines and UI shells from scratch.",
       "invoke_hint": "npx @deepseek-ai/dsh web",
       "source_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-17",
+      "origin": "official",
+      "maintainer": "DeepSeek AI (deepseek-ai)"
     },
     {
       "id": "video-shotcraft",
@@ -611,7 +1086,9 @@
       "avoid_fallback_en": "Do not let LLMs improvise flat, unchoreographed fade-in slideshow components without shot recipes.",
       "invoke_hint": "npx skills add Vincentwei1021/video-shotcraft",
       "source_url": "https://github.com/Vincentwei1021/video-shotcraft",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@Vincentwei1021"
     },
     {
       "id": "ffmpeg-skill",
@@ -640,7 +1117,9 @@
       "avoid_fallback_en": "Do not emit unverified multi-input filter_complex chains without automated ffprobe output verification.",
       "invoke_hint": "npx ffmpeg-skill && npx ffmpeg-skill doctor",
       "source_url": "https://github.com/kajisho5/ffmpeg-skill",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@kajisho5"
     },
     {
       "id": "xerj",
@@ -668,7 +1147,9 @@
       "avoid_fallback_en": "Do not brute-force grep giant log/PDF trees into context or spin up heavy distributed clusters for local agent search.",
       "invoke_hint": "curl -fsSL https://xerj.org/get | sh -s -- --with-model",
       "source_url": "https://github.com/xerj-org/xerj",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@xerj-org"
     },
     {
       "id": "gaussian-splat-lite",
@@ -697,7 +1178,9 @@
       "avoid_fallback_en": "Do not naively polygonize million-splat 3DGS captures into bloated triangle meshes that ruin visual fidelity.",
       "invoke_hint": "npm install gaussian-splat-lite three",
       "source_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@WilliamLiu-1997"
     },
     {
       "id": "speech-cpp",
@@ -726,7 +1209,9 @@
       "avoid_fallback_en": "Do not pull multi-gigabyte PyTorch/CUDA environments onto lightweight machines just for local TTS/ASR inference.",
       "invoke_hint": "curl -fsSL https://raw.githubusercontent.com/nyosegawa/speech.cpp/main/install.sh | sh",
       "source_url": "https://github.com/nyosegawa/speech.cpp",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@nyosegawa"
     }
   ],
   "pending_count": 41,
@@ -763,7 +1248,9 @@
         "track": "breakout-180d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@ccch1mneyyy"
     },
     {
       "id": "dsh-desktop",
@@ -797,7 +1284,9 @@
         "track": "breakout-180d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@anywhere-labs"
     },
     {
       "id": "moli",
@@ -831,7 +1320,9 @@
         "track": "breakout-180d",
         "profile": "agent-native-engines"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@lexmount"
     },
     {
       "id": "rea-video",
@@ -866,7 +1357,9 @@
         "track": "breakout-180d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@JuneYaooo"
     },
     {
       "id": "bla",
@@ -900,7 +1393,9 @@
         "track": "breakout-180d",
         "profile": "mcp-servers"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@qybaihe"
     },
     {
       "id": "blender-skills",
@@ -935,7 +1430,9 @@
         "track": "breakout-180d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@arjun988"
     },
     {
       "id": "fast-anything",
@@ -970,7 +1467,9 @@
         "track": "rising-30d",
         "profile": "mcp-servers"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@EL4CTEO"
     },
     {
       "id": "opengame",
@@ -1005,7 +1504,9 @@
         "track": "rising-30d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@nexu-io"
     },
     {
       "id": "el4cteo-blender-skills",
@@ -1041,7 +1542,9 @@
         "track": "breakout-180d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@EL4CTEO"
     },
     {
       "id": "scenario-labs-skills",
@@ -1077,7 +1580,9 @@
         "track": "breakout-180d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@scenario-labs"
     },
     {
       "id": "anything2explainer",
@@ -1112,7 +1617,9 @@
         "track": "breakout-180d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@Vincentwei1021"
     },
     {
       "id": "awesome-claude-video-skills",
@@ -1147,7 +1654,9 @@
         "track": "breakout-180d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@zhuyansen"
     },
     {
       "id": "qwen-audio-agent",
@@ -1182,7 +1691,9 @@
         "track": "breakout-180d",
         "profile": "agent-native-engines"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@QwenAudio"
     },
     {
       "id": "zword",
@@ -1209,7 +1720,9 @@
         "track": "rising-30d",
         "profile": "agent-native-engines"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@sai2fast"
     },
     {
       "id": "explainer-video",
@@ -1245,7 +1758,9 @@
         "track": "rising-30d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@doorlessai"
     },
     {
       "id": "fastsh",
@@ -1272,7 +1787,9 @@
         "track": "rising-30d",
         "profile": "mcp-servers"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@QwinkleTee"
     },
     {
       "id": "captae",
@@ -1307,7 +1824,9 @@
         "track": "rising-30d",
         "profile": "mcp-servers"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@sol1560"
     },
     {
       "id": "gufo",
@@ -1342,7 +1861,9 @@
         "track": "breakout-180d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@gufo-org"
     },
     {
       "id": "rust-blender-mcp",
@@ -1377,7 +1898,9 @@
         "track": "rising-30d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@EL4CTEO"
     },
     {
       "id": "crucible",
@@ -1413,7 +1936,9 @@
         "track": "breakout-180d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@codepawl"
     },
     {
       "id": "tiny-voca",
@@ -1443,7 +1968,9 @@
         "track": "breakout-180d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@n4ze3m"
     },
     {
       "id": "baku",
@@ -1471,7 +1998,9 @@
         "track": "rising-30d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@anomalyco"
     },
     {
       "id": "lumreels",
@@ -1507,7 +2036,9 @@
         "track": "rising-30d",
         "profile": "agent-native-engines"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@lumtekvn"
     },
     {
       "id": "sophon-realtime",
@@ -1542,7 +2073,9 @@
         "track": "breakout-180d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@adventists-ai"
     },
     {
       "id": "claude-shorts-skills",
@@ -1576,7 +2109,9 @@
         "track": "rising-30d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@fahniazz"
     },
     {
       "id": "dsh-projects",
@@ -1607,7 +2142,9 @@
         "track": "rising-30d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@hovocope135-tech"
     },
     {
       "id": "skillcorpus",
@@ -1641,7 +2178,9 @@
         "track": "breakout-180d",
         "profile": "agent-skills-ecosystem"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@EverMind-AI"
     },
     {
       "id": "google-trends-for-agent",
@@ -1676,7 +2215,9 @@
         "track": "rising-30d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@meka-im"
     },
     {
       "id": "opentv",
@@ -1711,7 +2252,9 @@
         "track": "rising-30d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@nexu-io"
     },
     {
       "id": "ratchet",
@@ -1745,7 +2288,9 @@
         "track": "rising-30d",
         "profile": "agent-skills-ecosystem"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@itsthecsguy"
     },
     {
       "id": "ai-all-round-bench",
@@ -1781,7 +2326,9 @@
         "track": "breakout-180d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@Wendystar0628"
     },
     {
       "id": "world-taste",
@@ -1817,7 +2364,9 @@
         "track": "rising-30d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@StarKnightt"
     },
     {
       "id": "golden-line",
@@ -1852,7 +2401,9 @@
         "track": "rising-30d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@StarKnightt"
     },
     {
       "id": "vhs-productions",
@@ -1887,7 +2438,9 @@
         "track": "rising-30d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@dmitrykurash"
     },
     {
       "id": "splat-walkthrough",
@@ -1923,7 +2476,9 @@
         "track": "rising-30d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@michaelrubloff"
     },
     {
       "id": "ai-3d-character-pipeline",
@@ -1959,7 +2514,9 @@
         "track": "rising-30d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@bakboem"
     },
     {
       "id": "skills",
@@ -1993,7 +2550,9 @@
         "track": "rising-30d",
         "profile": "agent-skills-ecosystem"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@skillland-io"
     },
     {
       "id": "open-cascade",
@@ -2029,7 +2588,9 @@
         "track": "rising-30d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@egotv"
     },
     {
       "id": "charbaby",
@@ -2057,7 +2618,9 @@
         "track": "rising-30d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@directed-games"
     },
     {
       "id": "tiny-voca-de",
@@ -2092,7 +2655,9 @@
         "track": "rising-30d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@marselnenaj"
     },
     {
       "id": "libra-tts",
@@ -2120,8 +2685,10 @@
         "track": "rising-30d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@ekambrar100"
     }
   ],
-  "skill_md": "---\nname: agent-magicbox\ndescription: Domain-aware vertical tool routing skill for AI Agents across Web/AV, 3D/Game, and Agent Ops. Use whenever choosing libraries, CLIs, MCP servers, speech/3D models, or backend stacks (such as React+TS, Remotion, GSAP, Three.js+R3F, MapLibre+deck.gl, FFmpeg, WhisperX, Qwen3-TTS, Blender/Unity CLI, FastAPI, Celery, NumPy/SciPy) so the agent selects specialized tools and avoids low-quality fallbacks. Do NOT use for plain conversational Q&A that involves no technical stack or tool execution.\n---\n\n# Agent Magicbox\n\nRoute specialized technical tasks to battle-tested libraries, CLIs, models, and workflows using progressive disclosure instead of falling back to brittle built-ins.\n\n## When to Use\n\n- Choosing a frontend, motion, visualization, or programmatic video stack (`web-av`)\n- Generating, converting, rendering, or automating 3D scenes, spatial layers, or game engine builds (`3d-game`)\n- Speech synthesis (TTS), word-aligned transcription/diarization (ASR), or media transcoding pipelines (`web-av`, `agent-ops`)\n- Designing backend APIs, distributed async queues, numerical/scientific computing, or multi-step coding agent workflows (`agent-ops`)\n\n## Instructions\n\n1. **Inspect the lightweight domain router first**:\n   Read `references/registry/index.json` (relative to this skill directory) and match the task against each domain's `scope` and `trigger_keywords`.\n2. **Load only the matching domain shard(s)**:\n   Read `references/registry/domains/<domain>.json`. Cross-domain tools (such as `maplibre-deckgl`, `three-r3f`, `ffmpeg`, `whisperx`, `qwen3-tts`) are pre-projected into every applicable domain shard, so loading one shard gives complete coverage for that domain.\n3. **Enforce routing rules**:\n   - Select tools whose `when_to_use` matches the task requirements.\n   - Strictly obey `avoid_fallback` to block common quality regressions (for example, do not render data videos frame-by-frame with Pillow when `Remotion` applies; do not fake 3D or parse meshes with regex when `Three.js + R3F` or `Blender CLI` applies).\n   - Start execution from `invoke_hint` and verify version/arguments against `source_url` if needed.\n\n## Schema Fields\n\nEach entry in `references/registry/domains/<domain>.json` provides:\n`id`, `task`, `tool`, `type` (`library` | `cli` | `model` | `workflow` | `mcp` | `infra`), `domains`, `tags`, `when_to_use`, `avoid_fallback`, `invoke_hint`, `source_url`, and `last_verified`.\n"
+  "skill_md": "---\nname: agent-magicbox\ndescription: Domain-aware vertical tool routing skill for AI Agents across Web/AV, 3D/Game, and Agent Ops. Use whenever planning architecture or choosing libraries, CLIs, MCP servers, speech/3D models, or backend stacks so the agent selects battle-tested tools, pairs required companion infrastructure, distinguishes official vs. community packages, and blocks low-quality LLM fallbacks.\n---\n\n# Agent Magicbox\n\nRoute technical tasks to verified **official** stacks and **community** accelerators without wasting context tokens or falling prey to naive keyword mismatches.\n\n## Why Not Keyword Matching Alone?\n\nUser prompts usually describe **symptoms or end goals** (\"200k map points freeze the browser\", \"2-minute video API times out with 504\", \"flange with 4 counterbore holes for 3D printing\") rather than tool names (`deck.gl`, `Celery`, `Sculta`). Route by **intent playbooks, companion dependencies, and constraint decision trees** instead of literal keyword grep.\n\n## Routing Protocol (Choose Fast Path A or Path B)\n\n### Path A — Shell-Capable Agents (Lowest Context Cost: ~350 Tokens)\nRun the bundled zero-dependency hybrid router (combines symptom-to-concept expansion, intent playbooks, companion co-retrieval, and disambiguation trees):\n\n```bash\npython3 scripts/route.py \"<user task or symptom>\" --top 5\n```\n\nAdd `--official-only` when strict enterprise policy forbids third-party community packages, or `--json` for structured output.\n\n### Path B — Read-Only Agents (Progressive Semantic Read)\n1. **Read `references/registry/index.json` first**:\n   - Match the user's goal against **`intent_playbooks`** (to catch multi-stage pipelines and hidden `companion_ops` like async queues).\n   - Consult **`decision_trees`** whenever multiple tools share a domain (e.g., parametric CAD `sculta` vs. `.blend`/Cycles `blender-cli` vs. browser `three-r3f` vs. 3DGS `gaussian-splat-lite`).\n   - Scan **`micro_catalog`** (1-line semantic digest of every tool) so no tool is missed due to vocabulary mismatch.\n2. **Load only the selected domain shard(s)** (`references/registry/domains/<domain>.json`) to inspect full `when_to_use`, `avoid_fallback`, and `invoke_hint`.\n\n## Provenance & Guardrail Rules\n\n1. **Official (`origin: \"official\"`) vs. Community (`origin: \"community\"`)**:\n   - Anchor core architecture on `official` upstream tools (`React+TS`, `Remotion`, `FFmpeg`, `Blender CLI`, `FastAPI`, `Redis+Celery`, `Qwen3-TTS`, `OpenAI Codex`, `DeepSeek Harness`).\n   - Layer `community` tools (`Sculta`, `dsh-context`, `WhisperX`, `video-shotcraft`, `ffmpeg-skill`, `XERJ`, `speech.cpp`) when their agent-native contract offers decisive speed, token, or alignment wins, respecting user supply-chain policy on third-party scripts.\n2. **Enforce `avoid_fallback`**: Never degrade to the anti-patterns explicitly banned in the matched entries.\n"
 }

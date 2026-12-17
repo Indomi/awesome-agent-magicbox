@@ -34,7 +34,9 @@
         "track": "breakout-180d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@ccch1mneyyy"
     },
     {
       "id": "dsh-desktop",
@@ -68,7 +70,9 @@
         "track": "breakout-180d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@anywhere-labs"
     },
     {
       "id": "moli",
@@ -102,7 +106,9 @@
         "track": "breakout-180d",
         "profile": "agent-native-engines"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@lexmount"
     },
     {
       "id": "rea-video",
@@ -137,7 +143,9 @@
         "track": "breakout-180d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@JuneYaooo"
     },
     {
       "id": "bla",
@@ -171,7 +179,9 @@
         "track": "breakout-180d",
         "profile": "mcp-servers"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@qybaihe"
     },
     {
       "id": "blender-skills",
@@ -206,7 +216,9 @@
         "track": "breakout-180d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@arjun988"
     },
     {
       "id": "fast-anything",
@@ -241,7 +253,9 @@
         "track": "rising-30d",
         "profile": "mcp-servers"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@EL4CTEO"
     },
     {
       "id": "opengame",
@@ -276,7 +290,9 @@
         "track": "rising-30d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@nexu-io"
     },
     {
       "id": "el4cteo-blender-skills",
@@ -312,7 +328,9 @@
         "track": "breakout-180d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@EL4CTEO"
     },
     {
       "id": "scenario-labs-skills",
@@ -348,7 +366,9 @@
         "track": "breakout-180d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@scenario-labs"
     },
     {
       "id": "anything2explainer",
@@ -383,7 +403,9 @@
         "track": "breakout-180d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@Vincentwei1021"
     },
     {
       "id": "awesome-claude-video-skills",
@@ -418,7 +440,9 @@
         "track": "breakout-180d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@zhuyansen"
     },
     {
       "id": "qwen-audio-agent",
@@ -453,7 +477,9 @@
         "track": "breakout-180d",
         "profile": "agent-native-engines"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@QwenAudio"
     },
     {
       "id": "zword",
@@ -480,7 +506,9 @@
         "track": "rising-30d",
         "profile": "agent-native-engines"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@sai2fast"
     },
     {
       "id": "explainer-video",
@@ -516,7 +544,9 @@
         "track": "rising-30d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@doorlessai"
     },
     {
       "id": "fastsh",
@@ -543,7 +573,9 @@
         "track": "rising-30d",
         "profile": "mcp-servers"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@QwinkleTee"
     },
     {
       "id": "captae",
@@ -578,7 +610,9 @@
         "track": "rising-30d",
         "profile": "mcp-servers"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@sol1560"
     },
     {
       "id": "gufo",
@@ -613,7 +647,9 @@
         "track": "breakout-180d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@gufo-org"
     },
     {
       "id": "rust-blender-mcp",
@@ -648,7 +684,9 @@
         "track": "rising-30d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@EL4CTEO"
     },
     {
       "id": "crucible",
@@ -684,7 +722,9 @@
         "track": "breakout-180d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@codepawl"
     },
     {
       "id": "tiny-voca",
@@ -714,7 +754,9 @@
         "track": "breakout-180d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@n4ze3m"
     },
     {
       "id": "baku",
@@ -742,7 +784,9 @@
         "track": "rising-30d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@anomalyco"
     },
     {
       "id": "lumreels",
@@ -778,7 +822,9 @@
         "track": "rising-30d",
         "profile": "agent-native-engines"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@lumtekvn"
     },
     {
       "id": "sophon-realtime",
@@ -813,7 +859,9 @@
         "track": "breakout-180d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@adventists-ai"
     },
     {
       "id": "claude-shorts-skills",
@@ -847,7 +895,9 @@
         "track": "rising-30d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@fahniazz"
     },
     {
       "id": "dsh-projects",
@@ -878,7 +928,9 @@
         "track": "rising-30d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@hovocope135-tech"
     },
     {
       "id": "skillcorpus",
@@ -912,7 +964,9 @@
         "track": "breakout-180d",
         "profile": "agent-skills-ecosystem"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@EverMind-AI"
     },
     {
       "id": "google-trends-for-agent",
@@ -947,7 +1001,9 @@
         "track": "rising-30d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@meka-im"
     },
     {
       "id": "opentv",
@@ -982,7 +1038,9 @@
         "track": "rising-30d",
         "profile": "agent-harness-context"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@nexu-io"
     },
     {
       "id": "ratchet",
@@ -1016,7 +1074,9 @@
         "track": "rising-30d",
         "profile": "agent-skills-ecosystem"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@itsthecsguy"
     },
     {
       "id": "ai-all-round-bench",
@@ -1052,7 +1112,9 @@
         "track": "breakout-180d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@Wendystar0628"
     },
     {
       "id": "world-taste",
@@ -1088,7 +1150,9 @@
         "track": "rising-30d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@StarKnightt"
     },
     {
       "id": "golden-line",
@@ -1123,7 +1187,9 @@
         "track": "rising-30d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@StarKnightt"
     },
     {
       "id": "vhs-productions",
@@ -1158,7 +1224,9 @@
         "track": "rising-30d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@dmitrykurash"
     },
     {
       "id": "splat-walkthrough",
@@ -1194,7 +1262,9 @@
         "track": "rising-30d",
         "profile": "programmatic-video-motion"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@michaelrubloff"
     },
     {
       "id": "ai-3d-character-pipeline",
@@ -1230,7 +1300,9 @@
         "track": "rising-30d",
         "profile": "3d-gltf-blender-spatial"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@bakboem"
     },
     {
       "id": "skills",
@@ -1264,7 +1336,9 @@
         "track": "rising-30d",
         "profile": "agent-skills-ecosystem"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@skillland-io"
     },
     {
       "id": "open-cascade",
@@ -1300,7 +1374,9 @@
         "track": "rising-30d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@egotv"
     },
     {
       "id": "charbaby",
@@ -1328,7 +1404,9 @@
         "track": "rising-30d",
         "profile": "webgpu-geospatial-viz"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@directed-games"
     },
     {
       "id": "tiny-voca-de",
@@ -1363,7 +1441,9 @@
         "track": "rising-30d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@marselnenaj"
     },
     {
       "id": "libra-tts",
@@ -1391,7 +1471,9 @@
         "track": "rising-30d",
         "profile": "tts-asr-voice-ai"
       },
-      "discovered_at": "2026-12-17"
+      "discovered_at": "2026-12-17",
+      "origin": "community",
+      "maintainer": "@ekambrar100"
     }
   ]
 }
