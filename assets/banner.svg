@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060b"/>
+      <stop offset="55%" stop-color="#090d1a"/>
+      <stop offset="100%" stop-color="#050911"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="52%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="84%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="336" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="336" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="336" rx="18" fill="url(#glowL)"/>
+  <rect width="1200" height="336" rx="18" fill="url(#glowR)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="334.5" rx="17.25" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Left Editorial Block -->
+  <g transform="translate(60, 54)">
+    <rect x="0" y="0" width="292" height="26" rx="13" fill="#06281e" stroke="#10b981" stroke-opacity="0.45"/>
+    <circle cx="15" cy="13" r="4" fill="#10b981"/>
+    <text x="28" y="17" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">SKILL.MD · ANTI-FALLBACK ROUTER</text>
+
+    <text x="0" y="82" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.1">
+      Awesome Agent <tspan fill="url(#accent)">Magicbox</tspan>
+    </text>
+
+    <text x="0" y="120" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16.5">
+      AGENTS.md tells agents how to build. DESIGN.md tells them how UI looks.
+    </text>
+    <text x="0" y="145" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600">
+      Magicbox tells agents which battle-tested tool stack to run — and what slop to avoid.
+    </text>
+
+    <!-- Terminal Command Pill -->
+    <rect x="0" y="178" width="510" height="46" rx="10" fill="#030408" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="18" y="206" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">$</text>
+    <text x="36" y="206" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">npx skills add</text>
+    <text x="162" y="206" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">Indomi/awesome-agent-magicbox</text>
+  </g>
+
+  <!-- Right Hairline Routing Architecture -->
+  <g transform="translate(682, 44)">
+    <rect x="0" y="96" width="134" height="58" rx="10" fill="#0b1020" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.4"/>
+    <text x="67" y="120" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">SKILL.md</text>
+    <text x="67" y="139" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">index.json</text>
+
+    <path d="M 134 125 C 176 125, 176 42, 216 42" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <path d="M 134 125 L 216 125" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <path d="M 134 125 C 176 125, 176 208, 216 208" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="4 3"/>
+
+    <rect x="216" y="10" width="244" height="64" rx="10" fill="#0b1020" stroke="#1e293b" stroke-width="1.3"/>
+    <rect x="216" y="10" width="4" height="64" rx="2" fill="#38bdf8"/>
+    <text x="234" y="34" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">01 / web-av.json</text>
+    <text x="234" y="54" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">React · Remotion · GSAP · WhisperX</text>
+
+    <rect x="216" y="93" width="244" height="64" rx="10" fill="#0b1020" stroke="#1e293b" stroke-width="1.3"/>
+    <rect x="216" y="93" width="4" height="64" rx="2" fill="#a78bfa"/>
+    <text x="234" y="117" fill="#ede9fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">02 / 3d-game.json</text>
+    <text x="234" y="137" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">Three/R3F · deck.gl · Blender · Unity</text>
+
+    <rect x="216" y="176" width="244" height="64" rx="10" fill="#0b1020" stroke="#1e293b" stroke-width="1.3"/>
+    <rect x="216" y="176" width="4" height="64" rx="2" fill="#34d399"/>
+    <text x="234" y="200" fill="#d1fae5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">03 / agent-ops.json</text>
+    <text x="234" y="220" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">Codex · FastAPI · Celery · SciPy</text>
+  </g>
+</svg>

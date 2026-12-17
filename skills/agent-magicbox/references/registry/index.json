@@ -1,8 +1,8 @@
 {
   "name": "agent-magicbox",
-  "repo": "awesome-agent-magicbox",
+  "repo": "Indomi/awesome-agent-magicbox",
   "schema_version": "1.2.0",
-  "last_updated": "2026-12-17T03:58:52Z",
+  "last_updated": "2026-12-17T04:10:37Z",
   "total_tools": 14,
   "multi_domain_tools": 9,
   "domains": [

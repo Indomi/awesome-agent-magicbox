@@ -18,7 +18,11 @@
     "avoid_fallback": "不要用纯字符串拼接 HTML/jQuery 或无类型巨型单文件脚本硬写复杂状态交互。",
     "invoke_hint": "npm create vite@latest my-app -- --template react-ts",
     "source_url": "https://react.dev/",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "⚛️",
+    "task_en": "Build type-safe interactive web applications, multi-view dashboards, and componentized UIs",
+    "when_to_use_en": "Use when building maintainable SPAs, interactive dashboards, stateful forms, or modular frontend architectures.",
+    "avoid_fallback_en": "Do not stitch raw HTML strings with jQuery or dump untyped monolithic scripts for complex stateful UIs."
   },
   {
     "id": "remotion",
@@ -39,7 +43,11 @@
     "avoid_fallback": "不要用 Python PIL/OpenCV 逐帧画文字和矩形再拼视频，既难维护又缺乏排版与缓动质感。",
     "invoke_hint": "npx create-video@latest && npx remotion render src/index.ts MyComp out/video.mp4",
     "source_url": "https://github.com/remotion-dev/remotion",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "🎬",
+    "task_en": "Programmatically author and render data-driven or templated MP4/WebM videos using React components",
+    "when_to_use_en": "Use when batch-rendering dynamic data videos, product demos, or word-synced captioned motion graphics.",
+    "avoid_fallback_en": "Do not draw text and rectangles frame-by-frame with Python Pillow/OpenCV—it lacks typography, layout, and easing."
   },
   {
     "id": "gsap",
@@ -60,7 +68,11 @@
     "avoid_fallback": "不要手写嵌套 setTimeout/requestAnimationFrame 或臃肿难控的纯 CSS keyframes 来硬凑复杂编排。",
     "invoke_hint": "npm install gsap",
     "source_url": "https://github.com/greensock/GSAP",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "✨",
+    "task_en": "Orchestrate high-framerate web timelines, scroll-linked motion (ScrollTrigger), and SVG morphing",
+    "when_to_use_en": "Use for multi-stage timeline choreography, scroll-scrubbed parallax, micro-interactions, and complex SVG motion.",
+    "avoid_fallback_en": "Do not nest fragile setTimeout chains or bloated CSS keyframes for multi-step choreographed sequences."
   },
   {
     "id": "three-r3f",
@@ -83,7 +95,11 @@
     "avoid_fallback": "不要用 2D Canvas 伪造透视投影或手写裸 WebGL 样板代码从零管理矩阵与渲染循环。",
     "invoke_hint": "npm install three @react-three/fiber @react-three/drei",
     "source_url": "https://github.com/pmndrs/react-three-fiber",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "🧊",
+    "task_en": "Build declarative interactive 3D scenes, product configurators, custom shaders, and WebGL/WebGPU experiences",
+    "when_to_use_en": "Use when embedding interactive 3D models, spatial scenes, particle/shader effects, or browser 3D games.",
+    "avoid_fallback_en": "Do not fake 3D perspective on a 2D Canvas or write raw WebGL boilerplate from scratch."
   },
   {
     "id": "maplibre-deckgl",
@@ -106,7 +122,11 @@
     "avoid_fallback": "不要用普通 SVG 地图或未聚合的 DOM Marker 渲染上万个地理点位导致浏览器卡死。",
     "invoke_hint": "npm install maplibre-gl @deck.gl/core @deck.gl/layers @deck.gl/mapbox",
     "source_url": "https://github.com/visgl/deck.gl",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "🌍",
+    "task_en": "Render open-source vector basemaps overlaid with million-point GPU-accelerated geospatial & 3D layers",
+    "when_to_use_en": "Use for large-scale trajectories, heatmaps, 3D hexbin/building extrusions, logistics corridors, and key-free vector maps.",
+    "avoid_fallback_en": "Do not mount thousands of unclustered DOM markers or static SVG paths that freeze the browser main thread."
   },
   {
     "id": "qwen3-tts",
@@ -128,7 +148,11 @@
     "avoid_fallback": "不要退化为机械感极强的 espeak/pyttsx3 或硬编码系统 TTS 作为成品音频输出。",
     "invoke_hint": "pip install qwen-tts  # or invoke via official Qwen3-TTS inference API",
     "source_url": "https://github.com/QwenLM/Qwen3-TTS",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "🗣️",
+    "task_en": "Synthesize natural multilingual neural speech (TTS) with controllable emotion, prosody, and timbre",
+    "when_to_use_en": "Use for human-grade voiceovers, video narration, multilingual podcasts, and low-latency voice agent output.",
+    "avoid_fallback_en": "Do not fall back to robotic espeak/pyttsx3 or raw OS accessibility voices for deliverable audio."
   },
   {
     "id": "whisperx",
@@ -150,7 +174,11 @@
     "avoid_fallback": "不要直接拿普通无对齐 ASR 的粗略分段时间戳去做卡点剪辑或逐词高亮字幕。",
     "invoke_hint": "whisperx audio.wav --model large-v3 --align_model WAV2VEC2_ASR_LARGE_LV60K_960H --diarize",
     "source_url": "https://github.com/m-bain/whisperX",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "🎙️",
+    "task_en": "High-accuracy speech recognition (ASR) with phoneme-assisted word-level timestamps and speaker diarization",
+    "when_to_use_en": "Use for SRT/VTT subtitle generation, word-accurate video cutting/Remotion caption sync, and multi-speaker transcripts.",
+    "avoid_fallback_en": "Do not use unaligned coarse segment timestamps from vanilla ASR for beat-synced edits or karaoke word highlighting."
   },
   {
     "id": "ffmpeg",
@@ -172,7 +200,11 @@
     "avoid_fallback": "不要用纯 Python 循环逐帧读写解码来处理常规转码、裁剪或音画同步任务。",
     "invoke_hint": "ffmpeg -i input.mp4 -c:v libx264 -crf 20 -c:a aac output.mp4",
     "source_url": "https://github.com/FFmpeg/FFmpeg",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "🎞️",
+    "task_en": "Automate audio/video transcoding, lossless muxing, filtergraphs, frame extraction, and multi-track mixing",
+    "when_to_use_en": "Use for batch encoding, format conversion, audio/video muxing, subtitle burn-in, and server-side media pipelines.",
+    "avoid_fallback_en": "Do not decode and rewrite video frames in pure Python loops for standard transcoding, trimming, or audio sync."
   },
   {
     "id": "unity-cli",
@@ -194,7 +226,11 @@
     "avoid_fallback": "不要依赖人工手动点击 Unity Editor 菜单来完成可重复的构建、场景校验或资产导入流程。",
     "invoke_hint": "unity-editor -batchmode -nographics -quit -projectPath . -executeMethod BuildScript.PerformBuild",
     "source_url": "https://docs.unity3d.com/Manual/EditorCommandLineArguments.html",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "🎮",
+    "task_en": "Run headless (-batchmode) Unity scene builds, asset pipeline checks, automated tests, and multi-platform packaging",
+    "when_to_use_en": "Use in CI/CD or Agent workflows to compile Unity projects, invoke C# Editor methods, run PlayMode tests, or export bundles.",
+    "avoid_fallback_en": "Do not rely on manual GUI clicks inside Unity Editor for repeatable builds, scene validation, or asset imports."
   },
   {
     "id": "blender-cli",
@@ -216,7 +252,11 @@
     "avoid_fallback": "不要用 2D 绘图库硬拼伪 3D 效果图，或用脆弱的文本正则直接篡改复杂 OBJ/GLTF 网格文件。",
     "invoke_hint": "blender -b scene.blend -P scripts/render_batch.py -- --samples 64",
     "source_url": "https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "🪐",
+    "task_en": "Headless Python (bpy) 3D modeling, procedural materials, GLB/FBX mesh batch processing, and Cycles/EEVEE rendering",
+    "when_to_use_en": "Use to batch-convert/decimate 3D assets, generate procedural geometry, or render studio-grade stills and animations headless.",
+    "avoid_fallback_en": "Do not fake 3D renders with 2D plotting libraries or mutate complex OBJ/glTF files with brittle regex scripts."
   },
   {
     "id": "python-numpy-scipy",
@@ -238,7 +278,11 @@
     "avoid_fallback": "不要用纯 Python 嵌套 for 循环手写矩阵乘法、FFT 或数值优化器导致性能暴跌与精度缺陷。",
     "invoke_hint": "pip install numpy scipy",
     "source_url": "https://github.com/scipy/scipy",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "📐",
+    "task_en": "Vectorized numerical computing, linear algebra, signal processing, statistical modeling, and optimization solvers",
+    "when_to_use_en": "Use for matrix operations, numerical integration, curve fitting, physics/geometry simulation, and DSP filtering.",
+    "avoid_fallback_en": "Do not write nested pure-Python for-loops for matrix math, FFTs, or numerical optimization."
   },
   {
     "id": "fastapi",
@@ -261,7 +305,11 @@
     "avoid_fallback": "不要用标准库 http.server 或无参数校验的临时脚本直接对外暴露生产级接口。",
     "invoke_hint": "pip install 'fastapi[standard]' && fastapi dev app/main.py",
     "source_url": "https://github.com/fastapi/fastapi",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "⚡",
+    "task_en": "Build high-throughput async Python REST/SSE/WebSocket APIs and model inference gateways with automatic OpenAPI",
+    "when_to_use_en": "Use when exposing AI models, Agent tools, or media pipelines as typed Pydantic-validated endpoints.",
+    "avoid_fallback_en": "Do not expose stdlib http.server or unvalidated ad-hoc scripts as production service endpoints."
   },
   {
     "id": "redis-celery",
@@ -283,7 +331,11 @@
     "avoid_fallback": "不要在 HTTP 请求线程里同步阻塞执行数分钟的长任务，也不要用内存 dict/threading 硬扛生产队列。",
     "invoke_hint": "celery -A tasks worker --loglevel=info --concurrency=4",
     "source_url": "https://github.com/celery/celery",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "📬",
+    "task_en": "Distributed async task queues, long-running render/inference job scheduling, retries, and state caching",
+    "when_to_use_en": "Use to decouple multi-minute jobs (video rendering, headless 3D renders, batch ASR/TTS) with retries and worker scaling.",
+    "avoid_fallback_en": "Do not block HTTP request threads on multi-minute jobs or use in-memory dicts/threads as production job queues."
   },
   {
     "id": "codex-agent-workflow",
@@ -305,6 +357,10 @@
     "avoid_fallback": "不要把跨文件复杂工程塞进单次无工具、无验证的一次性对话补全里盲目输出。",
     "invoke_hint": "codex exec --full-auto 'Run tests and fix failing modules'",
     "source_url": "https://github.com/openai/codex",
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-17",
+    "icon": "🤖",
+    "task_en": "Multi-step repository-scale code generation, automated refactoring, sandboxed test verification, and MCP orchestration",
+    "when_to_use_en": "Use when a Coding Agent needs to plan, edit across files, run test suites, invoke MCP tools, and self-verify in a loop.",
+    "avoid_fallback_en": "Do not cram multi-file architecture changes into a single unverified one-shot prompt completion without tool feedback."
   }
 ]
