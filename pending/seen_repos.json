@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:13:02Z",
+  "updated_at": "2026-12-18T06:18:19Z",
   "approved": [
     "0xsline/openchatcut",
     "3dneweraai/3d-new-era-ai",
@@ -84,6 +84,8 @@
   "seen": [
     "0xsline/openchatcut",
     "3dneweraai/3d-new-era-ai",
+    "47thtechcorner/raycodes_forma",
+    "a7s-ai/a7s-builder",
     "abacusai/abacusai-bot",
     "adventists-ai/sophon-realtime",
     "agentrail-co/software-factory",
@@ -124,8 +126,10 @@
     "getkern/kern",
     "gufo-org/gufo",
     "hi-harness/hi-harness",
+    "hone1er/orbitscan-studio",
     "hovocope135-tech/dsh-projects",
     "huangzhuzhu75-bit/game-release-guard",
+    "iannuttall/seo",
     "iart-ai/motion-skills",
     "itsthecsguy/ratchet",
     "jaisurya-dev-art/rigby2d",
@@ -137,6 +141,7 @@
     "kajisho5/ffmpeg-skill",
     "katipally/openlive",
     "kitionai/kition",
+    "lambdatest/embody",
     "lexmount/moli",
     "lumtekvn/lumreels",
     "marselnenaj/tiny-voca-de",
@@ -150,7 +155,9 @@
     "notasithlord/peerd",
     "nyosegawa/speech.cpp",
     "oil-oil/oil-slide",
+    "phong-arslan55/filmora-scrn",
     "pibotspace/pibot",
+    "poco-ai/agentero",
     "punkpeye/awesome-remote-mcp-servers",
     "quantgeekdev/awesome-ai-archviz",
     "qwenaudio/qwen-audio-agent",
@@ -158,6 +165,7 @@
     "qybaihe/bla",
     "rootsunc/cnequity",
     "rtmandreyev/construct",
+    "ryze-ai-adgent/google-analytics-mcp",
     "sai2fast/zword",
     "sarvarbekabdupattoyev/dictator-win",
     "scenario-labs/blender-plugin",
@@ -174,6 +182,7 @@
     "strands-agents/box",
     "subclip-app/community-video-editing-skills",
     "sujals18/content-machine",
+    "superj0107/dsh-pojia",
     "swarmcns/swarmcns",
     "tangency-labs/solidcraft",
     "threatdefence/agentic-attack-detections",
@@ -186,7 +195,10 @@
     "wendystar0628/ai-all-round-bench",
     "wieslawsoltes/leanui",
     "williamliu-1997/gaussian-splat-lite",
+    "wiziscool/oh-my-cpa",
     "xerj-org/xerj",
+    "zaneris/passenger",
+    "zen-labs-corp/hatamoto",
     "zhuyansen/awesome-claude-video-skills"
   ]
 }

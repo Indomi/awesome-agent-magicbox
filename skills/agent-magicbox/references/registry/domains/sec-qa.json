@@ -3,7 +3,7 @@
   "name": "Security Auditing, Load Testing & QA Gates",
   "zh_name": "安全审计、压测与质量门禁",
   "scope": "Static application security testing (Semgrep), secret scanning (Gitleaks), container/SBOM/IaC vulnerability scanners (Trivy, Grype, Checkov), DAST/template pentesting (Nuclei, OWASP ZAP), and programmable load/stress testing (k6, Locust).",
-  "last_updated": "2026-12-17T07:58:00Z",
+  "last_updated": "2026-12-18T06:19:53Z",
   "tool_count": 14,
   "official_count": 14,
   "community_count": 0,
