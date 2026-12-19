@@ -3,7 +3,7 @@
   "name": "Data, Search, Scientific Compute & Docs",
   "zh_name": "数据工程、检索、科学计算与文档解析",
   "scope": "High-speed tabular analytics (DuckDB/Polars), PDF/OCR/document parsing for LLMs, hybrid BM25+vector search, scientific numerical solvers, and programmable typesetting.",
-  "last_updated": "2026-12-17T07:58:00Z",
+  "last_updated": "2026-12-19T05:58:21Z",
   "tool_count": 53,
   "official_count": 40,
   "community_count": 13,

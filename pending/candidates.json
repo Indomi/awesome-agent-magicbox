@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:13:02Z",
+  "generated_at": "2026-12-19T05:56:50Z",
   "scanner_version": "1.3.0",
   "candidates": [
     {
@@ -114,6 +114,124 @@
       "discovered_at": "2026-12-17",
       "origin": "community",
       "maintainer": "@scenario-labs"
+    },
+    {
+      "id": "agentero",
+      "origin": "community",
+      "maintainer": "@poco-ai",
+      "repo_full_name": "poco-ai/Agentero",
+      "task": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "tool": "Agentero",
+      "type": "mcp",
+      "domains": [
+        "research-pkm",
+        "web-av",
+        "3d-game",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "academic",
+        "ai-agents",
+        "citations",
+        "desktop-app",
+        "dsh-plugin",
+        "knowledge-base",
+        "literature-review",
+        "llm"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/poco-ai/Agentero  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/poco-ai/Agentero",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 3309,
+        "language": "TypeScript",
+        "created_at": "2026-07-07",
+        "pushed_at": "2026-12-19",
+        "track": "breakout-180d",
+        "profile": "academic-pkm-mcp"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
+      "id": "passenger",
+      "origin": "community",
+      "maintainer": "@Zaneris",
+      "repo_full_name": "Zaneris/passenger",
+      "task": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live ",
+      "tool": "passenger",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Zaneris/passenger  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Zaneris/passenger",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 2315,
+        "language": "C#",
+        "created_at": "2026-10-11",
+        "pushed_at": "2026-12-19",
+        "track": "breakout-180d",
+        "profile": "game-engine-mcp"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
+      "id": "hatamoto",
+      "origin": "community",
+      "maintainer": "@Zen-Labs-Corp",
+      "repo_full_name": "Zen-Labs-Corp/hatamoto",
+      "task": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+      "tool": "hatamoto",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "aeo",
+        "api",
+        "cms",
+        "extism",
+        "geo",
+        "go",
+        "golang",
+        "headless-cms"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates an 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Zen-Labs-Corp/hatamoto  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Zen-Labs-Corp/hatamoto",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 2092,
+        "language": "Go",
+        "created_at": "2026-10-27",
+        "pushed_at": "2026-12-18",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-19"
     },
     {
       "id": "blender-plugin",
@@ -445,6 +563,47 @@
       "maintainer": "@hovocope135-tech"
     },
     {
+      "id": "seo",
+      "origin": "community",
+      "maintainer": "@iannuttall",
+      "repo_full_name": "iannuttall/seo",
+      "task": "SEO for agent-native teams. Your agent gets your real Search Console, Google Analytics, Bing and crawl data through an MCP server and CLI, so it stops",
+      "tool": "seo",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "web-av",
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agents",
+        "cli",
+        "gemini-cli-extension",
+        "google-analytics",
+        "google-search-console",
+        "mcp",
+        "search-console",
+        "seo"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 SEO for agent-native teams. Your agent gets your real Search Console, Google Analytics, Bing and cra 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/iannuttall/seo  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/iannuttall/seo",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 691,
+        "language": "TypeScript",
+        "created_at": "2026-07-10",
+        "pushed_at": "2026-12-18",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
       "id": "abacusai-bot",
       "origin": "community",
       "maintainer": "@abacusai",
@@ -481,6 +640,86 @@
         "profile": "agent-sandbox-runtime"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "a7s-builder",
+      "origin": "community",
+      "maintainer": "@A7s-AI",
+      "repo_full_name": "A7s-AI/a7s-builder",
+      "task": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+      "tool": "a7s-builder",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "codex",
+        "mcp",
+        "saas-starter",
+        "tanstack-start"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Wo 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/A7s-AI/a7s-builder  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/A7s-AI/a7s-builder",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 619,
+        "language": "TypeScript",
+        "created_at": "2026-12-14",
+        "pushed_at": "2026-12-19",
+        "track": "rising-30d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
+      "id": "oh-my-cpa",
+      "origin": "community",
+      "maintainer": "@WizisCool",
+      "repo_full_name": "WizisCool/oh-my-cpa",
+      "task": "Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, and MCP.",
+      "tool": "oh-my-cpa",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "web-av",
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agent",
+        "ai-gateway",
+        "cliproxyapi",
+        "cost-tracking",
+        "cpa",
+        "dashboard",
+        "docker",
+        "golang"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request ana 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/WizisCool/oh-my-cpa  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/WizisCool/oh-my-cpa",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 596,
+        "language": "TypeScript",
+        "created_at": "2026-09-12",
+        "pushed_at": "2026-12-19",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-19"
     },
     {
       "id": "opentv",
@@ -745,6 +984,116 @@
       "discovered_at": "2026-12-17"
     },
     {
+      "id": "dsh-pojia",
+      "origin": "community",
+      "maintainer": "@superj0107",
+      "repo_full_name": "superj0107/dsh-pojia",
+      "task": "DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令",
+      "tool": "dsh-pojia",
+      "type": "workflow",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "dsh-plugin",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt-engineering"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/superj0107/dsh-pojia  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/superj0107/dsh-pojia",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 360,
+        "language": "JavaScript",
+        "created_at": "2026-11-26",
+        "pushed_at": "2026-12-15",
+        "track": "rising-30d",
+        "profile": "agent-harness-context"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
+      "id": "filmora-scrn",
+      "origin": "community",
+      "maintainer": "@phong-arslan55",
+      "repo_full_name": "phong-arslan55/filmora-scrn",
+      "task": "Filmora Scrn is a screen recorder for capturing desktop video and webcam footage on Windows. Supports full screen and region capture, webcam overlay a",
+      "tool": "filmora-scrn",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "tags": [
+        "cursor",
+        "elevenlabs",
+        "filmora-2025",
+        "filmora-alternative-access",
+        "filmora-creative-tools",
+        "filmora-desktop",
+        "filmora-editing",
+        "filmora-license-2026"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Filmora Scrn is a screen recorder for capturing desktop video and webcam footage on Windows. Support 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/phong-arslan55/filmora-scrn  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/phong-arslan55/filmora-scrn",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 300,
+        "language": "Rust",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
+      "id": "thinkbox-deadline-10",
+      "origin": "community",
+      "maintainer": "@parthribeiro",
+      "repo_full_name": "parthribeiro/thinkbox-deadline-10",
+      "task": "Thinkbox Deadline 10 is a render farm management and job scheduling system for VFX and animation studios. Supports Windows, Linux and macOS workers, p",
+      "tool": "thinkbox-deadline-10",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "cad",
+        "deadline",
+        "portable",
+        "renderfarm",
+        "rendering",
+        "slack",
+        "thinkbox"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Thinkbox Deadline 10 is a render farm management and job scheduling system for VFX and animation stu 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/parthribeiro/thinkbox-deadline-10  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/parthribeiro/thinkbox-deadline-10",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 294,
+        "language": "Rust",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
       "id": "mote",
       "origin": "community",
       "maintainer": "@slavingia",
@@ -994,6 +1343,82 @@
       "maintainer": "@directed-games"
     },
     {
+      "id": "tsubunova",
+      "origin": "community",
+      "maintainer": "@HarukiExplorer",
+      "repo_full_name": "HarukiExplorer/tsubunova",
+      "task": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks,",
+      "tool": "tsubunova",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "flipbook",
+        "game-development",
+        "godot",
+        "mcp-server",
+        "model-context-protocol",
+        "particle-system",
+        "procedural-generation",
+        "shaders"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, expor 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/HarukiExplorer/tsubunova  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/HarukiExplorer/tsubunova",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 146,
+        "language": "JavaScript",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-19",
+        "track": "rising-30d",
+        "profile": "webgpu-geospatial-viz"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
+      "id": "embody",
+      "origin": "community",
+      "maintainer": "@LambdaTest",
+      "repo_full_name": "LambdaTest/embody",
+      "task": "TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, Android emulators, and real iPhones",
+      "tool": "embody",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-sandbox",
+        "agent-skills",
+        "ai-agents",
+        "android",
+        "android-emulator",
+        "browser-automation",
+        "claude-code",
+        "codex"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, L 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/LambdaTest/embody  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/LambdaTest/embody",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 111,
+        "language": "JavaScript",
+        "created_at": "2026-12-14",
+        "pushed_at": "2026-12-18",
+        "track": "rising-30d",
+        "profile": "agent-sandbox-runtime"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
       "id": "content-machine",
       "origin": "community",
       "maintainer": "@Sujals18",
@@ -1143,6 +1568,81 @@
         "profile": "cad-3d-printing-agent"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "orbitscan-studio",
+      "origin": "community",
+      "maintainer": "@hone1er",
+      "repo_full_name": "hone1er/orbitscan-studio",
+      "task": "Open-source single-iPhone millimeter 3D scanner, CAD-verified motorized AutoRig hardware (WIP), universal Mesh-to-CAD MCP tools, and multi-provider AI",
+      "tool": "orbitscan-studio",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-printing",
+        "3d-scanning",
+        "ai-agents",
+        "cad",
+        "esp32",
+        "mcp",
+        "open-hardware",
+        "photogrammetry"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Open-source single-iPhone millimeter 3D scanner, CAD-verified motorized AutoRig hardware (WIP), univ 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/hone1er/orbitscan-studio  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/hone1er/orbitscan-studio",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 43,
+        "language": "Python",
+        "created_at": "2026-12-14",
+        "pushed_at": "2026-12-19",
+        "track": "rising-30d",
+        "profile": "cad-3d-printing-agent"
+      },
+      "discovered_at": "2026-12-19"
+    },
+    {
+      "id": "raycodes-forma",
+      "origin": "community",
+      "maintainer": "@47thtechcorner",
+      "repo_full_name": "47thtechcorner/RayCodes_Forma",
+      "task": "Forma GitHub: 1.7MB AI Beats Blender Locally on CPU! (77x Faster 3D Modeling) — Pure-Rust & WASM 3D CAD engine with MCP server and interactive model-v",
+      "tool": "RayCodes_Forma",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "3d-modeling",
+        "ai-agents",
+        "blender-alternative",
+        "cad",
+        "forma-3d",
+        "mcp",
+        "rust",
+        "webassembly"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Forma GitHub: 1.7MB AI Beats Blender Locally on CPU! (77x Faster 3D Modeling) — Pure-Rust & WASM 3D  且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/47thtechcorner/RayCodes_Forma  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/47thtechcorner/RayCodes_Forma",
+      "last_verified": "2026-12-19",
+      "metrics": {
+        "stars": 40,
+        "language": "HTML",
+        "created_at": "2026-12-05",
+        "pushed_at": "2026-12-05",
+        "track": "rising-30d",
+        "profile": "cad-3d-printing-agent"
+      },
+      "discovered_at": "2026-12-19"
     }
   ]
 }

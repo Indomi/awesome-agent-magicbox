@@ -3,7 +3,7 @@
   "name": "Databases, Backend & Cloud Infrastructure",
   "zh_name": "数据库、后端与云基础设施",
   "scope": "Production SQL/NoSQL/OLAP databases and tuning MCPs (Postgres MCP Pro, Supabase, Neon, ClickHouse, Redis, Prisma, dbt) plus cloud IaC & container ops (AWS MCP, Cloudflare MCP, Terraform MCP, Kubernetes MCP, Docker MCP Gateway).",
-  "last_updated": "2026-12-17T07:58:00Z",
+  "last_updated": "2026-12-19T05:58:21Z",
   "tool_count": 24,
   "official_count": 23,
   "community_count": 1,
