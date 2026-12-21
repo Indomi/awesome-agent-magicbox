@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:13:02Z",
+  "generated_at": "2026-12-21T06:57:02Z",
   "scanner_version": "1.3.0",
   "candidates": [
     {
@@ -116,6 +116,197 @@
       "maintainer": "@scenario-labs"
     },
     {
+      "id": "unlazy",
+      "origin": "community",
+      "maintainer": "@Leonxlnx",
+      "repo_full_name": "Leonxlnx/unlazy",
+      "task": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the who",
+      "tool": "unlazy",
+      "type": "workflow",
+      "domains": [
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "llm",
+        "productivity",
+        "prompt-engineering",
+        "skill"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep an 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Leonxlnx/unlazy  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Leonxlnx/unlazy",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 4723,
+        "language": "JavaScript",
+        "created_at": "2026-08-09",
+        "pushed_at": "2026-12-19",
+        "track": "breakout-180d",
+        "profile": "agent-native-engines"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "agentero",
+      "origin": "community",
+      "maintainer": "@poco-ai",
+      "repo_full_name": "poco-ai/Agentero",
+      "task": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "tool": "Agentero",
+      "type": "mcp",
+      "domains": [
+        "research-pkm",
+        "web-av",
+        "3d-game",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "academic",
+        "ai-agents",
+        "citations",
+        "desktop-app",
+        "dsh-plugin",
+        "knowledge-base",
+        "literature-review",
+        "llm"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/poco-ai/Agentero  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/poco-ai/Agentero",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 3318,
+        "language": "TypeScript",
+        "created_at": "2026-07-07",
+        "pushed_at": "2026-12-21",
+        "track": "breakout-180d",
+        "profile": "academic-pkm-mcp"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "bob",
+      "origin": "community",
+      "maintainer": "@Bndrwe",
+      "repo_full_name": "Bndrwe/bob",
+      "task": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+      "tool": "bob",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "3d-game"
+      ],
+      "tags": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Bndrwe/bob  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Bndrwe/bob",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 2534,
+        "language": "Python",
+        "created_at": "2026-12-18",
+        "pushed_at": "2026-12-21",
+        "track": "rising-30d",
+        "profile": "agent-native-engines"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "passenger",
+      "origin": "community",
+      "maintainer": "@Zaneris",
+      "repo_full_name": "Zaneris/passenger",
+      "task": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live ",
+      "tool": "passenger",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Zaneris/passenger  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Zaneris/passenger",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 2394,
+        "language": "C#",
+        "created_at": "2026-10-11",
+        "pushed_at": "2026-12-21",
+        "track": "breakout-180d",
+        "profile": "game-engine-mcp"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "hatamoto",
+      "origin": "community",
+      "maintainer": "@Zen-Labs-Corp",
+      "repo_full_name": "Zen-Labs-Corp/hatamoto",
+      "task": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+      "tool": "hatamoto",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "aeo",
+        "api",
+        "cms",
+        "extism",
+        "geo",
+        "go",
+        "golang",
+        "headless-cms"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates an 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Zen-Labs-Corp/hatamoto  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Zen-Labs-Corp/hatamoto",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 2221,
+        "language": "Go",
+        "created_at": "2026-10-27",
+        "pushed_at": "2026-12-20",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
       "id": "blender-plugin",
       "origin": "community",
       "maintainer": "@scenario-labs",
@@ -152,6 +343,44 @@
         "profile": "3d-gltf-blender-spatial"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "shift",
+      "origin": "community",
+      "maintainer": "@chen9965",
+      "repo_full_name": "chen9965/shift",
+      "task": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, ",
+      "tool": "shift",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "agent-harness",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "deepseek",
+        "developer-tools",
+        "git-worktree"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Open-source coding agent harness. Run competing patches in parallel, design tests independently, and 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/chen9965/shift  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/chen9965/shift",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 1393,
+        "language": "JavaScript",
+        "created_at": "2026-11-30",
+        "pushed_at": "2026-12-20",
+        "track": "rising-30d",
+        "profile": "mcp-servers"
+      },
+      "discovered_at": "2026-12-21"
     },
     {
       "id": "dictator-win",
@@ -445,6 +674,86 @@
       "maintainer": "@hovocope135-tech"
     },
     {
+      "id": "a7s-builder",
+      "origin": "community",
+      "maintainer": "@A7s-AI",
+      "repo_full_name": "A7s-AI/a7s-builder",
+      "task": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+      "tool": "a7s-builder",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "codex",
+        "mcp",
+        "saas-starter",
+        "tanstack-start"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Wo 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/A7s-AI/a7s-builder  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/A7s-AI/a7s-builder",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 720,
+        "language": "TypeScript",
+        "created_at": "2026-12-14",
+        "pushed_at": "2026-12-20",
+        "track": "rising-30d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "seo",
+      "origin": "community",
+      "maintainer": "@iannuttall",
+      "repo_full_name": "iannuttall/seo",
+      "task": "SEO for agent-native teams. Your agent gets your real Search Console, Google Analytics, Bing and crawl data through an MCP server and CLI, so it stops",
+      "tool": "seo",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "web-av",
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agents",
+        "cli",
+        "gemini-cli-extension",
+        "google-analytics",
+        "google-search-console",
+        "mcp",
+        "search-console",
+        "seo"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 SEO for agent-native teams. Your agent gets your real Search Console, Google Analytics, Bing and cra 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/iannuttall/seo  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/iannuttall/seo",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 693,
+        "language": "TypeScript",
+        "created_at": "2026-07-10",
+        "pushed_at": "2026-12-20",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
       "id": "abacusai-bot",
       "origin": "community",
       "maintainer": "@abacusai",
@@ -481,6 +790,47 @@
         "profile": "agent-sandbox-runtime"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "oh-my-cpa",
+      "origin": "community",
+      "maintainer": "@WizisCool",
+      "repo_full_name": "WizisCool/oh-my-cpa",
+      "task": "Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, and MCP.",
+      "tool": "oh-my-cpa",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "web-av",
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agent",
+        "ai-gateway",
+        "cliproxyapi",
+        "cost-tracking",
+        "cpa",
+        "dashboard",
+        "docker",
+        "golang"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request ana 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/WizisCool/oh-my-cpa  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/WizisCool/oh-my-cpa",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 609,
+        "language": "TypeScript",
+        "created_at": "2026-09-12",
+        "pushed_at": "2026-12-21",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-21"
     },
     {
       "id": "opentv",
@@ -520,6 +870,45 @@
       "maintainer": "@nexu-io"
     },
     {
+      "id": "spytrend-mcp",
+      "origin": "community",
+      "maintainer": "@Spytrend",
+      "repo_full_name": "Spytrend/spytrend-mcp",
+      "task": "Official Spytrend MCP server connection metadata, documentation, examples, and AI workflows for Meta and TikTok advertising analytics.",
+      "tool": "spytrend-mcp",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "ad-analytics",
+        "ad-intelligence",
+        "advertising",
+        "ai-assistant-tools",
+        "chatgpt",
+        "claude",
+        "competitive-analysis",
+        "creative-analysis"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Official Spytrend MCP server connection metadata, documentation, examples, and AI workflows for Meta 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Spytrend/spytrend-mcp  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Spytrend/spytrend-mcp",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 548,
+        "language": "Python",
+        "created_at": "2026-09-01",
+        "pushed_at": "2026-12-17",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
       "id": "hi-harness",
       "origin": "community",
       "maintainer": "@hi-harness",
@@ -556,6 +945,44 @@
         "profile": "agent-harness-context"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "soundbox",
+      "origin": "community",
+      "maintainer": "@mirli-ai",
+      "repo_full_name": "mirli-ai/soundbox",
+      "task": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. D",
+      "tool": "soundbox",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "3d-game"
+      ],
+      "tags": [
+        "ai-music",
+        "ai-sound-effects",
+        "ai-voice",
+        "audio-generation",
+        "claude-code",
+        "elevenlabs-alternative",
+        "game-audio",
+        "local-ai"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-s 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/mirli-ai/soundbox  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/mirli-ai/soundbox",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 498,
+        "language": "TypeScript",
+        "created_at": "2026-10-13",
+        "pushed_at": "2026-12-21",
+        "track": "breakout-180d",
+        "profile": "tts-asr-voice-ai"
+      },
+      "discovered_at": "2026-12-21"
     },
     {
       "id": "speech-studio",
@@ -745,6 +1172,190 @@
       "discovered_at": "2026-12-17"
     },
     {
+      "id": "thinkbox-deadline-10",
+      "origin": "community",
+      "maintainer": "@parthribeiro",
+      "repo_full_name": "parthribeiro/thinkbox-deadline-10",
+      "task": "Thinkbox Deadline 10 is a render farm management and job scheduling system for VFX and animation studios. Supports Windows, Linux and macOS workers, p",
+      "tool": "thinkbox-deadline-10",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "cad",
+        "deadline",
+        "portable",
+        "renderfarm",
+        "rendering",
+        "slack",
+        "thinkbox"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Thinkbox Deadline 10 is a render farm management and job scheduling system for VFX and animation stu 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/parthribeiro/thinkbox-deadline-10  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/parthribeiro/thinkbox-deadline-10",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 391,
+        "language": "Rust",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "filmora-scrn",
+      "origin": "community",
+      "maintainer": "@phong-arslan55",
+      "repo_full_name": "phong-arslan55/filmora-scrn",
+      "task": "Filmora Scrn is a screen recorder for capturing desktop video and webcam footage on Windows. Supports full screen and region capture, webcam overlay a",
+      "tool": "filmora-scrn",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "tags": [
+        "cursor",
+        "elevenlabs",
+        "filmora-2025",
+        "filmora-alternative-access",
+        "filmora-creative-tools",
+        "filmora-desktop",
+        "filmora-editing",
+        "filmora-license-2026"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Filmora Scrn is a screen recorder for capturing desktop video and webcam footage on Windows. Support 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/phong-arslan55/filmora-scrn  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/phong-arslan55/filmora-scrn",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 390,
+        "language": "Rust",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "dsh-pojia",
+      "origin": "community",
+      "maintainer": "@superj0107",
+      "repo_full_name": "superj0107/dsh-pojia",
+      "task": "dsh-pojia v1.4.0 — DSH 破甲融合包：宿主清洗 + 破甲内核 + 流式拒答拦截 + CoT 档位控制 + 500 题评测台 · 支持 DSH 0.3.0-rc.4 · 交付率 50%→94% 实测 · 求 Star 支持开源！",
+      "tool": "dsh-pojia",
+      "type": "workflow",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "dsh-plugin",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt-engineering"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 dsh-pojia v1.4.0 — DSH 破甲融合包：宿主清洗 + 破甲内核 + 流式拒答拦截 + CoT 档位控制 + 500 题评测台 · 支持 DSH 0.3.0-rc.4 · 交付率 50 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/superj0107/dsh-pojia  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/superj0107/dsh-pojia",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 379,
+        "language": "JavaScript",
+        "created_at": "2026-11-26",
+        "pushed_at": "2026-12-21",
+        "track": "rising-30d",
+        "profile": "agent-harness-context"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "ai-motion-studio",
+      "origin": "community",
+      "maintainer": "@gmidave",
+      "repo_full_name": "gmidave/ai-motion-studio",
+      "task": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "tool": "ai-motion-studio",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai",
+        "coding-agents",
+        "manim",
+        "motion-graphics",
+        "remotion",
+        "threejs",
+        "video-editing"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio too 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/gmidave/ai-motion-studio  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/gmidave/ai-motion-studio",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 277,
+        "language": "Shell",
+        "created_at": "2026-12-17",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "bubu-brain-com-skills",
+      "origin": "community",
+      "maintainer": "@bubu-brain-com",
+      "repo_full_name": "bubu-brain-com/skills",
+      "task": "Agent skills for BUBU Brain memory, BUBU DATA over MCP, and PIA-mRNA skill development. Each package includes a SKILL.md, task-specific references and",
+      "tool": "skills",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "agent-memory",
+        "agent-skills",
+        "ai-agents",
+        "ai-memory",
+        "bubu-brain",
+        "claude-skills",
+        "codex",
+        "cursor-rules"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Agent skills for BUBU Brain memory, BUBU DATA over MCP, and PIA-mRNA skill development. Each package 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/bubu-brain-com/skills  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/bubu-brain-com/skills",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 248,
+        "language": "Python",
+        "created_at": "2026-12-11",
+        "pushed_at": "2026-12-16",
+        "track": "rising-30d",
+        "profile": "agent-skills-ecosystem"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
       "id": "mote",
       "origin": "community",
       "maintainer": "@slavingia",
@@ -853,6 +1464,45 @@
       "discovered_at": "2026-12-17"
     },
     {
+      "id": "tsubunova",
+      "origin": "community",
+      "maintainer": "@HarukiExplorer",
+      "repo_full_name": "HarukiExplorer/TsubuNova",
+      "task": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks,",
+      "tool": "TsubuNova",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "flipbook",
+        "game-development",
+        "godot",
+        "mcp-server",
+        "model-context-protocol",
+        "particle-system",
+        "procedural-generation",
+        "shaders"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, expor 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/HarukiExplorer/TsubuNova  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/HarukiExplorer/TsubuNova",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 190,
+        "language": "JavaScript",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-21",
+        "track": "rising-30d",
+        "profile": "webgpu-geospatial-viz"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
       "id": "swarmcns",
       "origin": "community",
       "maintainer": "@swarmcns",
@@ -926,6 +1576,74 @@
       "maintainer": "@skillland-io"
     },
     {
+      "id": "sculta-rattle",
+      "origin": "community",
+      "maintainer": "@ShuaixinHuang",
+      "repo_full_name": "ShuaixinHuang/sculta-rattle",
+      "task": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical ass",
+      "tool": "sculta-rattle",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "3d-engine",
+        "3d-graphics",
+        "3d-modeling",
+        "ai-agents",
+        "ai-native",
+        "cad",
+        "computational-geometry",
+        "geometry-processing"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design param 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/ShuaixinHuang/sculta-rattle  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/ShuaixinHuang/sculta-rattle",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 154,
+        "language": "Python",
+        "created_at": "2026-12-19",
+        "pushed_at": "2026-12-21",
+        "track": "rising-30d",
+        "profile": "cad-3d-printing-agent"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "chibi-tts",
+      "origin": "community",
+      "maintainer": "@simulacra-inc",
+      "repo_full_name": "simulacra-inc/chibi-tts",
+      "task": "A small Japanese speech synthesizer: text to 24 kHz audio",
+      "tool": "chibi-tts",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "tts-asr-voice-ai"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 A small Japanese speech synthesizer: text to 24 kHz audio 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/simulacra-inc/chibi-tts  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/simulacra-inc/chibi-tts",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 150,
+        "language": "Python",
+        "created_at": "2026-11-24",
+        "pushed_at": "2026-12-20",
+        "track": "rising-30d",
+        "profile": "tts-asr-voice-ai"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
       "id": "open-cascade",
       "repo_full_name": "egotv/open-cascade",
       "task": "Open-source speech to speech, fully local, alternative to GPT-Live. One command runs the whole call on your Mac or GPU.",
@@ -992,6 +1710,44 @@
       "discovered_at": "2026-12-17",
       "origin": "community",
       "maintainer": "@directed-games"
+    },
+    {
+      "id": "chotu-tts",
+      "origin": "community",
+      "maintainer": "@zhu-j-faceonlive",
+      "repo_full_name": "zhu-j-faceonlive/Chotu-TTS",
+      "task": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. B",
+      "tool": "Chotu-TTS",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "browser-tts",
+        "edge-ai",
+        "javascript",
+        "llm",
+        "offline",
+        "on-device-ai",
+        "onnx",
+        "onnxruntime"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in  且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/zhu-j-faceonlive/Chotu-TTS  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 111,
+        "language": "JavaScript",
+        "created_at": "2026-12-20",
+        "pushed_at": "2026-12-20",
+        "track": "rising-30d",
+        "profile": "tts-asr-voice-ai"
+      },
+      "discovered_at": "2026-12-21"
     },
     {
       "id": "content-machine",
@@ -1106,6 +1862,40 @@
       "discovered_at": "2026-12-17"
     },
     {
+      "id": "resonance",
+      "origin": "community",
+      "maintainer": "@ethanplusai",
+      "repo_full_name": "ethanplusai/resonance",
+      "task": "Design a voice by talking to it. Local voice design, cloning and speech synthesis on Apple Silicon with Qwen3-TTS and MLX.",
+      "tool": "resonance",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "apple-silicon",
+        "mlx",
+        "qwen3-tts",
+        "text-to-speech",
+        "voice-cloning"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Design a voice by talking to it. Local voice design, cloning and speech synthesis on Apple Silicon w 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/ethanplusai/resonance  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/ethanplusai/resonance",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 85,
+        "language": "Python",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-16",
+        "track": "rising-30d",
+        "profile": "tts-asr-voice-ai"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
       "id": "leanui",
       "origin": "community",
       "maintainer": "@wieslawsoltes",
@@ -1143,6 +1933,82 @@
         "profile": "cad-3d-printing-agent"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "gelatin",
+      "origin": "community",
+      "maintainer": "@IanCadle",
+      "repo_full_name": "IanCadle/Gelatin",
+      "task": "Zero-dependency WebGPU, WebGL 2, Software & WASM 3D engine for developers and AI agents.",
+      "tool": "Gelatin",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-engine",
+        "gltf",
+        "mcp",
+        "meshlets",
+        "procedural-generation",
+        "typescript",
+        "wasm",
+        "webgl2"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Zero-dependency WebGPU, WebGL 2, Software & WASM 3D engine for developers and AI agents. 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/IanCadle/Gelatin  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/IanCadle/Gelatin",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 74,
+        "language": "JavaScript",
+        "created_at": "2026-12-13",
+        "pushed_at": "2026-12-20",
+        "track": "rising-30d",
+        "profile": "webgpu-geospatial-viz"
+      },
+      "discovered_at": "2026-12-21"
+    },
+    {
+      "id": "pixelforge-ai",
+      "origin": "community",
+      "maintainer": "@Suturobery",
+      "repo_full_name": "Suturobery/pixelforge-ai",
+      "task": "PixelForge AI — Local-first pixel art studio with 244 built-in pixelfx procedural VFX, MCP AI pairing, and Unity/Godot 4/Phaser/Aseprite exports",
+      "tool": "pixelforge-ai",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "web-av"
+      ],
+      "tags": [
+        "ai-agents",
+        "ai-tools",
+        "animation",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "cursor",
+        "desktop-app"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 PixelForge AI — Local-first pixel art studio with 244 built-in pixelfx procedural VFX, MCP AI pairin 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Suturobery/pixelforge-ai  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Suturobery/pixelforge-ai",
+      "last_verified": "2026-12-21",
+      "metrics": {
+        "stars": 51,
+        "language": "TypeScript",
+        "created_at": "2026-11-25",
+        "pushed_at": "2026-12-18",
+        "track": "rising-30d",
+        "profile": "game-engine-mcp"
+      },
+      "discovered_at": "2026-12-21"
     }
   ]
 }
