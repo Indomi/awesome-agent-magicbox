@@ -3,9 +3,9 @@
   "name": "Databases, Backend & Cloud Infrastructure",
   "zh_name": "数据库、后端与云基础设施",
   "scope": "Production SQL/NoSQL/OLAP databases and tuning MCPs (Postgres MCP Pro, Supabase, Neon, ClickHouse, Redis, Prisma, dbt) plus cloud IaC & container ops (AWS MCP, Cloudflare MCP, Terraform MCP, Kubernetes MCP, Docker MCP Gateway).",
-  "last_updated": "2026-12-17T07:58:00Z",
-  "tool_count": 24,
-  "official_count": 23,
+  "last_updated": "2026-12-22T04:12:25Z",
+  "tool_count": 26,
+  "official_count": 25,
   "community_count": 1,
   "tools": [
     {
@@ -593,6 +593,56 @@
       "invoke_hint": "pip install 'litellm[proxy]' && litellm --port 4000",
       "source_url": "https://github.com/BerriAI/litellm",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "nakama",
+      "origin": "official",
+      "maintainer": "Heroic Labs",
+      "task": "1.4 万 Star 开源分布式游戏后端服务器：开箱即用赛季/多维度云端排行榜、设备/社交登录、云存档、好友公会与实时房间匹配（含 Unity/Godot/Unreal/JS SDK）",
+      "tool": "Nakama (Open-Source Game Backend)",
+      "type": "platform",
+      "domains": [
+        "3d-game",
+        "db-cloud"
+      ],
+      "tags": [
+        "game-server",
+        "leaderboards",
+        "matchmaking",
+        "cloud-save",
+        "multiplayer"
+      ],
+      "when_to_use": "手游或 H5 小游戏需要快速上线防刷分的权威云端多榜排行榜、跨设备云存档、邮件奖励发放或匹配联机时首选。",
+      "avoid_fallback": "不要把排行榜分数计算和存档校验全放在客户端本地明文请求里（一抓包就能刷爆榜一）。",
+      "invoke_hint": "docker compose up -d # https://github.com/heroiclabs/nakama",
+      "source_url": "https://github.com/heroiclabs/nakama",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "colyseus",
+      "origin": "official",
+      "maintainer": "Colyseus",
+      "task": "面向 Node.js / TypeScript 的权威房间制多人联机框架：自动按二进制增量补丁（Delta Patch）同步房间状态，完美适配 Phaser、PixiJS、Three.js 与 Unity",
+      "tool": "Colyseus (Authoritative Multiplayer Server)",
+      "type": "framework",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "db-cloud"
+      ],
+      "tags": [
+        "multiplayer",
+        "state-sync",
+        "websockets",
+        "nodejs",
+        "typescript",
+        "phaser-unity"
+      ],
+      "when_to_use": "开发实时多人对战、IO 竞技、双人合作小游戏或回合制卡牌房间服，且团队希望用 TypeScript 极速编写权威服务端状态机时首选。",
+      "avoid_fallback": "不要自己手写每帧广播全量大 JSON 的裸 WebSocket 房间循环（带宽爆炸且极易状态不同步）。",
+      "invoke_hint": "npm create colyseus-app@latest ./my-game-server",
+      "source_url": "https://github.com/colyseus/colyseus",
+      "last_verified": "2026-12-22"
     }
   ]
 }

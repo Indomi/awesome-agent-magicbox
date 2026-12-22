@@ -189,6 +189,22 @@ CONCEPT_EXPANSIONS: list[tuple[tuple[str, ...], list[str]]] = [
         ("长期记忆", "跨会话记住", "时序知识图谱", "多模型网关", "模型宕机切流", "越狱测试", "提示词注入测试", "把fastapi转mcp", "老旧后台填表", "agent memory", "llm gateway", "prompt injection red team", "openapi to mcp"),
         ["mem0", "graphiti", "litellm", "fastmcp", "promptfoo", "browser-use", "crawl4ai", "google-adk", "openai-agents-sdk", "smolagents"],
     ),
+    (
+        ("unity", "prefab", "gameobject", "scriptableobject", "热更新", "il2cpp", "godot", "gdscript", "tscn", "unreal", "ue5", "蓝图", "cocos", "微信小游戏", "taptap", "游戏打包", "实机试玩", "playmode"),
+        ["unity-mcp", "unity-runtime-mcp", "godot-ai-mcp", "unreal-enginewire-mcp", "cocos-mcp-server", "hybridclr", "gameci-unity-builder", "awesome-gamedev-skills", "claude-code-game-studios"],
+    ),
+    (
+        ("数值表", "策划表", "配表", "导表", "掉落表", "技能倍率", "装备属性", "硬编码数值", "分支剧情", "多结局", "对话树", "npc对话", "剧情脚本", "game balance table", "branching dialogue", "rpg narrative"),
+        ["luban", "ink-narrative", "awesome-gamedev-skills"],
+    ),
+    (
+        ("尸潮", "割草", "弹幕", "同屏几千", "同屏上万", "寻路", "卡墙", "怪物穿模", "导航网格", "navmesh", "帧同步", "高速子弹穿墙", "horde", "bullet hell", "pathfinding", "crowd avoidance", "ecs"),
+        ["flecs", "recast-navigation", "rapier", "awesome-gamedev-skills"],
+    ),
+    (
+        ("h5小游戏", "2d小游戏", "网页小游戏", "肉鸽", "打击感", "没声音", "哑巴游戏", "游戏音效", "枪火", "爆炸特效", "像素画", "序列帧", "精灵图集", "瓦片地图", "排行榜", "防刷分", "云存档", "多人联机", "状态同步", "房间服", "leaderboard", "multiplayer room", "pixel art", "game sfx"),
+        ["phaser", "kaplay", "howler-js", "jsfxr", "pixelfx", "nakama", "colyseus", "aseprite-mcp", "sprite-gen", "tiled-cli"],
+    ),
 ]
 
 # Companion dependency graph: if primary tool X is selected AND workload implies service/batch/media/safety, co-suggest Y

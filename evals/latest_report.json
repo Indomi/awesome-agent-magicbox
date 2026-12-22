@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T06:21:43Z",
-  "passed": 32,
-  "total": 32,
+  "generated_at": "2026-12-22T04:12:25Z",
+  "passed": 36,
+  "total": 36,
   "pass_rate": 100.0,
   "results": [
     {
@@ -496,6 +496,66 @@
       ],
       "companions": [],
       "decision_trees": 0,
+      "errors": []
+    },
+    {
+      "id": "symptom-gamedev-luban-dialogue-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "luban",
+        "awesome-gamedev-skills",
+        "ink-narrative",
+        "recast-navigation",
+        "flecs"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-gamedev-horde-navmesh-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "maplibre-deckgl",
+        "recast-navigation",
+        "flecs",
+        "awesome-gamedev-skills",
+        "cesiumjs"
+      ],
+      "companions": [],
+      "decision_trees": 2,
+      "errors": []
+    },
+    {
+      "id": "symptom-gamedev-h5-juice-leaderboard-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "nakama",
+        "jsfxr",
+        "phaser",
+        "howler-js",
+        "colyseus"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-gamedev-unity-prefab-playtest-zh",
+      "category": "blind-spot-2-disambiguation",
+      "passed": true,
+      "recommended": [
+        "unity-runtime-mcp",
+        "hybridclr",
+        "unity-mcp",
+        "awesome-gamedev-skills",
+        "unreal-enginewire-mcp"
+      ],
+      "companions": [],
+      "decision_trees": 1,
       "errors": []
     }
   ]

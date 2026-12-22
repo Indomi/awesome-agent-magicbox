@@ -3,9 +3,9 @@
   "name": "Office Automation, Knowledge & Business Ops",
   "zh_name": "办公自动化、知识协作与商业运营",
   "scope": "Real-world agentic workplace automation across Notion, Slack, Google Workspace, Jira/Confluence, Excel/Office docs, Stripe billing, CRM, scheduling, BI dashboards, and visual workflow orchestration (n8n/Activepieces).",
-  "last_updated": "2026-12-17T07:58:00Z",
-  "tool_count": 42,
-  "official_count": 34,
+  "last_updated": "2026-12-22T04:12:25Z",
+  "tool_count": 43,
+  "official_count": 35,
   "community_count": 8,
   "tools": [
     {
@@ -1028,6 +1028,31 @@
       "invoke_hint": "pip install paddleocr && paddleocr --image_dir invoice.jpg",
       "source_url": "https://github.com/PaddlePaddle/PaddleOCR",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "luban",
+      "origin": "official",
+      "maintainer": "Focus Creative Games",
+      "task": "商业手游与小游戏行业标准配置表编译器：将 Excel/JSON/YAML 策划表一键编译为 C#/TS/Go/Rust/C++ 强类型读取代码，并执行跨表外键与枚举合法性静态校验",
+      "tool": "Luban (游戏数值与策划配表编译器)",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "data-docs",
+        "office-biz"
+      ],
+      "tags": [
+        "game-config",
+        "numerical-design",
+        "excel-to-code",
+        "csharp",
+        "typescript"
+      ],
+      "when_to_use": "任何包含武器、技能、怪物波次、导轨倍率、掉落池或商城数值的游戏项目（Unity/Cocos/H5/服务端共用一套表）必用。",
+      "avoid_fallback": "不要让 Agent 把怪物血量、技能倍率或装备属性散落硬编码在几十个代码文件里，也不要手写无外键校验的脆弱 CSV 解析器。",
+      "invoke_hint": "dotnet tool install --global Luban",
+      "source_url": "https://github.com/focus-creative-games/luban",
+      "last_verified": "2026-12-22"
     }
   ]
 }

@@ -496,6 +496,66 @@
         "n8n"
       ],
       "why_not_keywords": "增长与商业闭环横跨分析、采集、触达与签约，若不路由至官方 OAuth/MCP 连接器，Agent 往往会手写高封号风险的脆弱爬虫或裸 SMTP 脚本。"
+    },
+    {
+      "id": "unity-godot-unreal-commercial-game-pipeline",
+      "intent_zh": "Unity / Godot / Unreal 商业游戏研发闭环：编辑器与运行态 MCP 操控、Luban 策划数值导表、3D 离线寻路烘焙、百万怪同屏 ECS 与热更打包 CI",
+      "intent_en": "Commercial Unity/Godot/Unreal game loop: live Editor & runtime MCPs, Luban config tables, Recast NavMesh, Flecs ECS, HybridCLR & GameCI",
+      "user_symptom_examples": [
+        "用 AI 开发 Unity 手游总是手改 prefab 改坏引用，装备和怪物波次数值写死在代码里很难调，同屏几千只丧尸还卡顿穿墙",
+        "怎么让 Agent 自己进编译好的游戏里实机跑测试，并且自动打 Android/iOS 包支持 C# 热更新",
+        "Drive Unity/Godot/UE5 editors via MCP, compile Excel balance tables safely, bake 3D NavMesh, and scale zombie hordes without FPS drops"
+      ],
+      "primary_tools": [
+        "unity-mcp",
+        "luban",
+        "recast-navigation",
+        "flecs",
+        "awesome-gamedev-skills"
+      ],
+      "community_accelerators": [
+        "unity-runtime-mcp",
+        "godot-ai-mcp",
+        "unreal-enginewire-mcp",
+        "claude-code-game-studios",
+        "mcp-for-blender"
+      ],
+      "companion_ops": [
+        "hybridclr",
+        "gameci-unity-builder",
+        "nakama"
+      ],
+      "why_not_keywords": "用户说“做手游/调数值/怪物卡墙/同屏几千怪掉帧/热更发包”时，若无游戏工程专有路由，LLM 会直接手改 `.prefab` YAML 毁掉 GUID、把数值硬编码进类里并用高开销面向对象循环写寻路。"
+    },
+    {
+      "id": "h5-2d-minigame-juice-and-leaderboards",
+      "intent_zh": "H5 / 微信 / TapTap 2D 爽感小游戏全闭环：Phaser/KAPLAY 核心循环 + 代码化打击特效与零素材音效 + 权威防刷分云端排行榜/联机房间",
+      "intent_en": "H5 & 2D mini-game loop: Phaser/KAPLAY gameplay + procedural VFX/SFX juice (pixelfx/jsfxr/Howler) + authoritative leaderboards & rooms (Nakama/Colyseus)",
+      "user_symptom_examples": [
+        "做一个竖屏战术肉鸽或射击 H5 小游戏，现在开枪没音效、命中没火花像哑巴PPT，而且排行榜放前端一抓包就被刷分",
+        "想快速做个微信/TapTap 2D 像素小游戏并加上实时双人联机房间",
+        "Build a juicy 2D HTML5 mini-game with crisp procedural SFX/VFX, mobile WebAudio unlock, and anti-cheat cloud leaderboards or multiplayer"
+      ],
+      "primary_tools": [
+        "phaser",
+        "howler-js",
+        "jsfxr",
+        "nakama",
+        "colyseus"
+      ],
+      "community_accelerators": [
+        "pixelfx",
+        "cocos-mcp-server",
+        "aseprite-mcp",
+        "sprite-gen"
+      ],
+      "companion_ops": [
+        "kaplay",
+        "tiled-cli",
+        "rapier",
+        "luban"
+      ],
+      "why_not_keywords": "AI 写网页小游戏最常犯三大通病：裸 Canvas 造轮子、没音频素材就交静音哑巴游戏（不知道用 `jsfxr` + `Howler` + `pixelfx`）、排行榜分数直接信任前端明文请求。"
     }
   ],
   "decision_trees": [
@@ -971,6 +1031,85 @@
           "pick": "mcp-obsidian",
           "origin": "community",
           "reason_zh": "最高星 Obsidian MCP（跨会话结构化记忆可叠加 `basic-memory`）"
+        }
+      ]
+    },
+    {
+      "category_zh": "游戏引擎编辑器与实机试玩 MCP 五选一消歧",
+      "category_en": "Game Engine Editor & Runtime MCP Disambiguation",
+      "question_zh": "当前项目使用的是哪款游戏引擎，需要操控编辑器资产还是进入编译后的实机运行态自动化试玩？",
+      "question_en": "Which game engine are you driving, and do you need Editor asset wiring or live in-build runtime playtesting?",
+      "branches": [
+        {
+          "condition_zh": "Unity 编辑器内搭场景、组装 Prefab、挂 C# 脚本、查 Console 编译报错",
+          "condition_en": "Unity Editor scene/Prefab wiring, C# scripts & Console logs",
+          "pick": "unity-mcp",
+          "origin": "community",
+          "reason_zh": "1.68 万 Star Unity 社区首选，~50 个工具免手改 YAML 防破损 GUID"
+        },
+        {
+          "condition_zh": "连接打包后的 Unity 实机运行态进程（Built Game）注入操作并跑闭环自动化试玩验收",
+          "condition_en": "Inspect & playtest inside compiled runtime Unity builds + CLI",
+          "pick": "unity-runtime-mcp",
+          "origin": "community",
+          "reason_zh": "唯一支持嵌入运行态构建物内的 Unity MCP + CLI 闭环"
+        },
+        {
+          "condition_zh": "Godot 4 实时编辑场景树、绑定信号、调试 GDScript 与 UI Control 布局",
+          "condition_en": "Live Godot 4 scene tree, signals, GDScript & UI manipulation",
+          "pick": "godot-ai-mcp",
+          "origin": "community",
+          "reason_zh": "2026 持续活跃维护，提供 120+ 深度编辑器操作"
+        },
+        {
+          "condition_zh": "Unreal Engine 5（5.0–5.8）操控二进制蓝图（Blueprints）、UMG 界面与材质节点",
+          "condition_en": "Unreal Engine 5 binary Blueprints, UMG widgets & level Actors",
+          "pick": "unreal-enginewire-mcp",
+          "origin": "community",
+          "reason_zh": "覆盖 400+ UE5 编辑器能力，解决二进制 `.uasset` 无法直改难题"
+        },
+        {
+          "condition_zh": "Cocos Creator 3.8+ 开发微信 / 抖音 / TapTap 跨端小游戏场景与预制体",
+          "condition_en": "Cocos Creator 3.8+ mini-game scenes, components & prefabs",
+          "pick": "cocos-mcp-server",
+          "origin": "community",
+          "reason_zh": "一键启动操控 Cocos 编辑器，免猜内部序列化 UUID"
+        }
+      ]
+    },
+    {
+      "category_zh": "游戏核心子系统（数值配表 / 叙事对话 / 寻路集群 / 联机榜单）四选一消歧",
+      "category_en": "Game Architecture Subsystems Disambiguation",
+      "question_zh": "你正在构建游戏的哪一层核心基础设施：策划数值表、多分支剧情、3D 寻路与尸潮性能、还是权威排行榜与实时联机？",
+      "question_en": "Which core game subsystem are you building: balance tables, branching narrative, 3D pathfinding/hordes, or multiplayer/leaderboards?",
+      "branches": [
+        {
+          "condition_zh": "装备/技能/波次/倍率策划表导出强类型 C#/TS 代码并做跨表外键合法性校验",
+          "condition_en": "Compile Excel/JSON balance tables to typed C#/TS with ref checks",
+          "pick": "luban",
+          "origin": "official",
+          "reason_zh": "彻底根治数值硬编码进源码与错填 ID 运行时崩溃"
+        },
+        {
+          "condition_zh": "RPG 多结局分支剧情、都市怪谈线索状态判定与可编译 NPC 对话树",
+          "condition_en": "Stateful branching RPG quests & dialogue scripts",
+          "pick": "ink-narrative",
+          "origin": "official",
+          "reason_zh": "纯文本编写复杂剧情流，`inklecate` 编译轻量 JSON 跨引擎通用"
+        },
+        {
+          "condition_zh": "3D 地形离线/动态烘焙 NavMesh 寻路避障 + 同屏上万尸潮/弹幕极致帧率",
+          "condition_en": "3D NavMesh crowd pathfinding + million-entity horde/bullet performance",
+          "pick": "recast-navigation",
+          "origin": "official",
+          "reason_zh": "工业级 3D 寻路避障；海量同屏实体数据导向迭代叠加 `flecs` ECS"
+        },
+        {
+          "condition_zh": "防抓包刷分的权威云端赛季排行榜/云存档 vs 实时状态同步多人房间服",
+          "condition_en": "Authoritative cloud leaderboards/saves vs delta-synced multiplayer rooms",
+          "pick": "nakama",
+          "origin": "official",
+          "reason_zh": "榜单/账号/云存档一站式用 `nakama`；TS 轻量实时对战房间服选 `colyseus`"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:58:00Z",
+  "generated_at": "2026-12-22T04:12:25Z",
   "install_cmd": "npx skills add Indomi/awesome-agent-magicbox",
   "repo_url": "https://github.com/Indomi/awesome-agent-magicbox",
   "pages_url": "https://indomi.github.io/awesome-agent-magicbox/",
@@ -8,11 +8,11 @@
     "name": "agent-magicbox",
     "repo": "Indomi/awesome-agent-magicbox",
     "schema_version": "1.5.0",
-    "last_updated": "2026-12-17T07:58:00Z",
-    "total_tools": 250,
-    "official_tools": 161,
-    "community_tools": 89,
-    "multi_domain_tools": 220,
+    "last_updated": "2026-12-22T04:12:25Z",
+    "total_tools": 275,
+    "official_tools": 175,
+    "community_tools": 100,
+    "multi_domain_tools": 243,
     "domains": [
       {
         "id": "web-av",
@@ -45,9 +45,9 @@
           "svg",
           "canvas"
         ],
-        "tool_count": 72,
-        "official_count": 43,
-        "community_count": 29,
+        "tool_count": 81,
+        "official_count": 49,
+        "community_count": 32,
         "tool_ids": [
           "react-ts",
           "remotion",
@@ -120,15 +120,24 @@
           "addy-agent-skills",
           "ui-ux-pro-max-skill",
           "vercel-agent-skills",
-          "slidev"
+          "slidev",
+          "awesome-gamedev-skills",
+          "cocos-mcp-server",
+          "phaser",
+          "kaplay",
+          "rapier",
+          "pixelfx",
+          "colyseus",
+          "howler-js",
+          "jsfxr"
         ]
       },
       {
         "id": "3d-game",
-        "name": "3D Graphics, Spatial & Game Engines",
-        "zh_name": "3D 渲染、空间计算与游戏引擎",
+        "name": "Game Dev, 3D Graphics & Spatial Engines",
+        "zh_name": "游戏开发、3D 渲染与空间计算",
         "file": "references/registry/domains/3d-game.json",
-        "scope": "Real-time WebGL/WebGPU 3D scenes, parametric CAD/CSG, 3D Gaussian Splatting, headless Blender pipelines, and automated game engine builds (Unity, Godot, Bevy).",
+        "scope": "Full-stack game development skills & live Editor/Runtime MCPs (Unity, Godot, Unreal, Cocos, Blender, Aseprite), 2D/H5 engines (Phaser, KAPLAY, PixiJS), deterministic physics & million-entity ECS (Rapier, Flecs), numerical config compilers (Luban), narrative (Ink), NavMesh (Recast), leaderboards/netcode (Nakama, Colyseus), game audio/VFX (Howler, jsfxr, pixelfx), parametric CAD (Sculta), and 3D Gaussian Splatting.",
         "trigger_keywords": [
           "3d",
           "three.js",
@@ -152,11 +161,50 @@
           "gaussian",
           "render",
           "spatial",
-          "simulation"
+          "simulation",
+          "phaser",
+          "kaplay",
+          "cocos",
+          "minigame",
+          "luban",
+          "navmesh",
+          "recast",
+          "flecs",
+          "ecs",
+          "nakama",
+          "colyseus",
+          "leaderboard",
+          "multiplayer",
+          "aseprite",
+          "pixel-art",
+          "tilemap",
+          "tiled",
+          "rapier",
+          "physics",
+          "ink",
+          "dialogue",
+          "sfx",
+          "howler",
+          "hybridclr",
+          "gameci",
+          "游戏",
+          "小游戏",
+          "手游",
+          "数值表",
+          "配表",
+          "排行榜",
+          "联机",
+          "寻路",
+          "尸潮",
+          "弹幕",
+          "像素画",
+          "音效",
+          "打击感",
+          "热更新"
         ],
-        "tool_count": 40,
-        "official_count": 17,
-        "community_count": 23,
+        "tool_count": 65,
+        "official_count": 31,
+        "community_count": 34,
         "tool_ids": [
           "three-r3f",
           "maplibre-deckgl",
@@ -197,7 +245,32 @@
           "typegpu-kit",
           "mujoco",
           "isaac-lab",
-          "kicad"
+          "kicad",
+          "claude-code-game-studios",
+          "awesome-gamedev-skills",
+          "unity-mcp",
+          "unity-runtime-mcp",
+          "godot-ai-mcp",
+          "unreal-enginewire-mcp",
+          "cocos-mcp-server",
+          "mcp-for-blender",
+          "phaser",
+          "kaplay",
+          "rapier",
+          "aseprite-mcp",
+          "pixelfx",
+          "sprite-gen",
+          "tiled-cli",
+          "luban",
+          "ink-narrative",
+          "recast-navigation",
+          "flecs",
+          "nakama",
+          "colyseus",
+          "howler-js",
+          "jsfxr",
+          "hybridclr",
+          "gameci-unity-builder"
         ]
       },
       {
@@ -229,9 +302,9 @@
           "memory",
           "pipeline"
         ],
-        "tool_count": 138,
+        "tool_count": 145,
         "official_count": 61,
-        "community_count": 77,
+        "community_count": 84,
         "tool_ids": [
           "qwen3-tts",
           "whisperx",
@@ -370,7 +443,14 @@
           "promptfoo",
           "openai-agents-sdk",
           "google-adk",
-          "smolagents"
+          "smolagents",
+          "claude-code-game-studios",
+          "awesome-gamedev-skills",
+          "unity-mcp",
+          "unity-runtime-mcp",
+          "godot-ai-mcp",
+          "unreal-enginewire-mcp",
+          "mcp-for-blender"
         ]
       },
       {
@@ -405,8 +485,8 @@
           "plot",
           "echarts"
         ],
-        "tool_count": 53,
-        "official_count": 40,
+        "tool_count": 54,
+        "official_count": 41,
         "community_count": 13,
         "tool_ids": [
           "python-numpy-scipy",
@@ -461,7 +541,8 @@
           "marp-cli",
           "paddleocr",
           "crawl4ai",
-          "graphiti"
+          "graphiti",
+          "luban"
         ]
       },
       {
@@ -495,8 +576,8 @@
           "windows",
           "shell"
         ],
-        "tool_count": 69,
-        "official_count": 43,
+        "tool_count": 71,
+        "official_count": 45,
         "community_count": 26,
         "tool_ids": [
           "codex-agent-workflow",
@@ -567,7 +648,9 @@
           "crawl4ai",
           "browser-use",
           "fastmcp",
-          "smolagents"
+          "smolagents",
+          "flecs",
+          "gameci-unity-builder"
         ]
       },
       {
@@ -614,8 +697,8 @@
           "周报",
           "客户管理"
         ],
-        "tool_count": 42,
-        "official_count": 34,
+        "tool_count": 43,
+        "official_count": 35,
         "community_count": 8,
         "tool_ids": [
           "echarts",
@@ -659,7 +742,8 @@
           "ppt-agent",
           "slidev",
           "marp-cli",
-          "paddleocr"
+          "paddleocr",
+          "luban"
         ]
       },
       {
@@ -763,9 +847,9 @@
           "真机测试",
           "跨端"
         ],
-        "tool_count": 11,
-        "official_count": 9,
-        "community_count": 2,
+        "tool_count": 14,
+        "official_count": 11,
+        "community_count": 3,
         "tool_ids": [
           "flutter",
           "electron",
@@ -777,7 +861,10 @@
           "mobile-mcp",
           "mobile-build-mcp",
           "react-native-cli",
-          "rive-wasm"
+          "rive-wasm",
+          "cocos-mcp-server",
+          "phaser",
+          "hybridclr"
         ]
       },
       {
@@ -818,8 +905,8 @@
           "容器",
           "运维"
         ],
-        "tool_count": 24,
-        "official_count": 23,
+        "tool_count": 26,
+        "official_count": 25,
         "community_count": 1,
         "tool_ids": [
           "fastapi",
@@ -845,7 +932,9 @@
           "checkov",
           "mem0",
           "graphiti",
-          "litellm"
+          "litellm",
+          "nakama",
+          "colyseus"
         ]
       },
       {
@@ -883,9 +972,9 @@
           "动效",
           "白板"
         ],
-        "tool_count": 17,
+        "tool_count": 21,
         "official_count": 14,
-        "community_count": 3,
+        "community_count": 7,
         "tool_ids": [
           "ffmpeg",
           "sharp",
@@ -903,7 +992,11 @@
           "vercel-agent-skills",
           "python-pptx",
           "ppt-agent",
-          "slidev"
+          "slidev",
+          "mcp-for-blender",
+          "aseprite-mcp",
+          "pixelfx",
+          "sprite-gen"
         ]
       },
       {
@@ -943,9 +1036,9 @@
           "合规",
           "渗透"
         ],
-        "tool_count": 14,
-        "official_count": 14,
-        "community_count": 0,
+        "tool_count": 16,
+        "official_count": 15,
+        "community_count": 1,
         "tool_ids": [
           "playwright",
           "maestro",
@@ -960,7 +1053,9 @@
           "checkov",
           "wokwi-cli",
           "trailofbits-security-skills",
-          "promptfoo"
+          "promptfoo",
+          "unity-runtime-mcp",
+          "gameci-unity-builder"
         ]
       },
       {
@@ -1108,8 +1203,8 @@
           "合同签署",
           "智能家居"
         ],
-        "tool_count": 14,
-        "official_count": 12,
+        "tool_count": 15,
+        "official_count": 13,
         "community_count": 2,
         "tool_ids": [
           "firecrawl",
@@ -1125,7 +1220,8 @@
           "resend-mcp",
           "documenso",
           "whatsapp-gowa-mcp",
-          "home-assistant-mcp"
+          "home-assistant-mcp",
+          "ink-narrative"
         ]
       }
     ],
@@ -1626,6 +1722,66 @@
           "n8n"
         ],
         "why_not_keywords": "增长与商业闭环横跨分析、采集、触达与签约，若不路由至官方 OAuth/MCP 连接器，Agent 往往会手写高封号风险的脆弱爬虫或裸 SMTP 脚本。"
+      },
+      {
+        "id": "unity-godot-unreal-commercial-game-pipeline",
+        "intent_zh": "Unity / Godot / Unreal 商业游戏研发闭环：编辑器与运行态 MCP 操控、Luban 策划数值导表、3D 离线寻路烘焙、百万怪同屏 ECS 与热更打包 CI",
+        "intent_en": "Commercial Unity/Godot/Unreal game loop: live Editor & runtime MCPs, Luban config tables, Recast NavMesh, Flecs ECS, HybridCLR & GameCI",
+        "user_symptom_examples": [
+          "用 AI 开发 Unity 手游总是手改 prefab 改坏引用，装备和怪物波次数值写死在代码里很难调，同屏几千只丧尸还卡顿穿墙",
+          "怎么让 Agent 自己进编译好的游戏里实机跑测试，并且自动打 Android/iOS 包支持 C# 热更新",
+          "Drive Unity/Godot/UE5 editors via MCP, compile Excel balance tables safely, bake 3D NavMesh, and scale zombie hordes without FPS drops"
+        ],
+        "primary_tools": [
+          "unity-mcp",
+          "luban",
+          "recast-navigation",
+          "flecs",
+          "awesome-gamedev-skills"
+        ],
+        "community_accelerators": [
+          "unity-runtime-mcp",
+          "godot-ai-mcp",
+          "unreal-enginewire-mcp",
+          "claude-code-game-studios",
+          "mcp-for-blender"
+        ],
+        "companion_ops": [
+          "hybridclr",
+          "gameci-unity-builder",
+          "nakama"
+        ],
+        "why_not_keywords": "用户说“做手游/调数值/怪物卡墙/同屏几千怪掉帧/热更发包”时，若无游戏工程专有路由，LLM 会直接手改 `.prefab` YAML 毁掉 GUID、把数值硬编码进类里并用高开销面向对象循环写寻路。"
+      },
+      {
+        "id": "h5-2d-minigame-juice-and-leaderboards",
+        "intent_zh": "H5 / 微信 / TapTap 2D 爽感小游戏全闭环：Phaser/KAPLAY 核心循环 + 代码化打击特效与零素材音效 + 权威防刷分云端排行榜/联机房间",
+        "intent_en": "H5 & 2D mini-game loop: Phaser/KAPLAY gameplay + procedural VFX/SFX juice (pixelfx/jsfxr/Howler) + authoritative leaderboards & rooms (Nakama/Colyseus)",
+        "user_symptom_examples": [
+          "做一个竖屏战术肉鸽或射击 H5 小游戏，现在开枪没音效、命中没火花像哑巴PPT，而且排行榜放前端一抓包就被刷分",
+          "想快速做个微信/TapTap 2D 像素小游戏并加上实时双人联机房间",
+          "Build a juicy 2D HTML5 mini-game with crisp procedural SFX/VFX, mobile WebAudio unlock, and anti-cheat cloud leaderboards or multiplayer"
+        ],
+        "primary_tools": [
+          "phaser",
+          "howler-js",
+          "jsfxr",
+          "nakama",
+          "colyseus"
+        ],
+        "community_accelerators": [
+          "pixelfx",
+          "cocos-mcp-server",
+          "aseprite-mcp",
+          "sprite-gen"
+        ],
+        "companion_ops": [
+          "kaplay",
+          "tiled-cli",
+          "rapier",
+          "luban"
+        ],
+        "why_not_keywords": "AI 写网页小游戏最常犯三大通病：裸 Canvas 造轮子、没音频素材就交静音哑巴游戏（不知道用 `jsfxr` + `Howler` + `pixelfx`）、排行榜分数直接信任前端明文请求。"
       }
     ],
     "decision_trees": [
@@ -2101,6 +2257,85 @@
             "pick": "mcp-obsidian",
             "origin": "community",
             "reason_zh": "最高星 Obsidian MCP（跨会话结构化记忆可叠加 `basic-memory`）"
+          }
+        ]
+      },
+      {
+        "category_zh": "游戏引擎编辑器与实机试玩 MCP 五选一消歧",
+        "category_en": "Game Engine Editor & Runtime MCP Disambiguation",
+        "question_zh": "当前项目使用的是哪款游戏引擎，需要操控编辑器资产还是进入编译后的实机运行态自动化试玩？",
+        "question_en": "Which game engine are you driving, and do you need Editor asset wiring or live in-build runtime playtesting?",
+        "branches": [
+          {
+            "condition_zh": "Unity 编辑器内搭场景、组装 Prefab、挂 C# 脚本、查 Console 编译报错",
+            "condition_en": "Unity Editor scene/Prefab wiring, C# scripts & Console logs",
+            "pick": "unity-mcp",
+            "origin": "community",
+            "reason_zh": "1.68 万 Star Unity 社区首选，~50 个工具免手改 YAML 防破损 GUID"
+          },
+          {
+            "condition_zh": "连接打包后的 Unity 实机运行态进程（Built Game）注入操作并跑闭环自动化试玩验收",
+            "condition_en": "Inspect & playtest inside compiled runtime Unity builds + CLI",
+            "pick": "unity-runtime-mcp",
+            "origin": "community",
+            "reason_zh": "唯一支持嵌入运行态构建物内的 Unity MCP + CLI 闭环"
+          },
+          {
+            "condition_zh": "Godot 4 实时编辑场景树、绑定信号、调试 GDScript 与 UI Control 布局",
+            "condition_en": "Live Godot 4 scene tree, signals, GDScript & UI manipulation",
+            "pick": "godot-ai-mcp",
+            "origin": "community",
+            "reason_zh": "2026 持续活跃维护，提供 120+ 深度编辑器操作"
+          },
+          {
+            "condition_zh": "Unreal Engine 5（5.0–5.8）操控二进制蓝图（Blueprints）、UMG 界面与材质节点",
+            "condition_en": "Unreal Engine 5 binary Blueprints, UMG widgets & level Actors",
+            "pick": "unreal-enginewire-mcp",
+            "origin": "community",
+            "reason_zh": "覆盖 400+ UE5 编辑器能力，解决二进制 `.uasset` 无法直改难题"
+          },
+          {
+            "condition_zh": "Cocos Creator 3.8+ 开发微信 / 抖音 / TapTap 跨端小游戏场景与预制体",
+            "condition_en": "Cocos Creator 3.8+ mini-game scenes, components & prefabs",
+            "pick": "cocos-mcp-server",
+            "origin": "community",
+            "reason_zh": "一键启动操控 Cocos 编辑器，免猜内部序列化 UUID"
+          }
+        ]
+      },
+      {
+        "category_zh": "游戏核心子系统（数值配表 / 叙事对话 / 寻路集群 / 联机榜单）四选一消歧",
+        "category_en": "Game Architecture Subsystems Disambiguation",
+        "question_zh": "你正在构建游戏的哪一层核心基础设施：策划数值表、多分支剧情、3D 寻路与尸潮性能、还是权威排行榜与实时联机？",
+        "question_en": "Which core game subsystem are you building: balance tables, branching narrative, 3D pathfinding/hordes, or multiplayer/leaderboards?",
+        "branches": [
+          {
+            "condition_zh": "装备/技能/波次/倍率策划表导出强类型 C#/TS 代码并做跨表外键合法性校验",
+            "condition_en": "Compile Excel/JSON balance tables to typed C#/TS with ref checks",
+            "pick": "luban",
+            "origin": "official",
+            "reason_zh": "彻底根治数值硬编码进源码与错填 ID 运行时崩溃"
+          },
+          {
+            "condition_zh": "RPG 多结局分支剧情、都市怪谈线索状态判定与可编译 NPC 对话树",
+            "condition_en": "Stateful branching RPG quests & dialogue scripts",
+            "pick": "ink-narrative",
+            "origin": "official",
+            "reason_zh": "纯文本编写复杂剧情流，`inklecate` 编译轻量 JSON 跨引擎通用"
+          },
+          {
+            "condition_zh": "3D 地形离线/动态烘焙 NavMesh 寻路避障 + 同屏上万尸潮/弹幕极致帧率",
+            "condition_en": "3D NavMesh crowd pathfinding + million-entity horde/bullet performance",
+            "pick": "recast-navigation",
+            "origin": "official",
+            "reason_zh": "工业级 3D 寻路避障；海量同屏实体数据导向迭代叠加 `flecs` ECS"
+          },
+          {
+            "condition_zh": "防抓包刷分的权威云端赛季排行榜/云存档 vs 实时状态同步多人房间服",
+            "condition_en": "Authoritative cloud leaderboards/saves vs delta-synced multiplayer rooms",
+            "pick": "nakama",
+            "origin": "official",
+            "reason_zh": "榜单/账号/云存档一站式用 `nakama`；TS 轻量实时对战房间服选 `colyseus`"
           }
         ]
       }
@@ -4895,6 +5130,288 @@
           "dev-infra"
         ],
         "summary": "Hugging Face 极简主义 `CodeAgent` 核心库（核心代码仅约千行）：让 Agent 直接生成并沙箱执行 Python 代码动"
+      },
+      {
+        "id": "claude-code-game-studios",
+        "tool": "Claude Code Game Studios",
+        "origin": "community",
+        "type": "skill",
+        "domains": [
+          "3d-game",
+          "agent-ops"
+        ],
+        "summary": "4.4 万 Star 游戏工作室级技能与多智能体套件：涵盖 49 个职能 Agent 与 75 项从核心循环立项、关卡数值到体验打磨的工作流技能"
+      },
+      {
+        "id": "awesome-gamedev-skills",
+        "tool": "GameDev Agent Skills (82 Skills + Game Loop)",
+        "origin": "community",
+        "type": "skill",
+        "domains": [
+          "3d-game",
+          "agent-ops",
+          "web-av"
+        ],
+        "summary": "覆盖 Unity、Godot、Unreal、Bevy、Phaser、Three.js 等 12 大引擎的 82 项专项游戏开发 `SKILL.m"
+      },
+      {
+        "id": "unity-mcp",
+        "tool": "MCP for Unity (CoplayDev)",
+        "origin": "community",
+        "type": "mcp-server",
+        "domains": [
+          "3d-game",
+          "agent-ops"
+        ],
+        "summary": "最高星 Unity Editor MCP 桥接服务：提供 ~50 个工具直接读写场景层级、GameObject/Prefab、挂载 C# 组件、"
+      },
+      {
+        "id": "unity-runtime-mcp",
+        "tool": "Unity-MCP (Editor + Built Runtime + CLI)",
+        "origin": "community",
+        "type": "mcp-server",
+        "domains": [
+          "3d-game",
+          "agent-ops",
+          "sec-qa"
+        ],
+        "summary": "同时支持 Unity 编辑器、命令行 CLI 以及嵌入“编译后运行态游戏（Built Game）”内的全闭环 AI 开发与实机自动化测试 MCP"
+      },
+      {
+        "id": "godot-ai-mcp",
+        "tool": "Godot AI MCP",
+        "origin": "community",
+        "type": "mcp-server",
+        "domains": [
+          "3d-game",
+          "agent-ops"
+        ],
+        "summary": "持续活跃维护的 Godot 4 生产级编辑器 MCP：提供 120+ 项场景树、节点属性、GDScript、信号连接、UI Control 与动"
+      },
+      {
+        "id": "unreal-enginewire-mcp",
+        "tool": "EngineWire (Unreal Engine 5 MCP)",
+        "origin": "community",
+        "type": "mcp-server",
+        "domains": [
+          "3d-game",
+          "agent-ops"
+        ],
+        "summary": "支持 Unreal Engine 5.0–5.8 的全功能编辑器 MCP 插件：提供 400+ 项关卡 Actor、蓝图节点（Blueprint"
+      },
+      {
+        "id": "cocos-mcp-server",
+        "tool": "Cocos Creator MCP Server",
+        "origin": "community",
+        "type": "mcp-server",
+        "domains": [
+          "3d-game",
+          "web-av",
+          "mobile-desktop"
+        ],
+        "summary": "面向 Cocos Creator 3.8+ 的一键式编辑器 MCP 插件：让 Agent 直接操作场景节点、组件挂载、预制体与小游戏预览构建"
+      },
+      {
+        "id": "mcp-for-blender",
+        "tool": "MCP for Blender (40k★)",
+        "origin": "community",
+        "type": "mcp-server",
+        "domains": [
+          "3d-game",
+          "design-creative",
+          "agent-ops"
+        ],
+        "summary": "4 万+ Star 全球最高星 Blender 实时交互 MCP 服务：让 Agent 在运行中的 Blender 会话内直接建模、调材质、摆灯"
+      },
+      {
+        "id": "phaser",
+        "tool": "Phaser (HTML5 Game Framework)",
+        "origin": "official",
+        "type": "framework",
+        "domains": [
+          "3d-game",
+          "web-av",
+          "mobile-desktop"
+        ],
+        "summary": "4.1 万 Star HTML5 / H5 小游戏事实标准引擎：内置完整场景状态机、Arcade/Matter 物理、瓦片地图、相机震屏缓动、粒"
+      },
+      {
+        "id": "kaplay",
+        "tool": "KAPLAY.js (Kaboom Successor)",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "3d-game",
+          "web-av"
+        ],
+        "summary": "极度契合 AI Agent 低 Token 快速原型的声明式组件化 TS/JS 2D 游戏库（Kaboom.js 官方社区继任者）"
+      },
+      {
+        "id": "rapier",
+        "tool": "Rapier (2D & 3D Deterministic Physics)",
+        "origin": "official",
+        "type": "engine",
+        "domains": [
+          "3d-game",
+          "web-av"
+        ],
+        "summary": "Rust 编写、原生支持 WASM/JS 与 Bevy 的高性能跨平台确定性（Deterministic）2D/3D 刚体、关节与连续碰撞检测（"
+      },
+      {
+        "id": "aseprite-mcp",
+        "tool": "Aseprite MCP Tools",
+        "origin": "community",
+        "type": "mcp-server",
+        "domains": [
+          "3d-game",
+          "design-creative"
+        ],
+        "summary": "提供 145 个专业工具的 Aseprite 像素美术 MCP 服务：支持图层管理、调色板约束、逐帧动画绘制、瓦片集与 JSON Sprite "
+      },
+      {
+        "id": "pixelfx",
+        "tool": "pixelfx (244 Procedural Pixel VFX + Skill)",
+        "origin": "community",
+        "type": "library",
+        "domains": [
+          "3d-game",
+          "web-av",
+          "design-creative"
+        ],
+        "summary": "1.3 万 Star 纯代码参数化像素视觉特效库（内置 244 种火焰、爆炸、斩击、护盾、拾取、天气与 UI 动效）及配套 Claude Cod"
+      },
+      {
+        "id": "sprite-gen",
+        "tool": "sprite-gen",
+        "origin": "community",
+        "type": "cli",
+        "domains": [
+          "3d-game",
+          "design-creative"
+        ],
+        "summary": "单张角色设定图生成标准化多动作状态行（待机/奔跑/攻击/死亡）透明序列帧与游戏引擎直读 Sprite Atlas 图集的自动化管线"
+      },
+      {
+        "id": "tiled-cli",
+        "tool": "Tiled Map Editor & Headless CLI",
+        "origin": "official",
+        "type": "cli",
+        "domains": [
+          "3d-game"
+        ],
+        "summary": "1.3 万 Star 行业标准 2D 瓦片地图编辑器与无头导出 CLI：采用全引擎（Phaser/Godot/Unity/Bevy）原生支持的开"
+      },
+      {
+        "id": "luban",
+        "tool": "Luban (游戏数值与策划配表编译器)",
+        "origin": "official",
+        "type": "cli",
+        "domains": [
+          "3d-game",
+          "data-docs",
+          "office-biz"
+        ],
+        "summary": "商业手游与小游戏行业标准配置表编译器：将 Excel/JSON/YAML 策划表一键编译为 C#/TS/Go/Rust/C++ 强类型读取代码，"
+      },
+      {
+        "id": "ink-narrative",
+        "tool": "ink (Interactive Narrative Scripting)",
+        "origin": "official",
+        "type": "cli",
+        "domains": [
+          "3d-game",
+          "growth-life"
+        ],
+        "summary": "斩获多项叙事大奖的开源互动剧情与多分支对话脚本语言：纯文本标记编写复杂状态分支，由 `inklecate` 编译为 Unity/Godot/JS"
+      },
+      {
+        "id": "recast-navigation",
+        "tool": "Recast & Detour Navigation",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "3d-game"
+        ],
+        "summary": "全球商业游戏引擎（Unity/Unreal/Godot 底层同源）标准 3D 导航网格（NavMesh）离线/动态烘焙与 Detour 大规模群"
+      },
+      {
+        "id": "flecs",
+        "tool": "Flecs (Million-Entity ECS)",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "3d-game",
+          "dev-infra"
+        ],
+        "summary": "支持同屏百万级实体高速迭代的轻量级实体组件系统（ECS）与实体关系图查询引擎（提供 C/C++/C#/Rust 绑定与内置 Web 实时检视器）"
+      },
+      {
+        "id": "nakama",
+        "tool": "Nakama (Open-Source Game Backend)",
+        "origin": "official",
+        "type": "platform",
+        "domains": [
+          "3d-game",
+          "db-cloud"
+        ],
+        "summary": "1.4 万 Star 开源分布式游戏后端服务器：开箱即用赛季/多维度云端排行榜、设备/社交登录、云存档、好友公会与实时房间匹配（含 Unity/"
+      },
+      {
+        "id": "colyseus",
+        "tool": "Colyseus (Authoritative Multiplayer Server)",
+        "origin": "official",
+        "type": "framework",
+        "domains": [
+          "3d-game",
+          "web-av",
+          "db-cloud"
+        ],
+        "summary": "面向 Node.js / TypeScript 的权威房间制多人联机框架：自动按二进制增量补丁（Delta Patch）同步房间状态，完美适配 "
+      },
+      {
+        "id": "howler-js",
+        "tool": "Howler.js",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "3d-game",
+          "web-av"
+        ],
+        "summary": "2.5 万 Star Web 与 H5 游戏音频工业标准库：自动解锁移动端浏览器触摸静音限制、支持单文件多音效切分（Audio Sprites）"
+      },
+      {
+        "id": "jsfxr",
+        "tool": "jsfxr (Procedural Game SFX Synthesizer)",
+        "origin": "official",
+        "type": "library",
+        "domains": [
+          "3d-game",
+          "web-av"
+        ],
+        "summary": "零外部音频文件依赖的程序化游戏音效合成器（经典 `sfxr` 的 JS/CLI 移植）：仅凭几行 JSON 种子参数即可实时合成射击、爆炸、受击"
+      },
+      {
+        "id": "hybridclr",
+        "tool": "HybridCLR (Unity 原生 C# 热更新)",
+        "origin": "official",
+        "type": "sdk",
+        "domains": [
+          "3d-game",
+          "mobile-desktop"
+        ],
+        "summary": "8 千+ Star 商业 Unity 手游与微信小游戏事实标准热更新方案：扩充 IL2CPP 运行时为 AOT+解释器混合模式，实现零侵入原生 "
+      },
+      {
+        "id": "gameci-unity-builder",
+        "tool": "GameCI (Unity Builder & Test Runner)",
+        "origin": "official",
+        "type": "cli",
+        "domains": [
+          "3d-game",
+          "dev-infra",
+          "sec-qa"
+        ],
+        "summary": "GameCI 官方开源 Unity 持续集成构建与自动化测试套件：支持在容器与 GitHub Actions 中无头运行 EditMode/Pl"
       }
     ]
   },
@@ -12316,6 +12833,745 @@
       "source_url": "https://github.com/huggingface/smolagents",
       "last_verified": "2026-12-17",
       "stars": 30856
+    },
+    {
+      "id": "claude-code-game-studios",
+      "origin": "community",
+      "maintainer": "@Donchitos",
+      "tool": "Claude Code Game Studios",
+      "type": "skill",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "game-dev-studio",
+        "gdd",
+        "multi-agent",
+        "playtest",
+        "agent-skill"
+      ],
+      "icon": "🎮",
+      "task": "4.4 万 Star 游戏工作室级技能与多智能体套件：涵盖 49 个职能 Agent 与 75 项从核心循环立项、关卡数值到体验打磨的工作流技能",
+      "task_en": "44k-star full game-studio skill & multi-agent suite with 49 specialist agents and 75 workflows from 1-page GDD to playable builds",
+      "when_to_use": "从零立项新游戏或把模糊玩法创意转化为有固定时间步长、手感调优与可玩闭环的完整工程时启用。",
+      "when_to_use_en": "Use when turning a game concept into a structured, playable build with dedicated design, feel, audio, and QA workflows.",
+      "avoid_fallback": "不要一上来先写几千行主菜单、背包和存档壳子，却连最核心的 30 秒可玩循环（30-Second Core Loop）都没跑通。",
+      "avoid_fallback_en": "Do not build bloated menus and inventory scaffolding before validating the 30-second playable core loop.",
+      "invoke_hint": "git clone https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "source_url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "last_verified": "2026-12-22",
+      "stars": 43961
+    },
+    {
+      "id": "awesome-gamedev-skills",
+      "origin": "community",
+      "maintainer": "gamedev-skills",
+      "tool": "GameDev Agent Skills (82 Skills + Game Loop)",
+      "type": "skill",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "web-av"
+      ],
+      "tags": [
+        "gamedev-skills",
+        "unity",
+        "godot",
+        "unreal",
+        "phaser",
+        "bevy",
+        "playtest"
+      ],
+      "icon": "🕹️",
+      "task": "覆盖 Unity、Godot、Unreal、Bevy、Phaser、Three.js 等 12 大引擎的 82 项专项游戏开发 `SKILL.md` 及自主试玩迭代 `game-loop`",
+      "task_en": "82 engine-specific game development skills across 12 engines (Unity, Godot, Unreal, Bevy, Phaser, Three.js) plus autonomous `game-loop`",
+      "when_to_use": "需要编码 Agent 遵循特定游戏引擎最新最佳实践（如 Unity ScriptableObject、Godot 信号解耦、固定物理步长、Steam/itch 发布）时必装。",
+      "when_to_use_en": "Use so coding agents load exact engine-specific patterns (Unity, Godot, Unreal, Phaser, Bevy) and run autonomous playtest loops.",
+      "avoid_fallback": "不要让通用编码模型用写 Web CRUD 的可变帧率 `dt` 习惯去写游戏物理碰撞与每帧 `new` 对象的热循环（必引发 GC 掉帧与穿模）。",
+      "avoid_fallback_en": "Do not let agents write variable-dt physics or per-frame heap allocations in hot game loops.",
+      "invoke_hint": "npx skills add gamedev-skills/awesome-gamedev-agent-skills -y",
+      "source_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "last_verified": "2026-12-22",
+      "stars": 17123
+    },
+    {
+      "id": "unity-mcp",
+      "origin": "community",
+      "maintainer": "CoplayDev",
+      "tool": "MCP for Unity (CoplayDev)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "unity",
+        "unity-editor",
+        "prefabs",
+        "csharp",
+        "gameobjects",
+        "mcp"
+      ],
+      "icon": "🎲",
+      "task": "最高星 Unity Editor MCP 桥接服务：提供 ~50 个工具直接读写场景层级、GameObject/Prefab、挂载 C# 组件、读取 Console 报错与跑测试",
+      "task_en": "Top-starred Unity Editor MCP server exposing ~50 tools for scenes, GameObjects, Prefabs, C# scripts, Console logs, and Test Runner",
+      "when_to_use": "开发 Unity 2D/3D/手游项目时，让 Agent 直接在打开的 Unity Editor 中创建组装 Prefab、查编译报错并验证组件引用，无需人手拖拽。",
+      "when_to_use_en": "Use during Unity development so agents inspect scenes, wire SerializedFields, read live Editor errors, and run EditMode/PlayMode tests.",
+      "avoid_fallback": "不要让 Agent 用纯文本正则硬改极易损坏 GUID 引用的 `.unity` / `.prefab` YAML 文件。",
+      "avoid_fallback_en": "Do not hand-edit raw `.unity` or `.prefab` YAML files via text regex and corrupt serialized GUID references.",
+      "invoke_hint": "openupm add com.coplaydev.unity-mcp",
+      "source_url": "https://github.com/CoplayDev/unity-mcp",
+      "last_verified": "2026-12-22",
+      "stars": 16882
+    },
+    {
+      "id": "unity-runtime-mcp",
+      "origin": "community",
+      "maintainer": "@IvanMurzak",
+      "tool": "Unity-MCP (Editor + Built Runtime + CLI)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "sec-qa"
+      ],
+      "tags": [
+        "unity",
+        "runtime-debugging",
+        "in-game-testing",
+        "unity-cli",
+        "mcp"
+      ],
+      "icon": "🧪",
+      "task": "同时支持 Unity 编辑器、命令行 CLI 以及嵌入“编译后运行态游戏（Built Game）”内的全闭环 AI 开发与实机自动化测试 MCP",
+      "task_en": "Unity AI Skills, CLI, and MCP server capable of running both in the Unity Editor and inside compiled runtime game builds for live QA",
+      "when_to_use": "需要让 Agent 直接连接真机/打包后的 Unity 游戏进程，在真实运行态下检视对象状态、注入操作并做自动化可玩性回归验收时必用。",
+      "when_to_use_en": "Use when agents need CLI control or live inspection and automated playtesting inside an actual compiled Unity game build.",
+      "avoid_fallback": "不要在代码编译通过后就默认游戏能玩，不进 PlayMode 或运行态实测根本发现不了空引用、卡死与数值崩坏。",
+      "avoid_fallback_en": "Do not assume a compiling Unity C# script is playable without automated PlayMode or runtime verification.",
+      "invoke_hint": "openupm add com.ivanmurzak.unity.mcp",
+      "source_url": "https://github.com/IvanMurzak/Unity-MCP",
+      "last_verified": "2026-12-22",
+      "stars": 4882
+    },
+    {
+      "id": "godot-ai-mcp",
+      "origin": "community",
+      "maintainer": "hi-godot",
+      "tool": "Godot AI MCP",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "godot",
+        "godot4",
+        "gdscript",
+        "scenes",
+        "signals",
+        "mcp"
+      ],
+      "icon": "🤖",
+      "task": "持续活跃维护的 Godot 4 生产级编辑器 MCP：提供 120+ 项场景树、节点属性、GDScript、信号连接、UI Control 与动画操控能力",
+      "task_en": "Actively maintained production MCP server for Godot 4 providing 120+ live operations across scenes, nodes, GDScript, signals, and UI",
+      "when_to_use": "使用 Godot 4 开发独立游戏，需要 Agent 实时搭场景节点、绑定信号、抓取运行调试日志与修改 `.tscn` 结构时首选。",
+      "when_to_use_en": "Use on Godot 4 projects for live scene-tree editing, signal wiring, GDScript debugging, and UI layout control.",
+      "avoid_fallback": "不要使用长期停更且带过时依赖漏洞的旧版包装器，也不要靠手拼脆弱的 `.tscn` 文本子资源 ID。",
+      "avoid_fallback_en": "Do not hand-forge fragile `.tscn` sub-resource IDs in raw text or rely on unmaintained legacy wrappers.",
+      "invoke_hint": "https://github.com/hi-godot/godot-ai",
+      "source_url": "https://github.com/hi-godot/godot-ai",
+      "last_verified": "2026-12-22",
+      "stars": 4246
+    },
+    {
+      "id": "unreal-enginewire-mcp",
+      "origin": "community",
+      "maintainer": "@ChiR24",
+      "tool": "EngineWire (Unreal Engine 5 MCP)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "unreal-engine",
+        "ue5",
+        "blueprints",
+        "umg",
+        "materials",
+        "mcp"
+      ],
+      "icon": "⚡",
+      "task": "支持 Unreal Engine 5.0–5.8 的全功能编辑器 MCP 插件：提供 400+ 项关卡 Actor、蓝图节点（Blueprints）、UMG 界面与材质图自动化能力",
+      "task_en": "Unreal Engine 5.0–5.8 MCP server & plugin exposing 400+ capabilities across levels, Blueprints, UMG widgets, and material graphs",
+      "when_to_use": "开发 UE5 项目需要 Agent 协助搭建二进制蓝图逻辑、批量布置关卡灯光/Actor、编辑 UMG 界面或连接材质节点时使用。",
+      "when_to_use_en": "Use in Unreal Engine 5 so agents can inspect and construct binary Blueprints, UMG UI, materials, and level Actors.",
+      "avoid_fallback": "由于 UE 蓝图与 `.uasset` 是不透明二进制资产，切勿让编码 Agent 试图在磁盘上直接改二进制文件。",
+      "avoid_fallback_en": "Do not attempt direct disk edits on opaque binary `.uasset` Blueprint files outside an Editor MCP bridge.",
+      "invoke_hint": "npx unreal-engine-mcp-server@beta init claude --project ./MyUEProject",
+      "source_url": "https://github.com/ChiR24/Unreal_mcp",
+      "last_verified": "2026-12-22",
+      "stars": 1118
+    },
+    {
+      "id": "cocos-mcp-server",
+      "origin": "community",
+      "maintainer": "@DaxianLee",
+      "tool": "Cocos Creator MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "cocos-creator",
+        "wechat-minigame",
+        "taptap",
+        "2d-3d",
+        "mcp"
+      ],
+      "icon": "🥥",
+      "task": "面向 Cocos Creator 3.8+ 的一键式编辑器 MCP 插件：让 Agent 直接操作场景节点、组件挂载、预制体与小游戏预览构建",
+      "task_en": "One-click MCP server plugin for Cocos Creator 3.8+ enabling agents to manipulate scenes, nodes, prefabs, and mini-game builds",
+      "when_to_use": "开发微信小游戏、抖音小游戏、TapTap H5 或轻量跨端手游且采用 Cocos Creator 3.8+ 引擎时首选。",
+      "when_to_use_en": "Use when building WeChat, Douyin, TapTap, or H5 mini-games in Cocos Creator 3.8+.",
+      "avoid_fallback": "不要让 Agent 手写猜测 Cocos 复杂序列化 UUID 的 `.scene` / `.prefab` JSON 文件。",
+      "avoid_fallback_en": "Do not let agents guess internal Cocos asset UUIDs in raw `.scene` or `.prefab` JSON files.",
+      "invoke_hint": "https://github.com/DaxianLee/cocos-mcp-server",
+      "source_url": "https://github.com/DaxianLee/cocos-mcp-server",
+      "last_verified": "2026-12-22",
+      "stars": 1554
+    },
+    {
+      "id": "mcp-for-blender",
+      "origin": "community",
+      "maintainer": "@ahujasid",
+      "tool": "MCP for Blender (40k★)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "design-creative",
+        "agent-ops"
+      ],
+      "tags": [
+        "blender",
+        "3d-modeling",
+        "game-assets",
+        "materials",
+        "mcp"
+      ],
+      "icon": "🧡",
+      "task": "4 万+ Star 全球最高星 Blender 实时交互 MCP 服务：让 Agent 在运行中的 Blender 会话内直接建模、调材质、摆灯光与检查拓扑",
+      "task_en": "40k-star community-standard Blender MCP server letting agents interactively model, texture, light, and inspect 3D game assets",
+      "when_to_use": "制作低多边形（Low-Poly）游戏道具、潮玩角色白模、检查法线翻转/穿模并导出干净 FBX/GLB 进游戏引擎时必配。",
+      "when_to_use_en": "Use for interactive 3D game asset modeling, material setup, topology inspection, and clean GLB/FBX export in Blender.",
+      "avoid_fallback": "不要每次微调一个模型倒角都从零冷启动无头 Blender 进程，交互式会话用 `mcp-for-blender` 效率高数倍。",
+      "avoid_fallback_en": "Do not cold-start a fresh Blender process on every minor mesh tweak during interactive asset creation.",
+      "invoke_hint": "uvx mcp-for-blender",
+      "source_url": "https://github.com/ahujasid/mcp-for-blender",
+      "last_verified": "2026-12-22",
+      "stars": 40570
+    },
+    {
+      "id": "phaser",
+      "origin": "official",
+      "maintainer": "Phaser Studio",
+      "tool": "Phaser (HTML5 Game Framework)",
+      "type": "framework",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "html5-games",
+        "2d-game-engine",
+        "minigame",
+        "tilemap",
+        "arcade-physics"
+      ],
+      "icon": "🚀",
+      "task": "4.1 万 Star HTML5 / H5 小游戏事实标准引擎：内置完整场景状态机、Arcade/Matter 物理、瓦片地图、相机震屏缓动、粒子与音频系统",
+      "task_en": "41k-star battle-tested HTML5 2D game framework with scenes, Arcade/Matter physics, tilemaps, cameras, tweens, particles, and audio",
+      "when_to_use": "开发 Web 网页游戏、TapTap H5 竖屏战术/肉鸽小游戏、微信 H5 互动游戏或跨端轻量 2D 游戏时首选（官方还提供 `phaser.io` Agent Skill）。",
+      "when_to_use_en": "Use as the primary engine for rich 2D HTML5, mobile-web, roguelike, arcade, and tactical mini-games.",
+      "avoid_fallback": "不要只用裸 `<canvas>` 2D API 或纯渲染库从零手写碰撞检测、精灵动画帧切分、相机跟随和资源预加载器。",
+      "avoid_fallback_en": "Do not reinvent collision detection, sprite animation, camera shake, and asset loaders on raw HTML5 Canvas.",
+      "invoke_hint": "npm install phaser",
+      "source_url": "https://github.com/phaserjs/phaser",
+      "last_verified": "2026-12-22",
+      "stars": 41120
+    },
+    {
+      "id": "kaplay",
+      "origin": "official",
+      "maintainer": "KAPLAY",
+      "tool": "KAPLAY.js (Kaboom Successor)",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "2d-games",
+        "typescript",
+        "rapid-prototyping",
+        "game-jam",
+        "ecs-lite"
+      ],
+      "icon": "🦖",
+      "task": "极度契合 AI Agent 低 Token 快速原型的声明式组件化 TS/JS 2D 游戏库（Kaboom.js 官方社区继任者）",
+      "task_en": "Expressive component-based TypeScript/JavaScript 2D game library (successor to Kaboom.js) ideal for fast, low-token playable prototypes",
+      "when_to_use": "Game Jam、创意玩法快速验证或希望 Agent 在 150 行以内零样板代码直接交付手感完整的 2D 街机/平台跳跃小游戏时首选。",
+      "when_to_use_en": "Use for rapid 2D gameplay prototyping and Game Jams where ultra-concise declarative component syntax shines.",
+      "avoid_fallback": "不要为了验证一个 30 秒小游戏核心玩法先搭几十个文件的重型工程脚手架。",
+      "avoid_fallback_en": "Do not spin up heavy multi-directory boilerplate just to prototype and test a 2D arcade mechanic.",
+      "invoke_hint": "npx create-kaplay my-game",
+      "source_url": "https://github.com/kaplayjs/kaplay",
+      "last_verified": "2026-12-22",
+      "stars": 1860
+    },
+    {
+      "id": "rapier",
+      "origin": "official",
+      "maintainer": "Dimforge",
+      "tool": "Rapier (2D & 3D Deterministic Physics)",
+      "type": "engine",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "physics-engine",
+        "deterministic",
+        "rust",
+        "wasm",
+        "rigid-body",
+        "collision"
+      ],
+      "icon": "⚙️",
+      "task": "Rust 编写、原生支持 WASM/JS 与 Bevy 的高性能跨平台确定性（Deterministic）2D/3D 刚体、关节与连续碰撞检测（CCD）物理引擎",
+      "task_en": "High-performance cross-platform deterministic 2D & 3D rigid-body physics engine in Rust with official WASM/JS and Bevy bindings",
+      "when_to_use": "Web3D（React Three Fiber）、H5 游戏、Bevy 或需要跨设备严格一致的帧同步（Lockstep/Rollback）联机物理模拟时必用。",
+      "when_to_use_en": "Use for fast 2D/3D game physics, continuous collision detection (anti-tunneling), and cross-platform deterministic multiplayer lockstep.",
+      "avoid_fallback": "不要用过时停更的 Cannon.js 或手写没有连续碰撞检测（CCD）的简陋射线反弹导致高速子弹直接穿墙。",
+      "avoid_fallback_en": "Do not use unmaintained Cannon.js or naive Euler physics without CCD where fast projectiles tunnel through walls.",
+      "invoke_hint": "npm install @dimforge/rapier2d-compat  # or cargo add rapier3d",
+      "source_url": "https://github.com/dimforge/rapier",
+      "last_verified": "2026-12-22",
+      "stars": 6426
+    },
+    {
+      "id": "aseprite-mcp",
+      "origin": "community",
+      "maintainer": "@diivi",
+      "tool": "Aseprite MCP Tools",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "design-creative"
+      ],
+      "tags": [
+        "pixel-art",
+        "aseprite",
+        "sprite-sheet",
+        "2d-animation",
+        "mcp"
+      ],
+      "icon": "🎨",
+      "task": "提供 145 个专业工具的 Aseprite 像素美术 MCP 服务：支持图层管理、调色板约束、逐帧动画绘制、瓦片集与 JSON Sprite Sheet 导出",
+      "task_en": "145-tool Python MCP server giving AI agents full control over Aseprite for pixel art, palette management, frame animation, and sprite sheets",
+      "when_to_use": "制作 2D 像素风游戏角色、武器图标、受击闪烁帧动画，或让 Agent 自动清理切分 AI 生成像素素材并导出引擎图集时使用。",
+      "when_to_use_en": "Use to create, clean up, animate, and export pixel-art sprite sheets and tilemaps programmatically via Aseprite.",
+      "avoid_fallback": "不要让 LLM 用字符数组在 Python 里硬拼丑陋的马赛克色块充当游戏像素美术资产。",
+      "avoid_fallback_en": "Do not let LLMs hardcode crude ASCII color matrices in Python scripts as a substitute for real layered pixel art.",
+      "invoke_hint": "https://github.com/diivi/aseprite-mcp",
+      "source_url": "https://github.com/diivi/aseprite-mcp",
+      "last_verified": "2026-12-22",
+      "stars": 1248
+    },
+    {
+      "id": "pixelfx",
+      "origin": "community",
+      "maintainer": "patch.gg",
+      "tool": "pixelfx (244 Procedural Pixel VFX + Skill)",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "design-creative"
+      ],
+      "tags": [
+        "vfx",
+        "pixel-effects",
+        "particles",
+        "game-juice",
+        "agent-skill"
+      ],
+      "icon": "💥",
+      "task": "1.3 万 Star 纯代码参数化像素视觉特效库（内置 244 种火焰、爆炸、斩击、护盾、拾取、天气与 UI 动效）及配套 Claude Code Skill",
+      "task_en": "13.6k-star library of 244 code-driven procedural pixel-art VFX (explosions, slashes, magic, weather, UI) with a companion Agent Skill",
+      "when_to_use": "给 2D / H5 动作、肉鸽、塔防或射击小游戏快速注入扎实打击感（Game Juice）、受击爆点与技能特效且不想等美术出序列帧时必装。",
+      "when_to_use_en": "Use to add instant high-craft combat VFX, explosions, magic, and pickup juice to 2D/H5 games purely via code.",
+      "avoid_fallback": "不要交出一个开枪没枪火、命中没受击火花、爆炸只是圆圈放大的“干瘪无爽感”动作游戏原型。",
+      "avoid_fallback_en": "Do not ship lifeless 2D combat prototypes lacking hit sparks, muzzle flashes, and impact feedback.",
+      "invoke_hint": "npm i github:patch-gg/pixelfx",
+      "source_url": "https://github.com/patch-gg/pixelfx",
+      "last_verified": "2026-12-22",
+      "stars": 13619
+    },
+    {
+      "id": "sprite-gen",
+      "origin": "community",
+      "maintainer": "@aldegad",
+      "tool": "sprite-gen",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "design-creative"
+      ],
+      "tags": [
+        "2d-sprites",
+        "animation-atlas",
+        "character-sheets",
+        "game-art"
+      ],
+      "icon": "🏃",
+      "task": "单张角色设定图生成标准化多动作状态行（待机/奔跑/攻击/死亡）透明序列帧与游戏引擎直读 Sprite Atlas 图集的自动化管线",
+      "task_en": "Automated pipeline turning a single character drawing into clean multi-state (idle/run/attack) transparent motion loops and sprite atlases",
+      "when_to_use": "独立开发者或小团队缺专职 2D 动画师，需要把角色设定图批量转化为对齐网格、无杂色背景的序列帧图集时使用。",
+      "when_to_use_en": "Use to generate consistent, grid-aligned 2D character animation sheets and transparent sprite atlases from a reference concept.",
+      "avoid_fallback": "不要直接把未经网格对齐和透明抠图的散乱生图塞进引擎导致角色播放动画时左右乱跳。",
+      "avoid_fallback_en": "Do not load unaligned, unmatted raw diffusion images as sprite frames that jitter wildly during playback.",
+      "invoke_hint": "https://github.com/aldegad/sprite-gen",
+      "source_url": "https://github.com/aldegad/sprite-gen",
+      "last_verified": "2026-12-22",
+      "stars": 4795
+    },
+    {
+      "id": "tiled-cli",
+      "origin": "official",
+      "maintainer": "Tiled",
+      "tool": "Tiled Map Editor & Headless CLI",
+      "type": "cli",
+      "domains": [
+        "3d-game"
+      ],
+      "tags": [
+        "tilemap",
+        "2d-levels",
+        "tmx",
+        "level-design",
+        "phaser-godot-unity"
+      ],
+      "icon": "🗺️",
+      "task": "1.3 万 Star 行业标准 2D 瓦片地图编辑器与无头导出 CLI：采用全引擎（Phaser/Godot/Unity/Bevy）原生支持的开放 TMX/JSON 关卡格式",
+      "task_en": "13k-star universal 2D tilemap standard & CLI exporting open TMX/JSON level schemas supported natively by Phaser, Godot, Unity, and Bevy",
+      "when_to_use": "构建包含多层地表、碰撞层、触发器对象层与自动拼接规则（Auto-tiling）的 2D RPG、肉鸽或策略游戏地图时使用。",
+      "when_to_use_en": "Use for structured multi-layer 2D tilemaps with collision shapes and object spawns across Phaser, Godot, and Unity.",
+      "avoid_fallback": "不要在业务源码里手写几千行无法可视化维护的魔法数字二维数组来硬编码大型 2D 关卡。",
+      "avoid_fallback_en": "Do not hardcode sprawling multi-layer 2D levels as unreadable magic-number 2D arrays inside gameplay source files.",
+      "invoke_hint": "tiled --export-map json level01.tmx level01.json",
+      "source_url": "https://github.com/mapeditor/tiled",
+      "last_verified": "2026-12-22",
+      "stars": 13191
+    },
+    {
+      "id": "luban",
+      "origin": "official",
+      "maintainer": "Focus Creative Games",
+      "tool": "Luban (游戏数值与策划配表编译器)",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "data-docs",
+        "office-biz"
+      ],
+      "tags": [
+        "game-config",
+        "numerical-design",
+        "excel-to-code",
+        "csharp",
+        "typescript"
+      ],
+      "icon": "📊",
+      "task": "商业手游与小游戏行业标准配置表编译器：将 Excel/JSON/YAML 策划表一键编译为 C#/TS/Go/Rust/C++ 强类型读取代码，并执行跨表外键与枚举合法性静态校验",
+      "task_en": "Industry-standard game configuration compiler generating strongly-typed C#/TS/Go/Rust/C++ loaders from Excel/JSON/YAML with cross-table validation",
+      "when_to_use": "任何包含武器、技能、怪物波次、导轨倍率、掉落池或商城数值的游戏项目（Unity/Cocos/H5/服务端共用一套表）必用。",
+      "when_to_use_en": "Use on any game with items, skills, waves, loot tables, or economy stats to enforce type-safe schemas and cross-table ref checks.",
+      "avoid_fallback": "不要让 Agent 把怪物血量、技能倍率或装备属性散落硬编码在几十个代码文件里，也不要手写无外键校验的脆弱 CSV 解析器。",
+      "avoid_fallback_en": "Do not hardcode game balance stats in gameplay classes or parse raw unvalidated CSVs that crash at runtime on broken IDs.",
+      "invoke_hint": "dotnet tool install --global Luban",
+      "source_url": "https://github.com/focus-creative-games/luban",
+      "last_verified": "2026-12-22",
+      "stars": 4705
+    },
+    {
+      "id": "ink-narrative",
+      "origin": "official",
+      "maintainer": "inkle",
+      "tool": "ink (Interactive Narrative Scripting)",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "growth-life"
+      ],
+      "tags": [
+        "narrative-design",
+        "rpg-dialogue",
+        "branching-story",
+        "unity",
+        "godot",
+        "javascript"
+      ],
+      "icon": "🖋️",
+      "task": "斩获多项叙事大奖的开源互动剧情与多分支对话脚本语言：纯文本标记编写复杂状态分支，由 `inklecate` 编译为 Unity/Godot/JS 通用轻量 JSON",
+      "task_en": "Award-winning open-source scripting language and `inklecate` CLI compiler for stateful branching RPG dialogue across Unity, Godot, and JS",
+      "when_to_use": "开发都市怪谈 RPG、视觉小说、多结局任务对话或带好感度/线索状态判定的复杂 NPC 交互系统时首选。",
+      "when_to_use_en": "Use for RPG quests, detective/urban-legend narratives, and stateful branching NPC dialogues across Unity, Godot, or Web.",
+      "avoid_fallback": "不要在代码里硬写几千行深层嵌套 `switch/if-else` 面条逻辑或难以校验死路的巨型手写嵌套 JSON 来管理剧情。",
+      "avoid_fallback_en": "Do not tangle branching RPG storylines inside deeply nested if-else code or brittle hand-edited JSON trees.",
+      "invoke_hint": "inklecate -o story.ink.json story.ink  # or npm install inkjs",
+      "source_url": "https://github.com/inkle/ink",
+      "last_verified": "2026-12-22",
+      "stars": 5166
+    },
+    {
+      "id": "recast-navigation",
+      "origin": "official",
+      "maintainer": "Recast Navigation",
+      "tool": "Recast & Detour Navigation",
+      "type": "library",
+      "domains": [
+        "3d-game"
+      ],
+      "tags": [
+        "navmesh",
+        "pathfinding",
+        "crowd-simulation",
+        "3d-ai",
+        "wasm"
+      ],
+      "icon": "🧭",
+      "task": "全球商业游戏引擎（Unity/Unreal/Godot 底层同源）标准 3D 导航网格（NavMesh）离线/动态烘焙与 Detour 大规模群体寻路避障库（含 C++ 与 JS/WASM 移植）",
+      "task_en": "Industry-standard 3D NavMesh generation and Detour crowd pathfinding/avoidance suite powering major engines (C++ & `recast-navigation-js` WASM)",
+      "when_to_use": "3D 射击撤离、丧尸围城、RTS 或网页 3D 游戏需要离线预烘焙紧凑可行走掩码、斜坡楼梯寻路与百怪群体局部避障（RVO）时必用。",
+      "when_to_use_en": "Use for offline/runtime 3D NavMesh baking, multi-floor/ramp pathfinding, and smooth Detour crowd avoidance.",
+      "avoid_fallback": "不要在有高低落差和障碍物的 3D 场景里手写简陋直线追踪或高开销朴素二维网格 A* 导致怪物卡墙角、穿模或每帧掉帧。",
+      "avoid_fallback_en": "Do not use naive straight-line steering or unbaked 2D grid A* in complex 3D levels where enemies snag on walls or spike CPU.",
+      "invoke_hint": "npm install recast-navigation  # or CMake C++ upstream",
+      "source_url": "https://github.com/recastnavigation/recastnavigation",
+      "last_verified": "2026-12-22",
+      "stars": 8868
+    },
+    {
+      "id": "flecs",
+      "origin": "official",
+      "maintainer": "Sander Mertens",
+      "tool": "Flecs (Million-Entity ECS)",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "dev-infra"
+      ],
+      "tags": [
+        "ecs",
+        "data-oriented",
+        "horde-shooter",
+        "simulation",
+        "c-cpp-csharp-rust"
+      ],
+      "icon": "⚡",
+      "task": "支持同屏百万级实体高速迭代的轻量级实体组件系统（ECS）与实体关系图查询引擎（提供 C/C++/C#/Rust 绑定与内置 Web 实时检视器）",
+      "task_en": "Ultra-fast, cache-friendly Entity Component System (ECS) with first-class entity relationships scaling to millions of entities (C/C++/C#/Rust)",
+      "when_to_use": "开发快爽尸潮割草（幸存者类）、海量弹幕射击、RTS 大兵团模拟或遇到传统面向对象 `MonoBehaviour.Update` 几千个单位就严重 CPU 瓶颈时使用。",
+      "when_to_use_en": "Use for horde/survivor games, bullet-hell, RTS simulations, or whenever thousands of OOP entity updates bottleneck frame time.",
+      "avoid_fallback": "不要在同屏上千个怪物和子弹的高压场景里让每个单位各自挂一堆重型面向对象虚函数脚本逐帧遍历。",
+      "avoid_fallback_en": "Do not run thousands of cache-missing OOP per-object update scripts in bullet-hell or zombie-horde loops.",
+      "invoke_hint": "https://github.com/SanderMertens/flecs",
+      "source_url": "https://github.com/SanderMertens/flecs",
+      "last_verified": "2026-12-22",
+      "stars": 8910
+    },
+    {
+      "id": "nakama",
+      "origin": "official",
+      "maintainer": "Heroic Labs",
+      "tool": "Nakama (Open-Source Game Backend)",
+      "type": "platform",
+      "domains": [
+        "3d-game",
+        "db-cloud"
+      ],
+      "tags": [
+        "game-server",
+        "leaderboards",
+        "matchmaking",
+        "cloud-save",
+        "multiplayer"
+      ],
+      "icon": "🏆",
+      "task": "1.4 万 Star 开源分布式游戏后端服务器：开箱即用赛季/多维度云端排行榜、设备/社交登录、云存档、好友公会与实时房间匹配（含 Unity/Godot/Unreal/JS SDK）",
+      "task_en": "14k-star open-source game backend providing cloud leaderboards, auth, cloud saves, matchmaking, clans, and real-time multiplayer SDKs",
+      "when_to_use": "手游或 H5 小游戏需要快速上线防刷分的权威云端多榜排行榜、跨设备云存档、邮件奖励发放或匹配联机时首选。",
+      "when_to_use_en": "Use when shipping games needing authoritative seasonal leaderboards, player auth, cloud saves, and matchmaking without reinventing backends.",
+      "avoid_fallback": "不要把排行榜分数计算和存档校验全放在客户端本地明文请求里（一抓包就能刷爆榜一）。",
+      "avoid_fallback_en": "Do not trust raw client-submitted leaderboard scores without an authoritative game backend and server-side validation.",
+      "invoke_hint": "docker compose up -d # https://github.com/heroiclabs/nakama",
+      "source_url": "https://github.com/heroiclabs/nakama",
+      "last_verified": "2026-12-22",
+      "stars": 13922
+    },
+    {
+      "id": "colyseus",
+      "origin": "official",
+      "maintainer": "Colyseus",
+      "tool": "Colyseus (Authoritative Multiplayer Server)",
+      "type": "framework",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "db-cloud"
+      ],
+      "tags": [
+        "multiplayer",
+        "state-sync",
+        "websockets",
+        "nodejs",
+        "typescript",
+        "phaser-unity"
+      ],
+      "icon": "⚔️",
+      "task": "面向 Node.js / TypeScript 的权威房间制多人联机框架：自动按二进制增量补丁（Delta Patch）同步房间状态，完美适配 Phaser、PixiJS、Three.js 与 Unity",
+      "task_en": "Authoritative TypeScript/Node.js multiplayer room framework with automatic binary delta state synchronization for Web, Phaser, and Unity",
+      "when_to_use": "开发实时多人对战、IO 竞技、双人合作小游戏或回合制卡牌房间服，且团队希望用 TypeScript 极速编写权威服务端状态机时首选。",
+      "when_to_use_en": "Use for real-time or turn-based multiplayer rooms needing automatic binary state-delta sync across Web and Unity clients.",
+      "avoid_fallback": "不要自己手写每帧广播全量大 JSON 的裸 WebSocket 房间循环（带宽爆炸且极易状态不同步）。",
+      "avoid_fallback_en": "Do not broadcast full raw JSON state snapshots every tick over ad-hoc WebSockets.",
+      "invoke_hint": "npm create colyseus-app@latest ./my-game-server",
+      "source_url": "https://github.com/colyseus/colyseus",
+      "last_verified": "2026-12-22",
+      "stars": 7695
+    },
+    {
+      "id": "howler-js",
+      "origin": "official",
+      "maintainer": "James Simpson",
+      "tool": "Howler.js",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "game-audio",
+        "webaudio",
+        "audio-sprites",
+        "spatial-audio",
+        "html5"
+      ],
+      "icon": "🔊",
+      "task": "2.5 万 Star Web 与 H5 游戏音频工业标准库：自动解锁移动端浏览器触摸静音限制、支持单文件多音效切分（Audio Sprites）、并发混音池与 3D 空间衰减",
+      "task_en": "25.5k-star WebAudio game sound engine handling mobile audio-unlock quirks, single-file audio sprites, polyphonic pooling, and 3D spatial sound",
+      "when_to_use": "任何在微信内置浏览器、iOS Safari、TapTap H5 或桌面端运行的网页小游戏处理高频打击音效与背景音乐无缝循环时必配。",
+      "when_to_use_en": "Use in any web or mobile-H5 game for reliable mobile audio unlocking, low-latency audio sprites, and concurrent SFX mixing.",
+      "avoid_fallback": "不要在高频连发子弹时每次都创建裸 `new Audio('hit.mp3').play()`（在 iOS/微信 WebView 下会严重延迟、破音甚至直接崩溃静音）。",
+      "avoid_fallback_en": "Do not spawn raw `new Audio().play()` elements per gunshot in mobile WebViews where latency and channel limits break audio.",
+      "invoke_hint": "npm install howler",
+      "source_url": "https://github.com/goldfire/howler.js",
+      "last_verified": "2026-12-22",
+      "stars": 25501
+    },
+    {
+      "id": "jsfxr",
+      "origin": "official",
+      "maintainer": "Chris McCormick",
+      "tool": "jsfxr (Procedural Game SFX Synthesizer)",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "procedural-audio",
+        "sfx",
+        "8bit",
+        "sound-effects",
+        "zero-assets"
+      ],
+      "icon": "🎵",
+      "task": "零外部音频文件依赖的程序化游戏音效合成器（经典 `sfxr` 的 JS/CLI 移植）：仅凭几行 JSON 种子参数即可实时合成射击、爆炸、受击、拾取金币、升级与跳跃音效",
+      "task_en": "Zero-asset procedural game sound-effect synthesizer (`sfxr` JS/CLI port) generating laser, hit, coin, jump, explosion, and powerup WAV/WebAudio SFX",
+      "when_to_use": "AI Agent 独立生成可玩 H5/小游戏原型且手头没有任何现成 `.mp3`/`.wav` 音效素材包时必用，瞬间消除“哑巴游戏”。",
+      "when_to_use_en": "Use whenever coding agents build playable games without external audio assets so shooting, hits, coins, and UI clicks have crisp instant SFX.",
+      "avoid_fallback": "不要因为没有现成音频文件就交付完全静音的游戏，也不要手写刺耳难听的单一固定频率 `OscillatorNode` 蜂鸣声。",
+      "avoid_fallback_en": "Do not ship silent game prototypes or harsh single-frequency sine-wave beeps when `jsfxr` synthesizes rich arcade SFX from parameters.",
+      "invoke_hint": "npm install jsfxr",
+      "source_url": "https://github.com/chr15m/jsfxr",
+      "last_verified": "2026-12-22",
+      "stars": 536
+    },
+    {
+      "id": "hybridclr",
+      "origin": "official",
+      "maintainer": "Focus Creative Games",
+      "tool": "HybridCLR (Unity 原生 C# 热更新)",
+      "type": "sdk",
+      "domains": [
+        "3d-game",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "unity",
+        "hot-update",
+        "il2cpp",
+        "csharp",
+        "mobile-games",
+        "minigame"
+      ],
+      "icon": "🔥",
+      "task": "8 千+ Star 商业 Unity 手游与微信小游戏事实标准热更新方案：扩充 IL2CPP 运行时为 AOT+解释器混合模式，实现零侵入原生 C# 全平台热更",
+      "task_en": "8k-star production Unity native C# hot-update runtime extending IL2CPP with a high-performance AOT + interpreter architecture across iOS, Android & WebGL",
+      "when_to_use": "开发需要免重新过审发包即可动态修复线上 Bug、热更玩法活动与数值逻辑的 Unity iOS/Android 手游或微信 WebGL 小游戏时必选。",
+      "when_to_use_en": "Use on commercial Unity mobile (iOS/Android) or WebGL mini-games requiring native C# hot-patching without store re-review.",
+      "avoid_fallback": "不要在新立项 Unity 手游里为了热更新被迫把主力逻辑拆成难维护、跨语言GC开销大的老旧 Lua 胶水层。",
+      "avoid_fallback_en": "Do not split greenfield Unity codebases across legacy Lua bridges when HybridCLR supports native C# hot-updates on IL2CPP.",
+      "invoke_hint": "https://github.com/focus-creative-games/hybridclr",
+      "source_url": "https://github.com/focus-creative-games/hybridclr",
+      "last_verified": "2026-12-22",
+      "stars": 8044
+    },
+    {
+      "id": "gameci-unity-builder",
+      "origin": "official",
+      "maintainer": "GameCI",
+      "tool": "GameCI (Unity Builder & Test Runner)",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra",
+        "sec-qa"
+      ],
+      "tags": [
+        "unity-ci",
+        "github-actions",
+        "automated-builds",
+        "android-ios-webgl"
+      ],
+      "icon": "🏗️",
+      "task": "GameCI 官方开源 Unity 持续集成构建与自动化测试套件：支持在容器与 GitHub Actions 中无头运行 EditMode/PlayMode 测试并一键打出 Android/iOS/WebGL/PC 安装包",
+      "task_en": "Official GameCI headless Unity CI pipeline running automated EditMode/PlayMode tests and building Android, iOS, WebGL, and Steam binaries",
+      "when_to_use": "团队协作或高频迭代 Unity 项目，需要每次推送自动跑单测并产出版本号对齐的 APK/AAB/Xcode/WebGL 构建产物时使用。",
+      "when_to_use_en": "Use to automate reproducible headless Unity tests and multi-platform release builds (APK/AAB/iOS/WebGL/PC) in CI.",
+      "avoid_fallback": "不要每次发版都靠某台开发者本地电脑手工切平台点 Build 菜单（极易漏勾宏定义、污染本地缓存或打错测试服地址）。",
+      "avoid_fallback_en": "Do not rely on manual developer-workstation Editor builds prone to wrong scripting defines and dirty local caches.",
+      "invoke_hint": "https://github.com/game-ci/unity-builder",
+      "source_url": "https://github.com/game-ci/unity-builder",
+      "last_verified": "2026-12-22",
+      "stars": 1123
     }
   ],
   "pending_count": 31,

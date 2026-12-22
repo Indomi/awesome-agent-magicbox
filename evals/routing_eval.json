@@ -1,6 +1,6 @@
 {
   "suite_name": "agent-magicbox-zero-keyword-routing-eval",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Evaluates symptom-to-stack recall, companion co-retrieval, disambiguation tree surfacing, and official-only provenance enforcement on prompts containing ZERO tool names.",
   "cases": [
     {
@@ -364,6 +364,55 @@
         "google-analytics-mcp",
         "postiz",
         "documenso"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-gamedev-luban-dialogue-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "游戏里的武器技能倍率和怪物掉落全被写死在代码里太难调了，还有多结局 NPC 分支对话用 if else 写成了面条代码怎么解",
+      "top": 5,
+      "must_include_any": [
+        "luban",
+        "ink-narrative"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-gamedev-horde-navmesh-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "3D 射击撤离游戏里同屏刷几千只丧尸直接掉帧卡死，而且怪物上下斜坡寻路老是卡墙角穿模、高速子弹还会穿墙",
+      "top": 5,
+      "must_include_any": [
+        "flecs",
+        "recast-navigation",
+        "rapier"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-gamedev-h5-juice-leaderboard-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "做一个竖屏肉鸽射击网页小游戏，现在开枪命中既没音效也没爆炸火花像哑巴一样，而且分数排行榜放前端一抓包就被人刷爆了",
+      "top": 5,
+      "must_include_any": [
+        "phaser",
+        "jsfxr",
+        "howler-js",
+        "pixelfx",
+        "nakama"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-gamedev-unity-prefab-playtest-zh",
+      "category": "blind-spot-2-disambiguation",
+      "query": "让编码助手开发手游时直接改预制体文本老是把序列化引用搞坏，怎么让它安全操控编辑器还能进打包好的游戏里自动实机试玩和做原生热更新",
+      "top": 5,
+      "must_include_any": [
+        "unity-mcp",
+        "unity-runtime-mcp",
+        "hybridclr"
       ],
       "expect_avoid_fallback": true
     }

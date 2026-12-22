@@ -3,10 +3,10 @@
   "name": "Security Auditing, Load Testing & QA Gates",
   "zh_name": "安全审计、压测与质量门禁",
   "scope": "Static application security testing (Semgrep), secret scanning (Gitleaks), container/SBOM/IaC vulnerability scanners (Trivy, Grype, Checkov), DAST/template pentesting (Nuclei, OWASP ZAP), and programmable load/stress testing (k6, Locust).",
-  "last_updated": "2026-12-17T07:58:00Z",
-  "tool_count": 14,
-  "official_count": 14,
-  "community_count": 0,
+  "last_updated": "2026-12-22T04:12:25Z",
+  "tool_count": 16,
+  "official_count": 15,
+  "community_count": 1,
   "tools": [
     {
       "id": "playwright",
@@ -337,6 +337,55 @@
       "invoke_hint": "npx promptfoo@latest init && npx promptfoo@latest eval",
       "source_url": "https://github.com/promptfoo/promptfoo",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "unity-runtime-mcp",
+      "origin": "community",
+      "maintainer": "@IvanMurzak",
+      "task": "同时支持 Unity 编辑器、命令行 CLI 以及嵌入“编译后运行态游戏（Built Game）”内的全闭环 AI 开发与实机自动化测试 MCP",
+      "tool": "Unity-MCP (Editor + Built Runtime + CLI)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "sec-qa"
+      ],
+      "tags": [
+        "unity",
+        "runtime-debugging",
+        "in-game-testing",
+        "unity-cli",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 直接连接真机/打包后的 Unity 游戏进程，在真实运行态下检视对象状态、注入操作并做自动化可玩性回归验收时必用。",
+      "avoid_fallback": "不要在代码编译通过后就默认游戏能玩，不进 PlayMode 或运行态实测根本发现不了空引用、卡死与数值崩坏。",
+      "invoke_hint": "openupm add com.ivanmurzak.unity.mcp",
+      "source_url": "https://github.com/IvanMurzak/Unity-MCP",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "gameci-unity-builder",
+      "origin": "official",
+      "maintainer": "GameCI",
+      "task": "GameCI 官方开源 Unity 持续集成构建与自动化测试套件：支持在容器与 GitHub Actions 中无头运行 EditMode/PlayMode 测试并一键打出 Android/iOS/WebGL/PC 安装包",
+      "tool": "GameCI (Unity Builder & Test Runner)",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra",
+        "sec-qa"
+      ],
+      "tags": [
+        "unity-ci",
+        "github-actions",
+        "automated-builds",
+        "android-ios-webgl"
+      ],
+      "when_to_use": "团队协作或高频迭代 Unity 项目，需要每次推送自动跑单测并产出版本号对齐的 APK/AAB/Xcode/WebGL 构建产物时使用。",
+      "avoid_fallback": "不要每次发版都靠某台开发者本地电脑手工切平台点 Build 菜单（极易漏勾宏定义、污染本地缓存或打错测试服地址）。",
+      "invoke_hint": "https://github.com/game-ci/unity-builder",
+      "source_url": "https://github.com/game-ci/unity-builder",
+      "last_verified": "2026-12-22"
     }
   ]
 }

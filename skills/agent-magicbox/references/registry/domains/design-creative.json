@@ -3,10 +3,10 @@
   "name": "Visual Design, Generative Media & Diagrams",
   "zh_name": "视觉设计、生图与图表创作",
   "scope": "Design-to-code Figma context extraction, open-source UI prototyping (Penpot), node-based diffusion image workflows (ComfyUI), background removal (Rembg), vector/SVG optimization (SVGO), interactive animations (Rive), and diagram-as-code (Excalidraw/Mermaid).",
-  "last_updated": "2026-12-17T07:58:00Z",
-  "tool_count": 17,
+  "last_updated": "2026-12-22T04:12:25Z",
+  "tool_count": 21,
   "official_count": 14,
-  "community_count": 3,
+  "community_count": 7,
   "tools": [
     {
       "id": "ffmpeg",
@@ -420,6 +420,103 @@
       "invoke_hint": "npm init slidev@latest",
       "source_url": "https://github.com/slidevjs/slidev",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "mcp-for-blender",
+      "origin": "community",
+      "maintainer": "@ahujasid",
+      "task": "4 万+ Star 全球最高星 Blender 实时交互 MCP 服务：让 Agent 在运行中的 Blender 会话内直接建模、调材质、摆灯光与检查拓扑",
+      "tool": "MCP for Blender (40k★)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "design-creative",
+        "agent-ops"
+      ],
+      "tags": [
+        "blender",
+        "3d-modeling",
+        "game-assets",
+        "materials",
+        "mcp"
+      ],
+      "when_to_use": "制作低多边形（Low-Poly）游戏道具、潮玩角色白模、检查法线翻转/穿模并导出干净 FBX/GLB 进游戏引擎时必配。",
+      "avoid_fallback": "不要每次微调一个模型倒角都从零冷启动无头 Blender 进程，交互式会话用 `mcp-for-blender` 效率高数倍。",
+      "invoke_hint": "uvx mcp-for-blender",
+      "source_url": "https://github.com/ahujasid/mcp-for-blender",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "aseprite-mcp",
+      "origin": "community",
+      "maintainer": "@diivi",
+      "task": "提供 145 个专业工具的 Aseprite 像素美术 MCP 服务：支持图层管理、调色板约束、逐帧动画绘制、瓦片集与 JSON Sprite Sheet 导出",
+      "tool": "Aseprite MCP Tools",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "design-creative"
+      ],
+      "tags": [
+        "pixel-art",
+        "aseprite",
+        "sprite-sheet",
+        "2d-animation",
+        "mcp"
+      ],
+      "when_to_use": "制作 2D 像素风游戏角色、武器图标、受击闪烁帧动画，或让 Agent 自动清理切分 AI 生成像素素材并导出引擎图集时使用。",
+      "avoid_fallback": "不要让 LLM 用字符数组在 Python 里硬拼丑陋的马赛克色块充当游戏像素美术资产。",
+      "invoke_hint": "https://github.com/diivi/aseprite-mcp",
+      "source_url": "https://github.com/diivi/aseprite-mcp",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "pixelfx",
+      "origin": "community",
+      "maintainer": "patch.gg",
+      "task": "1.3 万 Star 纯代码参数化像素视觉特效库（内置 244 种火焰、爆炸、斩击、护盾、拾取、天气与 UI 动效）及配套 Claude Code Skill",
+      "tool": "pixelfx (244 Procedural Pixel VFX + Skill)",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "design-creative"
+      ],
+      "tags": [
+        "vfx",
+        "pixel-effects",
+        "particles",
+        "game-juice",
+        "agent-skill"
+      ],
+      "when_to_use": "给 2D / H5 动作、肉鸽、塔防或射击小游戏快速注入扎实打击感（Game Juice）、受击爆点与技能特效且不想等美术出序列帧时必装。",
+      "avoid_fallback": "不要交出一个开枪没枪火、命中没受击火花、爆炸只是圆圈放大的“干瘪无爽感”动作游戏原型。",
+      "invoke_hint": "npm i github:patch-gg/pixelfx",
+      "source_url": "https://github.com/patch-gg/pixelfx",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "sprite-gen",
+      "origin": "community",
+      "maintainer": "@aldegad",
+      "task": "单张角色设定图生成标准化多动作状态行（待机/奔跑/攻击/死亡）透明序列帧与游戏引擎直读 Sprite Atlas 图集的自动化管线",
+      "tool": "sprite-gen",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "design-creative"
+      ],
+      "tags": [
+        "2d-sprites",
+        "animation-atlas",
+        "character-sheets",
+        "game-art"
+      ],
+      "when_to_use": "独立开发者或小团队缺专职 2D 动画师，需要把角色设定图批量转化为对齐网格、无杂色背景的序列帧图集时使用。",
+      "avoid_fallback": "不要直接把未经网格对齐和透明抠图的散乱生图塞进引擎导致角色播放动画时左右乱跳。",
+      "invoke_hint": "https://github.com/aldegad/sprite-gen",
+      "source_url": "https://github.com/aldegad/sprite-gen",
+      "last_verified": "2026-12-22"
     }
   ]
 }

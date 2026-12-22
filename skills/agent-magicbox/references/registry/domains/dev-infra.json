@@ -3,9 +3,9 @@
   "name": "Browser Automation, Sandboxes & Dev Infra",
   "zh_name": "浏览器自动化、沙箱安全与工程效能",
   "scope": "Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling.",
-  "last_updated": "2026-12-17T07:58:00Z",
-  "tool_count": 69,
-  "official_count": 43,
+  "last_updated": "2026-12-22T04:12:25Z",
+  "tool_count": 71,
+  "official_count": 45,
   "community_count": 26,
   "tools": [
     {
@@ -1728,6 +1728,54 @@
       "invoke_hint": "pip install smolagents",
       "source_url": "https://github.com/huggingface/smolagents",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "flecs",
+      "origin": "official",
+      "maintainer": "Sander Mertens",
+      "task": "支持同屏百万级实体高速迭代的轻量级实体组件系统（ECS）与实体关系图查询引擎（提供 C/C++/C#/Rust 绑定与内置 Web 实时检视器）",
+      "tool": "Flecs (Million-Entity ECS)",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "dev-infra"
+      ],
+      "tags": [
+        "ecs",
+        "data-oriented",
+        "horde-shooter",
+        "simulation",
+        "c-cpp-csharp-rust"
+      ],
+      "when_to_use": "开发快爽尸潮割草（幸存者类）、海量弹幕射击、RTS 大兵团模拟或遇到传统面向对象 `MonoBehaviour.Update` 几千个单位就严重 CPU 瓶颈时使用。",
+      "avoid_fallback": "不要在同屏上千个怪物和子弹的高压场景里让每个单位各自挂一堆重型面向对象虚函数脚本逐帧遍历。",
+      "invoke_hint": "https://github.com/SanderMertens/flecs",
+      "source_url": "https://github.com/SanderMertens/flecs",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "gameci-unity-builder",
+      "origin": "official",
+      "maintainer": "GameCI",
+      "task": "GameCI 官方开源 Unity 持续集成构建与自动化测试套件：支持在容器与 GitHub Actions 中无头运行 EditMode/PlayMode 测试并一键打出 Android/iOS/WebGL/PC 安装包",
+      "tool": "GameCI (Unity Builder & Test Runner)",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "dev-infra",
+        "sec-qa"
+      ],
+      "tags": [
+        "unity-ci",
+        "github-actions",
+        "automated-builds",
+        "android-ios-webgl"
+      ],
+      "when_to_use": "团队协作或高频迭代 Unity 项目，需要每次推送自动跑单测并产出版本号对齐的 APK/AAB/Xcode/WebGL 构建产物时使用。",
+      "avoid_fallback": "不要每次发版都靠某台开发者本地电脑手工切平台点 Build 菜单（极易漏勾宏定义、污染本地缓存或打错测试服地址）。",
+      "invoke_hint": "https://github.com/game-ci/unity-builder",
+      "source_url": "https://github.com/game-ci/unity-builder",
+      "last_verified": "2026-12-22"
     }
   ]
 }

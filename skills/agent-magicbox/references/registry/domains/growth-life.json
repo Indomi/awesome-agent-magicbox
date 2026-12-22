@@ -3,9 +3,9 @@
   "name": "Growth, SEO, Content Polish & Digital Life",
   "zh_name": "电商增长、去AI味写作与数字生活",
   "scope": "Anti-AI-slop prose editing (Humanizer), Google Analytics & SERP/e-commerce extraction (GA4 MCP, Apify MCP), social publishing (Postiz), transactional email (Resend MCP), open-source e-signatures (Documenso), WhatsApp & Home Assistant IoT MCPs.",
-  "last_updated": "2026-12-17T07:58:00Z",
-  "tool_count": 14,
-  "official_count": 12,
+  "last_updated": "2026-12-22T04:12:25Z",
+  "tool_count": 15,
+  "official_count": 13,
   "community_count": 2,
   "tools": [
     {
@@ -343,6 +343,31 @@
       "invoke_hint": "uvx ha-mcp@latest",
       "source_url": "https://github.com/homeassistant-ai/ha-mcp",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "ink-narrative",
+      "origin": "official",
+      "maintainer": "inkle",
+      "task": "斩获多项叙事大奖的开源互动剧情与多分支对话脚本语言：纯文本标记编写复杂状态分支，由 `inklecate` 编译为 Unity/Godot/JS 通用轻量 JSON",
+      "tool": "ink (Interactive Narrative Scripting)",
+      "type": "cli",
+      "domains": [
+        "3d-game",
+        "growth-life"
+      ],
+      "tags": [
+        "narrative-design",
+        "rpg-dialogue",
+        "branching-story",
+        "unity",
+        "godot",
+        "javascript"
+      ],
+      "when_to_use": "开发都市怪谈 RPG、视觉小说、多结局任务对话或带好感度/线索状态判定的复杂 NPC 交互系统时首选。",
+      "avoid_fallback": "不要在代码里硬写几千行深层嵌套 `switch/if-else` 面条逻辑或难以校验死路的巨型手写嵌套 JSON 来管理剧情。",
+      "invoke_hint": "inklecate -o story.ink.json story.ink  # or npm install inkjs",
+      "source_url": "https://github.com/inkle/ink",
+      "last_verified": "2026-12-22"
     }
   ]
 }

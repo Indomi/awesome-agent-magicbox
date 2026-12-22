@@ -3,10 +3,10 @@
   "name": "Agent Workflows, MCP & Backend Ops",
   "zh_name": "Agent 编排、MCP 与后端服务",
   "scope": "Autonomous coding and multi-agent harnesses, context observability, MCP servers/SDKs, skill ecosystems, high-performance APIs, and distributed task queues.",
-  "last_updated": "2026-12-17T07:58:00Z",
-  "tool_count": 138,
+  "last_updated": "2026-12-22T04:12:25Z",
+  "tool_count": 145,
   "official_count": 61,
-  "community_count": 77,
+  "community_count": 84,
   "tools": [
     {
       "id": "qwen3-tts",
@@ -3480,6 +3480,182 @@
       "invoke_hint": "pip install smolagents",
       "source_url": "https://github.com/huggingface/smolagents",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "claude-code-game-studios",
+      "origin": "community",
+      "maintainer": "@Donchitos",
+      "task": "4.4 万 Star 游戏工作室级技能与多智能体套件：涵盖 49 个职能 Agent 与 75 项从核心循环立项、关卡数值到体验打磨的工作流技能",
+      "tool": "Claude Code Game Studios",
+      "type": "skill",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "game-dev-studio",
+        "gdd",
+        "multi-agent",
+        "playtest",
+        "agent-skill"
+      ],
+      "when_to_use": "从零立项新游戏或把模糊玩法创意转化为有固定时间步长、手感调优与可玩闭环的完整工程时启用。",
+      "avoid_fallback": "不要一上来先写几千行主菜单、背包和存档壳子，却连最核心的 30 秒可玩循环（30-Second Core Loop）都没跑通。",
+      "invoke_hint": "git clone https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "source_url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "awesome-gamedev-skills",
+      "origin": "community",
+      "maintainer": "gamedev-skills",
+      "task": "覆盖 Unity、Godot、Unreal、Bevy、Phaser、Three.js 等 12 大引擎的 82 项专项游戏开发 `SKILL.md` 及自主试玩迭代 `game-loop`",
+      "tool": "GameDev Agent Skills (82 Skills + Game Loop)",
+      "type": "skill",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "web-av"
+      ],
+      "tags": [
+        "gamedev-skills",
+        "unity",
+        "godot",
+        "unreal",
+        "phaser",
+        "bevy",
+        "playtest"
+      ],
+      "when_to_use": "需要编码 Agent 遵循特定游戏引擎最新最佳实践（如 Unity ScriptableObject、Godot 信号解耦、固定物理步长、Steam/itch 发布）时必装。",
+      "avoid_fallback": "不要让通用编码模型用写 Web CRUD 的可变帧率 `dt` 习惯去写游戏物理碰撞与每帧 `new` 对象的热循环（必引发 GC 掉帧与穿模）。",
+      "invoke_hint": "npx skills add gamedev-skills/awesome-gamedev-agent-skills -y",
+      "source_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "unity-mcp",
+      "origin": "community",
+      "maintainer": "CoplayDev",
+      "task": "最高星 Unity Editor MCP 桥接服务：提供 ~50 个工具直接读写场景层级、GameObject/Prefab、挂载 C# 组件、读取 Console 报错与跑测试",
+      "tool": "MCP for Unity (CoplayDev)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "unity",
+        "unity-editor",
+        "prefabs",
+        "csharp",
+        "gameobjects",
+        "mcp"
+      ],
+      "when_to_use": "开发 Unity 2D/3D/手游项目时，让 Agent 直接在打开的 Unity Editor 中创建组装 Prefab、查编译报错并验证组件引用，无需人手拖拽。",
+      "avoid_fallback": "不要让 Agent 用纯文本正则硬改极易损坏 GUID 引用的 `.unity` / `.prefab` YAML 文件。",
+      "invoke_hint": "openupm add com.coplaydev.unity-mcp",
+      "source_url": "https://github.com/CoplayDev/unity-mcp",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "unity-runtime-mcp",
+      "origin": "community",
+      "maintainer": "@IvanMurzak",
+      "task": "同时支持 Unity 编辑器、命令行 CLI 以及嵌入“编译后运行态游戏（Built Game）”内的全闭环 AI 开发与实机自动化测试 MCP",
+      "tool": "Unity-MCP (Editor + Built Runtime + CLI)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "sec-qa"
+      ],
+      "tags": [
+        "unity",
+        "runtime-debugging",
+        "in-game-testing",
+        "unity-cli",
+        "mcp"
+      ],
+      "when_to_use": "需要让 Agent 直接连接真机/打包后的 Unity 游戏进程，在真实运行态下检视对象状态、注入操作并做自动化可玩性回归验收时必用。",
+      "avoid_fallback": "不要在代码编译通过后就默认游戏能玩，不进 PlayMode 或运行态实测根本发现不了空引用、卡死与数值崩坏。",
+      "invoke_hint": "openupm add com.ivanmurzak.unity.mcp",
+      "source_url": "https://github.com/IvanMurzak/Unity-MCP",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "godot-ai-mcp",
+      "origin": "community",
+      "maintainer": "hi-godot",
+      "task": "持续活跃维护的 Godot 4 生产级编辑器 MCP：提供 120+ 项场景树、节点属性、GDScript、信号连接、UI Control 与动画操控能力",
+      "tool": "Godot AI MCP",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "godot",
+        "godot4",
+        "gdscript",
+        "scenes",
+        "signals",
+        "mcp"
+      ],
+      "when_to_use": "使用 Godot 4 开发独立游戏，需要 Agent 实时搭场景节点、绑定信号、抓取运行调试日志与修改 `.tscn` 结构时首选。",
+      "avoid_fallback": "不要使用长期停更且带过时依赖漏洞的旧版包装器，也不要靠手拼脆弱的 `.tscn` 文本子资源 ID。",
+      "invoke_hint": "https://github.com/hi-godot/godot-ai",
+      "source_url": "https://github.com/hi-godot/godot-ai",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "unreal-enginewire-mcp",
+      "origin": "community",
+      "maintainer": "@ChiR24",
+      "task": "支持 Unreal Engine 5.0–5.8 的全功能编辑器 MCP 插件：提供 400+ 项关卡 Actor、蓝图节点（Blueprints）、UMG 界面与材质图自动化能力",
+      "tool": "EngineWire (Unreal Engine 5 MCP)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "unreal-engine",
+        "ue5",
+        "blueprints",
+        "umg",
+        "materials",
+        "mcp"
+      ],
+      "when_to_use": "开发 UE5 项目需要 Agent 协助搭建二进制蓝图逻辑、批量布置关卡灯光/Actor、编辑 UMG 界面或连接材质节点时使用。",
+      "avoid_fallback": "由于 UE 蓝图与 `.uasset` 是不透明二进制资产，切勿让编码 Agent 试图在磁盘上直接改二进制文件。",
+      "invoke_hint": "npx unreal-engine-mcp-server@beta init claude --project ./MyUEProject",
+      "source_url": "https://github.com/ChiR24/Unreal_mcp",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "mcp-for-blender",
+      "origin": "community",
+      "maintainer": "@ahujasid",
+      "task": "4 万+ Star 全球最高星 Blender 实时交互 MCP 服务：让 Agent 在运行中的 Blender 会话内直接建模、调材质、摆灯光与检查拓扑",
+      "tool": "MCP for Blender (40k★)",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "design-creative",
+        "agent-ops"
+      ],
+      "tags": [
+        "blender",
+        "3d-modeling",
+        "game-assets",
+        "materials",
+        "mcp"
+      ],
+      "when_to_use": "制作低多边形（Low-Poly）游戏道具、潮玩角色白模、检查法线翻转/穿模并导出干净 FBX/GLB 进游戏引擎时必配。",
+      "avoid_fallback": "不要每次微调一个模型倒角都从零冷启动无头 Blender 进程，交互式会话用 `mcp-for-blender` 效率高数倍。",
+      "invoke_hint": "uvx mcp-for-blender",
+      "source_url": "https://github.com/ahujasid/mcp-for-blender",
+      "last_verified": "2026-12-22"
     }
   ]
 }

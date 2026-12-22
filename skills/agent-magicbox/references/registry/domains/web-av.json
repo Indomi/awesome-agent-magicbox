@@ -3,10 +3,10 @@
   "name": "Web, Motion & Audio/Video",
   "zh_name": "Web 交互、动效与音视频",
   "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
-  "last_updated": "2026-12-17T07:58:00Z",
-  "tool_count": 72,
-  "official_count": 43,
-  "community_count": 29,
+  "last_updated": "2026-12-22T04:12:25Z",
+  "tool_count": 81,
+  "official_count": 49,
+  "community_count": 32,
   "tools": [
     {
       "id": "react-ts",
@@ -1835,6 +1835,231 @@
       "invoke_hint": "npm init slidev@latest",
       "source_url": "https://github.com/slidevjs/slidev",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "awesome-gamedev-skills",
+      "origin": "community",
+      "maintainer": "gamedev-skills",
+      "task": "覆盖 Unity、Godot、Unreal、Bevy、Phaser、Three.js 等 12 大引擎的 82 项专项游戏开发 `SKILL.md` 及自主试玩迭代 `game-loop`",
+      "tool": "GameDev Agent Skills (82 Skills + Game Loop)",
+      "type": "skill",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "web-av"
+      ],
+      "tags": [
+        "gamedev-skills",
+        "unity",
+        "godot",
+        "unreal",
+        "phaser",
+        "bevy",
+        "playtest"
+      ],
+      "when_to_use": "需要编码 Agent 遵循特定游戏引擎最新最佳实践（如 Unity ScriptableObject、Godot 信号解耦、固定物理步长、Steam/itch 发布）时必装。",
+      "avoid_fallback": "不要让通用编码模型用写 Web CRUD 的可变帧率 `dt` 习惯去写游戏物理碰撞与每帧 `new` 对象的热循环（必引发 GC 掉帧与穿模）。",
+      "invoke_hint": "npx skills add gamedev-skills/awesome-gamedev-agent-skills -y",
+      "source_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "cocos-mcp-server",
+      "origin": "community",
+      "maintainer": "@DaxianLee",
+      "task": "面向 Cocos Creator 3.8+ 的一键式编辑器 MCP 插件：让 Agent 直接操作场景节点、组件挂载、预制体与小游戏预览构建",
+      "tool": "Cocos Creator MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "cocos-creator",
+        "wechat-minigame",
+        "taptap",
+        "2d-3d",
+        "mcp"
+      ],
+      "when_to_use": "开发微信小游戏、抖音小游戏、TapTap H5 或轻量跨端手游且采用 Cocos Creator 3.8+ 引擎时首选。",
+      "avoid_fallback": "不要让 Agent 手写猜测 Cocos 复杂序列化 UUID 的 `.scene` / `.prefab` JSON 文件。",
+      "invoke_hint": "https://github.com/DaxianLee/cocos-mcp-server",
+      "source_url": "https://github.com/DaxianLee/cocos-mcp-server",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "phaser",
+      "origin": "official",
+      "maintainer": "Phaser Studio",
+      "task": "4.1 万 Star HTML5 / H5 小游戏事实标准引擎：内置完整场景状态机、Arcade/Matter 物理、瓦片地图、相机震屏缓动、粒子与音频系统",
+      "tool": "Phaser (HTML5 Game Framework)",
+      "type": "framework",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "html5-games",
+        "2d-game-engine",
+        "minigame",
+        "tilemap",
+        "arcade-physics"
+      ],
+      "when_to_use": "开发 Web 网页游戏、TapTap H5 竖屏战术/肉鸽小游戏、微信 H5 互动游戏或跨端轻量 2D 游戏时首选（官方还提供 `phaser.io` Agent Skill）。",
+      "avoid_fallback": "不要只用裸 `<canvas>` 2D API 或纯渲染库从零手写碰撞检测、精灵动画帧切分、相机跟随和资源预加载器。",
+      "invoke_hint": "npm install phaser",
+      "source_url": "https://github.com/phaserjs/phaser",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "kaplay",
+      "origin": "official",
+      "maintainer": "KAPLAY",
+      "task": "极度契合 AI Agent 低 Token 快速原型的声明式组件化 TS/JS 2D 游戏库（Kaboom.js 官方社区继任者）",
+      "tool": "KAPLAY.js (Kaboom Successor)",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "2d-games",
+        "typescript",
+        "rapid-prototyping",
+        "game-jam",
+        "ecs-lite"
+      ],
+      "when_to_use": "Game Jam、创意玩法快速验证或希望 Agent 在 150 行以内零样板代码直接交付手感完整的 2D 街机/平台跳跃小游戏时首选。",
+      "avoid_fallback": "不要为了验证一个 30 秒小游戏核心玩法先搭几十个文件的重型工程脚手架。",
+      "invoke_hint": "npx create-kaplay my-game",
+      "source_url": "https://github.com/kaplayjs/kaplay",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "rapier",
+      "origin": "official",
+      "maintainer": "Dimforge",
+      "task": "Rust 编写、原生支持 WASM/JS 与 Bevy 的高性能跨平台确定性（Deterministic）2D/3D 刚体、关节与连续碰撞检测（CCD）物理引擎",
+      "tool": "Rapier (2D & 3D Deterministic Physics)",
+      "type": "engine",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "physics-engine",
+        "deterministic",
+        "rust",
+        "wasm",
+        "rigid-body",
+        "collision"
+      ],
+      "when_to_use": "Web3D（React Three Fiber）、H5 游戏、Bevy 或需要跨设备严格一致的帧同步（Lockstep/Rollback）联机物理模拟时必用。",
+      "avoid_fallback": "不要用过时停更的 Cannon.js 或手写没有连续碰撞检测（CCD）的简陋射线反弹导致高速子弹直接穿墙。",
+      "invoke_hint": "npm install @dimforge/rapier2d-compat  # or cargo add rapier3d",
+      "source_url": "https://github.com/dimforge/rapier",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "pixelfx",
+      "origin": "community",
+      "maintainer": "patch.gg",
+      "task": "1.3 万 Star 纯代码参数化像素视觉特效库（内置 244 种火焰、爆炸、斩击、护盾、拾取、天气与 UI 动效）及配套 Claude Code Skill",
+      "tool": "pixelfx (244 Procedural Pixel VFX + Skill)",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "design-creative"
+      ],
+      "tags": [
+        "vfx",
+        "pixel-effects",
+        "particles",
+        "game-juice",
+        "agent-skill"
+      ],
+      "when_to_use": "给 2D / H5 动作、肉鸽、塔防或射击小游戏快速注入扎实打击感（Game Juice）、受击爆点与技能特效且不想等美术出序列帧时必装。",
+      "avoid_fallback": "不要交出一个开枪没枪火、命中没受击火花、爆炸只是圆圈放大的“干瘪无爽感”动作游戏原型。",
+      "invoke_hint": "npm i github:patch-gg/pixelfx",
+      "source_url": "https://github.com/patch-gg/pixelfx",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "colyseus",
+      "origin": "official",
+      "maintainer": "Colyseus",
+      "task": "面向 Node.js / TypeScript 的权威房间制多人联机框架：自动按二进制增量补丁（Delta Patch）同步房间状态，完美适配 Phaser、PixiJS、Three.js 与 Unity",
+      "tool": "Colyseus (Authoritative Multiplayer Server)",
+      "type": "framework",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "db-cloud"
+      ],
+      "tags": [
+        "multiplayer",
+        "state-sync",
+        "websockets",
+        "nodejs",
+        "typescript",
+        "phaser-unity"
+      ],
+      "when_to_use": "开发实时多人对战、IO 竞技、双人合作小游戏或回合制卡牌房间服，且团队希望用 TypeScript 极速编写权威服务端状态机时首选。",
+      "avoid_fallback": "不要自己手写每帧广播全量大 JSON 的裸 WebSocket 房间循环（带宽爆炸且极易状态不同步）。",
+      "invoke_hint": "npm create colyseus-app@latest ./my-game-server",
+      "source_url": "https://github.com/colyseus/colyseus",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "howler-js",
+      "origin": "official",
+      "maintainer": "James Simpson",
+      "task": "2.5 万 Star Web 与 H5 游戏音频工业标准库：自动解锁移动端浏览器触摸静音限制、支持单文件多音效切分（Audio Sprites）、并发混音池与 3D 空间衰减",
+      "tool": "Howler.js",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "game-audio",
+        "webaudio",
+        "audio-sprites",
+        "spatial-audio",
+        "html5"
+      ],
+      "when_to_use": "任何在微信内置浏览器、iOS Safari、TapTap H5 或桌面端运行的网页小游戏处理高频打击音效与背景音乐无缝循环时必配。",
+      "avoid_fallback": "不要在高频连发子弹时每次都创建裸 `new Audio('hit.mp3').play()`（在 iOS/微信 WebView 下会严重延迟、破音甚至直接崩溃静音）。",
+      "invoke_hint": "npm install howler",
+      "source_url": "https://github.com/goldfire/howler.js",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "jsfxr",
+      "origin": "official",
+      "maintainer": "Chris McCormick",
+      "task": "零外部音频文件依赖的程序化游戏音效合成器（经典 `sfxr` 的 JS/CLI 移植）：仅凭几行 JSON 种子参数即可实时合成射击、爆炸、受击、拾取金币、升级与跳跃音效",
+      "tool": "jsfxr (Procedural Game SFX Synthesizer)",
+      "type": "library",
+      "domains": [
+        "3d-game",
+        "web-av"
+      ],
+      "tags": [
+        "procedural-audio",
+        "sfx",
+        "8bit",
+        "sound-effects",
+        "zero-assets"
+      ],
+      "when_to_use": "AI Agent 独立生成可玩 H5/小游戏原型且手头没有任何现成 `.mp3`/`.wav` 音效素材包时必用，瞬间消除“哑巴游戏”。",
+      "avoid_fallback": "不要因为没有现成音频文件就交付完全静音的游戏，也不要手写刺耳难听的单一固定频率 `OscillatorNode` 蜂鸣声。",
+      "invoke_hint": "npm install jsfxr",
+      "source_url": "https://github.com/chr15m/jsfxr",
+      "last_verified": "2026-12-22"
     }
   ]
 }

@@ -36,7 +36,7 @@ AGENT_SHARD_KEYS = [
 
 DOMAIN_EMOJI = {
     "web-av": "🎬",
-    "3d-game": "🧊",
+    "3d-game": "🎮",
     "agent-ops": "⚙️",
     "data-docs": "📊",
     "dev-infra": "🛠️",
@@ -149,7 +149,7 @@ def render_readme_catalog(
     lines: list[str] = []
     if lang == "en":
         lines.append(
-            "👉 **[Browse, filter by 19 real-world scenarios, sort by GitHub Stars, and test live symptom routing in the Interactive Visual Studio →](https://indomi.github.io/awesome-agent-magicbox/)** "
+            "👉 **[Browse, filter by 20 real-world scenarios, sort by GitHub Stars, and test live symptom routing in the Interactive Visual Studio →](https://indomi.github.io/awesome-agent-magicbox/)** "
             "*(Full machine-readable registry: [`registry/tools.json`](./registry/tools.json))*"
         )
         lines.append("")
@@ -157,7 +157,7 @@ def render_readme_catalog(
         lines.append("| :--- | :---: | :--- | :---: |")
     else:
         lines.append(
-            "👉 **[全部 250 个工具详情、19 个实际场景筛选、Star 排序与零关键词症状实测，请直接访问在线可视化路由工坊 →](https://indomi.github.io/awesome-agent-magicbox/)** "
+            "👉 **[全部 275 个工具详情、20 个实际场景筛选、Star 排序与零关键词症状实测，请直接访问在线可视化路由工坊 →](https://indomi.github.io/awesome-agent-magicbox/)** "
             "*（完整结构化数据源：[`registry/tools.json`](./registry/tools.json)）*"
         )
         lines.append("")

@@ -3,10 +3,10 @@
   "name": "Mobile Apps & Lightweight Desktop",
   "zh_name": "移动端 App 与轻量桌面端",
   "scope": "Cross-platform mobile apps (Expo/React Native, Flutter, Capacitor), lightweight Rust/Go desktop shells (Tauri, Wails, Electron), mobile E2E UI automation (Maestro), and iOS/Android agent MCP bridges (Mobile MCP, XcodeBuildMCP).",
-  "last_updated": "2026-12-17T07:58:00Z",
-  "tool_count": 11,
-  "official_count": 9,
-  "community_count": 2,
+  "last_updated": "2026-12-22T04:12:25Z",
+  "tool_count": 14,
+  "official_count": 11,
+  "community_count": 3,
   "tools": [
     {
       "id": "flutter",
@@ -261,6 +261,81 @@
       "invoke_hint": "npm install @rive-app/canvas",
       "source_url": "https://github.com/rive-app/rive-wasm",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "cocos-mcp-server",
+      "origin": "community",
+      "maintainer": "@DaxianLee",
+      "task": "面向 Cocos Creator 3.8+ 的一键式编辑器 MCP 插件：让 Agent 直接操作场景节点、组件挂载、预制体与小游戏预览构建",
+      "tool": "Cocos Creator MCP Server",
+      "type": "mcp-server",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "cocos-creator",
+        "wechat-minigame",
+        "taptap",
+        "2d-3d",
+        "mcp"
+      ],
+      "when_to_use": "开发微信小游戏、抖音小游戏、TapTap H5 或轻量跨端手游且采用 Cocos Creator 3.8+ 引擎时首选。",
+      "avoid_fallback": "不要让 Agent 手写猜测 Cocos 复杂序列化 UUID 的 `.scene` / `.prefab` JSON 文件。",
+      "invoke_hint": "https://github.com/DaxianLee/cocos-mcp-server",
+      "source_url": "https://github.com/DaxianLee/cocos-mcp-server",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "phaser",
+      "origin": "official",
+      "maintainer": "Phaser Studio",
+      "task": "4.1 万 Star HTML5 / H5 小游戏事实标准引擎：内置完整场景状态机、Arcade/Matter 物理、瓦片地图、相机震屏缓动、粒子与音频系统",
+      "tool": "Phaser (HTML5 Game Framework)",
+      "type": "framework",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "html5-games",
+        "2d-game-engine",
+        "minigame",
+        "tilemap",
+        "arcade-physics"
+      ],
+      "when_to_use": "开发 Web 网页游戏、TapTap H5 竖屏战术/肉鸽小游戏、微信 H5 互动游戏或跨端轻量 2D 游戏时首选（官方还提供 `phaser.io` Agent Skill）。",
+      "avoid_fallback": "不要只用裸 `<canvas>` 2D API 或纯渲染库从零手写碰撞检测、精灵动画帧切分、相机跟随和资源预加载器。",
+      "invoke_hint": "npm install phaser",
+      "source_url": "https://github.com/phaserjs/phaser",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "hybridclr",
+      "origin": "official",
+      "maintainer": "Focus Creative Games",
+      "task": "8 千+ Star 商业 Unity 手游与微信小游戏事实标准热更新方案：扩充 IL2CPP 运行时为 AOT+解释器混合模式，实现零侵入原生 C# 全平台热更",
+      "tool": "HybridCLR (Unity 原生 C# 热更新)",
+      "type": "sdk",
+      "domains": [
+        "3d-game",
+        "mobile-desktop"
+      ],
+      "tags": [
+        "unity",
+        "hot-update",
+        "il2cpp",
+        "csharp",
+        "mobile-games",
+        "minigame"
+      ],
+      "when_to_use": "开发需要免重新过审发包即可动态修复线上 Bug、热更玩法活动与数值逻辑的 Unity iOS/Android 手游或微信 WebGL 小游戏时必选。",
+      "avoid_fallback": "不要在新立项 Unity 手游里为了热更新被迫把主力逻辑拆成难维护、跨语言GC开销大的老旧 Lua 胶水层。",
+      "invoke_hint": "https://github.com/focus-creative-games/hybridclr",
+      "source_url": "https://github.com/focus-creative-games/hybridclr",
+      "last_verified": "2026-12-22"
     }
   ]
 }
