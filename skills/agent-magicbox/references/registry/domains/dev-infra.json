@@ -3,7 +3,7 @@
   "name": "Browser Automation, Sandboxes & Dev Infra",
   "zh_name": "浏览器自动化、沙箱安全与工程效能",
   "scope": "Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling.",
-  "last_updated": "2026-12-22T04:12:25Z",
+  "last_updated": "2026-12-23T06:56:43Z",
   "tool_count": 71,
   "official_count": 45,
   "community_count": 26,
