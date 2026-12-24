@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T05:13:02Z",
-  "scanner_version": "1.3.0",
+  "generated_at": "2026-12-24T09:29:59Z",
+  "scanner_version": "1.4.0",
   "candidates": [
     {
       "id": "linger",
@@ -116,6 +116,81 @@
       "maintainer": "@scenario-labs"
     },
     {
+      "id": "claude-animation-skills",
+      "origin": "community",
+      "maintainer": "@artemnovitckii",
+      "repo_full_name": "artemnovitckii/claude-animation-skills",
+      "task": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and m",
+      "tool": "claude-animation-skills",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "3d-game"
+      ],
+      "tags": [
+        "animation",
+        "claude-code",
+        "claude-skills",
+        "hyperframes",
+        "low-poly",
+        "motion-graphics",
+        "reels",
+        "threejs"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Ant 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/artemnovitckii/claude-animation-skills  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 3749,
+        "language": "HTML",
+        "created_at": "2026-11-01",
+        "pushed_at": "2026-12-14",
+        "track": "breakout-180d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "video-talkcraft",
+      "origin": "community",
+      "maintainer": "@Vincentwei1021",
+      "repo_full_name": "Vincentwei1021/video-talkcraft",
+      "task": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion r",
+      "tool": "video-talkcraft",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "explainer-video",
+        "kinetic-typography",
+        "motion-design",
+        "motion-graphics"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explaine 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Vincentwei1021/video-talkcraft  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Vincentwei1021/video-talkcraft",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 2956,
+        "language": "HTML",
+        "created_at": "2026-08-22",
+        "pushed_at": "2026-12-23",
+        "track": "breakout-180d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
       "id": "blender-plugin",
       "origin": "community",
       "maintainer": "@scenario-labs",
@@ -152,6 +227,156 @@
         "profile": "3d-gltf-blender-spatial"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "pireel",
+      "origin": "community",
+      "maintainer": "@pireel",
+      "repo_full_name": "pireel/pireel",
+      "task": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alterna",
+      "tool": "pireel",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-video",
+        "ai-video-editor",
+        "capcut",
+        "capcut-alternative",
+        "captions",
+        "chatcut",
+        "hyperframes",
+        "mcp"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from a 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/pireel/pireel  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/pireel/pireel",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 1612,
+        "language": "TypeScript",
+        "created_at": "2026-07-20",
+        "pushed_at": "2026-12-18",
+        "track": "breakout-180d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "ghost-editor",
+      "origin": "community",
+      "maintainer": "@kurbaitaev",
+      "repo_full_name": "kurbaitaev/ghost-editor",
+      "task": "ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex.",
+      "tool": "ghost-editor",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-video-editor",
+        "capcut-alternative",
+        "captions",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "content-creation"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also  且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/kurbaitaev/ghost-editor  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/kurbaitaev/ghost-editor",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 1536,
+        "language": "Python",
+        "created_at": "2026-09-24",
+        "pushed_at": "2026-12-21",
+        "track": "breakout-180d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "nullmotion",
+      "origin": "community",
+      "maintainer": "@blixvip",
+      "repo_full_name": "blixvip/NullMotion",
+      "task": "Play a finished motion-graphics ad in sync with the rough drafts it grew from, and export the breakdown as MP4.",
+      "tool": "NullMotion",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "after-effects-alternative",
+        "ai-video",
+        "animation",
+        "breakdown",
+        "creative-coding",
+        "ffmpeg",
+        "good-first-issue",
+        "gsap"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Play a finished motion-graphics ad in sync with the rough drafts it grew from, and export the breakd 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/blixvip/NullMotion  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/blixvip/NullMotion",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 1496,
+        "language": "HTML",
+        "created_at": "2026-09-18",
+        "pushed_at": "2026-12-22",
+        "track": "breakout-180d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "imagination-studio-by-keys-wasserman",
+      "origin": "community",
+      "maintainer": "@Keys-Wasserman",
+      "repo_full_name": "Keys-Wasserman/Imagination-Studio-by-keys-Wasserman",
+      "task": "Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark. Video with sound (MiniMax H3, Fast",
+      "tool": "Imagination-Studio-by-keys-Wasserman",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-filmmaking",
+        "apple-silicon",
+        "dgx-spark",
+        "fasth3",
+        "fish-audio",
+        "flux",
+        "lora",
+        "minimax-h3"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 1409,
+        "language": "Python",
+        "created_at": "2026-10-04",
+        "pushed_at": "2026-12-15",
+        "track": "breakout-180d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
     },
     {
       "id": "dictator-win",
@@ -340,6 +565,43 @@
       "discovered_at": "2026-12-17"
     },
     {
+      "id": "design-agent",
+      "origin": "official",
+      "maintainer": "langchain-ai",
+      "repo_full_name": "langchain-ai/design-agent",
+      "task": "Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.",
+      "tool": "design-agent",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent",
+        "agents",
+        "ai-agent",
+        "deepagents",
+        "design",
+        "hyperframes",
+        "langgraph",
+        "managed-agents"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat t 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/langchain-ai/design-agent  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/langchain-ai/design-agent",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 847,
+        "language": "JavaScript",
+        "created_at": "2026-10-18",
+        "pushed_at": "2026-12-23",
+        "track": "breakout-180d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
       "id": "caldrin-search-oss",
       "origin": "community",
       "maintainer": "@ankurmans",
@@ -412,6 +674,43 @@
       "maintainer": "@fahniazz"
     },
     {
+      "id": "snapcn",
+      "origin": "community",
+      "maintainer": "@shadcn-labs",
+      "repo_full_name": "shadcn-labs/snapcn",
+      "task": "A shadcn registry of Remotion components for product demo videos. Install a text reveal, device frame, terminal session, logo sting or a whole scene w",
+      "tool": "snapcn",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "gemini-cli-extension",
+        "library",
+        "motion-design",
+        "remotion",
+        "remotion-video",
+        "shadcn",
+        "ui",
+        "video-generation"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 A shadcn registry of Remotion components for product demo videos. Install a text reveal, device fram 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/shadcn-labs/snapcn  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/shadcn-labs/snapcn",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 812,
+        "language": "TypeScript",
+        "created_at": "2026-07-24",
+        "pushed_at": "2026-12-23",
+        "track": "breakout-180d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
       "id": "dsh-projects",
       "repo_full_name": "hovocope135-tech/DSH-projects",
       "task": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal ",
@@ -443,6 +742,40 @@
       "discovered_at": "2026-12-17",
       "origin": "community",
       "maintainer": "@hovocope135-tech"
+    },
+    {
+      "id": "binkljinokef-hyperframes",
+      "origin": "community",
+      "maintainer": "@binkljinokef",
+      "repo_full_name": "binkljinokef/hyperframes",
+      "task": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
+      "tool": "hyperframes",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-video",
+        "claude-code",
+        "hyperframes",
+        "typescript",
+        "video-editor"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/binkljinokef/hyperframes  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/binkljinokef/hyperframes",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 739,
+        "language": "Python",
+        "created_at": "2026-12-17",
+        "pushed_at": "2026-12-23",
+        "track": "rising-30d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
     },
     {
       "id": "abacusai-bot",
@@ -520,6 +853,44 @@
       "maintainer": "@nexu-io"
     },
     {
+      "id": "kinetograph",
+      "origin": "community",
+      "maintainer": "@0xS4N4TG",
+      "repo_full_name": "0xS4N4TG/kinetograph",
+      "task": "A blazingly fast programmatic video engine, made for agents.",
+      "tool": "kinetograph",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "agents",
+        "ai-agents",
+        "ffmpeg",
+        "gpu",
+        "hyperframes",
+        "mcp",
+        "motion-graphics",
+        "programmatic-video"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 A blazingly fast programmatic video engine, made for agents. 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/0xS4N4TG/kinetograph  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/0xS4N4TG/kinetograph",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 587,
+        "language": "TypeScript",
+        "created_at": "2026-10-23",
+        "pushed_at": "2026-12-24",
+        "track": "breakout-180d",
+        "profile": "code-to-video-programmatic"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
       "id": "hi-harness",
       "origin": "community",
       "maintainer": "@hi-harness",
@@ -556,6 +927,43 @@
         "profile": "agent-harness-context"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "ai-motion-studio",
+      "origin": "community",
+      "maintainer": "@gmidave",
+      "repo_full_name": "gmidave/ai-motion-studio",
+      "task": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "tool": "ai-motion-studio",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai",
+        "coding-agents",
+        "manim",
+        "motion-graphics",
+        "remotion",
+        "threejs",
+        "video-editing"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio too 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/gmidave/ai-motion-studio  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/gmidave/ai-motion-studio",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 519,
+        "language": "Shell",
+        "created_at": "2026-12-17",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-24"
     },
     {
       "id": "speech-studio",
@@ -745,6 +1153,251 @@
       "discovered_at": "2026-12-17"
     },
     {
+      "id": "clip-studio-tabmate",
+      "origin": "community",
+      "maintainer": "@High-old-link",
+      "repo_full_name": "High-old-link/clip-studio-tabmate",
+      "task": "For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut remote that maps brush, zoom, and undo controls to hardware b",
+      "tool": "clip-studio-tabmate",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "beginner-clip-studio-tabmate",
+        "clip",
+        "clip-studio-tabmate-2026",
+        "clip-studio-tabmate-desktop",
+        "clip-studio-tabmate-pc",
+        "clip-studio-tabmate-tutorial",
+        "clip-tabmate",
+        "clip-tabmate-tutorial"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut remote that 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/High-old-link/clip-studio-tabmate  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/High-old-link/clip-studio-tabmate",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 398,
+        "language": "Rust",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "thinkbox-deadline-10",
+      "origin": "community",
+      "maintainer": "@parthribeiro",
+      "repo_full_name": "parthribeiro/thinkbox-deadline-10",
+      "task": "Thinkbox Deadline 10 is a render farm management and job scheduling system for VFX and animation studios. Supports Windows, Linux and macOS workers, p",
+      "tool": "thinkbox-deadline-10",
+      "type": "library",
+      "domains": [
+        "web-av",
+        "3d-game",
+        "agent-ops"
+      ],
+      "tags": [
+        "3d-modeling",
+        "cad",
+        "deadline",
+        "portable",
+        "renderfarm",
+        "rendering",
+        "slack",
+        "thinkbox"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Thinkbox Deadline 10 is a render farm management and job scheduling system for VFX and animation stu 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/parthribeiro/thinkbox-deadline-10  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/parthribeiro/thinkbox-deadline-10",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 391,
+        "language": "Rust",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "videoscribe-pro",
+      "origin": "community",
+      "maintainer": "@quiet-debug-south",
+      "repo_full_name": "quiet-debug-south/videoscribe-pro",
+      "task": "Videoscribe Pro; whiteboard animation software for the Windows desktop; hand-drawn scene rendering, voiceover sync and export presets. Marketing and t",
+      "tool": "videoscribe-pro",
+      "type": "model",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "alternative-to-videoscribe-pro",
+        "creative-toolkit",
+        "explainer-video",
+        "hyperframes",
+        "nlp",
+        "streamlit",
+        "video-to-text",
+        "videoscribe"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Videoscribe Pro; whiteboard animation software for the Windows desktop; hand-drawn scene rendering,  且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/quiet-debug-south/videoscribe-pro  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/quiet-debug-south/videoscribe-pro",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 390,
+        "language": "Rust",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "filmora-scrn",
+      "origin": "community",
+      "maintainer": "@phong-arslan55",
+      "repo_full_name": "phong-arslan55/filmora-scrn",
+      "task": "Filmora Scrn is a screen recorder for capturing desktop video and webcam footage on Windows. Supports full screen and region capture, webcam overlay a",
+      "tool": "filmora-scrn",
+      "type": "library",
+      "domains": [
+        "web-av"
+      ],
+      "tags": [
+        "cursor",
+        "elevenlabs",
+        "filmora-2025",
+        "filmora-alternative-access",
+        "filmora-creative-tools",
+        "filmora-desktop",
+        "filmora-editing",
+        "filmora-license-2026"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Filmora Scrn is a screen recorder for capturing desktop video and webcam footage on Windows. Support 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/phong-arslan55/filmora-scrn  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/phong-arslan55/filmora-scrn",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 390,
+        "language": "Rust",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-17",
+        "track": "rising-30d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "zerochrome",
+      "origin": "community",
+      "maintainer": "@codejunkie99",
+      "repo_full_name": "codejunkie99/zerochrome",
+      "task": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB ",
+      "tool": "zerochrome",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "code-to-video-programmatic"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (3 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/codejunkie99/zerochrome  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/codejunkie99/zerochrome",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 386,
+        "language": "Python",
+        "created_at": "2026-12-20",
+        "pushed_at": "2026-12-21",
+        "track": "rising-30d",
+        "profile": "code-to-video-programmatic"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "motionscript",
+      "origin": "community",
+      "maintainer": "@egoist",
+      "repo_full_name": "egoist/motionscript",
+      "task": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
+      "tool": "motionscript",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "code-to-video-programmatic"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using  且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/egoist/motionscript  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/egoist/motionscript",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 287,
+        "language": "Go",
+        "created_at": "2026-12-09",
+        "pushed_at": "2026-12-09",
+        "track": "rising-30d",
+        "profile": "code-to-video-programmatic"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "claude-copy-style",
+      "origin": "community",
+      "maintainer": "@jasonc00person",
+      "repo_full_name": "jasonc00person/claude-copy-style",
+      "task": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
+      "tool": "claude-copy-style",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "claude-code",
+        "claude-skill",
+        "hyperframes",
+        "video-editing"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Free Claude Code skill: paste any video, Claude copies its editing style into a style card and rende 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/jasonc00person/claude-copy-style  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/jasonc00person/claude-copy-style",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 276,
+        "language": "JavaScript",
+        "created_at": "2026-11-27",
+        "pushed_at": "2026-11-27",
+        "track": "rising-30d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
       "id": "mote",
       "origin": "community",
       "maintainer": "@slavingia",
@@ -774,6 +1427,75 @@
         "profile": "agent-memory-eval"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "banana3-3d-poster",
+      "origin": "community",
+      "maintainer": "@maobao-ai",
+      "repo_full_name": "maobao-ai/banana3-3d-poster",
+      "task": "Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA decomposition & Hy",
+      "tool": "banana3-3d-poster",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "3d-game"
+      ],
+      "tags": [
+        "3d-poster",
+        "agent-skills",
+        "ai-video",
+        "antigravity",
+        "hyperframes",
+        "motion-poster",
+        "nano-banana",
+        "nano-banana-3"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster  且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/maobao-ai/banana3-3d-poster  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/maobao-ai/banana3-3d-poster",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 234,
+        "language": "Python",
+        "created_at": "2026-12-11",
+        "pushed_at": "2026-12-15",
+        "track": "rising-30d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "andrewframes",
+      "origin": "community",
+      "maintainer": "@Bndrwe",
+      "repo_full_name": "Bndrwe/andrewframes",
+      "task": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no",
+      "tool": "andrewframes",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "code-to-video-hyperframes"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Bndrwe/andrewframes  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Bndrwe/andrewframes",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 223,
+        "language": "Shell",
+        "created_at": "2026-12-18",
+        "pushed_at": "2026-12-23",
+        "track": "rising-30d",
+        "profile": "code-to-video-hyperframes"
+      },
+      "discovered_at": "2026-12-24"
     },
     {
       "id": "construct",
@@ -992,6 +1714,40 @@
       "discovered_at": "2026-12-17",
       "origin": "community",
       "maintainer": "@directed-games"
+    },
+    {
+      "id": "viral-hook-launch",
+      "origin": "community",
+      "maintainer": "@atharvamhaske",
+      "repo_full_name": "atharvamhaske/viral-hook-launch",
+      "task": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
+      "tool": "viral-hook-launch",
+      "type": "workflow",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "launch-video",
+        "motion-graphics",
+        "remotion"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour,  且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/atharvamhaske/viral-hook-launch  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/atharvamhaske/viral-hook-launch",
+      "last_verified": "2026-12-24",
+      "metrics": {
+        "stars": 124,
+        "language": "TypeScript",
+        "created_at": "2026-12-23",
+        "pushed_at": "2026-12-23",
+        "track": "rising-30d",
+        "profile": "programmatic-video-motion"
+      },
+      "discovered_at": "2026-12-24"
     },
     {
       "id": "content-machine",

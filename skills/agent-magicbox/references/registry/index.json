@@ -2,18 +2,18 @@
   "name": "agent-magicbox",
   "repo": "Indomi/awesome-agent-magicbox",
   "schema_version": "1.5.0",
-  "last_updated": "2026-12-22T04:12:25Z",
-  "total_tools": 275,
-  "official_tools": 175,
-  "community_tools": 100,
-  "multi_domain_tools": 243,
+  "last_updated": "2026-12-24T09:30:04Z",
+  "total_tools": 290,
+  "official_tools": 184,
+  "community_tools": 106,
+  "multi_domain_tools": 258,
   "domains": [
     {
       "id": "web-av",
       "name": "Web, Motion & Audio/Video",
       "zh_name": "Web 交互、动效与音视频",
       "file": "references/registry/domains/web-av.json",
-      "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
+      "scope": "Interactive web UI, Code-to-Video engines & skills (HyperFrames HTML/GSAP, Remotion + Official Skills, ManimCE math animation, Motion Canvas/Revideo, VHS terminal-as-code, OpenMontage/video-use), geospatial WebGL, TTS/ASR speech alignment, and FFmpeg/Auto-Editor media pipelines.",
       "trigger_keywords": [
         "react",
         "typescript",
@@ -37,11 +37,22 @@
         "chart",
         "visualization",
         "svg",
-        "canvas"
+        "canvas",
+        "code-to-video",
+        "hyperframes",
+        "manim",
+        "revideo",
+        "motion-canvas",
+        "vhs",
+        "auto-editor",
+        "代码生成视频",
+        "数学动画",
+        "终端录屏",
+        "宣传片"
       ],
-      "tool_count": 81,
-      "official_count": 49,
-      "community_count": 32,
+      "tool_count": 96,
+      "official_count": 58,
+      "community_count": 38,
       "tool_ids": [
         "react-ts",
         "remotion",
@@ -123,7 +134,22 @@
         "pixelfx",
         "colyseus",
         "howler-js",
-        "jsfxr"
+        "jsfxr",
+        "hyperframes",
+        "remotion-official-skills",
+        "manim-ce",
+        "manim-skill",
+        "motion-canvas",
+        "revideo",
+        "openmontage",
+        "video-use",
+        "brag-skill",
+        "openmotion",
+        "html-video",
+        "claude-animated-shorts",
+        "charm-vhs",
+        "auto-editor",
+        "money-printer-turbo"
       ]
     },
     {
@@ -196,9 +222,9 @@
         "打击感",
         "热更新"
       ],
-      "tool_count": 65,
+      "tool_count": 66,
       "official_count": 31,
-      "community_count": 34,
+      "community_count": 35,
       "tool_ids": [
         "three-r3f",
         "maplibre-deckgl",
@@ -264,7 +290,8 @@
         "howler-js",
         "jsfxr",
         "hybridclr",
-        "gameci-unity-builder"
+        "gameci-unity-builder",
+        "claude-animated-shorts"
       ]
     },
     {
@@ -296,9 +323,9 @@
         "memory",
         "pipeline"
       ],
-      "tool_count": 145,
-      "official_count": 61,
-      "community_count": 84,
+      "tool_count": 154,
+      "official_count": 67,
+      "community_count": 87,
       "tool_ids": [
         "qwen3-tts",
         "whisperx",
@@ -444,7 +471,16 @@
         "unity-runtime-mcp",
         "godot-ai-mcp",
         "unreal-enginewire-mcp",
-        "mcp-for-blender"
+        "mcp-for-blender",
+        "hyperframes",
+        "remotion-official-skills",
+        "manim-skill",
+        "revideo",
+        "openmontage",
+        "video-use",
+        "brag-skill",
+        "openmotion",
+        "auto-editor"
       ]
     },
     {
@@ -570,8 +606,8 @@
         "windows",
         "shell"
       ],
-      "tool_count": 71,
-      "official_count": 45,
+      "tool_count": 72,
+      "official_count": 46,
       "community_count": 26,
       "tool_ids": [
         "codex-agent-workflow",
@@ -644,7 +680,8 @@
         "fastmcp",
         "smolagents",
         "flecs",
-        "gameci-unity-builder"
+        "gameci-unity-builder",
+        "charm-vhs"
       ]
     },
     {
@@ -783,8 +820,8 @@
         "路径优化",
         "运筹"
       ],
-      "tool_count": 20,
-      "official_count": 18,
+      "tool_count": 21,
+      "official_count": 19,
       "community_count": 2,
       "tool_ids": [
         "python-numpy-scipy",
@@ -806,7 +843,8 @@
         "alpaca-mcp-server",
         "mujoco",
         "biomcp",
-        "biopython"
+        "biopython",
+        "manim-ce"
       ]
     },
     {
@@ -966,9 +1004,9 @@
         "动效",
         "白板"
       ],
-      "tool_count": 21,
-      "official_count": 14,
-      "community_count": 7,
+      "tool_count": 24,
+      "official_count": 16,
+      "community_count": 8,
       "tool_ids": [
         "ffmpeg",
         "sharp",
@@ -990,7 +1028,10 @@
         "mcp-for-blender",
         "aseprite-mcp",
         "pixelfx",
-        "sprite-gen"
+        "sprite-gen",
+        "hyperframes",
+        "motion-canvas",
+        "openmotion"
       ]
     },
     {
@@ -1143,9 +1184,9 @@
         "笔记库",
         "知识库"
       ],
-      "tool_count": 13,
-      "official_count": 9,
-      "community_count": 4,
+      "tool_count": 15,
+      "official_count": 10,
+      "community_count": 5,
       "tool_ids": [
         "docling",
         "typst",
@@ -1159,7 +1200,9 @@
         "biopython",
         "pdf-math-translate",
         "mcp-obsidian",
-        "basic-memory"
+        "basic-memory",
+        "manim-ce",
+        "manim-skill"
       ]
     },
     {
@@ -1197,9 +1240,9 @@
         "合同签署",
         "智能家居"
       ],
-      "tool_count": 15,
+      "tool_count": 18,
       "official_count": 13,
-      "community_count": 2,
+      "community_count": 5,
       "tool_ids": [
         "firecrawl",
         "n8n",
@@ -1215,36 +1258,47 @@
         "documenso",
         "whatsapp-gowa-mcp",
         "home-assistant-mcp",
-        "ink-narrative"
+        "ink-narrative",
+        "brag-skill",
+        "html-video",
+        "money-printer-turbo"
       ]
     }
   ],
   "intent_playbooks": [
     {
       "id": "automated-video-explainer-pipeline",
-      "intent_zh": "从文本/音频/数据自动生成带字幕与配音的短视频或产品宣传片",
-      "intent_en": "Generate captioned, narrated videos or product promos from text, audio, or structured data",
+      "intent_zh": "Code-to-Video 全栈代码生成视频：产品发布宣传片、数学算法可视化、终端 CLI 演示、实拍粗剪+代码动效包装与配音字幕对齐",
+      "intent_en": "Full-stack Code-to-Video: HTML/GSAP & React promos, 3b1b math/algo explainers, CLI terminal tapes, footage+code overlays, and word-aligned narration",
       "user_symptom_examples": [
         "把播客或论文转成带卡点字幕和真人感配音的视频",
         "批量做产品演示动画短片，不要幻灯片感",
         "Turn data or audio into a 60fps captioned promo video"
       ],
       "primary_tools": [
+        "hyperframes",
         "remotion",
+        "remotion-official-skills",
+        "manim-ce",
+        "charm-vhs",
         "whisperx",
         "qwen3-tts",
         "ffmpeg"
       ],
       "community_accelerators": [
+        "brag-skill",
         "video-shotcraft",
-        "ffmpeg-skill",
-        "rea-video",
-        "explainer-video"
+        "openmotion",
+        "manim-skill",
+        "rea-video"
       ],
       "companion_ops": [
+        "auto-editor",
+        "video-use",
+        "openmontage",
         "redis-celery"
       ],
-      "why_not_keywords": "用户常只提“短视频/宣传片”，纯关键词检索会漏掉音素级字幕对齐（WhisperX）以及防止 HTTP 超时的后台异步队列（Redis+Celery）。"
+      "why_not_keywords": "Code-to-Video 已分化为五大黄金搭配（HTML+GSAP、React+Remotion Skills、Manim 数学、VHS 终端录屏、Auto-Editor+video-use 实拍混剪），不配专属 Skill 极易写出在无头渲染下静止失效的墙钟 CSS 动画或新旧混杂报错的 Manim 代码。"
     },
     {
       "id": "massive-geospatial-realtime-canvas",
@@ -1779,6 +1833,56 @@
     }
   ],
   "decision_trees": [
+    {
+      "category_zh": "Code-to-Video（代码生成视频）六大主流技术搭配消歧",
+      "category_en": "Code-to-Video Mainstream Stack & Pairing Disambiguation",
+      "question_zh": "你的视频内容形态、技术栈偏好与开源商用授权要求是什么？",
+      "question_en": "What is your target video genre, authoring language, and commercial licensing requirement?",
+      "branches": [
+        {
+          "condition_zh": "用原生 HTML + CSS + GSAP 写产品宣传片/动效视频，且要求 Apache-2.0 零商业授权限制",
+          "condition_en": "Write standard HTML + CSS + seekable GSAP into MP4 under permissive Apache-2.0",
+          "pick": "hyperframes",
+          "origin": "official",
+          "reason_zh": "11.3 万 Star 新王，免 React 门槛；刚写完代码仓一键出宣传片直接搭配 `/brag` (`brag-skill`) 或品牌多尺寸 `openmotion`"
+        },
+        {
+          "condition_zh": "团队已有深厚 React/Tailwind 组件资产，需要生态最丰富的声明式组件视频与地图/字幕生态",
+          "condition_en": "React component video ecosystem with rich templates, captions & map animations",
+          "pick": "remotion",
+          "origin": "official",
+          "reason_zh": "必须搭配官方 `remotion-official-skills` 防墙钟 CSS 动画卡死（>3 人商业公司需注意官方许可，或选 MIT 无头 `revideo`）"
+        },
+        {
+          "condition_zh": "3Blue1Brown 风格数学公式推导（LaTeX）、几何证明、物理过程或算法/架构图解动画",
+          "condition_en": "3Blue1Brown-style LaTeX math proofs, geometry, physics, or algorithm explainers",
+          "pick": "manim-ce",
+          "origin": "official",
+          "reason_zh": "必须搭配 `manim-skill` 锁定社区版语法，彻底根治 LLM 混写旧版 `manimgl` 报错"
+        },
+        {
+          "condition_zh": "CLI 命令行工具、MCP 服务或终端 TUI 的高清零失误敲命令演示视频（可进 CI 自动重录）",
+          "condition_en": "Deterministic CLI / TUI terminal typing demo MP4 or GIF from `.tape` scripts",
+          "pick": "charm-vhs",
+          "origin": "official",
+          "reason_zh": "几行 `.tape` 代码即录像，字体锐利且绝不泄露本机隐私目录"
+        },
+        {
+          "condition_zh": "已有真人出镜口播或软件实录素材，需要自动砍掉静音口癖并叠加上层代码花字图表动效",
+          "condition_en": "Cut dead air from raw talking-head/screen footage and overlay code motion graphics",
+          "pick": "video-use",
+          "origin": "official",
+          "reason_zh": "搭配 `auto-editor` 波形级无损切静音 + `whisperx` 词级字幕 + HyperFrames/Remotion 动效层"
+        },
+        {
+          "condition_zh": "输入话题或公众号长文批量产出配音解说短视频（实景 B-Roll 混剪 vs 文章 HTML 模板成片）",
+          "condition_en": "Topic/article to narrated short videos (stock B-roll vs HTML article templates)",
+          "pick": "html-video",
+          "origin": "community",
+          "reason_zh": "技术文章/GitHub 仓库解读选 `html-video`；泛娱乐资讯实景 B-Roll 批量混剪选 `money-printer-turbo`"
+        }
+      ]
+    },
     {
       "category_zh": "3D 与空间计算六选一消歧",
       "category_en": "3D & Spatial Stack Disambiguation",
@@ -5406,6 +5510,176 @@
         "sec-qa"
       ],
       "summary": "GameCI 官方开源 Unity 持续集成构建与自动化测试套件：支持在容器与 GitHub Actions 中无头运行 EditMode/Pl"
+    },
+    {
+      "id": "hyperframes",
+      "tool": "HyperFrames (HTML/GSAP Code-to-Video + Skills)",
+      "origin": "official",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "design-creative"
+      ],
+      "summary": "11.3 万 Star 现象级开源 Code-to-Video 引擎与官方技能集：Agent 直接编写原生 HTML + CSS + GSAP "
+    },
+    {
+      "id": "remotion-official-skills",
+      "tool": "Remotion Official Agent Skills (13 Skills)",
+      "origin": "official",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "Remotion 官方团队维护的 13 项核心视频生成 `SKILL.md`：涵盖时间轴布局、弹簧插值、逐词字幕（Captions）、地图动效与"
+    },
+    {
+      "id": "manim-ce",
+      "tool": "Manim Community Edition",
+      "origin": "official",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "research-pkm",
+        "quant-science"
+      ],
+      "summary": "4.4 万 Star 3Blue1Brown 同源社区维护版数学、算法、物理几何推导与系统架构可视化 Python 视频引擎"
+    },
+    {
+      "id": "manim-skill",
+      "tool": "ManimCE Agent Skill",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "research-pkm",
+        "agent-ops"
+      ],
+      "summary": "专为 Manim Community Edition 打造的场景分镜规划与 API 防幻觉 `SKILL.md`"
+    },
+    {
+      "id": "motion-canvas",
+      "tool": "Motion Canvas",
+      "origin": "official",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "design-creative"
+      ],
+      "summary": "2.1 万 Star 基于 TypeScript Generator 协程（`yield*`）的过程式矢量动画与代码逐步高亮演进视频引擎"
+    },
+    {
+      "id": "revideo",
+      "tool": "Revideo (MIT Headless Code-to-Video)",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "基于 Motion Canvas 演进、纯 MIT 开源协议的 TypeScript 代码视频框架，原生内置服务端 API 无头并行渲染与动态参"
+    },
+    {
+      "id": "openmontage",
+      "tool": "OpenMontage (90k★ Multi-Engine Video Studio)",
+      "origin": "official",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "9 万+ Star 开源多管线 AI 视频制片系统：把 Remotion、HyperFrames、Manim、Three.js、本地/云端配音与"
+    },
+    {
+      "id": "video-use",
+      "tool": "video-use (Footage + Code-Overlay Editor)",
+      "origin": "official",
+      "type": "framework",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "`browser-use` 团队开源的 3.2 万 Star 实拍剪辑 + 代码动效合成 Agent：丢入原始视频即可对话剪除口癖废话、调色烧字"
+    },
+    {
+      "id": "brag-skill",
+      "tool": "/brag (Repo-to-Launch-Video Skill)",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "growth-life",
+        "agent-ops"
+      ],
+      "summary": "2.4 万 Star 爆款产品发布宣传片技能：直接读取你刚写完的代码仓库与真实界面，基于 HyperFrames 自动编排分镜、动效与节奏生成可"
+    },
+    {
+      "id": "openmotion",
+      "tool": "OpenMotion",
+      "origin": "community",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "design-creative",
+        "agent-ops"
+      ],
+      "summary": "2 万+ Star 开源本地版 Claude Motion 与映剪替代工坊：支持拆解参考视频节奏并套用自家品牌视觉规范（Brand Kit）一键"
+    },
+    {
+      "id": "html-video",
+      "tool": "html-video (Link / Repo / Article to MP4)",
+      "origin": "community",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "growth-life"
+      ],
+      "summary": "面向编码 Agent 的本地文章/仓库转视频工具：内置 21 套专业分镜模板与技能包，输入微信公众号链接、博客 URL 或 GitHub 仓库即"
+    },
+    {
+      "id": "claude-animated-shorts",
+      "tool": "Claude Animated Shorts (2.5D Three.js + Remotion)",
+      "origin": "community",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "summary": "结合 Three.js 3D 场景纵深运镜与 Remotion 时间轴控制、内置合成配乐音效的 60 秒竖屏 2.5D 剧情动画短片生成技能"
+    },
+    {
+      "id": "charm-vhs",
+      "tool": "VHS (Terminal GIFs & MP4s as Code)",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "summary": "2.1 万 Star 命令行与开发工具“代码即终端录屏”工业标准：编写声明式 `.tape` 按键与等待脚本，在本地或 CI 无头输出字迹锐利、"
+    },
+    {
+      "id": "auto-editor",
+      "tool": "Auto-Editor (CLI + Official Agent Skill)",
+      "origin": "official",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "summary": "基于音频响度与画面运动阈值的全自动静音气口剔除与快节奏粗剪命令行工具（自带官方 `SKILL.md` 并支持无损导出 Premiere / Da"
+    },
+    {
+      "id": "money-printer-turbo",
+      "tool": "MoneyPrinterTurbo",
+      "origin": "community",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "growth-life"
+      ],
+      "summary": "15 万+ Star 开源短视频全自动批量生产引擎：输入一个主题或文案，自动串联网案撰写、拟人 TTS 配音、高清无版权实景 B-Roll 素材"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T04:12:25Z",
-  "passed": 36,
-  "total": 36,
+  "generated_at": "2026-12-24T09:30:05Z",
+  "passed": 40,
+  "total": 40,
   "pass_rate": 100.0,
   "results": [
     {
@@ -556,6 +556,71 @@
       ],
       "companions": [],
       "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-c2v-html-launch-promo-zh",
+      "category": "blind-spot-2-disambiguation",
+      "passed": true,
+      "recommended": [
+        "brag-skill",
+        "openmontage",
+        "remotion-official-skills",
+        "hyperframes",
+        "openmotion"
+      ],
+      "companions": [],
+      "decision_trees": 1,
+      "errors": []
+    },
+    {
+      "id": "symptom-c2v-math-formula-proof-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "manim-ce",
+        "manim-skill",
+        "motion-canvas",
+        "remotion",
+        "llama-cpp",
+        "qwen3-tts",
+        "remotion-official-skills"
+      ],
+      "companions": [
+        "remotion-official-skills",
+        "manim-skill"
+      ],
+      "decision_trees": 3,
+      "errors": []
+    },
+    {
+      "id": "symptom-c2v-cli-terminal-demo-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "passed": true,
+      "recommended": [
+        "charm-vhs",
+        "wokwi-cli",
+        "hyperfine",
+        "e2b",
+        "ruff"
+      ],
+      "companions": [],
+      "decision_trees": 2,
+      "errors": []
+    },
+    {
+      "id": "symptom-c2v-talking-head-silence-overlay-zh",
+      "category": "blind-spot-3-companion-ops",
+      "passed": true,
+      "recommended": [
+        "video-use",
+        "auto-editor",
+        "whisperx",
+        "ffmpeg-skill",
+        "luban"
+      ],
+      "companions": [],
+      "decision_trees": 3,
       "errors": []
     }
   ]

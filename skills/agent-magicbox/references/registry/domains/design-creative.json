@@ -3,10 +3,10 @@
   "name": "Visual Design, Generative Media & Diagrams",
   "zh_name": "视觉设计、生图与图表创作",
   "scope": "Design-to-code Figma context extraction, open-source UI prototyping (Penpot), node-based diffusion image workflows (ComfyUI), background removal (Rembg), vector/SVG optimization (SVGO), interactive animations (Rive), and diagram-as-code (Excalidraw/Mermaid).",
-  "last_updated": "2026-12-22T04:12:25Z",
-  "tool_count": 21,
-  "official_count": 14,
-  "community_count": 7,
+  "last_updated": "2026-12-24T09:30:04Z",
+  "tool_count": 24,
+  "official_count": 16,
+  "community_count": 8,
   "tools": [
     {
       "id": "ffmpeg",
@@ -517,6 +517,79 @@
       "invoke_hint": "https://github.com/aldegad/sprite-gen",
       "source_url": "https://github.com/aldegad/sprite-gen",
       "last_verified": "2026-12-22"
+    },
+    {
+      "id": "hyperframes",
+      "origin": "official",
+      "maintainer": "HeyGen",
+      "task": "11.3 万 Star 现象级开源 Code-to-Video 引擎与官方技能集：Agent 直接编写原生 HTML + CSS + GSAP 动效，劫持动画时钟逐帧精确导出高清 MP4（Apache-2.0 零商业授权限制）",
+      "tool": "HyperFrames (HTML/GSAP Code-to-Video + Skills)",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "design-creative"
+      ],
+      "tags": [
+        "code-to-video",
+        "html-to-video",
+        "gsap",
+        "apache-2.0",
+        "agent-skill"
+      ],
+      "when_to_use": "想让编码 Agent 直接用最擅长的原生 HTML + CSS + GSAP 生成商业宣传片/动效视频，且要求 Apache-2.0 完全免费商用无团队人数限制时首选。",
+      "avoid_fallback": "不要直接用普通浏览器录屏去录网页 GSAP 动画（掉帧卡顿不同步），HyperFrames 会接管时间轴实现逐帧确定性渲染。",
+      "invoke_hint": "npx skills add heygen-com/hyperframes && npx hyperframes init my-video",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "motion-canvas",
+      "origin": "official",
+      "maintainer": "Motion Canvas",
+      "task": "2.1 万 Star 基于 TypeScript Generator 协程（`yield*`）的过程式矢量动画与代码逐步高亮演进视频引擎",
+      "tool": "Motion Canvas",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "design-creative"
+      ],
+      "tags": [
+        "code-to-video",
+        "typescript-generators",
+        "procedural-animation",
+        "code-walkthrough"
+      ],
+      "when_to_use": "录制软件架构状态流转、编译器/算法执行步骤以及代码块逐行聚焦高亮演进（Code Diff Morphing）教学视频时极其顺手。",
+      "avoid_fallback": "如果需要无人值守服务端 API 无头并发渲染，请改用其同源无头分支 `Revideo` 而非依赖人工点 UI 导出的原版编辑器。",
+      "invoke_hint": "npm init @motion-canvas@latest",
+      "source_url": "https://github.com/motion-canvas/motion-canvas",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "openmotion",
+      "origin": "community",
+      "maintainer": "Nexu / Open Design",
+      "task": "2 万+ Star 开源本地版 Claude Motion 与映剪替代工坊：支持拆解参考视频节奏并套用自家品牌视觉规范（Brand Kit）一键输出横竖屏多尺寸 HTML 动效成片",
+      "tool": "OpenMotion",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "design-creative",
+        "agent-ops"
+      ],
+      "tags": [
+        "claude-motion-alt",
+        "brand-kit",
+        "shorts-reels",
+        "hyperframes",
+        "agent-skill"
+      ],
+      "when_to_use": "营销与内容团队需要保持严格品牌字体色板一致，并把同一支代码动效视频快速自适应重排为 16:9 横屏与 9:16 竖屏短视频时使用。",
+      "avoid_fallback": "不要为了出竖屏版本把 16:9 横屏视频暴力居中裁剪或上下留大黑边。",
+      "invoke_hint": "npx skills add nexu-io/openmotion --skill openmotion",
+      "source_url": "https://github.com/nexu-io/openmotion",
+      "last_verified": "2026-12-24"
     }
   ]
 }

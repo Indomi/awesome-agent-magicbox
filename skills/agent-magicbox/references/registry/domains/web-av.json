@@ -2,11 +2,11 @@
   "domain": "web-av",
   "name": "Web, Motion & Audio/Video",
   "zh_name": "Web 交互、动效与音视频",
-  "scope": "Interactive web UI, motion graphics, geospatial WebGL visualization, programmatic video rendering, TTS/ASR speech pipelines, and media transcoding.",
-  "last_updated": "2026-12-22T04:12:25Z",
-  "tool_count": 81,
-  "official_count": 49,
-  "community_count": 32,
+  "scope": "Interactive web UI, Code-to-Video engines & skills (HyperFrames HTML/GSAP, Remotion + Official Skills, ManimCE math animation, Motion Canvas/Revideo, VHS terminal-as-code, OpenMontage/video-use), geospatial WebGL, TTS/ASR speech alignment, and FFmpeg/Auto-Editor media pipelines.",
+  "last_updated": "2026-12-24T09:30:04Z",
+  "tool_count": 96,
+  "official_count": 58,
+  "community_count": 38,
   "tools": [
     {
       "id": "react-ts",
@@ -2060,6 +2060,371 @@
       "invoke_hint": "npm install jsfxr",
       "source_url": "https://github.com/chr15m/jsfxr",
       "last_verified": "2026-12-22"
+    },
+    {
+      "id": "hyperframes",
+      "origin": "official",
+      "maintainer": "HeyGen",
+      "task": "11.3 万 Star 现象级开源 Code-to-Video 引擎与官方技能集：Agent 直接编写原生 HTML + CSS + GSAP 动效，劫持动画时钟逐帧精确导出高清 MP4（Apache-2.0 零商业授权限制）",
+      "tool": "HyperFrames (HTML/GSAP Code-to-Video + Skills)",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "design-creative"
+      ],
+      "tags": [
+        "code-to-video",
+        "html-to-video",
+        "gsap",
+        "apache-2.0",
+        "agent-skill"
+      ],
+      "when_to_use": "想让编码 Agent 直接用最擅长的原生 HTML + CSS + GSAP 生成商业宣传片/动效视频，且要求 Apache-2.0 完全免费商用无团队人数限制时首选。",
+      "avoid_fallback": "不要直接用普通浏览器录屏去录网页 GSAP 动画（掉帧卡顿不同步），HyperFrames 会接管时间轴实现逐帧确定性渲染。",
+      "invoke_hint": "npx skills add heygen-com/hyperframes && npx hyperframes init my-video",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "remotion-official-skills",
+      "origin": "official",
+      "maintainer": "Remotion",
+      "task": "Remotion 官方团队维护的 13 项核心视频生成 `SKILL.md`：涵盖时间轴布局、弹簧插值、逐词字幕（Captions）、地图动效与无头渲染规范",
+      "tool": "Remotion Official Agent Skills (13 Skills)",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "remotion",
+        "code-to-video",
+        "react-video",
+        "captions",
+        "agent-skill"
+      ],
+      "when_to_use": "任何使用 Remotion 编写 React 视频的工程必装搭档，确保 Agent 严格采用帧驱动钩子而非破坏渲染的原生网页动画。",
+      "avoid_fallback": "不要在未安装官方 Skill 时放任 Agent 在 Remotion 组件里写 CSS `transition`、`setTimeout` 或 `requestAnimationFrame`（无头渲染时画面会彻底静止或错乱）。",
+      "invoke_hint": "npx skills add remotion-dev/skills",
+      "source_url": "https://github.com/remotion-dev/skills",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "manim-ce",
+      "origin": "official",
+      "maintainer": "Manim Community",
+      "task": "4.4 万 Star 3Blue1Brown 同源社区维护版数学、算法、物理几何推导与系统架构可视化 Python 视频引擎",
+      "tool": "Manim Community Edition",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "research-pkm",
+        "quant-science"
+      ],
+      "tags": [
+        "code-to-video",
+        "math-animation",
+        "3blue1brown",
+        "latex",
+        "python-video"
+      ],
+      "when_to_use": "制作微积分/线性代数公式推演、数据结构与分布式算法动态图解、量化模型原理科普或科研论文讲解视频时必选。",
+      "avoid_fallback": "不要用通用前端 DOM 动画硬画复杂的三维坐标系变换、微积分面积积分与 LaTeX 公式平滑变形（TransformMatchingTex）。",
+      "invoke_hint": "pip install manim && manim -pqh scene.py MyScene",
+      "source_url": "https://github.com/ManimCommunity/manim",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "manim-skill",
+      "origin": "community",
+      "maintainer": "@adithya-s-k",
+      "task": "专为 Manim Community Edition 打造的场景分镜规划与 API 防幻觉 `SKILL.md`",
+      "tool": "ManimCE Agent Skill",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "research-pkm",
+        "agent-ops"
+      ],
+      "tags": [
+        "manim",
+        "3blue1brown",
+        "scene-planning",
+        "code-to-video",
+        "agent-skill"
+      ],
+      "when_to_use": "让 Claude Code / Codex 编写 Manim 动画时必配搭档，保证一次编译通过且字幕公式不重叠出界。",
+      "avoid_fallback": "不要让裸大模型把旧版 `3b1b/manim`（`manimgl`）与社区版 `ManimCommunity` 不兼容类名混写导致反复 `ImportError`。",
+      "invoke_hint": "npx skills add adithya-s-k/manim_skill",
+      "source_url": "https://github.com/adithya-s-k/manim_skill",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "motion-canvas",
+      "origin": "official",
+      "maintainer": "Motion Canvas",
+      "task": "2.1 万 Star 基于 TypeScript Generator 协程（`yield*`）的过程式矢量动画与代码逐步高亮演进视频引擎",
+      "tool": "Motion Canvas",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "design-creative"
+      ],
+      "tags": [
+        "code-to-video",
+        "typescript-generators",
+        "procedural-animation",
+        "code-walkthrough"
+      ],
+      "when_to_use": "录制软件架构状态流转、编译器/算法执行步骤以及代码块逐行聚焦高亮演进（Code Diff Morphing）教学视频时极其顺手。",
+      "avoid_fallback": "如果需要无人值守服务端 API 无头并发渲染，请改用其同源无头分支 `Revideo` 而非依赖人工点 UI 导出的原版编辑器。",
+      "invoke_hint": "npm init @motion-canvas@latest",
+      "source_url": "https://github.com/motion-canvas/motion-canvas",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "revideo",
+      "origin": "official",
+      "maintainer": "Midrender",
+      "task": "基于 Motion Canvas 演进、纯 MIT 开源协议的 TypeScript 代码视频框架，原生内置服务端 API 无头并行渲染与动态参数注入",
+      "tool": "Revideo (MIT Headless Code-to-Video)",
+      "type": "framework",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "code-to-video",
+        "headless-rendering",
+        "mit-license",
+        "typescript-video",
+        "video-api"
+      ],
+      "when_to_use": "构建企业商业 SaaS 动态视频生成 API，既喜欢 `yield*` 过程式动画语法又要求纯 MIT 宽松商业授权与无头服务端并发渲染时选用。",
+      "avoid_fallback": "不要在商业多租户 SaaS 产品中未核查许可证人数条款就直接照搬受限源码可用协议。",
+      "invoke_hint": "npm init @revideo@latest",
+      "source_url": "https://github.com/midrender/revideo",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "openmontage",
+      "origin": "official",
+      "maintainer": "OpenMontage",
+      "task": "9 万+ Star 开源多管线 AI 视频制片系统：把 Remotion、HyperFrames、Manim、Three.js、本地/云端配音与 FFmpeg 统一编排为端到端 Agent 制片流",
+      "tool": "OpenMontage (90k★ Multi-Engine Video Studio)",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "code-to-video",
+        "video-studio",
+        "remotion",
+        "hyperframes",
+        "manim",
+        "multi-pipeline"
+      ],
+      "when_to_use": "复杂长视频或混合风格成片需要同时穿插“网页 UI 动效 + 数学/架构图解 + 3D 镜头 + 配音字幕混音”多引擎协同出片时首选。",
+      "avoid_fallback": "不要手工在三四个不同渲染工具之间反复导中间文件对齐音画采样率与帧率。",
+      "invoke_hint": "https://github.com/OpenMontageInc/OpenMontage",
+      "source_url": "https://github.com/OpenMontageInc/OpenMontage",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "video-use",
+      "origin": "official",
+      "maintainer": "Browser Use",
+      "task": "`browser-use` 团队开源的 3.2 万 Star 实拍剪辑 + 代码动效合成 Agent：丢入原始视频即可对话剪除口癖废话、调色烧字幕，并自动叠加上层 HyperFrames/Remotion/Manim 动效包装",
+      "tool": "video-use (Footage + Code-Overlay Editor)",
+      "type": "framework",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agentic-video-editing",
+        "code-overlays",
+        "hyperframes",
+        "remotion",
+        "subtitles"
+      ],
+      "when_to_use": "手里已有真人出镜口播、产品实录或教程原始素材，需要 Agent 自动完成粗剪 + 花字图表代码动效包装混合成片时必用。",
+      "avoid_fallback": "不要用纯生成式代码引擎硬塞大段未粗剪的几十 GB 实拍长视频导致浏览器渲染内存爆炸。",
+      "invoke_hint": "https://github.com/browser-use/video-use",
+      "source_url": "https://github.com/browser-use/video-use",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "brag-skill",
+      "origin": "community",
+      "maintainer": "Latent Spaces",
+      "task": "2.4 万 Star 爆款产品发布宣传片技能：直接读取你刚写完的代码仓库与真实界面，基于 HyperFrames 自动编排分镜、动效与节奏生成可发社媒的 Launch 短片",
+      "tool": "/brag (Repo-to-Launch-Video Skill)",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "growth-life",
+        "agent-ops"
+      ],
+      "tags": [
+        "launch-video",
+        "product-demo",
+        "hyperframes",
+        "code-to-video",
+        "agent-skill"
+      ],
+      "when_to_use": "刚写完一个开源项目、新功能或独立产品，想在 5 分钟内直接从代码库产出一支高颜值 Product Hunt / X / 掘金宣传短片时必装。",
+      "avoid_fallback": "不要写完好产品只贴一张干巴巴的终端截图发帖，也不要花两天从零学 After Effects K 关键帧。",
+      "invoke_hint": "npx skills add https://github.com/latent-spaces/brag --skill brag",
+      "source_url": "https://github.com/latent-spaces/brag",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "openmotion",
+      "origin": "community",
+      "maintainer": "Nexu / Open Design",
+      "task": "2 万+ Star 开源本地版 Claude Motion 与映剪替代工坊：支持拆解参考视频节奏并套用自家品牌视觉规范（Brand Kit）一键输出横竖屏多尺寸 HTML 动效成片",
+      "tool": "OpenMotion",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "design-creative",
+        "agent-ops"
+      ],
+      "tags": [
+        "claude-motion-alt",
+        "brand-kit",
+        "shorts-reels",
+        "hyperframes",
+        "agent-skill"
+      ],
+      "when_to_use": "营销与内容团队需要保持严格品牌字体色板一致，并把同一支代码动效视频快速自适应重排为 16:9 横屏与 9:16 竖屏短视频时使用。",
+      "avoid_fallback": "不要为了出竖屏版本把 16:9 横屏视频暴力居中裁剪或上下留大黑边。",
+      "invoke_hint": "npx skills add nexu-io/openmotion --skill openmotion",
+      "source_url": "https://github.com/nexu-io/openmotion",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "html-video",
+      "origin": "community",
+      "maintainer": "Nexu / Open Design",
+      "task": "面向编码 Agent 的本地文章/仓库转视频工具：内置 21 套专业分镜模板与技能包，输入微信公众号链接、博客 URL 或 GitHub 仓库即可渲染带配乐旁白的 MP4",
+      "tool": "html-video (Link / Repo / Article to MP4)",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "growth-life"
+      ],
+      "tags": [
+        "article-to-video",
+        "wechat-article",
+        "repo-explainer",
+        "hyperframes",
+        "templates"
+      ],
+      "when_to_use": "需要把技术长文、微信公众号文章或开源项目 README 快速转化为图文并茂的解读视频做多渠道分发时使用。",
+      "avoid_fallback": "不要把整篇几千字长文不经视觉分镜提炼直接贴成滚动字幕墙视频。",
+      "invoke_hint": "https://github.com/nexu-io/html-video",
+      "source_url": "https://github.com/nexu-io/html-video",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "claude-animated-shorts",
+      "origin": "community",
+      "maintainer": "@mromidev",
+      "task": "结合 Three.js 3D 场景纵深运镜与 Remotion 时间轴控制、内置合成配乐音效的 60 秒竖屏 2.5D 剧情动画短片生成技能",
+      "tool": "Claude Animated Shorts (2.5D Three.js + Remotion)",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "tags": [
+        "vertical-shorts",
+        "threejs-remotion",
+        "2.5d-animation",
+        "storytelling",
+        "agent-skill"
+      ],
+      "when_to_use": "制作带三维镜头推拉摇移空间纵深感的科普故事号、寓言动画或差异化竖屏知识短片（而非纯平面 PPT 感卡片）时使用。",
+      "avoid_fallback": "不要在需要逐帧精确导出视频的 Three.js 场景里使用脱离帧号的自由 `clock.getDelta()` 循环。",
+      "invoke_hint": "https://github.com/mromidev/claude-animated-shorts",
+      "source_url": "https://github.com/mromidev/claude-animated-shorts",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "charm-vhs",
+      "origin": "official",
+      "maintainer": "Charmbracelet",
+      "task": "2.1 万 Star 命令行与开发工具“代码即终端录屏”工业标准：编写声明式 `.tape` 按键与等待脚本，在本地或 CI 无头输出字迹锐利、节奏完美的终端演示 MP4/GIF/WebM",
+      "tool": "VHS (Terminal GIFs & MP4s as Code)",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "terminal-recording",
+        "cli-demo",
+        "code-to-video",
+        "devops",
+        "documentation"
+      ],
+      "when_to_use": "为 CLI 工具、MCP 服务、SDK 或开源仓库 README 制作零打字失误、每次发版可自动重新录制的终端实操演示视频时必用。",
+      "avoid_fallback": "不要靠人工开录屏软件手敲终端命令（不仅容易打错字暴露本机隐私路径，改一个参数还要全套重录）。",
+      "invoke_hint": "brew install vhs && vhs demo.tape",
+      "source_url": "https://github.com/charmbracelet/vhs",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "auto-editor",
+      "origin": "official",
+      "maintainer": "WyattBlue",
+      "task": "基于音频响度与画面运动阈值的全自动静音气口剔除与快节奏粗剪命令行工具（自带官方 `SKILL.md` 并支持无损导出 Premiere / DaVinci Resolve / Final Cut 时间线 XML）",
+      "tool": "Auto-Editor (CLI + Official Agent Skill)",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "silence-removal",
+        "jump-cuts",
+        "premiere-xml",
+        "video-preprocessing",
+        "agent-skill"
+      ],
+      "when_to_use": "处理真人实录教程、播客视频或长时间软件操作录屏，在送入代码动效合成或人工精剪前秒级砍掉所有“嗯/啊”停顿与发呆等待画面时必用。",
+      "avoid_fallback": "不要让大模型仅凭粗糙的秒级语音转写时间戳去盲切视频导致吞字（把说话开头半个音节截断）。",
+      "invoke_hint": "npx skills add WyattBlue/auto-editor  # CLI: pip install auto-editor",
+      "source_url": "https://github.com/WyattBlue/auto-editor",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "money-printer-turbo",
+      "origin": "community",
+      "maintainer": "@harry0703",
+      "task": "15 万+ Star 开源短视频全自动批量生产引擎：输入一个主题或文案，自动串联网案撰写、拟人 TTS 配音、高清无版权实景 B-Roll 素材检索拼接、逐词字幕与 BGM 混音（含 REST API 与 MCP 生态）",
+      "tool": "MoneyPrinterTurbo",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "growth-life"
+      ],
+      "tags": [
+        "short-video-pipeline",
+        "b-roll-matching",
+        "tts-subtitles",
+        "fastapi",
+        "batch-video"
+      ],
+      "when_to_use": "自媒体矩阵或营销资讯号需要用实景视频素材（Stock B-Roll）而非纯代码几何图形批量生成竖屏口播解说短视频时使用。",
+      "avoid_fallback": "如果需要精确展示软件界面交互、数学推导或数据图表动画，请选 `HyperFrames` / `Remotion` / `Manim` 而非随机匹配风景素材的 B-Roll 拼接器。",
+      "invoke_hint": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "source_url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "last_verified": "2026-12-24"
     }
   ]
 }

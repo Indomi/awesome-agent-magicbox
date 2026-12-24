@@ -3,9 +3,9 @@
   "name": "Quant Finance, Equity Research & Scientific Computing",
   "zh_name": "量化金融、财报投研与科学计算",
   "scope": "SEC EDGAR 10-K/XBRL financial filings, market data APIs (OpenBB/yfinance/CCXT/Alpaca), event-driven and vectorized backtesting engines (NautilusTrader/Lean/VectorBT), multi-agent research, operations research (OR-Tools), and cheminformatics/astrophysics.",
-  "last_updated": "2026-12-22T04:12:25Z",
-  "tool_count": 20,
-  "official_count": 18,
+  "last_updated": "2026-12-24T09:30:04Z",
+  "tool_count": 21,
+  "official_count": 19,
   "community_count": 2,
   "tools": [
     {
@@ -484,6 +484,31 @@
       "invoke_hint": "pip install biopython",
       "source_url": "https://github.com/biopython/biopython",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "manim-ce",
+      "origin": "official",
+      "maintainer": "Manim Community",
+      "task": "4.4 万 Star 3Blue1Brown 同源社区维护版数学、算法、物理几何推导与系统架构可视化 Python 视频引擎",
+      "tool": "Manim Community Edition",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "research-pkm",
+        "quant-science"
+      ],
+      "tags": [
+        "code-to-video",
+        "math-animation",
+        "3blue1brown",
+        "latex",
+        "python-video"
+      ],
+      "when_to_use": "制作微积分/线性代数公式推演、数据结构与分布式算法动态图解、量化模型原理科普或科研论文讲解视频时必选。",
+      "avoid_fallback": "不要用通用前端 DOM 动画硬画复杂的三维坐标系变换、微积分面积积分与 LaTeX 公式平滑变形（TransformMatchingTex）。",
+      "invoke_hint": "pip install manim && manim -pqh scene.py MyScene",
+      "source_url": "https://github.com/ManimCommunity/manim",
+      "last_verified": "2026-12-24"
     }
   ]
 }

@@ -3,10 +3,10 @@
   "name": "Agent Workflows, MCP & Backend Ops",
   "zh_name": "Agent 编排、MCP 与后端服务",
   "scope": "Autonomous coding and multi-agent harnesses, context observability, MCP servers/SDKs, skill ecosystems, high-performance APIs, and distributed task queues.",
-  "last_updated": "2026-12-22T04:12:25Z",
-  "tool_count": 145,
-  "official_count": 61,
-  "community_count": 84,
+  "last_updated": "2026-12-24T09:30:04Z",
+  "tool_count": 154,
+  "official_count": 67,
+  "community_count": 87,
   "tools": [
     {
       "id": "qwen3-tts",
@@ -3656,6 +3656,227 @@
       "invoke_hint": "uvx mcp-for-blender",
       "source_url": "https://github.com/ahujasid/mcp-for-blender",
       "last_verified": "2026-12-22"
+    },
+    {
+      "id": "hyperframes",
+      "origin": "official",
+      "maintainer": "HeyGen",
+      "task": "11.3 万 Star 现象级开源 Code-to-Video 引擎与官方技能集：Agent 直接编写原生 HTML + CSS + GSAP 动效，劫持动画时钟逐帧精确导出高清 MP4（Apache-2.0 零商业授权限制）",
+      "tool": "HyperFrames (HTML/GSAP Code-to-Video + Skills)",
+      "type": "engine",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "design-creative"
+      ],
+      "tags": [
+        "code-to-video",
+        "html-to-video",
+        "gsap",
+        "apache-2.0",
+        "agent-skill"
+      ],
+      "when_to_use": "想让编码 Agent 直接用最擅长的原生 HTML + CSS + GSAP 生成商业宣传片/动效视频，且要求 Apache-2.0 完全免费商用无团队人数限制时首选。",
+      "avoid_fallback": "不要直接用普通浏览器录屏去录网页 GSAP 动画（掉帧卡顿不同步），HyperFrames 会接管时间轴实现逐帧确定性渲染。",
+      "invoke_hint": "npx skills add heygen-com/hyperframes && npx hyperframes init my-video",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "remotion-official-skills",
+      "origin": "official",
+      "maintainer": "Remotion",
+      "task": "Remotion 官方团队维护的 13 项核心视频生成 `SKILL.md`：涵盖时间轴布局、弹簧插值、逐词字幕（Captions）、地图动效与无头渲染规范",
+      "tool": "Remotion Official Agent Skills (13 Skills)",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "remotion",
+        "code-to-video",
+        "react-video",
+        "captions",
+        "agent-skill"
+      ],
+      "when_to_use": "任何使用 Remotion 编写 React 视频的工程必装搭档，确保 Agent 严格采用帧驱动钩子而非破坏渲染的原生网页动画。",
+      "avoid_fallback": "不要在未安装官方 Skill 时放任 Agent 在 Remotion 组件里写 CSS `transition`、`setTimeout` 或 `requestAnimationFrame`（无头渲染时画面会彻底静止或错乱）。",
+      "invoke_hint": "npx skills add remotion-dev/skills",
+      "source_url": "https://github.com/remotion-dev/skills",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "manim-skill",
+      "origin": "community",
+      "maintainer": "@adithya-s-k",
+      "task": "专为 Manim Community Edition 打造的场景分镜规划与 API 防幻觉 `SKILL.md`",
+      "tool": "ManimCE Agent Skill",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "research-pkm",
+        "agent-ops"
+      ],
+      "tags": [
+        "manim",
+        "3blue1brown",
+        "scene-planning",
+        "code-to-video",
+        "agent-skill"
+      ],
+      "when_to_use": "让 Claude Code / Codex 编写 Manim 动画时必配搭档，保证一次编译通过且字幕公式不重叠出界。",
+      "avoid_fallback": "不要让裸大模型把旧版 `3b1b/manim`（`manimgl`）与社区版 `ManimCommunity` 不兼容类名混写导致反复 `ImportError`。",
+      "invoke_hint": "npx skills add adithya-s-k/manim_skill",
+      "source_url": "https://github.com/adithya-s-k/manim_skill",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "revideo",
+      "origin": "official",
+      "maintainer": "Midrender",
+      "task": "基于 Motion Canvas 演进、纯 MIT 开源协议的 TypeScript 代码视频框架，原生内置服务端 API 无头并行渲染与动态参数注入",
+      "tool": "Revideo (MIT Headless Code-to-Video)",
+      "type": "framework",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "code-to-video",
+        "headless-rendering",
+        "mit-license",
+        "typescript-video",
+        "video-api"
+      ],
+      "when_to_use": "构建企业商业 SaaS 动态视频生成 API，既喜欢 `yield*` 过程式动画语法又要求纯 MIT 宽松商业授权与无头服务端并发渲染时选用。",
+      "avoid_fallback": "不要在商业多租户 SaaS 产品中未核查许可证人数条款就直接照搬受限源码可用协议。",
+      "invoke_hint": "npm init @revideo@latest",
+      "source_url": "https://github.com/midrender/revideo",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "openmontage",
+      "origin": "official",
+      "maintainer": "OpenMontage",
+      "task": "9 万+ Star 开源多管线 AI 视频制片系统：把 Remotion、HyperFrames、Manim、Three.js、本地/云端配音与 FFmpeg 统一编排为端到端 Agent 制片流",
+      "tool": "OpenMontage (90k★ Multi-Engine Video Studio)",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "code-to-video",
+        "video-studio",
+        "remotion",
+        "hyperframes",
+        "manim",
+        "multi-pipeline"
+      ],
+      "when_to_use": "复杂长视频或混合风格成片需要同时穿插“网页 UI 动效 + 数学/架构图解 + 3D 镜头 + 配音字幕混音”多引擎协同出片时首选。",
+      "avoid_fallback": "不要手工在三四个不同渲染工具之间反复导中间文件对齐音画采样率与帧率。",
+      "invoke_hint": "https://github.com/OpenMontageInc/OpenMontage",
+      "source_url": "https://github.com/OpenMontageInc/OpenMontage",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "video-use",
+      "origin": "official",
+      "maintainer": "Browser Use",
+      "task": "`browser-use` 团队开源的 3.2 万 Star 实拍剪辑 + 代码动效合成 Agent：丢入原始视频即可对话剪除口癖废话、调色烧字幕，并自动叠加上层 HyperFrames/Remotion/Manim 动效包装",
+      "tool": "video-use (Footage + Code-Overlay Editor)",
+      "type": "framework",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "agentic-video-editing",
+        "code-overlays",
+        "hyperframes",
+        "remotion",
+        "subtitles"
+      ],
+      "when_to_use": "手里已有真人出镜口播、产品实录或教程原始素材，需要 Agent 自动完成粗剪 + 花字图表代码动效包装混合成片时必用。",
+      "avoid_fallback": "不要用纯生成式代码引擎硬塞大段未粗剪的几十 GB 实拍长视频导致浏览器渲染内存爆炸。",
+      "invoke_hint": "https://github.com/browser-use/video-use",
+      "source_url": "https://github.com/browser-use/video-use",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "brag-skill",
+      "origin": "community",
+      "maintainer": "Latent Spaces",
+      "task": "2.4 万 Star 爆款产品发布宣传片技能：直接读取你刚写完的代码仓库与真实界面，基于 HyperFrames 自动编排分镜、动效与节奏生成可发社媒的 Launch 短片",
+      "tool": "/brag (Repo-to-Launch-Video Skill)",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "growth-life",
+        "agent-ops"
+      ],
+      "tags": [
+        "launch-video",
+        "product-demo",
+        "hyperframes",
+        "code-to-video",
+        "agent-skill"
+      ],
+      "when_to_use": "刚写完一个开源项目、新功能或独立产品，想在 5 分钟内直接从代码库产出一支高颜值 Product Hunt / X / 掘金宣传短片时必装。",
+      "avoid_fallback": "不要写完好产品只贴一张干巴巴的终端截图发帖，也不要花两天从零学 After Effects K 关键帧。",
+      "invoke_hint": "npx skills add https://github.com/latent-spaces/brag --skill brag",
+      "source_url": "https://github.com/latent-spaces/brag",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "openmotion",
+      "origin": "community",
+      "maintainer": "Nexu / Open Design",
+      "task": "2 万+ Star 开源本地版 Claude Motion 与映剪替代工坊：支持拆解参考视频节奏并套用自家品牌视觉规范（Brand Kit）一键输出横竖屏多尺寸 HTML 动效成片",
+      "tool": "OpenMotion",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "design-creative",
+        "agent-ops"
+      ],
+      "tags": [
+        "claude-motion-alt",
+        "brand-kit",
+        "shorts-reels",
+        "hyperframes",
+        "agent-skill"
+      ],
+      "when_to_use": "营销与内容团队需要保持严格品牌字体色板一致，并把同一支代码动效视频快速自适应重排为 16:9 横屏与 9:16 竖屏短视频时使用。",
+      "avoid_fallback": "不要为了出竖屏版本把 16:9 横屏视频暴力居中裁剪或上下留大黑边。",
+      "invoke_hint": "npx skills add nexu-io/openmotion --skill openmotion",
+      "source_url": "https://github.com/nexu-io/openmotion",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "auto-editor",
+      "origin": "official",
+      "maintainer": "WyattBlue",
+      "task": "基于音频响度与画面运动阈值的全自动静音气口剔除与快节奏粗剪命令行工具（自带官方 `SKILL.md` 并支持无损导出 Premiere / DaVinci Resolve / Final Cut 时间线 XML）",
+      "tool": "Auto-Editor (CLI + Official Agent Skill)",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "silence-removal",
+        "jump-cuts",
+        "premiere-xml",
+        "video-preprocessing",
+        "agent-skill"
+      ],
+      "when_to_use": "处理真人实录教程、播客视频或长时间软件操作录屏，在送入代码动效合成或人工精剪前秒级砍掉所有“嗯/啊”停顿与发呆等待画面时必用。",
+      "avoid_fallback": "不要让大模型仅凭粗糙的秒级语音转写时间戳去盲切视频导致吞字（把说话开头半个音节截断）。",
+      "invoke_hint": "npx skills add WyattBlue/auto-editor  # CLI: pip install auto-editor",
+      "source_url": "https://github.com/WyattBlue/auto-editor",
+      "last_verified": "2026-12-24"
     }
   ]
 }

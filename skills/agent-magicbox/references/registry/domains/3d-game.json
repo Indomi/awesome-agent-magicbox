@@ -3,10 +3,10 @@
   "name": "Game Dev, 3D Graphics & Spatial Engines",
   "zh_name": "游戏开发、3D 渲染与空间计算",
   "scope": "Full-stack game development skills & live Editor/Runtime MCPs (Unity, Godot, Unreal, Cocos, Blender, Aseprite), 2D/H5 engines (Phaser, KAPLAY, PixiJS), deterministic physics & million-entity ECS (Rapier, Flecs), numerical config compilers (Luban), narrative (Ink), NavMesh (Recast), leaderboards/netcode (Nakama, Colyseus), game audio/VFX (Howler, jsfxr, pixelfx), parametric CAD (Sculta), and 3D Gaussian Splatting.",
-  "last_updated": "2026-12-22T04:12:25Z",
-  "tool_count": 65,
+  "last_updated": "2026-12-24T09:30:04Z",
+  "tool_count": 66,
   "official_count": 31,
-  "community_count": 34,
+  "community_count": 35,
   "tools": [
     {
       "id": "three-r3f",
@@ -1668,6 +1668,30 @@
       "invoke_hint": "https://github.com/game-ci/unity-builder",
       "source_url": "https://github.com/game-ci/unity-builder",
       "last_verified": "2026-12-22"
+    },
+    {
+      "id": "claude-animated-shorts",
+      "origin": "community",
+      "maintainer": "@mromidev",
+      "task": "结合 Three.js 3D 场景纵深运镜与 Remotion 时间轴控制、内置合成配乐音效的 60 秒竖屏 2.5D 剧情动画短片生成技能",
+      "tool": "Claude Animated Shorts (2.5D Three.js + Remotion)",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "3d-game"
+      ],
+      "tags": [
+        "vertical-shorts",
+        "threejs-remotion",
+        "2.5d-animation",
+        "storytelling",
+        "agent-skill"
+      ],
+      "when_to_use": "制作带三维镜头推拉摇移空间纵深感的科普故事号、寓言动画或差异化竖屏知识短片（而非纯平面 PPT 感卡片）时使用。",
+      "avoid_fallback": "不要在需要逐帧精确导出视频的 Three.js 场景里使用脱离帧号的自由 `clock.getDelta()` 循环。",
+      "invoke_hint": "https://github.com/mromidev/claude-animated-shorts",
+      "source_url": "https://github.com/mromidev/claude-animated-shorts",
+      "last_verified": "2026-12-24"
     }
   ]
 }

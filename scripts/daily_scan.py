@@ -49,6 +49,30 @@ USER_AGENT = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.
 # Atomic, high-precision vertical search profiles across all 5 domains
 SEARCH_PROFILES: list[dict[str, Any]] = [
     {
+        "name": "code-to-video-hyperframes",
+        "query": "hyperframes",
+        "domains": ["web-av", "agent-ops"],
+        "default_type": "skill",
+        "min_stars_new": 80,
+        "min_stars_active": 300,
+    },
+    {
+        "name": "code-to-video-manim-skills",
+        "query": "manim skill",
+        "domains": ["web-av", "research-pkm", "agent-ops"],
+        "default_type": "skill",
+        "min_stars_new": 50,
+        "min_stars_active": 180,
+    },
+    {
+        "name": "code-to-video-programmatic",
+        "query": '"programmatic video"',
+        "domains": ["web-av", "agent-ops"],
+        "default_type": "engine",
+        "min_stars_new": 80,
+        "min_stars_active": 250,
+    },
+    {
         "name": "gamedev-mcp-skills",
         "query": "unity mcp",
         "domains": ["3d-game", "agent-ops"],
@@ -205,7 +229,7 @@ SEARCH_PROFILES: list[dict[str, Any]] = [
 DOMAIN_KEYWORDS: dict[str, tuple[str, ...]] = {
     "web-av": (
         "react", "typescript", "video", "audio", "tts", "asr", "speech", "ffmpeg",
-        "remotion", "gsap", "animation", "subtitle", "maplibre", "deck.gl", "canvas", "svg"
+        "remotion", "hyperframes", "manim", "revideo", "motion-canvas", "vhs", "gsap", "animation", "subtitle", "maplibre", "deck.gl", "canvas", "svg"
     ),
     "3d-game": (
         "3d", "threejs", "three.js", "webgl", "webgpu", "blender", "unity", "unreal",
@@ -494,7 +518,7 @@ def main() -> int:
     if newly_added or not CANDIDATES_PATH.exists():
         save_json(CANDIDATES_PATH, {
             "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "scanner_version": "1.3.0",
+            "scanner_version": "1.4.0",
             "candidates": pending_list,
         })
         seen_set = set(seen_doc.get("seen", [])) | {c["repo_full_name"].lower() for c in newly_added}

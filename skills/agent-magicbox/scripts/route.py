@@ -205,10 +205,38 @@ CONCEPT_EXPANSIONS: list[tuple[tuple[str, ...], list[str]]] = [
         ("h5小游戏", "2d小游戏", "网页小游戏", "肉鸽", "打击感", "没声音", "哑巴游戏", "游戏音效", "枪火", "爆炸特效", "像素画", "序列帧", "精灵图集", "瓦片地图", "排行榜", "防刷分", "云存档", "多人联机", "状态同步", "房间服", "leaderboard", "multiplayer room", "pixel art", "game sfx"),
         ["phaser", "kaplay", "howler-js", "jsfxr", "pixelfx", "nakama", "colyseus", "aseprite-mcp", "sprite-gen", "tiled-cli"],
     ),
+    (
+        ("code to video", "code-to-video", "代码生成视频", "程序化视频", "html转视频", "不写react", "不想写复杂的 react", "商业人数授权", "商用免费视频", "直接从代码仓", "刚写完", "发布宣传短片", "开源项目宣传片", "公众号转视频", "文章转视频", "remotion动画不动", "remotion卡住", "hyperframes", "launch video"),
+        ["hyperframes", "brag-skill", "revideo", "remotion-official-skills", "openmotion", "html-video", "openmontage"],
+    ),
+    (
+        ("数学动画", "公式推导", "公式平滑变形", "3b1b", "3blue1brown", "算法可视化", "几何证明", "manim报错", "manimgl", "新旧库语法搞混", "代码演进动画", "math animation", "algorithm animation"),
+        ["manim-ce", "manim-skill", "motion-canvas"],
+    ),
+    (
+        ("终端录屏", "人工录屏", "敲命令", "打错字", "命令行演示", "命令行工具", "cli演示", "tui演示", "terminal demo", ".tape"),
+        ["charm-vhs"],
+    ),
+    (
+        ("剪掉静音", "静音停顿", "口癖", "粗剪气口", "真人实录", "实拍叠代码", "花字动效", "cut silence", "dead air", "talking head"),
+        ["auto-editor", "video-use", "whisperx", "ffmpeg-skill"],
+    ),
 ]
 
 # Companion dependency graph: if primary tool X is selected AND workload implies service/batch/media/safety, co-suggest Y
 COMPANION_RULES: list[tuple[set[str], tuple[str, ...], str, str]] = [
+    (
+        {"remotion"},
+        ("视频", "动效", "字幕", "宣传片", "渲染", "video", "remotion", "render", "animation", "promo"),
+        "remotion-official-skills",
+        "使用 Remotion 编写视频必须同步加载官方 remotion-dev/skills，防止 Agent 误写基于墙钟时间的 CSS transition 导致无头渲染静止失效",
+    ),
+    (
+        {"manim-ce"},
+        ("数学", "公式", "算法", "动画", "推导", "几何", "manim", "3b1b", "math", "animation"),
+        "manim-skill",
+        "使用 ManimCE 建议同步加载 manim_skill，防止模型把旧版 manimgl 与社区版 ManimCommunity 不兼容 API 混写报错",
+    ),
     (
         {"remotion", "blender-cli", "whisperx", "qwen3-tts", "ffmpeg"},
         ("接口", "后端", "服务", "并发", "批量", "超时", "504", "api", "server", "endpoint", "webhook", "batch", "production", "timeout"),

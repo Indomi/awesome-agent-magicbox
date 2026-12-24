@@ -1,6 +1,6 @@
 {
   "suite_name": "agent-magicbox-zero-keyword-routing-eval",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Evaluates symptom-to-stack recall, companion co-retrieval, disambiguation tree surfacing, and official-only provenance enforcement on prompts containing ZERO tool names.",
   "cases": [
     {
@@ -413,6 +413,50 @@
         "unity-mcp",
         "unity-runtime-mcp",
         "hybridclr"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-c2v-html-launch-promo-zh",
+      "category": "blind-spot-2-disambiguation",
+      "query": "刚写完一个新开源项目想直接从代码仓生成一支高颜值发布宣传短片，不想受商业人数授权限制也不想写复杂的 React 组件",
+      "top": 5,
+      "must_include_any": [
+        "hyperframes",
+        "brag-skill",
+        "revideo"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-c2v-math-formula-proof-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "做一期像 3Blue1Brown 那样的微积分公式平滑变形与图算法可视化推导科普视频，之前让大模型写总是把新旧库语法搞混报错",
+      "top": 6,
+      "must_include_any": [
+        "manim-ce",
+        "manim-skill"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-c2v-cli-terminal-demo-zh",
+      "category": "blind-spot-1-symptom-recall",
+      "query": "给命令行工具写文档需要一段敲命令运行效果的高清演示视频，每次人工录屏老是打错字还容易暴露本地目录路径怎么自动化",
+      "top": 5,
+      "must_include_any": [
+        "charm-vhs"
+      ],
+      "expect_avoid_fallback": true
+    },
+    {
+      "id": "symptom-c2v-talking-head-silence-overlay-zh",
+      "category": "blind-spot-3-companion-ops",
+      "query": "手里有一段半小时的真人实录教程素材，怎么自动把里面的静音停顿和口癖全剪掉，再叠加上代码画的重点花字动效输出成片",
+      "top": 5,
+      "must_include_any": [
+        "auto-editor",
+        "video-use"
       ],
       "expect_avoid_fallback": true
     }

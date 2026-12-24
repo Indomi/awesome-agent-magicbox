@@ -3,10 +3,10 @@
   "name": "Growth, SEO, Content Polish & Digital Life",
   "zh_name": "电商增长、去AI味写作与数字生活",
   "scope": "Anti-AI-slop prose editing (Humanizer), Google Analytics & SERP/e-commerce extraction (GA4 MCP, Apify MCP), social publishing (Postiz), transactional email (Resend MCP), open-source e-signatures (Documenso), WhatsApp & Home Assistant IoT MCPs.",
-  "last_updated": "2026-12-22T04:12:25Z",
-  "tool_count": 15,
+  "last_updated": "2026-12-24T09:30:04Z",
+  "tool_count": 18,
   "official_count": 13,
-  "community_count": 2,
+  "community_count": 5,
   "tools": [
     {
       "id": "firecrawl",
@@ -368,6 +368,79 @@
       "invoke_hint": "inklecate -o story.ink.json story.ink  # or npm install inkjs",
       "source_url": "https://github.com/inkle/ink",
       "last_verified": "2026-12-22"
+    },
+    {
+      "id": "brag-skill",
+      "origin": "community",
+      "maintainer": "Latent Spaces",
+      "task": "2.4 万 Star 爆款产品发布宣传片技能：直接读取你刚写完的代码仓库与真实界面，基于 HyperFrames 自动编排分镜、动效与节奏生成可发社媒的 Launch 短片",
+      "tool": "/brag (Repo-to-Launch-Video Skill)",
+      "type": "skill",
+      "domains": [
+        "web-av",
+        "growth-life",
+        "agent-ops"
+      ],
+      "tags": [
+        "launch-video",
+        "product-demo",
+        "hyperframes",
+        "code-to-video",
+        "agent-skill"
+      ],
+      "when_to_use": "刚写完一个开源项目、新功能或独立产品，想在 5 分钟内直接从代码库产出一支高颜值 Product Hunt / X / 掘金宣传短片时必装。",
+      "avoid_fallback": "不要写完好产品只贴一张干巴巴的终端截图发帖，也不要花两天从零学 After Effects K 关键帧。",
+      "invoke_hint": "npx skills add https://github.com/latent-spaces/brag --skill brag",
+      "source_url": "https://github.com/latent-spaces/brag",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "html-video",
+      "origin": "community",
+      "maintainer": "Nexu / Open Design",
+      "task": "面向编码 Agent 的本地文章/仓库转视频工具：内置 21 套专业分镜模板与技能包，输入微信公众号链接、博客 URL 或 GitHub 仓库即可渲染带配乐旁白的 MP4",
+      "tool": "html-video (Link / Repo / Article to MP4)",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "growth-life"
+      ],
+      "tags": [
+        "article-to-video",
+        "wechat-article",
+        "repo-explainer",
+        "hyperframes",
+        "templates"
+      ],
+      "when_to_use": "需要把技术长文、微信公众号文章或开源项目 README 快速转化为图文并茂的解读视频做多渠道分发时使用。",
+      "avoid_fallback": "不要把整篇几千字长文不经视觉分镜提炼直接贴成滚动字幕墙视频。",
+      "invoke_hint": "https://github.com/nexu-io/html-video",
+      "source_url": "https://github.com/nexu-io/html-video",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "money-printer-turbo",
+      "origin": "community",
+      "maintainer": "@harry0703",
+      "task": "15 万+ Star 开源短视频全自动批量生产引擎：输入一个主题或文案，自动串联网案撰写、拟人 TTS 配音、高清无版权实景 B-Roll 素材检索拼接、逐词字幕与 BGM 混音（含 REST API 与 MCP 生态）",
+      "tool": "MoneyPrinterTurbo",
+      "type": "platform",
+      "domains": [
+        "web-av",
+        "growth-life"
+      ],
+      "tags": [
+        "short-video-pipeline",
+        "b-roll-matching",
+        "tts-subtitles",
+        "fastapi",
+        "batch-video"
+      ],
+      "when_to_use": "自媒体矩阵或营销资讯号需要用实景视频素材（Stock B-Roll）而非纯代码几何图形批量生成竖屏口播解说短视频时使用。",
+      "avoid_fallback": "如果需要精确展示软件界面交互、数学推导或数据图表动画，请选 `HyperFrames` / `Remotion` / `Manim` 而非随机匹配风景素材的 B-Roll 拼接器。",
+      "invoke_hint": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "source_url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "last_verified": "2026-12-24"
     }
   ]
 }

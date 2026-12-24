@@ -3,9 +3,9 @@
   "name": "Browser Automation, Sandboxes & Dev Infra",
   "zh_name": "浏览器自动化、沙箱安全与工程效能",
   "scope": "Agent-ready headless browsers, isolated code-execution sandboxes, ultra-fast Rust code search/AST refactoring CLIs, modern runtimes, and performance profiling.",
-  "last_updated": "2026-12-22T04:12:25Z",
-  "tool_count": 71,
-  "official_count": 45,
+  "last_updated": "2026-12-24T09:30:04Z",
+  "tool_count": 72,
+  "official_count": 46,
   "community_count": 26,
   "tools": [
     {
@@ -1776,6 +1776,30 @@
       "invoke_hint": "https://github.com/game-ci/unity-builder",
       "source_url": "https://github.com/game-ci/unity-builder",
       "last_verified": "2026-12-22"
+    },
+    {
+      "id": "charm-vhs",
+      "origin": "official",
+      "maintainer": "Charmbracelet",
+      "task": "2.1 万 Star 命令行与开发工具“代码即终端录屏”工业标准：编写声明式 `.tape` 按键与等待脚本，在本地或 CI 无头输出字迹锐利、节奏完美的终端演示 MP4/GIF/WebM",
+      "tool": "VHS (Terminal GIFs & MP4s as Code)",
+      "type": "cli",
+      "domains": [
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "terminal-recording",
+        "cli-demo",
+        "code-to-video",
+        "devops",
+        "documentation"
+      ],
+      "when_to_use": "为 CLI 工具、MCP 服务、SDK 或开源仓库 README 制作零打字失误、每次发版可自动重新录制的终端实操演示视频时必用。",
+      "avoid_fallback": "不要靠人工开录屏软件手敲终端命令（不仅容易打错字暴露本机隐私路径，改一个参数还要全套重录）。",
+      "invoke_hint": "brew install vhs && vhs demo.tape",
+      "source_url": "https://github.com/charmbracelet/vhs",
+      "last_verified": "2026-12-24"
     }
   ]
 }

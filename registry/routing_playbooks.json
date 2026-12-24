@@ -2,29 +2,37 @@
   "intent_playbooks": [
     {
       "id": "automated-video-explainer-pipeline",
-      "intent_zh": "从文本/音频/数据自动生成带字幕与配音的短视频或产品宣传片",
-      "intent_en": "Generate captioned, narrated videos or product promos from text, audio, or structured data",
+      "intent_zh": "Code-to-Video 全栈代码生成视频：产品发布宣传片、数学算法可视化、终端 CLI 演示、实拍粗剪+代码动效包装与配音字幕对齐",
+      "intent_en": "Full-stack Code-to-Video: HTML/GSAP & React promos, 3b1b math/algo explainers, CLI terminal tapes, footage+code overlays, and word-aligned narration",
       "user_symptom_examples": [
         "把播客或论文转成带卡点字幕和真人感配音的视频",
         "批量做产品演示动画短片，不要幻灯片感",
         "Turn data or audio into a 60fps captioned promo video"
       ],
       "primary_tools": [
+        "hyperframes",
         "remotion",
+        "remotion-official-skills",
+        "manim-ce",
+        "charm-vhs",
         "whisperx",
         "qwen3-tts",
         "ffmpeg"
       ],
       "community_accelerators": [
+        "brag-skill",
         "video-shotcraft",
-        "ffmpeg-skill",
-        "rea-video",
-        "explainer-video"
+        "openmotion",
+        "manim-skill",
+        "rea-video"
       ],
       "companion_ops": [
+        "auto-editor",
+        "video-use",
+        "openmontage",
         "redis-celery"
       ],
-      "why_not_keywords": "用户常只提“短视频/宣传片”，纯关键词检索会漏掉音素级字幕对齐（WhisperX）以及防止 HTTP 超时的后台异步队列（Redis+Celery）。"
+      "why_not_keywords": "Code-to-Video 已分化为五大黄金搭配（HTML+GSAP、React+Remotion Skills、Manim 数学、VHS 终端录屏、Auto-Editor+video-use 实拍混剪），不配专属 Skill 极易写出在无头渲染下静止失效的墙钟 CSS 动画或新旧混杂报错的 Manim 代码。"
     },
     {
       "id": "massive-geospatial-realtime-canvas",
@@ -559,6 +567,56 @@
     }
   ],
   "decision_trees": [
+    {
+      "category_zh": "Code-to-Video（代码生成视频）六大主流技术搭配消歧",
+      "category_en": "Code-to-Video Mainstream Stack & Pairing Disambiguation",
+      "question_zh": "你的视频内容形态、技术栈偏好与开源商用授权要求是什么？",
+      "question_en": "What is your target video genre, authoring language, and commercial licensing requirement?",
+      "branches": [
+        {
+          "condition_zh": "用原生 HTML + CSS + GSAP 写产品宣传片/动效视频，且要求 Apache-2.0 零商业授权限制",
+          "condition_en": "Write standard HTML + CSS + seekable GSAP into MP4 under permissive Apache-2.0",
+          "pick": "hyperframes",
+          "origin": "official",
+          "reason_zh": "11.3 万 Star 新王，免 React 门槛；刚写完代码仓一键出宣传片直接搭配 `/brag` (`brag-skill`) 或品牌多尺寸 `openmotion`"
+        },
+        {
+          "condition_zh": "团队已有深厚 React/Tailwind 组件资产，需要生态最丰富的声明式组件视频与地图/字幕生态",
+          "condition_en": "React component video ecosystem with rich templates, captions & map animations",
+          "pick": "remotion",
+          "origin": "official",
+          "reason_zh": "必须搭配官方 `remotion-official-skills` 防墙钟 CSS 动画卡死（>3 人商业公司需注意官方许可，或选 MIT 无头 `revideo`）"
+        },
+        {
+          "condition_zh": "3Blue1Brown 风格数学公式推导（LaTeX）、几何证明、物理过程或算法/架构图解动画",
+          "condition_en": "3Blue1Brown-style LaTeX math proofs, geometry, physics, or algorithm explainers",
+          "pick": "manim-ce",
+          "origin": "official",
+          "reason_zh": "必须搭配 `manim-skill` 锁定社区版语法，彻底根治 LLM 混写旧版 `manimgl` 报错"
+        },
+        {
+          "condition_zh": "CLI 命令行工具、MCP 服务或终端 TUI 的高清零失误敲命令演示视频（可进 CI 自动重录）",
+          "condition_en": "Deterministic CLI / TUI terminal typing demo MP4 or GIF from `.tape` scripts",
+          "pick": "charm-vhs",
+          "origin": "official",
+          "reason_zh": "几行 `.tape` 代码即录像，字体锐利且绝不泄露本机隐私目录"
+        },
+        {
+          "condition_zh": "已有真人出镜口播或软件实录素材，需要自动砍掉静音口癖并叠加上层代码花字图表动效",
+          "condition_en": "Cut dead air from raw talking-head/screen footage and overlay code motion graphics",
+          "pick": "video-use",
+          "origin": "official",
+          "reason_zh": "搭配 `auto-editor` 波形级无损切静音 + `whisperx` 词级字幕 + HyperFrames/Remotion 动效层"
+        },
+        {
+          "condition_zh": "输入话题或公众号长文批量产出配音解说短视频（实景 B-Roll 混剪 vs 文章 HTML 模板成片）",
+          "condition_en": "Topic/article to narrated short videos (stock B-roll vs HTML article templates)",
+          "pick": "html-video",
+          "origin": "community",
+          "reason_zh": "技术文章/GitHub 仓库解读选 `html-video`；泛娱乐资讯实景 B-Roll 批量混剪选 `money-printer-turbo`"
+        }
+      ]
+    },
     {
       "category_zh": "3D 与空间计算六选一消歧",
       "category_en": "3D & Spatial Stack Disambiguation",
