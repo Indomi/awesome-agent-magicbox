@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:30:04Z",
+  "generated_at": "2026-12-24T09:31:30Z",
   "install_cmd": "npx skills add Indomi/awesome-agent-magicbox",
   "repo_url": "https://github.com/Indomi/awesome-agent-magicbox",
   "pages_url": "https://indomi.github.io/awesome-agent-magicbox/",
@@ -8,7 +8,7 @@
     "name": "agent-magicbox",
     "repo": "Indomi/awesome-agent-magicbox",
     "schema_version": "1.5.0",
-    "last_updated": "2026-12-24T09:30:04Z",
+    "last_updated": "2026-12-24T09:31:30Z",
     "total_tools": 290,
     "official_tools": 184,
     "community_tools": 106,
@@ -14288,7 +14288,7 @@
       "stars": 150611
     }
   ],
-  "pending_count": 52,
+  "pending_count": 46,
   "pending_candidates": [
     {
       "id": "linger",
@@ -14326,82 +14326,6 @@
         "profile": "agent-memory-eval"
       },
       "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "el4cteo-blender-skills",
-      "repo_full_name": "EL4CTEO/blender-skills",
-      "task": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animat",
-      "tool": "blender-skills",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "web-av"
-      ],
-      "tags": [
-        "3d",
-        "agent-skills",
-        "ai-agents",
-        "blender",
-        "blender-python",
-        "bpy",
-        "claude-code",
-        "claude-skills"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and C 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/EL4CTEO/blender-skills  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/EL4CTEO/blender-skills",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 6570,
-        "language": "Python",
-        "created_at": "2026-10-14",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "3d-gltf-blender-spatial"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@EL4CTEO"
-    },
-    {
-      "id": "scenario-labs-skills",
-      "repo_full_name": "scenario-labs/skills",
-      "task": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and ",
-      "tool": "skills",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "web-av"
-      ],
-      "tags": [
-        "3d-models",
-        "agent-skills",
-        "ai-agents",
-        "ai-art",
-        "blender",
-        "claude-code",
-        "claude-skills",
-        "codex"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right mode 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/scenario-labs/skills  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/scenario-labs/skills",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 5129,
-        "language": "Python",
-        "created_at": "2026-08-12",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "3d-gltf-blender-spatial"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@scenario-labs"
     },
     {
       "id": "claude-animation-skills",
@@ -15032,40 +14956,6 @@
       "maintainer": "@hovocope135-tech"
     },
     {
-      "id": "binkljinokef-hyperframes",
-      "origin": "community",
-      "maintainer": "@binkljinokef",
-      "repo_full_name": "binkljinokef/hyperframes",
-      "task": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
-      "tool": "hyperframes",
-      "type": "skill",
-      "domains": [
-        "web-av",
-        "agent-ops"
-      ],
-      "tags": [
-        "ai-video",
-        "claude-code",
-        "hyperframes",
-        "typescript",
-        "video-editor"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/binkljinokef/hyperframes  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/binkljinokef/hyperframes",
-      "last_verified": "2026-12-24",
-      "metrics": {
-        "stars": 739,
-        "language": "Python",
-        "created_at": "2026-12-17",
-        "pushed_at": "2026-12-23",
-        "track": "rising-30d",
-        "profile": "code-to-video-hyperframes"
-      },
-      "discovered_at": "2026-12-24"
-    },
-    {
       "id": "abacusai-bot",
       "origin": "community",
       "maintainer": "@abacusai",
@@ -15441,44 +15331,6 @@
       "discovered_at": "2026-12-17"
     },
     {
-      "id": "clip-studio-tabmate",
-      "origin": "community",
-      "maintainer": "@High-old-link",
-      "repo_full_name": "High-old-link/clip-studio-tabmate",
-      "task": "For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut remote that maps brush, zoom, and undo controls to hardware b",
-      "tool": "clip-studio-tabmate",
-      "type": "cli",
-      "domains": [
-        "web-av",
-        "agent-ops",
-        "dev-infra"
-      ],
-      "tags": [
-        "beginner-clip-studio-tabmate",
-        "clip",
-        "clip-studio-tabmate-2026",
-        "clip-studio-tabmate-desktop",
-        "clip-studio-tabmate-pc",
-        "clip-studio-tabmate-tutorial",
-        "clip-tabmate",
-        "clip-tabmate-tutorial"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut remote that 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/High-old-link/clip-studio-tabmate  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/High-old-link/clip-studio-tabmate",
-      "last_verified": "2026-12-24",
-      "metrics": {
-        "stars": 398,
-        "language": "Rust",
-        "created_at": "2026-12-15",
-        "pushed_at": "2026-12-17",
-        "track": "rising-30d",
-        "profile": "code-to-video-hyperframes"
-      },
-      "discovered_at": "2026-12-24"
-    },
-    {
       "id": "thinkbox-deadline-10",
       "origin": "community",
       "maintainer": "@parthribeiro",
@@ -15513,43 +15365,6 @@
         "pushed_at": "2026-12-17",
         "track": "rising-30d",
         "profile": "programmatic-video-motion"
-      },
-      "discovered_at": "2026-12-24"
-    },
-    {
-      "id": "videoscribe-pro",
-      "origin": "community",
-      "maintainer": "@quiet-debug-south",
-      "repo_full_name": "quiet-debug-south/videoscribe-pro",
-      "task": "Videoscribe Pro; whiteboard animation software for the Windows desktop; hand-drawn scene rendering, voiceover sync and export presets. Marketing and t",
-      "tool": "videoscribe-pro",
-      "type": "model",
-      "domains": [
-        "web-av",
-        "agent-ops"
-      ],
-      "tags": [
-        "alternative-to-videoscribe-pro",
-        "creative-toolkit",
-        "explainer-video",
-        "hyperframes",
-        "nlp",
-        "streamlit",
-        "video-to-text",
-        "videoscribe"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Videoscribe Pro; whiteboard animation software for the Windows desktop; hand-drawn scene rendering,  且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/quiet-debug-south/videoscribe-pro  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/quiet-debug-south/videoscribe-pro",
-      "last_verified": "2026-12-24",
-      "metrics": {
-        "stars": 390,
-        "language": "Rust",
-        "created_at": "2026-12-15",
-        "pushed_at": "2026-12-17",
-        "track": "rising-30d",
-        "profile": "code-to-video-hyperframes"
       },
       "discovered_at": "2026-12-24"
     },
@@ -15898,42 +15713,6 @@
         "profile": "agent-memory-eval"
       },
       "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "skills",
-      "repo_full_name": "skillland-io/skills",
-      "task": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
-      "tool": "skills",
-      "type": "workflow",
-      "domains": [
-        "agent-ops"
-      ],
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "skill-md",
-        "skills"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Co 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/skillland-io/skills  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/skillland-io/skills",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 159,
-        "language": "Unknown",
-        "created_at": "2026-11-25",
-        "pushed_at": "2026-12-14",
-        "track": "rising-30d",
-        "profile": "agent-skills-ecosystem"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@skillland-io"
     },
     {
       "id": "open-cascade",

@@ -495,6 +495,12 @@ def main() -> int:
                 if not (repo.get("description") or "").strip():
                     continue
                 full_lower = repo["full_name"].lower()
+                repo_short = repo["name"].lower()
+                desc_lower = (repo.get("description") or "").lower()
+                if repo_short in {r.split("/")[-1] for r in existing_repos} and repo["owner"]["login"] not in KNOWN_OFFICIAL_ORGS:
+                    continue
+                if any(bad in desc_lower for bad in ("crack", "keygen", "free download for windows", "tabmate", "videoscribe")):
+                    continue
                 if full_lower in skip_repos:
                     continue
                 if full_lower in by_repo:
