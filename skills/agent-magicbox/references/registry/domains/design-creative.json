@@ -3,7 +3,7 @@
   "name": "Visual Design, Generative Media & Diagrams",
   "zh_name": "视觉设计、生图与图表创作",
   "scope": "Design-to-code Figma context extraction, open-source UI prototyping (Penpot), node-based diffusion image workflows (ComfyUI), background removal (Rembg), vector/SVG optimization (SVGO), interactive animations (Rive), and diagram-as-code (Excalidraw/Mermaid).",
-  "last_updated": "2026-12-24T09:31:30Z",
+  "last_updated": "2026-12-27T06:55:32Z",
   "tool_count": 24,
   "official_count": 16,
   "community_count": 8,

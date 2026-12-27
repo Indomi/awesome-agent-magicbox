@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:31:30Z",
+  "generated_at": "2026-12-27T06:55:32Z",
   "install_cmd": "npx skills add Indomi/awesome-agent-magicbox",
   "repo_url": "https://github.com/Indomi/awesome-agent-magicbox",
   "pages_url": "https://indomi.github.io/awesome-agent-magicbox/",
@@ -8,7 +8,7 @@
     "name": "agent-magicbox",
     "repo": "Indomi/awesome-agent-magicbox",
     "schema_version": "1.5.0",
-    "last_updated": "2026-12-24T09:31:30Z",
+    "last_updated": "2026-12-27T06:55:32Z",
     "total_tools": 290,
     "official_tools": 184,
     "community_tools": 106,
@@ -14288,7 +14288,7 @@
       "stars": 150611
     }
   ],
-  "pending_count": 46,
+  "pending_count": 80,
   "pending_candidates": [
     {
       "id": "linger",
@@ -14326,6 +14326,79 @@
         "profile": "agent-memory-eval"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "unlazy",
+      "origin": "community",
+      "maintainer": "@Leonxlnx",
+      "repo_full_name": "Leonxlnx/unlazy",
+      "task": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the who",
+      "tool": "unlazy",
+      "type": "workflow",
+      "domains": [
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "llm",
+        "productivity",
+        "prompt-engineering",
+        "skill"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep an 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Leonxlnx/unlazy  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Leonxlnx/unlazy",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 4769,
+        "language": "JavaScript",
+        "created_at": "2026-08-09",
+        "pushed_at": "2026-12-19",
+        "track": "breakout-180d",
+        "profile": "agent-native-engines"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "id": "bob",
+      "origin": "community",
+      "maintainer": "@Bndrwe",
+      "repo_full_name": "Bndrwe/bob",
+      "task": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+      "tool": "bob",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "3d-game"
+      ],
+      "tags": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Bndrwe/bob  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Bndrwe/bob",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 4296,
+        "language": "Python",
+        "created_at": "2026-12-18",
+        "pushed_at": "2026-12-26",
+        "track": "rising-30d",
+        "profile": "agent-native-engines"
+      },
+      "discovered_at": "2026-12-27"
     },
     {
       "id": "claude-animation-skills",
@@ -14366,6 +14439,46 @@
       "discovered_at": "2026-12-24"
     },
     {
+      "id": "agentero",
+      "origin": "community",
+      "maintainer": "@poco-ai",
+      "repo_full_name": "poco-ai/Agentero",
+      "task": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "tool": "Agentero",
+      "type": "mcp",
+      "domains": [
+        "research-pkm",
+        "web-av",
+        "3d-game",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "academic",
+        "ai-agents",
+        "citations",
+        "desktop-app",
+        "dsh-plugin",
+        "knowledge-base",
+        "literature-review",
+        "llm"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/poco-ai/Agentero  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/poco-ai/Agentero",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 3432,
+        "language": "TypeScript",
+        "created_at": "2026-07-07",
+        "pushed_at": "2026-12-27",
+        "track": "breakout-180d",
+        "profile": "academic-pkm-mcp"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "video-talkcraft",
       "origin": "community",
       "maintainer": "@Vincentwei1021",
@@ -14401,6 +14514,120 @@
         "profile": "programmatic-video-motion"
       },
       "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "webcmd",
+      "origin": "community",
+      "maintainer": "@agentrhq",
+      "repo_full_name": "agentrhq/webcmd",
+      "task": "Self-learning agent browser",
+      "tool": "webcmd",
+      "type": "cli",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "browser-automation",
+        "browser-use",
+        "cli",
+        "developer-tools",
+        "playwright",
+        "self-learning-ai"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Self-learning agent browser 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/agentrhq/webcmd  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/agentrhq/webcmd",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 2822,
+        "language": "TypeScript",
+        "created_at": "2026-07-02",
+        "pushed_at": "2026-12-26",
+        "track": "breakout-180d",
+        "profile": "browser-automation-agent"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "id": "passenger",
+      "origin": "community",
+      "maintainer": "@Zaneris",
+      "repo_full_name": "Zaneris/passenger",
+      "task": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live ",
+      "tool": "passenger",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Zaneris/passenger  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Zaneris/passenger",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 2583,
+        "language": "C#",
+        "created_at": "2026-10-11",
+        "pushed_at": "2026-12-27",
+        "track": "breakout-180d",
+        "profile": "game-engine-mcp"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "id": "hatamoto",
+      "origin": "community",
+      "maintainer": "@Zen-Labs-Corp",
+      "repo_full_name": "Zen-Labs-Corp/hatamoto",
+      "task": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+      "tool": "hatamoto",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "aeo",
+        "api",
+        "cms",
+        "extism",
+        "geo",
+        "go",
+        "golang",
+        "headless-cms"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates an 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Zen-Labs-Corp/hatamoto  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Zen-Labs-Corp/hatamoto",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 2495,
+        "language": "Go",
+        "created_at": "2026-10-27",
+        "pushed_at": "2026-12-27",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-27"
     },
     {
       "id": "blender-plugin",
@@ -14439,6 +14666,43 @@
         "profile": "3d-gltf-blender-spatial"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "rustyard",
+      "origin": "community",
+      "maintainer": "@rustyardorg",
+      "repo_full_name": "rustyardorg/rustyard",
+      "task": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "tool": "rustyard",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agents",
+        "app-store",
+        "cli",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools",
+        "iced",
+        "linux"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/rustyardorg/rustyard  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/rustyardorg/rustyard",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 1766,
+        "language": "Rust",
+        "created_at": "2026-12-14",
+        "pushed_at": "2026-12-27",
+        "track": "rising-30d",
+        "profile": "mcp-servers"
+      },
+      "discovered_at": "2026-12-27"
     },
     {
       "id": "pireel",
@@ -14553,6 +14817,44 @@
       "discovered_at": "2026-12-24"
     },
     {
+      "id": "shift",
+      "origin": "community",
+      "maintainer": "@chen9965",
+      "repo_full_name": "chen9965/shift",
+      "task": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, ",
+      "tool": "shift",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "web-av",
+        "dev-infra"
+      ],
+      "tags": [
+        "agent-harness",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "deepseek",
+        "developer-tools",
+        "git-worktree"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Open-source coding agent harness. Run competing patches in parallel, design tests independently, and 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/chen9965/shift  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/chen9965/shift",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 1422,
+        "language": "JavaScript",
+        "created_at": "2026-11-30",
+        "pushed_at": "2026-12-27",
+        "track": "rising-30d",
+        "profile": "mcp-servers"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "imagination-studio-by-keys-wasserman",
       "origin": "community",
       "maintainer": "@Keys-Wasserman",
@@ -14591,6 +14893,36 @@
       "discovered_at": "2026-12-24"
     },
     {
+      "id": "openboard",
+      "origin": "community",
+      "maintainer": "@igorsyrbu",
+      "repo_full_name": "igorsyrbu/openboard",
+      "task": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.",
+      "tool": "openboard",
+      "type": "mcp",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "mcp-servers"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI a 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/igorsyrbu/openboard  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/igorsyrbu/openboard",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 1396,
+        "language": "Rust",
+        "created_at": "2026-12-04",
+        "pushed_at": "2026-12-27",
+        "track": "rising-30d",
+        "profile": "mcp-servers"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "dictator-win",
       "origin": "community",
       "maintainer": "@sarvarbekabdupattoyev",
@@ -14627,6 +14959,44 @@
         "profile": "agent-memory-eval"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "devnors-data-python",
+      "origin": "community",
+      "maintainer": "@DevnorsAI",
+      "repo_full_name": "DevnorsAI/devnors-data-python",
+      "task": "Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI Agent、RAG 与工具调用而建。Python SDK for Chinese legal data (l",
+      "tool": "devnors-data-python",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agents",
+        "api-client",
+        "case-law",
+        "china",
+        "chinese",
+        "company-data",
+        "data-api",
+        "due-diligence"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI Agen 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/DevnorsAI/devnors-data-python  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/DevnorsAI/devnors-data-python",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 1072,
+        "language": "Python",
+        "created_at": "2026-07-24",
+        "pushed_at": "2026-12-22",
+        "track": "breakout-180d",
+        "profile": "local-rag-search-mcp"
+      },
+      "discovered_at": "2026-12-27"
     },
     {
       "id": "pibot",
@@ -14703,6 +15073,44 @@
       "discovered_at": "2026-12-17"
     },
     {
+      "id": "k-graph-saas",
+      "origin": "community",
+      "maintainer": "@KrisWuli006",
+      "repo_full_name": "KrisWuli006/k-graph-saas",
+      "task": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milv",
+      "tool": "k-graph-saas",
+      "type": "mcp",
+      "domains": [
+        "data-docs",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "document-qa",
+        "entity-extraction",
+        "graph-visualization",
+        "graphrag",
+        "hybrid-search",
+        "knowledge-base",
+        "knowledge-graph",
+        "llm"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-t 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/KrisWuli006/k-graph-saas  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/KrisWuli006/k-graph-saas",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 946,
+        "language": "Python",
+        "created_at": "2026-12-10",
+        "pushed_at": "2026-12-26",
+        "track": "rising-30d",
+        "profile": "local-rag-search-mcp"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "kition",
       "origin": "community",
       "maintainer": "@KitionAI",
@@ -14740,6 +15148,45 @@
         "profile": "cad-3d-printing-agent"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "a7s-builder",
+      "origin": "community",
+      "maintainer": "@A7s-AI",
+      "repo_full_name": "A7s-AI/a7s-builder",
+      "task": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+      "tool": "a7s-builder",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "codex",
+        "mcp",
+        "saas-starter",
+        "tanstack-start"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Wo 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/A7s-AI/a7s-builder  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/A7s-AI/a7s-builder",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 892,
+        "language": "TypeScript",
+        "created_at": "2026-12-14",
+        "pushed_at": "2026-12-24",
+        "track": "rising-30d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-27"
     },
     {
       "id": "contentskills",
@@ -14886,6 +15333,43 @@
       "maintainer": "@fahniazz"
     },
     {
+      "id": "dsh-purge",
+      "origin": "community",
+      "maintainer": "@binkljinokef",
+      "repo_full_name": "binkljinokef/dsh-purge",
+      "task": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedgin",
+      "tool": "dsh-purge",
+      "type": "cli",
+      "domains": [
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-jailbreak",
+        "deepseek-harness",
+        "dsh",
+        "dsh-jailbreak",
+        "dsh-purge",
+        "jailbreak",
+        "llm-red-teaming",
+        "prompt-injection"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/binkljinokef/dsh-purge  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/binkljinokef/dsh-purge",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 817,
+        "language": "Python",
+        "created_at": "2026-12-21",
+        "pushed_at": "2026-12-27",
+        "track": "rising-30d",
+        "profile": "agent-harness-context"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "snapcn",
       "origin": "community",
       "maintainer": "@shadcn-labs",
@@ -14956,6 +15440,40 @@
       "maintainer": "@hovocope135-tech"
     },
     {
+      "id": "sleepy-character-lab",
+      "origin": "community",
+      "maintainer": "@sleepy-zone",
+      "repo_full_name": "sleepy-zone/sleepy-character-lab",
+      "task": "Local-first character design studio for DeepSeek Harness: character cards, hair/outfit/shoe/pose asset libraries, and character renders.",
+      "tool": "sleepy-character-lab",
+      "type": "workflow",
+      "domains": [
+        "agent-ops"
+      ],
+      "tags": [
+        "ai-art",
+        "character-design",
+        "codex",
+        "deepseek-harness",
+        "dsh-plugin",
+        "source-available"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Local-first character design studio for DeepSeek Harness: character cards, hair/outfit/shoe/pose ass 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/sleepy-zone/sleepy-character-lab  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/sleepy-zone/sleepy-character-lab",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 739,
+        "language": "HTML",
+        "created_at": "2026-12-01",
+        "pushed_at": "2026-12-26",
+        "track": "rising-30d",
+        "profile": "agent-harness-context"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "abacusai-bot",
       "origin": "community",
       "maintainer": "@abacusai",
@@ -14992,6 +15510,85 @@
         "profile": "agent-sandbox-runtime"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "oh-my-cpa",
+      "origin": "community",
+      "maintainer": "@WizisCool",
+      "repo_full_name": "WizisCool/oh-my-cpa",
+      "task": "Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, and MCP.",
+      "tool": "oh-my-cpa",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "web-av",
+        "agent-ops",
+        "data-docs",
+        "dev-infra"
+      ],
+      "tags": [
+        "ai-agent",
+        "ai-gateway",
+        "cliproxyapi",
+        "cost-tracking",
+        "cpa",
+        "dashboard",
+        "docker",
+        "golang"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request ana 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/WizisCool/oh-my-cpa  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/WizisCool/oh-my-cpa",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 626,
+        "language": "TypeScript",
+        "created_at": "2026-09-12",
+        "pushed_at": "2026-12-26",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "id": "soundbox",
+      "origin": "community",
+      "maintainer": "@mirli-ai",
+      "repo_full_name": "mirli-ai/soundbox",
+      "task": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. D",
+      "tool": "soundbox",
+      "type": "mcp",
+      "domains": [
+        "web-av",
+        "agent-ops",
+        "3d-game"
+      ],
+      "tags": [
+        "ai-music",
+        "ai-sound-effects",
+        "ai-voice",
+        "audio-generation",
+        "claude-code",
+        "elevenlabs-alternative",
+        "game-audio",
+        "local-ai"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-s 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/mirli-ai/soundbox  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/mirli-ai/soundbox",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 617,
+        "language": "TypeScript",
+        "created_at": "2026-10-13",
+        "pushed_at": "2026-12-26",
+        "track": "breakout-180d",
+        "profile": "tts-asr-voice-ai"
+      },
+      "discovered_at": "2026-12-27"
     },
     {
       "id": "opentv",
@@ -15069,6 +15666,44 @@
       "discovered_at": "2026-12-24"
     },
     {
+      "id": "oss-invisible-playwright-mcp",
+      "origin": "community",
+      "maintainer": "@oss-invisible",
+      "repo_full_name": "oss-invisible/playwright_mcp",
+      "task": "invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python,",
+      "tool": "playwright_mcp",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops",
+        "data-docs"
+      ],
+      "tags": [
+        "ai-tools",
+        "antidetect-browser",
+        "autonomous-agents",
+        "browser-agent",
+        "browser-automation",
+        "claude-code-plugin",
+        "computer-use",
+        "gemini-cli"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent brows 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/oss-invisible/playwright_mcp  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/oss-invisible/playwright_mcp",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 571,
+        "language": "Python",
+        "created_at": "2026-09-29",
+        "pushed_at": "2026-12-26",
+        "track": "breakout-180d",
+        "profile": "browser-automation-agent"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "hi-harness",
       "origin": "community",
       "maintainer": "@hi-harness",
@@ -15107,6 +15742,45 @@
       "discovered_at": "2026-12-17"
     },
     {
+      "id": "spytrend-mcp",
+      "origin": "community",
+      "maintainer": "@Spytrend",
+      "repo_full_name": "Spytrend/spytrend-mcp",
+      "task": "Official Spytrend MCP server connection metadata, documentation, examples, and AI workflows for Meta and TikTok advertising analytics.",
+      "tool": "spytrend-mcp",
+      "type": "mcp",
+      "domains": [
+        "growth-life",
+        "office-biz",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "ad-analytics",
+        "ad-intelligence",
+        "advertising",
+        "ai-assistant-tools",
+        "chatgpt",
+        "claude",
+        "competitive-analysis",
+        "creative-analysis"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Official Spytrend MCP server connection metadata, documentation, examples, and AI workflows for Meta 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Spytrend/spytrend-mcp  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Spytrend/spytrend-mcp",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 524,
+        "language": "Python",
+        "created_at": "2026-09-01",
+        "pushed_at": "2026-12-26",
+        "track": "breakout-180d",
+        "profile": "growth-analytics-mcp"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "ai-motion-studio",
       "origin": "community",
       "maintainer": "@gmidave",
@@ -15142,6 +15816,45 @@
         "profile": "programmatic-video-motion"
       },
       "discovered_at": "2026-12-24"
+    },
+    {
+      "id": "tsubunova",
+      "origin": "community",
+      "maintainer": "@HarukiExplorer",
+      "repo_full_name": "HarukiExplorer/TsubuNova",
+      "task": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks,",
+      "tool": "TsubuNova",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "dev-infra",
+        "web-av"
+      ],
+      "tags": [
+        "flipbook",
+        "game-development",
+        "godot",
+        "mcp-server",
+        "model-context-protocol",
+        "particle-system",
+        "procedural-generation",
+        "shaders"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, expor 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/HarukiExplorer/TsubuNova  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/HarukiExplorer/TsubuNova",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 465,
+        "language": "JavaScript",
+        "created_at": "2026-12-15",
+        "pushed_at": "2026-12-26",
+        "track": "rising-30d",
+        "profile": "gamedev-mcp-skills"
+      },
+      "discovered_at": "2026-12-27"
     },
     {
       "id": "speech-studio",
@@ -15256,6 +15969,43 @@
       "discovered_at": "2026-12-17"
     },
     {
+      "id": "hyperbrowser",
+      "origin": "community",
+      "maintainer": "@Eduartang",
+      "repo_full_name": "Eduartang/hyperbrowser",
+      "task": "Hyperbrowser; cloud browser automation platform for web agents; headless browser sessions, CAPTCHA handling, proxy rotation. Developers and AI agent b",
+      "tool": "hyperbrowser",
+      "type": "workflow",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "browserbase-alternative",
+        "cdp",
+        "hyperbrowser",
+        "hyperbrowser-alternatives",
+        "hyperbrowser-comparison",
+        "hyperbrowser-desktop",
+        "hyperbrowser-features",
+        "hyperbrowser-pc"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Hyperbrowser; cloud browser automation platform for web agents; headless browser sessions, CAPTCHA h 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Eduartang/hyperbrowser  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Eduartang/hyperbrowser",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 431,
+        "language": "Rust",
+        "created_at": "2026-12-22",
+        "pushed_at": "2026-12-24",
+        "track": "rising-30d",
+        "profile": "browser-automation-agent"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "gameassetstudio",
       "origin": "community",
       "maintainer": "@JaySpiffy",
@@ -15292,6 +16042,154 @@
         "profile": "game-engine-mcp"
       },
       "discovered_at": "2026-12-17"
+    },
+    {
+      "id": "openhands",
+      "origin": "community",
+      "maintainer": "@adelcetin",
+      "repo_full_name": "adelcetin/openhands",
+      "task": "Openhands; open-source AI coding agent for terminal and desktop workflows; sandboxed execution, repo-aware edits and multi-step task planning. Develop",
+      "tool": "openhands",
+      "type": "infra",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "agent",
+        "agent-architecture",
+        "agentic-architecture",
+        "cli",
+        "cursor",
+        "developer-tools",
+        "llms",
+        "openhands"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Openhands; open-source AI coding agent for terminal and desktop workflows; sandboxed execution, repo 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/adelcetin/openhands  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/adelcetin/openhands",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 427,
+        "language": "Rust",
+        "created_at": "2026-12-22",
+        "pushed_at": "2026-12-24",
+        "track": "rising-30d",
+        "profile": "agent-sandbox-runtime"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "id": "smol-developer",
+      "origin": "community",
+      "maintainer": "@Osen556",
+      "repo_full_name": "Osen556/smol-developer",
+      "task": "Smol Developer is a local coding agent built for developers who want AI-generated project scaffolding without a cloud dependency, with plan-then-execu",
+      "tool": "smol-developer",
+      "type": "infra",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "alternative-to-smol-developer",
+        "async",
+        "bravo",
+        "concurrency",
+        "futures",
+        "langchain",
+        "microvm",
+        "runtime"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Smol Developer is a local coding agent built for developers who want AI-generated project scaffoldin 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/Osen556/smol-developer  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/Osen556/smol-developer",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 427,
+        "language": "Rust",
+        "created_at": "2026-12-22",
+        "pushed_at": "2026-12-24",
+        "track": "rising-30d",
+        "profile": "agent-sandbox-runtime"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "id": "playwright-mcp",
+      "origin": "community",
+      "maintainer": "@banerjee-xin623",
+      "repo_full_name": "banerjee-xin623/playwright-mcp",
+      "task": "Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and s",
+      "tool": "playwright-mcp",
+      "type": "mcp",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "chromium",
+        "cli",
+        "cursor",
+        "data-extraction",
+        "end-to-end-testing",
+        "firefox",
+        "mcp-server",
+        "playwright"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Conte 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/banerjee-xin623/playwright-mcp  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/banerjee-xin623/playwright-mcp",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 424,
+        "language": "Rust",
+        "created_at": "2026-12-22",
+        "pushed_at": "2026-12-24",
+        "track": "rising-30d",
+        "profile": "browser-automation-agent"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "id": "skyvern",
+      "origin": "community",
+      "maintainer": "@DavidWalker940",
+      "repo_full_name": "DavidWalker940/skyvern",
+      "task": "Skyvern builds browser automation from natural language prompts, letting developers describe tasks and have agents complete them on any site, with scr",
+      "tool": "skyvern",
+      "type": "workflow",
+      "domains": [
+        "dev-infra",
+        "agent-ops"
+      ],
+      "tags": [
+        "api",
+        "computer",
+        "debugging",
+        "gpt",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "skyvern"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Skyvern builds browser automation from natural language prompts, letting developers describe tasks a 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/DavidWalker940/skyvern  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/DavidWalker940/skyvern",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 423,
+        "language": "Rust",
+        "created_at": "2026-12-22",
+        "pushed_at": "2026-12-24",
+        "track": "rising-30d",
+        "profile": "browser-automation-agent"
+      },
+      "discovered_at": "2026-12-27"
     },
     {
       "id": "mirabase",
@@ -15436,6 +16334,79 @@
       "discovered_at": "2026-12-24"
     },
     {
+      "id": "dotta-experiments",
+      "origin": "community",
+      "maintainer": "@aimrdy",
+      "repo_full_name": "aimrdy/dotta-experiments",
+      "task": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + T",
+      "tool": "dotta-experiments",
+      "type": "workflow",
+      "domains": [
+        "3d-game",
+        "web-av",
+        "agent-ops"
+      ],
+      "tags": [
+        "claude-code",
+        "claude-skill",
+        "pixel-art",
+        "threejs",
+        "webgpu"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/aimrdy/dotta-experiments  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/aimrdy/dotta-experiments",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 373,
+        "language": "JavaScript",
+        "created_at": "2026-12-24",
+        "pushed_at": "2026-12-24",
+        "track": "rising-30d",
+        "profile": "webgpu-geospatial-viz"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
+      "id": "sculta-rattle",
+      "origin": "community",
+      "maintainer": "@ShuaixinHuang",
+      "repo_full_name": "ShuaixinHuang/sculta-rattle",
+      "task": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical ass",
+      "tool": "sculta-rattle",
+      "type": "mcp",
+      "domains": [
+        "3d-game",
+        "agent-ops",
+        "dev-infra"
+      ],
+      "tags": [
+        "3d-engine",
+        "3d-graphics",
+        "3d-modeling",
+        "ai-agents",
+        "ai-native",
+        "cad",
+        "computational-geometry",
+        "geometry-processing"
+      ],
+      "when_to_use": "TODO(review): 当任务涉及 Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design param 且需要专用开源方案时评估选用。",
+      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
+      "invoke_hint": "git clone https://github.com/ShuaixinHuang/sculta-rattle  # inspect README for CLI/MCP/package quickstart",
+      "source_url": "https://github.com/ShuaixinHuang/sculta-rattle",
+      "last_verified": "2026-12-27",
+      "metrics": {
+        "stars": 322,
+        "language": "Python",
+        "created_at": "2026-12-19",
+        "pushed_at": "2026-12-26",
+        "track": "rising-30d",
+        "profile": "cad-3d-printing-agent"
+      },
+      "discovered_at": "2026-12-27"
+    },
+    {
       "id": "motionscript",
       "origin": "community",
       "maintainer": "@egoist",
@@ -15528,442 +16499,6 @@
         "pushed_at": "2026-12-17",
         "track": "rising-30d",
         "profile": "agent-memory-eval"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "banana3-3d-poster",
-      "origin": "community",
-      "maintainer": "@maobao-ai",
-      "repo_full_name": "maobao-ai/banana3-3d-poster",
-      "task": "Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA decomposition & Hy",
-      "tool": "banana3-3d-poster",
-      "type": "workflow",
-      "domains": [
-        "web-av",
-        "agent-ops",
-        "3d-game"
-      ],
-      "tags": [
-        "3d-poster",
-        "agent-skills",
-        "ai-video",
-        "antigravity",
-        "hyperframes",
-        "motion-poster",
-        "nano-banana",
-        "nano-banana-3"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster  且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/maobao-ai/banana3-3d-poster  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/maobao-ai/banana3-3d-poster",
-      "last_verified": "2026-12-24",
-      "metrics": {
-        "stars": 234,
-        "language": "Python",
-        "created_at": "2026-12-11",
-        "pushed_at": "2026-12-15",
-        "track": "rising-30d",
-        "profile": "code-to-video-hyperframes"
-      },
-      "discovered_at": "2026-12-24"
-    },
-    {
-      "id": "andrewframes",
-      "origin": "community",
-      "maintainer": "@Bndrwe",
-      "repo_full_name": "Bndrwe/andrewframes",
-      "task": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no",
-      "tool": "andrewframes",
-      "type": "skill",
-      "domains": [
-        "web-av",
-        "agent-ops",
-        "dev-infra"
-      ],
-      "tags": [
-        "code-to-video-hyperframes"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/Bndrwe/andrewframes  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/Bndrwe/andrewframes",
-      "last_verified": "2026-12-24",
-      "metrics": {
-        "stars": 223,
-        "language": "Shell",
-        "created_at": "2026-12-18",
-        "pushed_at": "2026-12-23",
-        "track": "rising-30d",
-        "profile": "code-to-video-hyperframes"
-      },
-      "discovered_at": "2026-12-24"
-    },
-    {
-      "id": "construct",
-      "origin": "community",
-      "maintainer": "@rtmandreyev",
-      "repo_full_name": "rtmandreyev/construct",
-      "task": "Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and pr",
-      "tool": "construct",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "data-docs"
-      ],
-      "tags": [
-        "3d-printing",
-        "3d-visualization",
-        "agent-based-modeling",
-        "agent-skills",
-        "ai-agents",
-        "blender-addon",
-        "cad",
-        "claude-code"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Persistent, editable objects for AI agents: researched part by part, honest about what is known, and 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/rtmandreyev/construct  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/rtmandreyev/construct",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 215,
-        "language": "Python",
-        "created_at": "2026-10-24",
-        "pushed_at": "2026-12-16",
-        "track": "breakout-180d",
-        "profile": "game-engine-mcp"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "corpdock",
-      "origin": "community",
-      "maintainer": "@corpdock-ai",
-      "repo_full_name": "corpdock-ai/corpdock",
-      "task": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise ",
-      "tool": "corpdock",
-      "type": "mcp",
-      "domains": [
-        "dev-infra",
-        "agent-ops",
-        "web-av",
-        "data-docs"
-      ],
-      "tags": [
-        "agent-workbench",
-        "ai-agent",
-        "deepseek",
-        "dingtalk",
-        "docker-compose",
-        "enterprise-ai",
-        "feishu",
-        "golang"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% K 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/corpdock-ai/corpdock  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/corpdock-ai/corpdock",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 191,
-        "language": "TypeScript",
-        "created_at": "2026-12-09",
-        "pushed_at": "2026-12-16",
-        "track": "rising-30d",
-        "profile": "agent-sandbox-runtime"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "swarmcns",
-      "origin": "community",
-      "maintainer": "@swarmcns",
-      "repo_full_name": "swarmcns/swarmcns",
-      "task": "SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP se",
-      "tool": "swarmcns",
-      "type": "mcp",
-      "domains": [
-        "agent-ops",
-        "data-docs"
-      ],
-      "tags": [
-        "agent-harness",
-        "agent-orchestration",
-        "agent-swarm",
-        "agentic-coding",
-        "ai-agents",
-        "ai-coding",
-        "ai-software-factory",
-        "antigravity"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git- 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/swarmcns/swarmcns  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/swarmcns/swarmcns",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 178,
-        "language": "Python",
-        "created_at": "2026-11-24",
-        "pushed_at": "2026-12-17",
-        "track": "rising-30d",
-        "profile": "agent-memory-eval"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "open-cascade",
-      "repo_full_name": "egotv/open-cascade",
-      "task": "Open-source speech to speech, fully local, alternative to GPT-Live. One command runs the whole call on your Mac or GPU.",
-      "tool": "open-cascade",
-      "type": "model",
-      "domains": [
-        "web-av",
-        "agent-ops",
-        "3d-game"
-      ],
-      "tags": [
-        "conversational-ai",
-        "gemma",
-        "gguf",
-        "gpt-live",
-        "livekit",
-        "llama-cpp",
-        "local-llm",
-        "mlx"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Open-source speech to speech, fully local, alternative to GPT-Live. One command runs the whole call  且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/egotv/open-cascade  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/egotv/open-cascade",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 147,
-        "language": "Python",
-        "created_at": "2026-12-01",
-        "pushed_at": "2026-12-16",
-        "track": "rising-30d",
-        "profile": "tts-asr-voice-ai"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@egotv"
-    },
-    {
-      "id": "charbaby",
-      "repo_full_name": "directed-games/charbaby",
-      "task": "Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal. MIT.",
-      "tool": "charbaby",
-      "type": "library",
-      "domains": [
-        "3d-game",
-        "web-av"
-      ],
-      "tags": [
-        "webgpu-geospatial-viz"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Un 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/directed-games/charbaby  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/directed-games/charbaby",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 146,
-        "language": "Python",
-        "created_at": "2026-12-14",
-        "pushed_at": "2026-12-15",
-        "track": "rising-30d",
-        "profile": "webgpu-geospatial-viz"
-      },
-      "discovered_at": "2026-12-17",
-      "origin": "community",
-      "maintainer": "@directed-games"
-    },
-    {
-      "id": "viral-hook-launch",
-      "origin": "community",
-      "maintainer": "@atharvamhaske",
-      "repo_full_name": "atharvamhaske/viral-hook-launch",
-      "task": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
-      "tool": "viral-hook-launch",
-      "type": "workflow",
-      "domains": [
-        "web-av",
-        "agent-ops"
-      ],
-      "tags": [
-        "agent-skills",
-        "claude-code",
-        "launch-video",
-        "motion-graphics",
-        "remotion"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour,  且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/atharvamhaske/viral-hook-launch  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/atharvamhaske/viral-hook-launch",
-      "last_verified": "2026-12-24",
-      "metrics": {
-        "stars": 124,
-        "language": "TypeScript",
-        "created_at": "2026-12-23",
-        "pushed_at": "2026-12-23",
-        "track": "rising-30d",
-        "profile": "programmatic-video-motion"
-      },
-      "discovered_at": "2026-12-24"
-    },
-    {
-      "id": "content-machine",
-      "origin": "community",
-      "maintainer": "@Sujals18",
-      "repo_full_name": "Sujals18/content-machine",
-      "task": "Content Machine turns topics into inspectable short-video MP4s and resumable artifacts.",
-      "tool": "content-machine",
-      "type": "cli",
-      "domains": [
-        "web-av",
-        "dev-infra"
-      ],
-      "tags": [
-        "ai-content-creation",
-        "automation",
-        "cli",
-        "content-machine",
-        "npm",
-        "remotion",
-        "short-form-video",
-        "shorts"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Content Machine turns topics into inspectable short-video MP4s and resumable artifacts. 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/Sujals18/content-machine  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/Sujals18/content-machine",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 110,
-        "language": "HTML",
-        "created_at": "2026-12-09",
-        "pushed_at": "2026-12-15",
-        "track": "rising-30d",
-        "profile": "programmatic-video-motion"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "cosmicphantom",
-      "origin": "community",
-      "maintainer": "@JZzzzStudio",
-      "repo_full_name": "JZzzzStudio/CosmicPhantom",
-      "task": "本地优先、确认后生效、可审计的 AI Agent 长期记忆引擎。原始事件可回放，记忆可纠错，答案能回到原话。｜ Local-first, confirmation-gated, auditable memory for AI agents.",
-      "tool": "CosmicPhantom",
-      "type": "mcp",
-      "domains": [
-        "agent-ops",
-        "data-docs"
-      ],
-      "tags": [
-        "agent-memory",
-        "ai-agents",
-        "auditable",
-        "llm-memory",
-        "local-first",
-        "long-term-memory",
-        "mcp",
-        "memory-engine"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 本地优先、确认后生效、可审计的 AI Agent 长期记忆引擎。原始事件可回放，记忆可纠错，答案能回到原话。｜ Local-first, confirmation-gated, auditable m 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/JZzzzStudio/CosmicPhantom  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/JZzzzStudio/CosmicPhantom",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 101,
-        "language": "JavaScript",
-        "created_at": "2026-11-27",
-        "pushed_at": "2026-12-09",
-        "track": "rising-30d",
-        "profile": "agent-memory-eval"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "software-factory",
-      "origin": "community",
-      "maintainer": "@agentrail-co",
-      "repo_full_name": "agentrail-co/software-factory",
-      "task": "Open-source, local-first software factory for AI coding agents — sandboxed runs with zero write credentials, offline deterministic gates, team governa",
-      "tool": "software-factory",
-      "type": "mcp",
-      "domains": [
-        "dev-infra",
-        "agent-ops",
-        "web-av"
-      ],
-      "tags": [
-        "agentic-coding",
-        "ai-agents",
-        "ai-security",
-        "ci-cd",
-        "claude-code",
-        "code-review",
-        "codex",
-        "coding-agent"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Open-source, local-first software factory for AI coding agents — sandboxed runs with zero write cred 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/agentrail-co/software-factory  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/agentrail-co/software-factory",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 100,
-        "language": "TypeScript",
-        "created_at": "2026-11-22",
-        "pushed_at": "2026-12-17",
-        "track": "rising-30d",
-        "profile": "agent-sandbox-runtime"
-      },
-      "discovered_at": "2026-12-17"
-    },
-    {
-      "id": "leanui",
-      "origin": "community",
-      "maintainer": "@wieslawsoltes",
-      "repo_full_name": "wieslawsoltes/LeanUI",
-      "task": "Lean 4 formally verified UI framework, compiler, 54-tool MCP & ACP v2 agentic platform, and 2D/3D visual docking IDE for Views and ViewModels.",
-      "tool": "LeanUI",
-      "type": "mcp",
-      "domains": [
-        "3d-game",
-        "agent-ops",
-        "web-av",
-        "dev-infra"
-      ],
-      "tags": [
-        "3d-visualization",
-        "accessibility",
-        "acp",
-        "ai-agents",
-        "cad",
-        "codegen",
-        "formal-verification",
-        "genui"
-      ],
-      "when_to_use": "TODO(review): 当任务涉及 Lean 4 formally verified UI framework, compiler, 54-tool MCP & ACP v2 agentic platform, and 2D/3D vi 且需要专用开源方案时评估选用。",
-      "avoid_fallback": "TODO(review): 补充大模型在无该工具时常见的低质退化做法。",
-      "invoke_hint": "git clone https://github.com/wieslawsoltes/LeanUI  # inspect README for CLI/MCP/package quickstart",
-      "source_url": "https://github.com/wieslawsoltes/LeanUI",
-      "last_verified": "2026-12-17",
-      "metrics": {
-        "stars": 80,
-        "language": "TypeScript",
-        "created_at": "2026-11-29",
-        "pushed_at": "2026-12-12",
-        "track": "rising-30d",
-        "profile": "cad-3d-printing-agent"
       },
       "discovered_at": "2026-12-17"
     }
