@@ -3,7 +3,7 @@
   "name": "Game Dev, 3D Graphics & Spatial Engines",
   "zh_name": "游戏开发、3D 渲染与空间计算",
   "scope": "Full-stack game development skills & live Editor/Runtime MCPs (Unity, Godot, Unreal, Cocos, Blender, Aseprite), 2D/H5 engines (Phaser, KAPLAY, PixiJS), deterministic physics & million-entity ECS (Rapier, Flecs), numerical config compilers (Luban), narrative (Ink), NavMesh (Recast), leaderboards/netcode (Nakama, Colyseus), game audio/VFX (Howler, jsfxr, pixelfx), parametric CAD (Sculta), and 3D Gaussian Splatting.",
-  "last_updated": "2026-12-24T09:31:30Z",
+  "last_updated": "2026-12-30T07:41:47Z",
   "tool_count": 66,
   "official_count": 31,
   "community_count": 35,
